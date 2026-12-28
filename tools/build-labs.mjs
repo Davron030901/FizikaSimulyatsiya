@@ -19,7 +19,7 @@ console.log(sections.map(s=>s.code+' '+s.titleUz+': '+s.topics.length).join('\n'
 console.log('TOTAL',sections.reduce((n,s)=>n+s.topics.length,0));
 if(process.argv.includes('--list'))for(const s of sections)for(const t of s.topics)console.log(t.code+' '+t.slug+' '+JSON.stringify([t.sim.paramA,t.sim.paramB]));
 const require=createRequire(import.meta.url);
-for(const file of ['engine','mechanics','fields-fluids','thermal-electric','optics-quantum','mechanics-2','modern-2','scene-kit','scenes-mechanics','scenes-fields','scenes-modern','scenes-mechanics-2','scenes-fields-2','scenes-electric-2','scenes-modern-2'])require(resolve(out,file+'.js'));
+for(const file of ['engine','mechanics','fields-fluids','thermal-electric','optics-quantum','mechanics-2','modern-2','textures','worlds','scene-kit','scenes-mechanics','scenes-fields','scenes-modern','scenes-mechanics-2','scenes-fields-2','scenes-electric-2','scenes-modern-2','play','game'])require(resolve(out,file+'.js'));
 const topics=sections.flatMap(s=>s.topics.map(t=>({...t,sectionSlug:s.slug,sectionTitle:s.titleUz})));
 const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const shell=readFileSync(resolve(out,'shell.html'),'utf8').replaceAll('{{sections}}',sections.length).replaceAll('{{topics}}',topics.length);
@@ -30,6 +30,7 @@ function neighbour(id,t){
  const name='<span>'+escape(t.code)+'<span class="long"> '+escape(t.titleUz)+'</span></span>',next=id==='next';
  return '<a id="'+id+'" href="'+encodeURIComponent(t.slug)+'.html" aria-label="'+(next?'Keyingi':'Oldingi')+' mavzu: '+escape(t.code+' '+t.titleUz)+'">'+(next?name+'→':'←'+name)+'</a>';
 }
+const verb=t=>(globalThis.PHYSICS_PLAY[t.code]||{}).go||'Boshlash';
 topics.forEach((t,i)=>{
  const model=globalThis.PhysicsEngine.models[t.code];
  if(!model||!globalThis.PhysicsScenes.kinds.has(model.kind))throw Error('Missing implementation: '+t.code);
@@ -45,6 +46,8 @@ topics.forEach((t,i)=>{
   ['id="topic-code"></span>','id="topic-code">'+escape(t.code+' / '+t.sectionTitle)+'</span>'],
   ['<h1 id="topic-title"></h1>','<h1 id="topic-title">'+escape(t.titleUz)+'</h1>'],
   ['<p id="topic-summary"></p>','<p id="topic-summary">'+escape(t.summary)+'</p>'],
+  ['aria-label="Boshlash" aria-pressed="false">','aria-label="'+escape(verb(t))+'" aria-pressed="false">'],
+  ['<span class="txt">Boshlash</span>','<span class="txt">'+escape(verb(t))+'</span>'],
  ].reduce((page,[from,to])=>put(page,from,to),shell);
  writeFileSync(resolve(out,t.slug+'.html'),html);
 });

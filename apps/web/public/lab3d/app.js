@@ -1,6 +1,7 @@
-/* Sahifa mantig'i: katalog, parametrlar, vaqt, grafik, solishtirish va o'quv matnlari. */
+/* Sahifa mantig'i: katalog, parametrlar, vaqt, qo'l bilan boshqarish, topshiriqlar, grafik va o'quv matnlari. */
 (function(){'use strict';
-const E=globalThis.PhysicsEngine,S=globalThis.PhysicsScenes,catalog=globalThis.PHYSICS_CATALOG;
+const E=globalThis.PhysicsEngine,S=globalThis.PhysicsScenes,G=globalThis.PhysicsGame,catalog=globalThis.PHYSICS_CATALOG;
+const sound=(name,o)=>globalThis.PhysicsSound&&PhysicsSound.play(name,o);
 const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // Oddiy matndagi formula: F_A va e^(−γt) indeks hamda daraja ko'rinishida chiqadi.
 // ₖ, ₙ kabi harfli indekslar ko'p telefon shriftlarida yo'q, shuning uchun oddiy harfga almashtiriladi.
@@ -24,11 +25,13 @@ function index(){
  $('catalog-view').hidden=false;$('detail-view').hidden=true;
  $('section-select').innerHTML='<option value="">Barcha bo‘limlar</option>'+catalog.map(s=>`<option value="${esc(s.slug)}">${esc(s.code+'. '+s.titleUz)}</option>`).join('');
  const q=url.searchParams.get('q')||'',b=url.searchParams.get('bolim')||'';$('search').value=q;$('section-select').value=catalog.some(s=>s.slug===b)?b:'';
+ const row=n=>`<span class="stars" role="img" aria-label="${n} ta yulduz">${[0,1,2].map(i=>`<i${i<n?' class="on"':''}>★</i>`).join('')}</span>`,saved=G.load(),sum=G.total(),L=G.level(sum),day=topics[G.today(topics.length)];
+ $('progress').hidden=false;$('progress').innerHTML=`<div class="level"><b>${L.i}</b><span><strong>${esc(L.name)}</strong><small>${sum} / ${topics.length*3} yulduz${L.u<1?` · keyingi darajaga ${L.next-sum} ta`:''}</small><i class="bar"><i style="width:${(100*L.u).toFixed(0)}%"></i></i></span></div><a class="daily" href="${encodeURIComponent(day.slug)}.html"><small>Bugungi tajriba</small><strong>${esc(day.code+' '+day.titleUz)}</strong>${row(G.count(saved[day.slug]|0))}</a>`;
  const norm=s=>String(s).toLocaleLowerCase().replace(/[‘’ʻʼ`´]/g,"'");
  function render(){
   const words=norm($('search').value).split(/\s+/).filter(Boolean),sec=$('section-select').value,mode=$('filter').value;
   const list=topics.filter(t=>(!sec||t.section.slug===sec)&&(mode==='favorites'?favorites.includes(t.slug):mode==='done'?done.includes(t.slug):true)&&words.every(w=>norm([t.code,t.titleUz,t.titleEn,t.summary,t.section.titleUz,E.models[t.code].formula,...t.keywords].join(' ')).includes(w)));
-  $('cards').innerHTML=list.map(t=>`<a class="topic-card" href="${encodeURIComponent(t.slug)}.html" style="--c:${esc(t.section.color)}"><span class="card-top"><b>${esc(t.code)}</b><i>3D</i>${favorites.includes(t.slug)?`<em title="Saqlangan">${icon('star')}</em>`:''}${done.includes(t.slug)?`<em title="O‘rganilgan">${icon('check')}</em>`:''}</span><strong>${esc(t.titleUz)}</strong><span>${esc(t.summary)}</span><code>${nice(E.models[t.code].formula.split(';')[0])}</code></a>`).join('');
+  $('cards').innerHTML=list.map(t=>`<a class="topic-card" href="${encodeURIComponent(t.slug)}.html" style="--c:${esc(t.section.color)}"><span class="card-top"><b>${esc(t.code)}</b><i>3D</i>${favorites.includes(t.slug)?`<em title="Saqlangan">${icon('star')}</em>`:''}${done.includes(t.slug)?`<em title="O‘rganilgan">${icon('check')}</em>`:''}</span>${row(G.count(saved[t.slug]|0))}<strong>${esc(t.titleUz)}</strong><span>${esc(t.summary)}</span><code>${nice(E.models[t.code].formula.split(';')[0])}</code></a>`).join('');
   $('empty').hidden=list.length>0;$('result-count').textContent=list.length+' ta tajriba';const s=catalog.find(x=>x.slug===sec);$('catalog-title').textContent=s?s.titleUz:'Kashfiyotni boshlang';mark(sec);
  }
  $('search').addEventListener('input',render);$('section-select').addEventListener('change',render);$('filter').addEventListener('change',render);
@@ -38,7 +41,7 @@ function index(){
 function detail(topic){
  const model=E.models[topic.code],params=(model.parameters||[topic.sim.paramA,topic.sim.paramB,...model.extra]).map(p=>({...p,label:named(p.label)})),accent=parseInt(topic.section.color.slice(1),16);
  const integer=p=>model.integer.includes(p.key);
- let values=Object.fromEntries(params.map(p=>[p.key,p.value])),t=0,vt=0,hold=0,playing=false,speed=1,duration=model.duration(values),snapshots=[],viewer=null,stale=true;
+ let values=Object.fromEntries(params.map(p=>[p.key,p.value])),t=0,vt=0,hold=0,playing=false,speed=1,duration=model.duration(values),snapshots=[],viewer=null,easing=0,was=null;
  // Real davomiylik 3–20 s bo'lsa real vaqtda, aks holda ~10 s ga moslab o'ynatiladi.
  const rate=()=>model.timeUnit==='s'&&duration>=3&&duration<=20?1:duration/k10();const k10=()=>model.timeUnit==='s'&&duration<3?6:10;
  $('catalog-view').hidden=true;$('detail-view').hidden=false;
@@ -49,6 +52,7 @@ function detail(topic){
  $('favorite').onclick=()=>{favorites=toggle(favorites);if(!store.set(FAV,favorites))toast('Brauzer xotirasi mavjud emas');flags();};
  $('complete').onclick=()=>{done=toggle(done);if(!store.set(DONE,done))toast('Brauzer xotirasi mavjud emas');flags();};
  const A=params[0],B=params[1];$('task').textContent=`Boshqa qiymatlarni o‘zgartirmay, «${A.label}» ni ikki marta oshiring. Natija qanday o‘zgaradi? Avval taxmin qiling, keyin «${B.label}» bilan ham takrorlang.`;
+ let game=null;
 
  // type=number brauzer tiliga qarab verguldan («0,35») yoki nuqtadan bittasini tashlab yuboradi, shuning uchun son matn maydonida yoziladi va ikkisi ham o'qiladi.
  // iPhone'ning o'nlik klaviaturasida minus yo'q: manfiy qiymatli maydonda to'liq klaviatura ochiladi.
@@ -59,34 +63,39 @@ function detail(topic){
  // Son terilayotganda maydonga tegilmaydi: «0.63» ning boshidagi «0» hali chegaradan past, uni tuzatish yozuvni buzadi. Chegara maydondan chiqqanda qo'llanadi.
  // Oraliq qadamga qoldiqsiz bo'linmasa (1–5000, qadam 10), slayder 10, 20, … bo'ylab yuradi va oxirgi chegaraga ham yetadi.
  const uneven=p=>Math.abs((p.max-p.min)/p.step-Math.round((p.max-p.min)/p.step))>1e-6,snap=(p,v)=>!uneven(p)?v:p.max-v<p.step?p.max:v-p.min<p.step/2?p.min:+(Math.round(v/p.step)*p.step).toFixed(9);
- function setValue(p,raw,source){let v=read(raw);if(!Number.isFinite(v)||source==='number'&&(v<p.min||v>p.max))return;v=E.clamp(source==='range'?snap(p,v):v,p.min,p.max);if(integer(p))v=Math.round(v);values={...values,[p.key]:v};if(source!=='range')$('range-'+p.key).value=String(v);if(source!=='number')$('number-'+p.key).value=String(v);slide(p);const u=t/duration;duration=model.duration(values);t=model.dynamic?Math.min(1,u)*duration:0;hold=0;refresh();refit();}
+ function setValue(p,raw,source){let v=read(raw);if(!Number.isFinite(v)||source==='number'&&(v<p.min||v>p.max))return;v=E.clamp(source==='range'?snap(p,v):v,p.min,p.max);if(integer(p))v=Math.round(v);values={...values,[p.key]:v};if(source!=='range')$('range-'+p.key).value=String(v);if(source!=='number')$('number-'+p.key).value=String(v);slide(p);rescale();refresh();refit();}
+ function rescale(){const u=t/duration;duration=model.duration(values);t=model.dynamic?Math.min(1,u)*duration:0;hold=0;}
+ /** Qiymatlarni birdaniga o'rnatadi (sahnadagi jism surilganda yoki tugma bosilganda). */
+ function apply(put){for(const p of params)if(p.key in put&&Number.isFinite(put[p.key])){let v=E.clamp(p.min+Math.round((E.clamp(put[p.key],p.min,p.max)-p.min)/p.step)*p.step,p.min,p.max);if(p.max-put[p.key]<p.step/2)v=p.max;v=+v.toFixed(9);if(integer(p))v=Math.round(v);values={...values,[p.key]:v};}rescale();sync();frame();}
  // Barmoq slayder ustidan sahifani surish uchun o'tsa, brauzer uni baribir siljitadi: surish boshlanganda (pointercancel) avvalgi qiymat qaytariladi.
  const steady=(el,get,put)=>{let old=null;el.addEventListener('pointerdown',()=>{old=get();});el.addEventListener('pointercancel',()=>{if(old!==null)put(old);old=null;});};
  for(const p of params){steady($('range-'+p.key),()=>values[p.key],v=>setValue(p,v));$('range-'+p.key).addEventListener('input',e=>setValue(p,e.target.value,'range'));$('number-'+p.key).addEventListener('input',e=>setValue(p,e.target.value,'number'));$('number-'+p.key).addEventListener('change',e=>{setValue(p,e.target.value);sync();});
   $('number-'+p.key).addEventListener('keydown',e=>{const d={ArrowUp:1,ArrowDown:-1}[e.key];if(!d)return;e.preventDefault();setValue(p,e.target.value);setValue(p,snap(p,+(values[p.key]+d*p.step).toFixed(9)));sync();});}
- $('defaults').onclick=()=>{values=Object.fromEntries(params.map(p=>[p.key,p.value]));duration=model.duration(values);t=0;hold=0;sync();refresh();if(viewer)viewer.resetView();};
+ $('defaults').onclick=()=>{values=Object.fromEntries(params.map(p=>[p.key,p.value]));duration=model.duration(values);t=0;hold=0;sync();if(model.once)setPlaying(false);refresh();if(viewer)viewer.resetView();};
 
  let result=model.evaluate(values,t),names=result.metrics.map(m=>named(m.label));
  $('metrics').innerHTML=result.metrics.map((m,j)=>`<div class="metric"><span>${nice(names[j])}</span><strong><b id="metric-${j}"></b> <small>${nice(m.unit)}</small></strong></div>`).join('');
  function readout(){result.metrics.forEach((m,j)=>{$('metric-'+j).textContent=fmt(m.value);});$('warning').hidden=!result.warning;$('warning').textContent=result.warning||'';
-  $('clock').textContent=model.dynamic?`t = ${fmt(t)} ${model.timeUnit}`:'Muvozanat holati';$('timeline').value=String(Math.round(model.dynamic?t/duration*1000:0));fill($('timeline'),model.dynamic?t/duration:0);}
+  if(game)game.show(result.metrics);$('clock').textContent=model.dynamic?`t = ${fmt(t)} ${model.timeUnit}`:'Muvozanat holati';$('timeline').value=String(Math.round(model.dynamic?t/duration*1000:0));fill($('timeline'),model.dynamic?t/duration:0);}
  // Kamera sahnaning butun harakatini sig'dirishi uchun vaqtning olti nuqtasi ko'rib chiqiladi.
  function probe(cb){for(let j=0;j<=5;j++){const x=model.dynamic?duration*j/5:0;viewer.current.update(values,model.evaluate(values,x),x,vt+j*1.7);cb();}viewer.current.update(values,result,t,vt);}
  let fitTimer=0;const refit=()=>{clearTimeout(fitTimer);fitTimer=setTimeout(()=>viewer&&viewer.reframe(false),160);};
- function draw(){if(viewer)viewer.update(values,result,t,vt);}
- function frame(){result=model.evaluate(values,t);readout();draw();if($('graph-x').value==='t')graph();}
+ function draw(){if(viewer)viewer.update(values,result,t,vt,live);}
+ const live={dt:0,playing:false};let graphSeen=true,late=0;
+ function frame(){result=model.evaluate(values,t);readout();draw();if($('graph-x').value==='t'&&graphSeen)graph();else if(!playing){clearTimeout(late);late=setTimeout(()=>graph(),90);}}
  function refresh(){$('timescale').innerHTML=model.dynamic?esc(`${fmt(duration)} ${model.timeUnit}`)+`<span class="rate">${esc(rate()===1?' (real vaqt)':` · 1 s = ${fmt(rate())} ${model.timeUnit}`)}</span>`:'';frame();if($('graph-x').value!=='t')graph();}
- $('timeline').hidden=$('timescale').hidden=!model.dynamic;
+ $('timeline').hidden=$('timescale').hidden=!model.dynamic;const verb=G.plan(topic,model,params).go;
  steady($('timeline'),()=>[t,vt,playing],([a,b,on])=>{t=a;vt=b;hold=0;setPlaying(on);frame();});
  $('timeline').oninput=e=>{if(!model.dynamic)return;setPlaying(false);const n=Number(e.target.value)/1000*duration;vt=Math.max(0,vt+(n-t)/rate());t=n;hold=0;frame();};
- function setPlaying(v){playing=v;const b=$('play'),s=v?'To‘xtatish':'Boshlash';b.innerHTML=icon(v?'pause':'play')+`<span class="txt">${s}</span>`;b.setAttribute('aria-label',s);b.setAttribute('aria-pressed',String(v));}setPlaying(false);
- $('play').onclick=()=>{if(!playing&&model.once&&t>=duration){t=0;hold=0;}setPlaying(!playing);};
- $('reset').onclick=()=>{t=0;vt=0;hold=0;setPlaying(false);frame();};
+ function setPlaying(v){playing=v;const b=$('play'),end=model.once&&t>=duration&&t>0,s=v?'To‘xtatish':end?'Yana bir bor':model.dynamic&&t>0?'Davom ettirish':verb;b.innerHTML=icon(v?'pause':end?'reset':'play')+`<span class="txt">${s}</span>`;b.setAttribute('aria-label',s);b.setAttribute('aria-pressed',String(v));}setPlaying(false);
+ $('play').onclick=()=>{if(!playing&&model.once&&t>=duration){t=0;hold=0;}sound('click');setPlaying(!playing);};
+ $('reset').onclick=()=>{t=0;hold=0;setPlaying(!model.once);frame();};
  $('speed').onchange=()=>{speed=Number($('speed').value)||1;};
  $('grid-toggle').onchange=()=>viewer&&viewer.showGrid($('grid-toggle').checked);
  $('label-toggle').onchange=()=>viewer&&viewer.showLabels($('label-toggle').checked);
  $('spin-toggle').onchange=()=>{if(viewer)viewer.autoRotate=$('spin-toggle').checked;};
- $('view-reset').onclick=()=>viewer&&viewer.resetView();$('zoom-in').onclick=()=>viewer&&viewer.zoom(.82);$('zoom-out').onclick=()=>viewer&&viewer.zoom(1.22);
+ $('sound').onclick=()=>{if(globalThis.PhysicsSound)PhysicsSound.toggle();voice();sound('click');};const voice=()=>{const on=!globalThis.PhysicsSound||PhysicsSound.on;$('sound').innerHTML=icon(on?'sound':'mute');$('sound').setAttribute('aria-pressed',String(on));};voice();
+ $('view-reset').onclick=()=>{$('view-menu').hidden=true;if(viewer)viewer.resetView();};$('views').onclick=()=>{const m=$('view-menu');m.hidden=!m.hidden;$('views').setAttribute('aria-expanded',String(!m.hidden));};$('view-menu').onclick=e=>{const b=e.target.closest('[data-look]');if(b&&viewer)viewer.look(b.dataset.look);};$('follow').onclick=()=>viewer&&viewer.unfollow();$('zoom-in').onclick=()=>viewer&&viewer.zoom(.82);$('zoom-out').onclick=()=>viewer&&viewer.zoom(1.22);
  // To'liq ekran: model bilan birga slayderlar ham ochiladi. iPhone'dagi Safari bunga ruxsat bermaydi, u yerda sahifa ustini CSS yopadi.
  // Ba'zi ilovalar ichidagi brauzer (masalan, Telegram) to'liq ekranni ochib, shu zahoti yopadi: unda ham CSS ko'rinishi qoladi.
  let since=0;const lab=$('lab'),native=()=>document.fullscreenElement||document.webkitFullscreenElement;
@@ -112,7 +121,7 @@ function detail(topic){
   const cx=xk==='t'?t:values[xk],cy=result.metrics[yi]?result.metrics[yi].value:null;if(cy!==null&&Number.isFinite(cy)&&cy>=y0-1e-9*Math.abs(y0)&&cy<=y1+1e-9*Math.abs(y1)){c.fillStyle='#e4572e';c.beginPath();c.arc(X(cx),Y(cy),6*k,0,2*Math.PI);c.fill();}
   $('graph-note').textContent='Qizil nuqta — hozirgi holat. '+(xk==='t'?'Parametrlar o‘zgarmas.':'Qolgan parametrlar va vaqt o‘zgarmas deb olingan.');
  }
- $('graph-x').onchange=graph;$('graph-y').onchange=graph;if(globalThis.addEventListener)addEventListener('resize',graph);
+ $('graph-x').onchange=graph;$('graph-y').onchange=graph;if(globalThis.addEventListener)addEventListener('resize',graph);if(typeof IntersectionObserver!=='undefined')new IntersectionObserver(es=>{graphSeen=es[es.length-1].isIntersecting;if(graphSeen)graph();}).observe($('graph'));
  // Boshlang'ich grafik to'g'ri gorizontal chiziq bo'lib qolmasligi uchun birinchi o'zgaruvchan bog'lanish tanlanadi.
  (()=>{for(const x of [...$('graph-x').options].map(o=>o.value))for(let j=0;j<names.length;j++){$('graph-x').value=x;$('graph-y').value=String(j);const ys=series().pts.map(p=>p[1]).filter(Number.isFinite);if(Math.max(...ys)-Math.min(...ys)>1e-9*Math.max(...ys.map(Math.abs)))return;}})();
  function table(){$('comparison').hidden=!snapshots.length;if(!snapshots.length)return;$('comparison-head').innerHTML='<tr><th>№</th>'+params.map(p=>`<th>${esc(p.label+(p.unit?', '+p.unit:''))}</th>`).join('')+(model.dynamic?`<th>t, ${esc(model.timeUnit)}</th>`:'')+result.metrics.map((m,j)=>`<th>${esc(names[j]+(m.unit?', '+m.unit:''))}</th>`).join('')+'</tr>';$('comparison-body').innerHTML=snapshots.map((s,j)=>`<tr><td>${j+1}</td>`+[...s.p,...(model.dynamic?[s.t]:[]),...s.m].map(x=>`<td>${esc(fmt(x))}</td>`).join('')+'</tr>').join('');}
@@ -128,22 +137,60 @@ function detail(topic){
  const tabs=[...document.querySelectorAll('[role=tab]')],show=(tab,focus)=>{for(const x of tabs){const on=x===tab;x.setAttribute('aria-selected',String(on));x.tabIndex=on?0:-1;$('panel-'+x.dataset.tab).hidden=!on;}if(focus)tab.focus();};
  tabs.forEach((x,j)=>{x.addEventListener('click',()=>show(x));x.addEventListener('keydown',e=>{const n={ArrowRight:(j+1)%tabs.length,ArrowLeft:(j+tabs.length-1)%tabs.length,Home:0,End:tabs.length-1}[e.key];if(n!==undefined){e.preventDefault();show(tabs[n],true);}});});
 
+ /* Topshiriqlar */
+ let folded=false;const box=$('mission'),bits=text=>nice(text).replace(/\*(.+?)\*/g,'<b>$1</b>');
+ function mission(q){
+  box.hidden=false;box.className='mission'+(folded?' folded':'')+(q.just?' won':'')+(q.done?' done':'');
+  const stars=q.stars.map((on,i)=>`<button data-open="${i}" class="${on?'on':''}${i===q.n?' now':''}" aria-label="${i+1}-topshiriq${on?', bajarildi':''}">★</button>`).join('');
+  box.innerHTML=`<div class="m-head"><span class="m-stars">${stars}</span><b>${q.done?'Hammasi bajarildi!':q.just?'Ajoyib!':q.options?'Savol':'Topshiriq'}</b><button data-fold aria-label="Topshiriqni yig‘ish yoki ochish" aria-expanded="${!folded}">${icon('fold')}</button></div>`+(q.done?`<p>Uchala yulduz ham sizniki. Endi erkin tajriba qiling.${topics[i+1]?` <a href="${encodeURIComponent(topics[i+1].slug)}.html">Keyingi mavzu →</a>`:''}</p>`:`<p>${bits(q.text)}</p>`+(q.options?`<div class="m-options">${q.options.map(([o,j])=>`<button data-answer="${j}"${q.just?' disabled':''}>${esc(o)}</button>`).join('')}</div>`+(q.wrong?'<small>Unday emas. Qiymatni o‘zgartirib, natijani kuzating.</small>':''):`<small id="m-now"></small>`));
+  watch=q.rules&&!q.done?q.rules.find(r=>r.metric!==null):null;if(result&&watch)game&&game.show(result.metrics);if(viewer)viewer.margins();
+ }
+ let watch=null;box.onclick=e=>{const b=e.target.closest('button');if(!b||!game)return;if('fold' in b.dataset){folded=!folded;game.view();}else if(b.dataset.open){folded=false;game.open(Number(b.dataset.open));}else if(b.dataset.answer)game.answer(Number(b.dataset.answer));};
+ const party=n=>{sound(n===3?'win':'star');if(calm||!document.createDocumentFragment)return;const f=document.createDocumentFragment(),C=['#b7f76b','#ffd24a','#62d6ff','#ff8ad8','#ff6b5e'];for(let j=0;j<(n===3?70:34);j++){const q=document.createElement('i');q.className='bit';q.style.cssText=`left:${50+(Math.random()-.5)*50}%;background:${C[j%5]};--x:${(Math.random()-.5)*26}rem;--y:${-6-Math.random()*13}rem;--r:${Math.random()*1400-700}deg;animation-delay:${Math.random()*.18}s`;f.append(q);setTimeout(()=>q.remove(),2300);}$('stage-panel').querySelector('.viewport').append(f);};
+ const calm=typeof matchMedia!=='undefined'&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+ game=G.start(topic,model,params,{draw:mission,won:(j,n)=>party(n),miss:()=>sound('no'),aim:()=>{if(viewer){viewer.current.kit.aim=game.aim;draw();}}});
+ game.show=m=>{if(!watch)return;const q=m[watch.metric];$('m-now').textContent=`Hozir: ${names[watch.metric]} = ${fmt(q.value)}${q.unit?' '+q.unit:''}`;};
+
  /* 3D ko'rgazma */
  const trouble=text=>{$('scene-error-text').textContent=text;$('scene-reload').hidden=$('scene-error').hidden=false;};$('scene-reload').onclick=()=>location.reload();
  if(!globalThis.THREE||!globalThis.PhysicsViewer||!S.kinds.has(model.kind)){trouble('3D tasvir fayllaridan biri yuklanmadi. Hisoblash va grafiklar quyida ishlayveradi.');$('scene').hidden=$('hint').hidden=true;}
- else try{viewer=new PhysicsViewer($('scene'));viewer.load(model,accent,probe);}catch(err){console.error(err);viewer=null;$('scene-error').hidden=false;$('scene').hidden=$('hint').hidden=true;}
- refresh();
- globalThis.PhysicsLab={model,params,get viewer(){return viewer;},set(v){Object.assign(values,v);duration=model.duration(values);sync();refresh();if(viewer)viewer.reframe(true);},seek(u,v){setPlaying(false);t=model.dynamic?u*duration:0;vt=v;frame();viewer.render();}};
+ else try{viewer=new PhysicsViewer($('scene'));viewer.load(model,accent,probe,params,topic.titleUz);viewer.current.kit.aim=game.aim;}catch(err){console.error(err);viewer=null;$('scene-error').hidden=false;$('scene').hidden=$('hint').hidden=true;}
+ game.view();refresh();
+ globalThis.PhysicsLab={model,params,game,get viewer(){return viewer;},get values(){return {...values};},get time(){return {t,vt,duration,playing};},set(v){Object.assign(values,v);duration=model.duration(values);sync();refresh();if(viewer)viewer.reframe(true);},seek(u,v){setPlaying(false);t=model.dynamic?u*duration:0;vt=v;frame();viewer.render();}};
  if(!viewer)return;
+
+ /* Qo'l bilan boshqarish: sahnadagi jismni surish parametrni o'zgartiradi. */
+ const bubble=$('bubble'),unitOf=p=>p.unit?' '+p.unit:'',kit=()=>viewer.current.kit;
+ const host={params,values:()=>values,whole:k=>model.integer.includes(k),get live(){return model.dynamic&&!model.once;},running:()=>playing,calm,
+  /** Sahnani ko'rsatmasdan boshqa qiymatda ko'rib chiqadi; null — asl holatiga qaytaradi. */
+  pose(v){if(!v){draw();return;}const T=model.duration(v),x=model.dynamic?Math.min(1,t/duration)*T:0;viewer.current.update(v,model.evaluate(v,x),x,vt);},
+  begin(g){was=playing;if(g.zero??(model.once&&!g.turn)){t=0;hold=0;if(playing)setPlaying(false);else setPlaying(false);frame();}kit().held=g;kit().easing=false;fade();awake=60;},
+  change(put){apply(put);},
+  end(g,old){kit().held=null;kit().easing=true;easing=.9;if(old){values=old;rescale();sync();}else if(g.go){t=0;hold=0;setPlaying(true);}refresh();refit();awake=60;},
+  tap(act){awake=60;fade();if(act==='play')$('play').onclick();else if(act==='reset')$('reset').onclick();else{const r=typeof act==='function'?act({...values},{t,T:duration,playing}):act;if(r){apply(r);kit().easing=true;easing=.9;refresh();refit();}else draw();}},
+  text:k=>{const p=params.find(q=>q.key===k);return p?`${p.label} = ${fmt(values[k])}${unitOf(p)}`:'';},
+  say(text,x,y,tip,touch){bubble.hidden=!text;if(!text)return;bubble.textContent=text;bubble.className=tip?'tip':'';const w=viewer.w,half=Math.min(w/2-6,bubble.offsetWidth/2+6);bubble.style.left=Math.min(w-half,Math.max(half,x))+'px';bubble.style.top=Math.max(34,y-(touch?74:tip?46:58))+'px';}};
+ const hands=new PhysicsHands(viewer,host);hands.setup();viewer.reframe(true);
+ const list=[...new Set([...kit().grabs.map(g=>g.say),...kit().taps.map(g=>g.say)].filter(Boolean))];if(list.length){$('task-title').textContent='Qo‘lingiz bilan';$('task').innerHTML=list.map(x=>`<span>${esc(x[0].toUpperCase()+x.slice(1))}</span>`).join('');}
+
  // Telefon xotirasi yetmaganda brauzer 3D tasvirni o'chirib qo'yadi: o'zi tiklanmasa, qayta yuklash taklif qilinadi.
  let lost=0;viewer.onlost=v=>{clearTimeout(lost);if(!v){$('scene-error').hidden=true;return;}lost=setTimeout(()=>trouble('3D tasvir to‘xtab qoldi.'),2500);};
- const fade=()=>{$('hint').style.opacity='0';viewer.corner=null;viewer.dirty=true;};$('scene').addEventListener('pointerdown',fade,{once:true});setTimeout(fade,9000);
- $('scene').addEventListener('keydown',e=>{const d={ArrowLeft:[-.12,0],ArrowRight:[.12,0],ArrowUp:[0,-.1],ArrowDown:[0,.1]}[e.key];if(d){viewer.rotate(...d);e.preventDefault();}else if(e.key==='+'||e.key==='=')viewer.zoom(.88);else if(e.key==='-')viewer.zoom(1.14);else if(e.key===' '){$('play').onclick();e.preventDefault();}});
+ viewer.onfollow=on=>{$('follow').hidden=!on;};
+ let hinted=true;function fade(){if(!hinted)return;hinted=false;$('hint').style.opacity='0';viewer.dirty=true;}setTimeout(fade,14000);
+ $('scene').addEventListener('pointerdown',()=>{awake=60;$('view-menu').hidden=true;});$('scene').addEventListener('wheel',()=>{awake=60;},{passive:true});
+ $('scene').addEventListener('keydown',e=>{const d={ArrowLeft:[-.12,0],ArrowRight:[.12,0],ArrowUp:[0,-.1],ArrowDown:[0,.1]}[e.key],m={ArrowLeft:[-1,0,0],ArrowRight:[1,0,0],ArrowUp:[0,1,0],ArrowDown:[0,-1,0]}[e.key];awake=60;if(d){if(e.shiftKey)viewer.shift(...m);else viewer.rotate(...d);e.preventDefault();}else if(e.key==='+'||e.key==='=')viewer.zoom(.88);else if(e.key==='-')viewer.zoom(1.14);else if(e.key===' '){$('play').onclick();e.preventDefault();}});
  let visible=true;if(typeof IntersectionObserver!=='undefined')new IntersectionObserver(es=>{visible=es[es.length-1].isIntersecting;}).observe($('stage-panel'));
- const calm=typeof matchMedia!=='undefined'&&matchMedia('(prefers-reduced-motion: reduce)').matches;if(url.searchParams.get('pauza')===null)setPlaying(!calm);
- let last=0,idle=true;const tick=now=>{requestAnimationFrame(tick);const ms=last?now-last:0,dt=Math.min(ms/1000,.2)*speed;last=now;if(document.hidden||!visible){idle=true;return;}
-  if(playing){vt+=dt;if(model.dynamic){if(model.once&&t>=duration){hold+=dt;if(hold>1.6){t=0;hold=0;}}else{t+=dt*rate();if(t>=duration)t=model.once?duration:t%duration;}frame();}else draw();}
-  viewer.render();if(playing&&!idle)viewer.pace(ms);idle=false;};requestAnimationFrame(tick);
+ // Bir martalik tajribani foydalanuvchining o'zi boshlaydi; davriy hodisa esa o'zi ketayotgan bo'ladi.
+ if(url.searchParams.get('pauza')===null)setPlaying(!calm&&!model.once);
+ let last=0,idle=true,awake=60,odd=false;const tick=now=>{requestAnimationFrame(tick);const ms=last?now-last:0,real=Math.min(ms/1000,.1),dt=Math.min(ms/1000,.2)*speed;last=now;if(document.hidden||!visible){idle=true;return;}
+  const K=kit(),go=playing&&!K.held;live.dt=real;live.playing=go;
+  if(go){vt+=dt;if(model.dynamic){if(model.once&&t>=duration){hold+=real;if(hold>.5)setPlaying(false);}else{t+=dt*rate();if(t>=duration)t=model.once?duration:t%duration;}frame();}else draw();}
+  else if(easing>0)draw();
+  if(easing>0){easing-=real;if(easing<=0){K.easing=false;draw();}}
+  game.step(real,values,result.metrics,t,duration,!!K.held);if(globalThis.PhysicsSound)PhysicsSound.sweep();
+  // Tajriba to'xtab turganda ham atrof jonli: bulut, suv, soat. Uzoq tegilmasa, batareyani tejash uchun to'xtaydi.
+  if(!go&&(awake-=real)>0&&(odd=!odd))viewer.dirty=true;
+  viewer.render(real);if(go&&!idle)viewer.pace(ms);idle=false;};requestAnimationFrame(tick);
 }
 /** Seed'dagi LaTeX → HTML. Tarmoqqa bog'liq bo'lmasligi uchun MathJax'siz. Notanish buyruq <mark> ichida chiqadi: test shuni ushlaydi. */
 function tex(src){
