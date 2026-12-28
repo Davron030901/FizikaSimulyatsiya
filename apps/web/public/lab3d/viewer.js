@@ -3,6 +3,11 @@
 const T=globalThis.THREE,FOV=42,WIDE=9.6,clamp=(x,a,b)=>Math.min(b,Math.max(a,x));
 /** Yozuv markazi strelka uchidan yozuv chetigacha bo'lgan masofaga suriladi. */
 const beside=(dx,dy,w,h,gap)=>{const n=Math.hypot(dx,dy);if(n<1e-3)return [0,h/2+gap];const x=dx/n,y=dy/n,d=Math.min(w/2/Math.max(Math.abs(x),1e-6),h/2/Math.max(Math.abs(y),1e-6))+gap;return [x*d,y*d];};
+/** Pol to'ri qisqa bo'laklardan: kamera orqasiga o'tib ketgan uzun chiziqni ba'zi qurilmalar katta dog' qilib chizadi. */
+const floorGrid=(size,axis,line)=>{const g=new T.GridHelper(size,size,axis,line),A=g.geometry.attributes,P=A.position.array,C=A.color.array,p=[],c=[];
+ for(let i=0;i<P.length;i+=6)for(let j=0;j<size;j++)for(const u of [j/size,(j+1)/size])for(let k=i;k<i+3;k++){p.push(P[k]+(P[k+3]-P[k])*u);c.push(C[k]);}
+ g.geometry.setAttribute('position',new T.BufferAttribute(new Float32Array(p),3));g.geometry.setAttribute('color',new T.BufferAttribute(new Float32Array(c),3));
+ g.material.transparent=true;g.material.opacity=.45;return g;};
 globalThis.PhysicsViewer=class{
  constructor(canvas){
   this.canvas=canvas;
@@ -41,7 +46,7 @@ globalThis.PhysicsViewer=class{
   if(this.grid){this.scene.remove(this.grid);this.grid.geometry.dispose();this.grid.material.dispose();this.grid=null;}
   const c=this.current=PhysicsScenes.create(model,accent);this.probe=probe||(cb=>cb());this.scene.add(c.root);
   const v=c.view;this.bg=v.space?0x070b16:0x0d1a16;this.renderer.setClearColor(this.bg,1);this.scene.fog=v.space?null:this.fog;
-  if(v.floor!==null){this.grid=new T.GridHelper(28,28,0x5f8a74,0x35524a);this.grid.position.y=v.floor+.004;this.grid.material.transparent=true;this.grid.material.opacity=.45;this.grid.visible=this.gridOn;this.scene.add(this.grid);}
+  if(v.floor!==null){this.grid=floorGrid(28,0x5f8a74,0x35524a);this.grid.position.y=v.floor+.004;this.grid.visible=this.gridOn;this.scene.add(this.grid);}
   this.resetView();
  }
  resetView(){this.moved=this.zoomed=false;this.goal=null;this.reframe(true);}

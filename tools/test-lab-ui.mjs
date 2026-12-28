@@ -32,7 +32,11 @@ for(const section of catalog)test(section.titleUz+' UI initialization, controls,
 test('Typing a number key by key leaves the field alone and reaches the model',()=>{
  for(const topic of catalog.flatMap(s=>s.topics)){const {el,context}=boot(topic.slug);for(const p of context.PhysicsLab.params){const field=el('number-'+p.key),where=topic.code+' '+p.key,type=text=>{for(let i=1;i<=text.length;i++){field.value=text.slice(0,i);field.events.input({target:field});assert.equal(field.value,text.slice(0,i),where+' while typing '+text);}field.events.change({target:field});};
   const inside=String(+(p.min+Math.floor((p.max-p.min)/p.step*.63)*p.step).toFixed(6));type(inside);assert.equal(field.value,inside,where);assert.equal(el('range-'+p.key).value,inside,where);
-  type(String(p.max+1000));assert.equal(field.value,String(p.max),where+' above the limit');}}
+  type(String(p.max+1000));assert.equal(field.value,String(p.max),where+' above the limit');
+  // O'zbekcha yozuv: kasr vergul bilan ajratiladi.
+  type(inside.replace('.',','));assert.equal(field.value,inside,where+' with a comma');assert.equal(el('range-'+p.key).value,inside,where+' with a comma');
+  type('');type('abc');assert.equal(field.value,inside,where+' keeps the last number');
+  const press=key=>field.events.keydown({key,target:field,preventDefault(){}});press('ArrowDown');const down=Number(field.value);assert.ok(down<Number(inside)&&Number(inside)-down<=p.step*1.5+1e-9,where+' arrow down');press('ArrowUp');assert.ok(Math.abs(Number(field.value)-Number(inside))<=p.step/2+1e-9,where+' arrow up');}}
 });
 test('Catalog search, section and favorite filters',()=>{const {el}=boot('');assert.equal((el('cards').innerHTML.match(/class="topic-card/g)||[]).length,123);el('search').value='xyz-no-match';el('search').events.input();assert.equal(el('empty').hidden,false);el('search').value='';el('section-select').value=catalog[0].slug;el('section-select').events.change();assert.equal((el('cards').innerHTML.match(/class="topic-card/g)||[]).length,8);});
 
