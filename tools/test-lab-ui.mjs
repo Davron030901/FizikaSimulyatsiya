@@ -40,6 +40,16 @@ test('Typing a number key by key leaves the field alone and reaches the model',(
 });
 test('Catalog search, section and favorite filters',()=>{const {el}=boot('');assert.equal((el('cards').innerHTML.match(/class="topic-card/g)||[]).length,123);el('search').value='xyz-no-match';el('search').events.input();assert.equal(el('empty').hidden,false);el('search').value='';el('section-select').value=catalog[0].slug;el('section-select').events.change();assert.equal((el('cards').innerHTML.match(/class="topic-card/g)||[]).length,8);});
 
+// Sekin internetda skriptlar kelguncha sahifaning o'zidagi matn ko'rinib turadi: u app.js yozadigan matnning o'zi bo'lishi kerak.
+test('Every topic page shows its own heading, neighbours and buttons before the scripts arrive',()=>{
+ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ for(const topic of catalog.flatMap(s=>s.topics)){const {el}=boot(topic.slug),page=readFileSync(resolve(root,topic.slug+'.html'),'utf8'),has=text=>assert.ok(page.includes(text),topic.code+': '+text);
+  has('<section id="catalog-view" hidden>');has('<section id="detail-view">');has(`<meta name="description" content="${esc(topic.summary)} `);
+  for(const [id,tag] of [['breadcrumb','b'],['topic-code','span'],['topic-title','h1'],['topic-summary','p']])has(`id="${id}">${esc(el(id).textContent)}</${tag}>`);
+  for(const id of ['previous','next'])has(el(id).hidden?`<a id="${id}" hidden></a>`:`<a id="${id}" href="${el(id).href}" aria-label="${esc(el(id).attrs['aria-label'])}">${el(id).innerHTML}</a>`);
+  for(const id of ['favorite','complete','play'])has(` aria-label="${esc(el(id).attrs['aria-label'])}" aria-pressed="false">${el(id).innerHTML}</button>`);}
+});
+
 // «Formula» bo'limi: buyruq nomi harf bo'lib chiqib qolmasin, daraja va indekslar o'z joyida bo'lsin.
 test('Every LaTeX formula of the topics is drawn without leftovers',()=>{
  const {PhysicsTex:tex}=boot('').context,shown=latex=>tex(latex).replace(/<svg.*?<\/svg>/g,'').replace(/<[^>]+>/g,'').replace(/\s+/g,' ');let n=0;

@@ -129,12 +129,14 @@ function detail(topic){
  tabs.forEach((x,j)=>{x.addEventListener('click',()=>show(x));x.addEventListener('keydown',e=>{const n={ArrowRight:(j+1)%tabs.length,ArrowLeft:(j+tabs.length-1)%tabs.length,Home:0,End:tabs.length-1}[e.key];if(n!==undefined){e.preventDefault();show(tabs[n],true);}});});
 
  /* 3D ko'rgazma */
- if(globalThis.PhysicsViewer){try{viewer=new PhysicsViewer($('scene'));viewer.load(model,accent,probe);}catch(err){console.error(err);viewer=null;$('scene-error').hidden=false;$('scene').hidden=$('hint').hidden=true;}}
+ const trouble=text=>{$('scene-error-text').textContent=text;$('scene-reload').hidden=$('scene-error').hidden=false;};$('scene-reload').onclick=()=>location.reload();
+ if(!globalThis.THREE||!globalThis.PhysicsViewer||!S.kinds.has(model.kind)){trouble('3D tasvir fayllaridan biri yuklanmadi. Hisoblash va grafiklar quyida ishlayveradi.');$('scene').hidden=$('hint').hidden=true;}
+ else try{viewer=new PhysicsViewer($('scene'));viewer.load(model,accent,probe);}catch(err){console.error(err);viewer=null;$('scene-error').hidden=false;$('scene').hidden=$('hint').hidden=true;}
  refresh();
  globalThis.PhysicsLab={model,params,get viewer(){return viewer;},set(v){Object.assign(values,v);duration=model.duration(values);sync();refresh();if(viewer)viewer.reframe(true);},seek(u,v){setPlaying(false);t=model.dynamic?u*duration:0;vt=v;frame();viewer.render();}};
  if(!viewer)return;
  // Telefon xotirasi yetmaganda brauzer 3D tasvirni o'chirib qo'yadi: o'zi tiklanmasa, qayta yuklash taklif qilinadi.
- let lost=0;viewer.onlost=v=>{clearTimeout(lost);const box=$('scene-error');if(!v){box.hidden=true;return;}lost=setTimeout(()=>{box.innerHTML='<span>3D tasvir to‘xtab qoldi.</span><button>Qayta yuklash</button>';box.querySelector('button').onclick=()=>location.reload();box.hidden=false;},2500);};
+ let lost=0;viewer.onlost=v=>{clearTimeout(lost);if(!v){$('scene-error').hidden=true;return;}lost=setTimeout(()=>trouble('3D tasvir to‘xtab qoldi.'),2500);};
  const fade=()=>{$('hint').style.opacity='0';viewer.corner=null;viewer.dirty=true;};$('scene').addEventListener('pointerdown',fade,{once:true});setTimeout(fade,9000);
  $('scene').addEventListener('keydown',e=>{const d={ArrowLeft:[-.12,0],ArrowRight:[.12,0],ArrowUp:[0,-.1],ArrowDown:[0,.1]}[e.key];if(d){viewer.rotate(...d);e.preventDefault();}else if(e.key==='+'||e.key==='=')viewer.zoom(.88);else if(e.key==='-')viewer.zoom(1.14);else if(e.key===' '){$('play').onclick();e.preventDefault();}});
  let visible=true;if(typeof IntersectionObserver!=='undefined')new IntersectionObserver(es=>{visible=es[es.length-1].isIntersecting;}).observe($('stage-panel'));

@@ -23,12 +23,31 @@ for(const file of ['engine','mechanics','fields-fluids','thermal-electric','opti
 const topics=sections.flatMap(s=>s.topics.map(t=>({...t,sectionSlug:s.slug,sectionTitle:s.titleUz})));
 const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const shell=readFileSync(resolve(out,'shell.html'),'utf8');
-for(const t of topics){
+// Every topic page carries its own heading and neighbours, so a slow connection does not show the catalog until app.js arrives. app.js writes the same text again.
+function put(html,from,to){if(!html.includes(from))throw Error('Not found in shell.html: '+from);return html.replace(from,()=>to);}
+function neighbour(id,t){
+ if(!t)return '<a id="'+id+'" hidden></a>';
+ const name='<span>'+escape(t.code)+'<span class="long"> '+escape(t.titleUz)+'</span></span>',next=id==='next';
+ return '<a id="'+id+'" href="'+encodeURIComponent(t.slug)+'.html" aria-label="'+(next?'Keyingi':'Oldingi')+' mavzu: '+escape(t.code+' '+t.titleUz)+'">'+(next?name+'→':'←'+name)+'</a>';
+}
+topics.forEach((t,i)=>{
  const model=globalThis.PhysicsEngine.models[t.code];
  if(!model||!globalThis.PhysicsScenes.kinds.has(model.kind))throw Error('Missing implementation: '+t.code);
- const html=shell.replace('data-topic=""','data-topic="'+escape(t.slug)+'"').replace('<title>PhysicsLab — 123 interaktiv tajriba</title>','<title>'+escape(t.code+' '+t.titleUz)+' — PhysicsLab</title>');
+ const html=[
+  ['data-topic=""','data-topic="'+escape(t.slug)+'"'],
+  ['<title>PhysicsLab — 123 interaktiv tajriba</title>','<title>'+escape(t.code+' '+t.titleUz)+' — PhysicsLab</title>'],
+  ['13 bo‘lim, 123 mavzu: o‘zbekcha 3D interaktiv fizika laboratoriyasi. Modellar, grafiklar va boshqariladigan tajribalar.',escape(t.summary)+' O‘zbekcha 3D interaktiv tajriba: parametrlar, grafik, formula va tushuntirish.'],
+  ['<section id="catalog-view">','<section id="catalog-view" hidden>'],
+  ['<section id="detail-view" hidden>','<section id="detail-view">'],
+  ['<b id="breadcrumb">Barcha tajribalar</b>','<b id="breadcrumb">'+escape(t.titleUz)+'</b>'],
+  ['<a id="previous" hidden></a>',neighbour('previous',topics[i-1])],
+  ['<a id="next" hidden></a>',neighbour('next',topics[i+1])],
+  ['id="topic-code"></span>','id="topic-code">'+escape(t.code+' / '+t.sectionTitle)+'</span>'],
+  ['<h1 id="topic-title"></h1>','<h1 id="topic-title">'+escape(t.titleUz)+'</h1>'],
+  ['<p id="topic-summary"></p>','<p id="topic-summary">'+escape(t.summary)+'</p>'],
+ ].reduce((page,[from,to])=>put(page,from,to),shell);
  writeFileSync(resolve(out,t.slug+'.html'),html);
-}
+});
 writeFileSync(resolve(out,'index.html'),shell);
 writeFileSync(resolve(root,'apps/web/src/lib/lab-index.json'),JSON.stringify(topics.map(t=>({slug:t.slug,title:t.titleUz,section:t.sectionSlug})),null,2));
 writeFileSync(resolve(out,'coverage.json'),JSON.stringify(sections.map(s=>({section:s.titleUz,code:s.code,topics:s.topics.map(t=>({code:t.code,slug:t.slug,title:t.titleUz,scene:globalThis.PhysicsEngine.models[t.code].kind,formula:globalThis.PhysicsEngine.models[t.code].formula}))})),null,2));
