@@ -43,14 +43,17 @@ function detail(topic){
 
  $('controls').innerHTML=params.map(p=>`<div class="control"><div><label for="range-${esc(p.key)}">${esc(p.label)}</label><span><input id="number-${esc(p.key)}" type="number" inputmode="decimal" min="${p.min}" max="${p.max}" step="${p.step}" value="${p.value}" aria-label="${esc(p.label)} qiymati"> <small>${esc(p.unit)}</small></span></div><input id="range-${esc(p.key)}" type="range" min="${p.min}" max="${p.max}" step="${p.step}" value="${p.value}"><div class="limits"><small>${p.min}</small><small>${p.max} ${esc(p.unit)}</small></div></div>`).join('');
  function sync(){for(const p of params){$('range-'+p.key).value=String(values[p.key]);$('number-'+p.key).value=String(values[p.key]);}}
- function setValue(p,raw,source){let v=Number(raw);if(raw===''||!Number.isFinite(v))return;v=E.clamp(v,p.min,p.max);if(integer(p))v=Math.round(v);values={...values,[p.key]:v};if(source!=='range')$('range-'+p.key).value=String(v);if(source!=='number'||v!==Number(raw))$('number-'+p.key).value=String(v);const u=t/duration;duration=model.duration(values);t=model.dynamic?Math.min(1,u)*duration:0;hold=0;refresh();}
+ function setValue(p,raw,source){let v=Number(raw);if(raw===''||!Number.isFinite(v))return;v=E.clamp(v,p.min,p.max);if(integer(p))v=Math.round(v);values={...values,[p.key]:v};if(source!=='range')$('range-'+p.key).value=String(v);if(source!=='number'||v!==Number(raw))$('number-'+p.key).value=String(v);const u=t/duration;duration=model.duration(values);t=model.dynamic?Math.min(1,u)*duration:0;hold=0;refresh();refit();}
  for(const p of params){$('range-'+p.key).addEventListener('input',e=>setValue(p,e.target.value,'range'));$('number-'+p.key).addEventListener('input',e=>setValue(p,e.target.value,'number'));$('number-'+p.key).addEventListener('change',()=>sync());}
- $('defaults').onclick=()=>{values=Object.fromEntries(params.map(p=>[p.key,p.value]));duration=model.duration(values);t=0;hold=0;sync();refresh();};
+ $('defaults').onclick=()=>{values=Object.fromEntries(params.map(p=>[p.key,p.value]));duration=model.duration(values);t=0;hold=0;sync();refresh();if(viewer)viewer.resetView();};
 
  let result=model.evaluate(values,t),names=result.metrics.map(m=>m.label);
  $('metrics').innerHTML=result.metrics.map((m,j)=>`<div class="metric"><span>${esc(m.label)}</span><strong><b id="metric-${j}"></b> <small>${esc(m.unit)}</small></strong></div>`).join('');
  function readout(){result.metrics.forEach((m,j)=>{$('metric-'+j).textContent=fmt(m.value);});$('warning').hidden=!result.warning;$('warning').textContent=result.warning||'';
   $('clock').textContent=model.dynamic?`t = ${fmt(t)} ${model.timeUnit}`:'Muvozanat holati';$('timeline').value=String(Math.round(model.dynamic?t/duration*1000:0));}
+ // Kamera sahnaning butun harakatini sig'dirishi uchun vaqtning olti nuqtasi ko'rib chiqiladi.
+ function probe(cb){for(let j=0;j<=5;j++){const x=model.dynamic?duration*j/5:0;viewer.current.update(values,model.evaluate(values,x),x,vt+j*1.7);cb();}viewer.current.update(values,result,t,vt);}
+ let fitTimer=0;const refit=()=>{clearTimeout(fitTimer);fitTimer=setTimeout(()=>viewer&&viewer.reframe(false),160);};
  function draw(){if(viewer)viewer.update(values,result,t,vt);}
  function frame(){result=model.evaluate(values,t);readout();draw();if($('graph-x').value==='t')graph();}
  function refresh(){$('timescale').textContent=model.dynamic?`${fmt(duration)} ${model.timeUnit}`+(rate()===1?' (real vaqt)':` · 1 s = ${fmt(rate())} ${model.timeUnit}`):'';frame();if($('graph-x').value!=='t')graph();}
@@ -96,9 +99,9 @@ function detail(topic){
  tabs.forEach((x,j)=>{x.addEventListener('click',()=>show(x));x.addEventListener('keydown',e=>{const n={ArrowRight:(j+1)%tabs.length,ArrowLeft:(j+tabs.length-1)%tabs.length,Home:0,End:tabs.length-1}[e.key];if(n!==undefined){e.preventDefault();show(tabs[n],true);}});});
 
  /* 3D ko'rgazma */
- if(globalThis.PhysicsViewer){try{viewer=new PhysicsViewer($('scene'));viewer.load(model,accent);}catch(err){console.error(err);viewer=null;$('scene-error').hidden=false;$('scene').hidden=true;}}
+ if(globalThis.PhysicsViewer){try{viewer=new PhysicsViewer($('scene'));viewer.reserved=[142,52];viewer.load(model,accent,probe);}catch(err){console.error(err);viewer=null;$('scene-error').hidden=false;$('scene').hidden=true;}}
  refresh();
- globalThis.PhysicsLab={model,params,get viewer(){return viewer;},set(v){Object.assign(values,v);duration=model.duration(values);sync();refresh();},seek(u,v){setPlaying(false);t=model.dynamic?u*duration:0;vt=v;frame();viewer.render();}};
+ globalThis.PhysicsLab={model,params,get viewer(){return viewer;},set(v){Object.assign(values,v);duration=model.duration(values);sync();refresh();if(viewer)viewer.reframe(true);},seek(u,v){setPlaying(false);t=model.dynamic?u*duration:0;vt=v;frame();viewer.render();}};
  if(!viewer)return;
  $('scene').addEventListener('keydown',e=>{const d={ArrowLeft:[-.12,0],ArrowRight:[.12,0],ArrowUp:[0,-.1],ArrowDown:[0,.1]}[e.key];if(d){viewer.rotate(...d);e.preventDefault();}else if(e.key==='+'||e.key==='=')viewer.zoom(.88);else if(e.key==='-')viewer.zoom(1.14);else if(e.key===' '){$('play').onclick();e.preventDefault();}});
  let visible=true;if(typeof IntersectionObserver!=='undefined')new IntersectionObserver(es=>{visible=es[es.length-1].isIntersecting;}).observe($('stage-panel'));
