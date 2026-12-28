@@ -87,8 +87,7 @@ Eski `/laboratoriya/...` havolalari shu mavzuning 3D sahifasiga yo'naltiriladi.
 Sahifa ekranga o'zi moslashadi (`lab.css`): keng ekranda model va slayderlar yonma-yon, tik
 telefonda model tepada qoladi va slayderlar uning ostida suriladi, yotiq telefonda ikkalasi
 yonma-yon, katta ekran va proyektorda hamma narsa kattalashadi. WebGL 2 kerak: Chrome 80+,
-Firefox 75+, Safari 15+,
-Samsung Internet 13+.
+Firefox 75+, Safari 15+, Samsung Internet 13+.
 
 | Fayl | Vazifasi |
 |------|----------|
