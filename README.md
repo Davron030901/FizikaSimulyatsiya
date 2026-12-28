@@ -671,7 +671,7 @@ tokenlarining WCAG kontrast nisbatlari (light va dark uchun alohida).
   (bo'lim rangi, kodi va nomi bilan)
 - JSON-LD: `WebSite` + `SearchAction` (bosh sahifa), `Course` (bo'lim),
   `LearningResource` (mavzu), `BreadcrumbList` (bo'lim va mavzu)
-- `sitemap.xml` — 13 bo'lim + 123 mavzu, `robots.txt` — `/admin` yopiq
+- `sitemap.xml` — laboratoriya, «Loyiha haqida» va 123 mavzu, `robots.txt` — `/admin` yopiq
 - `manifest.webmanifest` + SVG ikonka (telefonga o'rnatish mumkin)
 
 **Fon bezagi.** Bosh sahifa va admin login sahifasida fizika belgilari (`v`, `F`,
