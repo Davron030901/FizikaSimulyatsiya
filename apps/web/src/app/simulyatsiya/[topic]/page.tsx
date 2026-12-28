@@ -6,5 +6,5 @@ export function generateMetadata({ params }: { params: { topic: string } }) {
 }
 export default function TopicPage({ params }: { params: { topic: string } }) {
   if (!topics.some(item => item.slug === params.topic)) notFound();
-  redirect(`/laboratoriya/${encodeURIComponent(params.topic)}.html`);
+  redirect(`/lab3d/${encodeURIComponent(params.topic)}.html`);
 }

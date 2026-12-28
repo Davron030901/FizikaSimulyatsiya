@@ -1,13 +1,11 @@
 'use client';
 
-import { embedUrl } from '@/lib/api';
-import { useTheme } from '@/lib/useTheme';
 import { Eye, RotateCw } from 'lucide-react';
 import { useEffect, useState } from 'react';
 
 /**
  * Preview pane. Uploaded HTML is rendered from srcDoc so nothing has to be saved
- * first; the generated demo is loaded from the API with `preview=1`.
+ * first; the default simulation is the topic's own 3D lab page.
  */
 export function LivePreview({
   slug,
@@ -18,7 +16,6 @@ export function LivePreview({
   mode: 'DEFAULT' | 'HTML' | 'EXTERNAL';
   html: string;
 }) {
-  const theme = useTheme();
   const [previewHtml, setPreviewHtml] = useState('');
   const [reloadKey, setReloadKey] = useState(0);
   const stale = mode === 'HTML' && previewHtml !== html;
@@ -67,9 +64,9 @@ export function LivePreview({
           </div>
         ) : (
           <iframe
-            key={`${reloadKey}-${theme}`}
-            src={`${embedUrl(slug, theme)}&preview=1&v=${reloadKey}`}
-            title="Demo simulyatsiya"
+            key={reloadKey}
+            src={`/lab3d/${encodeURIComponent(slug)}.html`}
+            title="3D simulyatsiya"
             sandbox="allow-scripts allow-same-origin allow-popups allow-modals"
             className="h-full min-h-[420px] w-full border-0"
           />

@@ -4,9 +4,9 @@ import assert from 'node:assert/strict';
 import vm from 'node:vm';
 import {readFileSync} from 'node:fs';
 import {resolve} from 'node:path';
-const root=resolve('apps/web/public/laboratoriya');
+const root=resolve('apps/web/public/lab3d');
 const catalog=JSON.parse(readFileSync(resolve(root,'catalog.json'),'utf8'));
-const scripts=['engine','mechanics','fields-fluids','thermal-electric','optics-quantum','scenes','app'].map(f=>readFileSync(resolve(root,f+'.js'),'utf8'));
+const scripts=['engine','mechanics','fields-fluids','thermal-electric','optics-quantum','scene-kit','scenes-mechanics','scenes-fields','scenes-modern','app'].map(f=>readFileSync(resolve(root,f+'.js'),'utf8'));
 function boot(slug){
  const elements=new Map(),storage=new Map(),downloads=[];
  const canvas=new Proxy({}, {get:()=>()=>{},set:()=>true});
@@ -14,7 +14,7 @@ function boot(slug){
  el('section-select').innerHTML='<option value="">Barcha bo‘limlar</option>';
  const tabs=['explain','formula','practice'].map(x=>{const e=el('tab-'+x);e.dataset.tab=x;return e;});
  const doc={body:{dataset:{topic:slug}},hidden:false,getElementById:el,querySelectorAll:()=>tabs,createElement:()=>el('download'),addEventListener(){}};
- const context=vm.createContext({document:doc,location:{href:'http://localhost/laboratoriya/index.html'},URL,Blob,Intl,console,setTimeout:()=>0,clearTimeout(){},requestAnimationFrame(){},localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},PHYSICS_CATALOG:catalog});
+ const context=vm.createContext({document:doc,location:{href:'http://localhost/lab3d/index.html'},URL,Blob,Intl,console,setTimeout:()=>0,clearTimeout(){},requestAnimationFrame(){},localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},PHYSICS_CATALOG:catalog});
  for(const src of scripts)vm.runInContext(src,context,{timeout:5000});
  return {el,context,storage,downloads};
 }

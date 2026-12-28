@@ -4,9 +4,10 @@ import {createRequire} from 'node:module';
 import {readFileSync,existsSync} from 'node:fs';
 import {resolve,dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
-const root=resolve(dirname(fileURLToPath(import.meta.url)),'../apps/web/public/laboratoriya');
+import vm from 'node:vm';
+const root=resolve(dirname(fileURLToPath(import.meta.url)),'../apps/web/public/lab3d');
 const require=createRequire(import.meta.url);
-for(const file of ['engine','mechanics','fields-fluids','thermal-electric','optics-quantum','scenes'])require(resolve(root,file+'.js'));
+for(const file of ['engine','mechanics','fields-fluids','thermal-electric','optics-quantum','scene-kit','scenes-mechanics','scenes-fields','scenes-modern'])require(resolve(root,file+'.js'));
 const {models,collision,damped,kepler}=globalThis.PhysicsEngine;
 const catalog=JSON.parse(readFileSync(resolve(root,'catalog.json'),'utf8'));
 const topics=catalog.flatMap(s=>s.topics);
@@ -15,17 +16,19 @@ function parameters(topic){const m=models[topic.code];return m.parameters||[topi
 function defaults(code){const t=topics.find(t=>t.code===code);return Object.fromEntries(parameters(t).map(p=>[p.key,p.value]));}
 function calc(code,p,t=0){return models[code].evaluate({...defaults(code),...p},t);}
 function finiteTree(value,path){if(typeof value==='number')assert.ok(Number.isFinite(value),path);else if(value&&typeof value==='object')for(const [k,v] of Object.entries(value))finiteTree(v,path+'.'+k);}
-const ctx=new Proxy({}, {get:(_,name)=> (...args)=>{for(const arg of args)if(typeof arg==='number')assert.ok(Number.isFinite(arg),'Canvas '+String(name)+' received '+arg);if(name==='arc')assert.ok(args[2]>0);},set:()=>true});
+vm.runInThisContext(readFileSync(resolve(root,'vendor/three.min.js'),'utf8'));
+// 3D sahnadagi har bir obyekt o'rni, o'lchami va geometriyasi chekli son bo'lishi shart (WebGL'siz tekshiriladi).
+function finiteScene(root,where){root.updateMatrixWorld(true);root.traverse(o=>{for(const x of o.matrixWorld.elements)assert.ok(Number.isFinite(x),where+' matrix '+o.type);if(!o.visible)return;const list=[o.geometry&&o.geometry.attributes.position,o.isInstancedMesh&&o.instanceMatrix].filter(Boolean);for(const a of list){const r=a.usage===35048||o.isInstancedMesh?a.array:[];const n=a===o.instanceMatrix?o.count*16:Math.min(r.length,(Number.isFinite(o.geometry.drawRange.count)?o.geometry.drawRange.count:Infinity)*3);for(let i=0;i<n;i++)assert.ok(Number.isFinite(r[i]),where+' vertex '+o.type);}});}
 test('13 sections, 123 unique topics, exact model and scene coverage',()=>{
  assert.equal(catalog.length,13);assert.equal(topics.length,123);assert.equal(new Set(topics.map(t=>t.slug)).size,123);
  assert.deepEqual(Object.keys(models).sort(),topics.map(t=>t.code).sort());
  for(const t of topics){assert.ok(PhysicsScenes.kinds.has(models[t.code].kind),t.code);assert.ok(existsSync(resolve(root,t.slug+'.html')),t.slug);assert.match(readFileSync(resolve(root,t.slug+'.html'),'utf8'),new RegExp('data-topic="'+t.slug+'"'));}
 });
-for(const section of catalog)test(section.code+' '+section.titleUz+': all parameter corners and times yield finite models and canvas calls',()=>{
+for(const section of catalog)test(section.code+' '+section.titleUz+': all parameter corners and times yield finite models and 3D scenes',()=>{
  for(const topic of section.topics){const model=models[topic.code],params=parameters(topic),base=defaults(topic.code);assert.equal(new Set(params.map(p=>p.key)).size,params.length,'duplicate parameters '+topic.code);
-  const cases=[base];for(let mask=0;mask<2**params.length;mask++)cases.push(Object.fromEntries(params.map((p,i)=>[p.key,mask&(1<<i)?p.max:p.min])));
-  for(const p of cases){const end=model.duration(p);assert.ok(Number.isFinite(end)&&end>0,topic.code+' duration');for(const time of [0,end*.25,end*.5,end]){const result=model.evaluate(p,time);assert.ok(result.metrics.length,topic.code);finiteTree(result,topic.code);PhysicsScenes.draw(ctx,model,p,result,time,true);}}
- }
+  const scene=PhysicsScenes.create(model,0x3b82f6);const cases=[base];for(let mask=0;mask<2**params.length;mask++)cases.push(Object.fromEntries(params.map((p,i)=>[p.key,mask&(1<<i)?p.max:p.min])));
+  for(const p of cases){const end=model.duration(p);assert.ok(Number.isFinite(end)&&end>0,topic.code+' duration');for(const time of [0,end*.25,end*.5,end]){const result=model.evaluate(p,time);assert.ok(result.metrics.length,topic.code);finiteTree(result,topic.code);scene.update(p,result,time,time/end*10);finiteScene(scene.root,topic.code+' '+JSON.stringify(p)+' t='+time);}}
+  scene.dispose();}
 });
 test('Every parameter sweep used by graphs is defined; no NaN/Infinity',()=>{
  for(const topic of topics){const model=models[topic.code],base=defaults(topic.code);for(const p of parameters(topic))for(let i=0;i<=40;i++){let value=p.min+(p.max-p.min)*i/40;if(['n','Z','N','A','m'].includes(p.key)&&['6.11','8.8','13.3','13.4','13.6','13.7'].includes(topic.code))value=Math.round(value);const input={...base,[p.key]:value};const result=model.evaluate(input,model.duration(input)/2);finiteTree(result,topic.code+' '+p.key);}}

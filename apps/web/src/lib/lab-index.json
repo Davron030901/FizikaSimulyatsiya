@@ -1,0 +1,617 @@
+[
+  {
+    "slug": "tekis-togri-chiziqli-harakat",
+    "title": "Tekis to'g'ri chiziqli harakat",
+    "section": "kinematika"
+  },
+  {
+    "slug": "tekis-ozgaruvchan-harakat",
+    "title": "Tekis o'zgaruvchan harakat",
+    "section": "kinematika"
+  },
+  {
+    "slug": "burchak-tezligi",
+    "title": "Burchak tezligi",
+    "section": "kinematika"
+  },
+  {
+    "slug": "burchak-tezlanishi",
+    "title": "Burchak tezlanishi",
+    "section": "kinematika"
+  },
+  {
+    "slug": "proyektil-harakati",
+    "title": "Proyektil harakati",
+    "section": "kinematika"
+  },
+  {
+    "slug": "nisbiy-harakat",
+    "title": "Nisbiy harakat",
+    "section": "kinematika"
+  },
+  {
+    "slug": "tezlik-vektori",
+    "title": "Tezlik vektori",
+    "section": "kinematika"
+  },
+  {
+    "slug": "tezlanish-vektori",
+    "title": "Tezlanish vektori",
+    "section": "kinematika"
+  },
+  {
+    "slug": "nyuton-birinchi-qonuni",
+    "title": "Nyutonning birinchi qonuni",
+    "section": "dinamika"
+  },
+  {
+    "slug": "nyuton-ikkinchi-qonuni",
+    "title": "Nyutonning ikkinchi qonuni",
+    "section": "dinamika"
+  },
+  {
+    "slug": "nyuton-uchinchi-qonuni",
+    "title": "Nyutonning uchinchi qonuni",
+    "section": "dinamika"
+  },
+  {
+    "slug": "statik-ishqalanish",
+    "title": "Statik ishqalanish kuchi",
+    "section": "dinamika"
+  },
+  {
+    "slug": "kinetik-ishqalanish",
+    "title": "Kinetik ishqalanish kuchi",
+    "section": "dinamika"
+  },
+  {
+    "slug": "guk-qonuni",
+    "title": "Guk qonuni",
+    "section": "dinamika"
+  },
+  {
+    "slug": "ogirlik-va-vazn",
+    "title": "Og'irlik va vazn",
+    "section": "dinamika"
+  },
+  {
+    "slug": "kuchlar-muvozanati",
+    "title": "Kuchlar muvozanati",
+    "section": "dinamika"
+  },
+  {
+    "slug": "mexanik-ish",
+    "title": "Mexanik ish",
+    "section": "ish-energiya-quvvat"
+  },
+  {
+    "slug": "kinetik-energiya",
+    "title": "Kinetik energiya",
+    "section": "ish-energiya-quvvat"
+  },
+  {
+    "slug": "gravitatsion-potensial-energiya",
+    "title": "Gravitatsion potensial energiya",
+    "section": "ish-energiya-quvvat"
+  },
+  {
+    "slug": "elastik-potensial-energiya",
+    "title": "Elastik potensial energiya",
+    "section": "ish-energiya-quvvat"
+  },
+  {
+    "slug": "energiya-saqlanish-qonuni",
+    "title": "Energiya saqlanish qonuni",
+    "section": "ish-energiya-quvvat"
+  },
+  {
+    "slug": "quvvat",
+    "title": "Quvvat",
+    "section": "ish-energiya-quvvat"
+  },
+  {
+    "slug": "impuls-tushunchasi",
+    "title": "Impuls tushunchasi",
+    "section": "impuls-toqnashish"
+  },
+  {
+    "slug": "kuch-impulsi",
+    "title": "Kuch impulsi",
+    "section": "impuls-toqnashish"
+  },
+  {
+    "slug": "impuls-saqlanish-qonuni",
+    "title": "Impuls saqlanish qonuni",
+    "section": "impuls-toqnashish"
+  },
+  {
+    "slug": "elastik-toqnashish",
+    "title": "Elastik to'qnashish",
+    "section": "impuls-toqnashish"
+  },
+  {
+    "slug": "noelastik-toqnashish",
+    "title": "Noelastik to'qnashish",
+    "section": "impuls-toqnashish"
+  },
+  {
+    "slug": "qisman-elastik-toqnashish",
+    "title": "Qisman elastik to'qnashish",
+    "section": "impuls-toqnashish"
+  },
+  {
+    "slug": "ikki-olchovli-toqnashish",
+    "title": "Ikki o'lchovli to'qnashish",
+    "section": "impuls-toqnashish"
+  },
+  {
+    "slug": "markazga-intiluvchi-kuch",
+    "title": "Markazga intiluvchi kuch",
+    "section": "aylanma-harakat"
+  },
+  {
+    "slug": "markazdan-qochuvchi-kuch",
+    "title": "Markazdan qochuvchi kuch",
+    "section": "aylanma-harakat"
+  },
+  {
+    "slug": "inersiya-momenti",
+    "title": "Inersiya momenti",
+    "section": "aylanma-harakat"
+  },
+  {
+    "slug": "aylanma-kinetik-energiya",
+    "title": "Aylanma kinetik energiya",
+    "section": "aylanma-harakat"
+  },
+  {
+    "slug": "impuls-momenti",
+    "title": "Impuls momenti",
+    "section": "aylanma-harakat"
+  },
+  {
+    "slug": "impuls-momenti-saqlanishi",
+    "title": "Impuls momenti saqlanishi",
+    "section": "aylanma-harakat"
+  },
+  {
+    "slug": "giroskop-effekti",
+    "title": "Giroskop effekti",
+    "section": "aylanma-harakat"
+  },
+  {
+    "slug": "matematik-mayatnik",
+    "title": "Matematik mayatnik",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "fizik-mayatnik",
+    "title": "Fizik mayatnik",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "prujina-massa-gorizontal",
+    "title": "Prujina-massa tizimi (gorizontal)",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "prujina-massa-vertikal",
+    "title": "Prujina-massa tizimi (vertikal)",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "sonuvchi-tebranish",
+    "title": "So'nuvchi tebranish",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "majburiy-tebranish",
+    "title": "Majburiy tebranish",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "rezonans",
+    "title": "Rezonans hodisasi",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "garmonik-tolqin",
+    "title": "Garmonik to'lqin",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "tolqin-xususiyatlari",
+    "title": "To'lqin xususiyatlari",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "tolqin-interferensiyasi",
+    "title": "To'lqin interferensiyasi",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "turgun-tolqin",
+    "title": "Turg'un to'lqin",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "umumiy-gravitatsiya-qonuni",
+    "title": "Umumiy gravitatsiya qonuni",
+    "section": "gravitatsiya"
+  },
+  {
+    "slug": "gravitatsion-maydon",
+    "title": "Gravitatsion maydon",
+    "section": "gravitatsiya"
+  },
+  {
+    "slug": "gravitatsion-potensial-energiya-umumiy",
+    "title": "Gravitatsion potensial energiya (umumiy holat)",
+    "section": "gravitatsiya"
+  },
+  {
+    "slug": "birinchi-kosmik-tezlik",
+    "title": "Birinchi kosmik tezlik",
+    "section": "gravitatsiya"
+  },
+  {
+    "slug": "ikkinchi-kosmik-tezlik",
+    "title": "Ikkinchi kosmik tezlik",
+    "section": "gravitatsiya"
+  },
+  {
+    "slug": "kepler-birinchi-qonuni",
+    "title": "Kepler birinchi qonuni",
+    "section": "gravitatsiya"
+  },
+  {
+    "slug": "kepler-ikkinchi-qonuni",
+    "title": "Kepler ikkinchi qonuni",
+    "section": "gravitatsiya"
+  },
+  {
+    "slug": "kepler-uchinchi-qonuni",
+    "title": "Kepler uchinchi qonuni",
+    "section": "gravitatsiya"
+  },
+  {
+    "slug": "geostatsionar-orbita",
+    "title": "Geostatsionar orbita",
+    "section": "gravitatsiya"
+  },
+  {
+    "slug": "tidal-kuchlar",
+    "title": "Tidal kuchlar",
+    "section": "gravitatsiya"
+  },
+  {
+    "slug": "nuqtaviy-kuchlar-muvozanati",
+    "title": "Nuqtaga qo'llangan kuchlar muvozanati",
+    "section": "statika"
+  },
+  {
+    "slug": "parallel-kuchlar-muvozanati",
+    "title": "Parallel kuchlar muvozanati",
+    "section": "statika"
+  },
+  {
+    "slug": "moment-tushunchasi",
+    "title": "Moment (torque) tushunchasi",
+    "section": "statika"
+  },
+  {
+    "slug": "momentlar-muvozanati",
+    "title": "Momentlar muvozanati",
+    "section": "statika"
+  },
+  {
+    "slug": "richag-turlari",
+    "title": "Richag turlari",
+    "section": "statika"
+  },
+  {
+    "slug": "ogirlik-markazi",
+    "title": "Og'irlik markazi",
+    "section": "statika"
+  },
+  {
+    "slug": "barqarorlik-shartlari",
+    "title": "Barqarorlik shartlari",
+    "section": "statika"
+  },
+  {
+    "slug": "blok-sistemalari",
+    "title": "Blok sistemalari",
+    "section": "statika"
+  },
+  {
+    "slug": "qiyalik",
+    "title": "Qiyalik (inclined plane)",
+    "section": "statika"
+  },
+  {
+    "slug": "vint-mexanizmi",
+    "title": "Vint mexanizmi",
+    "section": "statika"
+  },
+  {
+    "slug": "zichlik",
+    "title": "Zichlik va solishtirma og'irlik",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "gidrostatik-bosim",
+    "title": "Gidrostatik bosim",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "pascal-qonuni",
+    "title": "Paskal qonuni",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "ulanuvchi-idishlar",
+    "title": "Ulanuvchi idishlar",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "arximed-qonuni",
+    "title": "Arximed qonuni",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "suzish-va-chokish",
+    "title": "Suzish va cho'kish shartlari",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "gidrostatik-paradoks",
+    "title": "Gidrostatik paradoks",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "bernulli-tenglamasi",
+    "title": "Bernulli tenglamasi",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "venturi-effekti",
+    "title": "Venturi effekti",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "torricelli-qonuni",
+    "title": "Torricelli qonuni",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "yopishqoqlik",
+    "title": "Yopishqoqlik (viscosity)",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "laminar-turbulent-oqim",
+    "title": "Laminar va turbulent oqim",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "temperatura-va-issiqlik",
+    "title": "Temperatura va issiqlik miqdori",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "ideal-gaz-holat-tenglamasi",
+    "title": "Ideal gaz holat tenglamasi",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "izojarayonlar",
+    "title": "Izojarayonlar",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "molekulyar-kinetik-nazariya",
+    "title": "Molekulyar-kinetik nazariya",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "ichki-energiya",
+    "title": "Ichki energiya",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "termodinamika-birinchi-qonuni",
+    "title": "Termodinamikaning birinchi qonuni",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "agregat-holat-ozgarishi",
+    "title": "Agregat holat o'zgarishi",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "issiqlik-uzatish-turlari",
+    "title": "Issiqlik uzatish turlari",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "issiqlik-dvigateli",
+    "title": "Issiqlik dvigateli va FIK",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "karno-sikli",
+    "title": "Karno sikli",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "termodinamika-ikkinchi-qonuni",
+    "title": "Termodinamikaning ikkinchi qonuni",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "namlik-va-buglanish",
+    "title": "Havo namligi va bug'lanish",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "kulon-qonuni",
+    "title": "Elektr zaryadi va Kulon qonuni",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "elektr-maydoni",
+    "title": "Elektr maydoni",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "elektr-potensiali",
+    "title": "Potensial va kuchlanish",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "kondensatorlar",
+    "title": "Kondensatorlar",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "elektr-toki",
+    "title": "Elektr toki va tok kuchi",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "om-qonuni",
+    "title": "Om qonuni",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "ketma-ket-va-parallel-ulanish",
+    "title": "Ketma-ket va parallel ulanish",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "tok-ishi-va-quvvati",
+    "title": "Tok ishi va quvvati",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "magnit-maydoni",
+    "title": "Magnit maydoni",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "amper-kuchi",
+    "title": "Amper kuchi",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "lorens-kuchi",
+    "title": "Lorens kuchi",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "elektromagnit-induksiya",
+    "title": "Elektromagnit induksiya",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "yoruglikning-togri-chiziqli-tarqalishi",
+    "title": "Yorug'likning to'g'ri chiziqli tarqalishi",
+    "section": "optika"
+  },
+  {
+    "slug": "yoruglikning-qaytishi",
+    "title": "Yorug'likning qaytish qonuni",
+    "section": "optika"
+  },
+  {
+    "slug": "yoruglikning-sinishi",
+    "title": "Yorug'likning sinish qonuni",
+    "section": "optika"
+  },
+  {
+    "slug": "toliq-ichki-qaytish",
+    "title": "To'liq ichki qaytish",
+    "section": "optika"
+  },
+  {
+    "slug": "linzalar",
+    "title": "Linzalar",
+    "section": "optika"
+  },
+  {
+    "slug": "linza-formulasi",
+    "title": "Linza formulasi va tasvir",
+    "section": "optika"
+  },
+  {
+    "slug": "yoruglik-dispersiyasi",
+    "title": "Yorug'lik dispersiyasi",
+    "section": "optika"
+  },
+  {
+    "slug": "yoruglik-interferensiyasi",
+    "title": "Yorug'lik interferensiyasi",
+    "section": "optika"
+  },
+  {
+    "slug": "yoruglik-difraksiyasi",
+    "title": "Yorug'lik difraksiyasi",
+    "section": "optika"
+  },
+  {
+    "slug": "yoruglik-polarizatsiyasi",
+    "title": "Yorug'lik polarizatsiyasi",
+    "section": "optika"
+  },
+  {
+    "slug": "yoruglik-kvantlari",
+    "title": "Yorug'lik kvantlari",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "fotoeffekt",
+    "title": "Fotoeffekt",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "bor-atom-modeli",
+    "title": "Bor atom modeli",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "atom-spektrlari",
+    "title": "Atom spektrlari",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "de-broyl-tolqinlari",
+    "title": "De-Broyl to'lqinlari",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "atom-yadrosi",
+    "title": "Atom yadrosi tuzilishi",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "boglanish-energiyasi",
+    "title": "Yadro bog'lanish energiyasi",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "radioaktivlik",
+    "title": "Radioaktivlik",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "yarim-yemirilish-davri",
+    "title": "Yarim yemirilish davri",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "yadro-reaksiyalari",
+    "title": "Yadro reaksiyalari",
+    "section": "atom-va-yadro-fizikasi"
+  }
+]

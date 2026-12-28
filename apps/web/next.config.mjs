@@ -2,6 +2,14 @@
 const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  async redirects() {
+    // The 2D lab lived at /laboratoriya; old links and bookmarks open the 3D page of the same topic.
+    return [
+      { source: '/laboratoriya', destination: '/lab3d/index.html', permanent: false },
+      { source: '/laboratoriya/:path*', destination: '/lab3d/:path*', permanent: false },
+      { source: '/lab3d', destination: '/lab3d/index.html', permanent: false },
+    ];
+  },
   async headers() {
     return [
       {

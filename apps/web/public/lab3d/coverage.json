@@ -1,0 +1,941 @@
+[
+  {
+    "section": "Kinematika",
+    "code": "1",
+    "topics": [
+      {
+        "code": "1.1",
+        "slug": "tekis-togri-chiziqli-harakat",
+        "title": "Tekis to'g'ri chiziqli harakat",
+        "scene": "drive",
+        "formula": "s = vt"
+      },
+      {
+        "code": "1.2",
+        "slug": "tekis-ozgaruvchan-harakat",
+        "title": "Tekis o'zgaruvchan harakat",
+        "scene": "drive",
+        "formula": "v = v₀ + at; s = v₀t + at²/2"
+      },
+      {
+        "code": "1.3",
+        "slug": "burchak-tezligi",
+        "title": "Burchak tezligi",
+        "scene": "rotor",
+        "formula": "ω = Δθ/Δt; v = ωr"
+      },
+      {
+        "code": "1.4",
+        "slug": "burchak-tezlanishi",
+        "title": "Burchak tezlanishi",
+        "scene": "rotor",
+        "formula": "ω = ω₀ + αt; θ = ω₀t + αt²/2"
+      },
+      {
+        "code": "1.5",
+        "slug": "proyektil-harakati",
+        "title": "Proyektil harakati",
+        "scene": "projectile",
+        "formula": "x = v₀cosθ·t; y = v₀sinθ·t − gt²/2"
+      },
+      {
+        "code": "1.6",
+        "slug": "nisbiy-harakat",
+        "title": "Nisbiy harakat",
+        "scene": "relative",
+        "formula": "v_AB = v_A − v_B"
+      },
+      {
+        "code": "1.7",
+        "slug": "tezlik-vektori",
+        "title": "Tezlik vektori",
+        "scene": "velocity3",
+        "formula": "v = (vx, vy, vz); |v| = √(vx²+vy²+vz²)"
+      },
+      {
+        "code": "1.8",
+        "slug": "tezlanish-vektori",
+        "title": "Tezlanish vektori",
+        "scene": "track",
+        "formula": "aₙ = v²/r; a = √(aₙ²+aₜ²)"
+      }
+    ]
+  },
+  {
+    "section": "Dinamika",
+    "code": "2",
+    "topics": [
+      {
+        "code": "2.1",
+        "slug": "nyuton-birinchi-qonuni",
+        "title": "Nyutonning birinchi qonuni",
+        "scene": "slide",
+        "formula": "ΣF = 0 ⇒ v = const"
+      },
+      {
+        "code": "2.2",
+        "slug": "nyuton-ikkinchi-qonuni",
+        "title": "Nyutonning ikkinchi qonuni",
+        "scene": "slide",
+        "formula": "a = F/m"
+      },
+      {
+        "code": "2.3",
+        "slug": "nyuton-uchinchi-qonuni",
+        "title": "Nyutonning uchinchi qonuni",
+        "scene": "push",
+        "formula": "F₁₂ = −F₂₁; m₁a₁ = −m₂a₂"
+      },
+      {
+        "code": "2.4",
+        "slug": "statik-ishqalanish",
+        "title": "Statik ishqalanish kuchi",
+        "scene": "slide",
+        "formula": "fs ≤ μsN; fs,max = μs mg"
+      },
+      {
+        "code": "2.5",
+        "slug": "kinetik-ishqalanish",
+        "title": "Kinetik ishqalanish kuchi",
+        "scene": "slide",
+        "formula": "d = v₀²/(2μk g)"
+      },
+      {
+        "code": "2.6",
+        "slug": "guk-qonuni",
+        "title": "Guk qonuni",
+        "scene": "springH",
+        "formula": "F = −kx"
+      },
+      {
+        "code": "2.7",
+        "slug": "ogirlik-va-vazn",
+        "title": "Og'irlik va vazn",
+        "scene": "lift",
+        "formula": "N = m(g + a)"
+      },
+      {
+        "code": "2.8",
+        "slug": "kuchlar-muvozanati",
+        "title": "Kuchlar muvozanati",
+        "scene": "forceTable",
+        "formula": "F₃ = √(F₁²+F₂²+2F₁F₂cosα)"
+      }
+    ]
+  },
+  {
+    "section": "Ish, energiya va quvvat",
+    "code": "3",
+    "topics": [
+      {
+        "code": "3.1",
+        "slug": "mexanik-ish",
+        "title": "Mexanik ish",
+        "scene": "slide",
+        "formula": "W = Fs·cosθ"
+      },
+      {
+        "code": "3.2",
+        "slug": "kinetik-energiya",
+        "title": "Kinetik energiya",
+        "scene": "slide",
+        "formula": "Eₖ = mv²/2"
+      },
+      {
+        "code": "3.3",
+        "slug": "gravitatsion-potensial-energiya",
+        "title": "Gravitatsion potensial energiya",
+        "scene": "crane",
+        "formula": "Eₚ = mgh"
+      },
+      {
+        "code": "3.4",
+        "slug": "elastik-potensial-energiya",
+        "title": "Elastik potensial energiya",
+        "scene": "springH",
+        "formula": "Eₚ = kx²/2"
+      },
+      {
+        "code": "3.5",
+        "slug": "energiya-saqlanish-qonuni",
+        "title": "Energiya saqlanish qonuni",
+        "scene": "freefall",
+        "formula": "mgh + mv²/2 = const"
+      },
+      {
+        "code": "3.6",
+        "slug": "quvvat",
+        "title": "Quvvat",
+        "scene": "slide",
+        "formula": "P = Fv"
+      }
+    ]
+  },
+  {
+    "section": "Impuls va to'qnashish",
+    "code": "4",
+    "topics": [
+      {
+        "code": "4.1",
+        "slug": "impuls-tushunchasi",
+        "title": "Impuls tushunchasi",
+        "scene": "slide",
+        "formula": "p = mv"
+      },
+      {
+        "code": "4.2",
+        "slug": "kuch-impulsi",
+        "title": "Kuch impulsi",
+        "scene": "impulse",
+        "formula": "FΔt = Δp"
+      },
+      {
+        "code": "4.3",
+        "slug": "impuls-saqlanish-qonuni",
+        "title": "Impuls saqlanish qonuni",
+        "scene": "carts",
+        "formula": "m₁u₁ + m₂u₂ = 0"
+      },
+      {
+        "code": "4.4",
+        "slug": "elastik-toqnashish",
+        "title": "Elastik to'qnashish",
+        "scene": "carts",
+        "formula": "e = 1; Σp va ΣEₖ saqlanadi"
+      },
+      {
+        "code": "4.5",
+        "slug": "noelastik-toqnashish",
+        "title": "Noelastik to'qnashish",
+        "scene": "carts",
+        "formula": "u = (m₁v₁+m₂v₂)/(m₁+m₂)"
+      },
+      {
+        "code": "4.6",
+        "slug": "qisman-elastik-toqnashish",
+        "title": "Qisman elastik to'qnashish",
+        "scene": "bounce",
+        "formula": "e = √(h₂/h₁)"
+      },
+      {
+        "code": "4.7",
+        "slug": "ikki-olchovli-toqnashish",
+        "title": "Ikki o'lchovli to'qnashish",
+        "scene": "billiard",
+        "formula": "v₁′ = v₁sinθ; v₂′ = v₁cosθ"
+      }
+    ]
+  },
+  {
+    "section": "Aylanma harakat",
+    "code": "5",
+    "topics": [
+      {
+        "code": "5.1",
+        "slug": "markazga-intiluvchi-kuch",
+        "title": "Markazga intiluvchi kuch",
+        "scene": "whirl",
+        "formula": "F = mv²/r"
+      },
+      {
+        "code": "5.2",
+        "slug": "markazdan-qochuvchi-kuch",
+        "title": "Markazdan qochuvchi kuch",
+        "scene": "centrifuge",
+        "formula": "F = mω²r"
+      },
+      {
+        "code": "5.3",
+        "slug": "inersiya-momenti",
+        "title": "Inersiya momenti",
+        "scene": "rollRace",
+        "formula": "I = Σmᵢrᵢ²; a = g·sinθ/(1+I/mr²)"
+      },
+      {
+        "code": "5.4",
+        "slug": "aylanma-kinetik-energiya",
+        "title": "Aylanma kinetik energiya",
+        "scene": "flywheel",
+        "formula": "Eₖ = Iω²/2"
+      },
+      {
+        "code": "5.5",
+        "slug": "impuls-momenti",
+        "title": "Impuls momenti",
+        "scene": "flywheel",
+        "formula": "L = Iω"
+      },
+      {
+        "code": "5.6",
+        "slug": "impuls-momenti-saqlanishi",
+        "title": "Impuls momenti saqlanishi",
+        "scene": "skater",
+        "formula": "I₁ω₁ = I₂ω₂"
+      },
+      {
+        "code": "5.7",
+        "slug": "giroskop-effekti",
+        "title": "Giroskop effekti",
+        "scene": "gyro",
+        "formula": "Ω = M/(Iω)"
+      }
+    ]
+  },
+  {
+    "section": "Tebranish va to'lqinlar",
+    "code": "6",
+    "topics": [
+      {
+        "code": "6.1",
+        "slug": "matematik-mayatnik",
+        "title": "Matematik mayatnik",
+        "scene": "pendulum",
+        "formula": "T = 2π√(l/g)"
+      },
+      {
+        "code": "6.2",
+        "slug": "fizik-mayatnik",
+        "title": "Fizik mayatnik",
+        "scene": "physicalPendulum",
+        "formula": "T = 2π√(I/mgd)"
+      },
+      {
+        "code": "6.3",
+        "slug": "prujina-massa-gorizontal",
+        "title": "Prujina-massa tizimi (gorizontal)",
+        "scene": "springH",
+        "formula": "T = 2π√(m/k)"
+      },
+      {
+        "code": "6.4",
+        "slug": "prujina-massa-vertikal",
+        "title": "Prujina-massa tizimi (vertikal)",
+        "scene": "springV",
+        "formula": "x₀ = mg/k; T = 2π√(m/k)"
+      },
+      {
+        "code": "6.5",
+        "slug": "sonuvchi-tebranish",
+        "title": "So'nuvchi tebranish",
+        "scene": "springV",
+        "formula": "x = A₀e^(−γt)cos(ωt+φ); ω = √(ω₀²−γ²)"
+      },
+      {
+        "code": "6.6",
+        "slug": "majburiy-tebranish",
+        "title": "Majburiy tebranish",
+        "scene": "springV",
+        "formula": "A = ω₀²x₀/√((ω₀²−ωe²)²+4γ²ωe²)"
+      },
+      {
+        "code": "6.7",
+        "slug": "rezonans",
+        "title": "Rezonans hodisasi",
+        "scene": "resonance",
+        "formula": "A(ω₀)/x₀ = Q"
+      },
+      {
+        "code": "6.8",
+        "slug": "garmonik-tolqin",
+        "title": "Garmonik to'lqin",
+        "scene": "waveSheet",
+        "formula": "y = A sin(kx − ωt); v = λf"
+      },
+      {
+        "code": "6.9",
+        "slug": "tolqin-xususiyatlari",
+        "title": "To'lqin xususiyatlari",
+        "scene": "waveTypes",
+        "formula": "v = λf"
+      },
+      {
+        "code": "6.10",
+        "slug": "tolqin-interferensiyasi",
+        "title": "To'lqin interferensiyasi",
+        "scene": "ripples",
+        "formula": "δ = mλ — kuchayish; δ = (m+½)λ — susayish"
+      },
+      {
+        "code": "6.11",
+        "slug": "turgun-tolqin",
+        "title": "Turg'un to'lqin",
+        "scene": "standing",
+        "formula": "fₙ = nv/(2L); λₙ = 2L/n"
+      }
+    ]
+  },
+  {
+    "section": "Gravitatsiya",
+    "code": "7",
+    "topics": [
+      {
+        "code": "7.1",
+        "slug": "umumiy-gravitatsiya-qonuni",
+        "title": "Umumiy gravitatsiya qonuni",
+        "scene": "twoBody",
+        "formula": "F = Gm₁m₂/r²"
+      },
+      {
+        "code": "7.2",
+        "slug": "gravitatsion-maydon",
+        "title": "Gravitatsion maydon",
+        "scene": "gravField",
+        "formula": "g = GM/r²"
+      },
+      {
+        "code": "7.3",
+        "slug": "gravitatsion-potensial-energiya-umumiy",
+        "title": "Gravitatsion potensial energiya (umumiy holat)",
+        "scene": "potentialWell",
+        "formula": "U = −GMm/r"
+      },
+      {
+        "code": "7.4",
+        "slug": "birinchi-kosmik-tezlik",
+        "title": "Birinchi kosmik tezlik",
+        "scene": "orbit",
+        "formula": "v₁ = √(GM/R)"
+      },
+      {
+        "code": "7.5",
+        "slug": "ikkinchi-kosmik-tezlik",
+        "title": "Ikkinchi kosmik tezlik",
+        "scene": "escape",
+        "formula": "v₂ = √(2GM/R) = √2·v₁"
+      },
+      {
+        "code": "7.6",
+        "slug": "kepler-birinchi-qonuni",
+        "title": "Kepler birinchi qonuni",
+        "scene": "kepler",
+        "formula": "e = c/a; r = a(1−e·cosE)"
+      },
+      {
+        "code": "7.7",
+        "slug": "kepler-ikkinchi-qonuni",
+        "title": "Kepler ikkinchi qonuni",
+        "scene": "kepler",
+        "formula": "dA/dt = L/(2m) = const"
+      },
+      {
+        "code": "7.8",
+        "slug": "kepler-uchinchi-qonuni",
+        "title": "Kepler uchinchi qonuni",
+        "scene": "kepler3",
+        "formula": "T² = a³/M (yil, a.b., M☉)"
+      },
+      {
+        "code": "7.9",
+        "slug": "geostatsionar-orbita",
+        "title": "Geostatsionar orbita",
+        "scene": "geostationary",
+        "formula": "r = ∛(GMT²/4π²)"
+      },
+      {
+        "code": "7.10",
+        "slug": "tidal-kuchlar",
+        "title": "Tidal kuchlar",
+        "scene": "tidal",
+        "formula": "Δa ≈ 2GMΔr/r³"
+      }
+    ]
+  },
+  {
+    "section": "Statika",
+    "code": "8",
+    "topics": [
+      {
+        "code": "8.1",
+        "slug": "nuqtaviy-kuchlar-muvozanati",
+        "title": "Nuqtaga qo'llangan kuchlar muvozanati",
+        "scene": "hang",
+        "formula": "P = 2F₁cos(α/2)"
+      },
+      {
+        "code": "8.2",
+        "slug": "parallel-kuchlar-muvozanati",
+        "title": "Parallel kuchlar muvozanati",
+        "scene": "beam",
+        "formula": "F₁d₁ = F₂d₂; d₁+d₂ = 2 m"
+      },
+      {
+        "code": "8.3",
+        "slug": "moment-tushunchasi",
+        "title": "Moment (torque) tushunchasi",
+        "scene": "wrench",
+        "formula": "M = rF·sinθ"
+      },
+      {
+        "code": "8.4",
+        "slug": "momentlar-muvozanati",
+        "title": "Momentlar muvozanati",
+        "scene": "beam",
+        "formula": "F₂ = F₁d₁/d₂"
+      },
+      {
+        "code": "8.5",
+        "slug": "richag-turlari",
+        "title": "Richag turlari",
+        "scene": "beam",
+        "formula": "MA = d_kuch/d_yuk"
+      },
+      {
+        "code": "8.6",
+        "slug": "ogirlik-markazi",
+        "title": "Og'irlik markazi",
+        "scene": "massCenter",
+        "formula": "x_c = Σmᵢxᵢ/Σmᵢ"
+      },
+      {
+        "code": "8.7",
+        "slug": "barqarorlik-shartlari",
+        "title": "Barqarorlik shartlari",
+        "scene": "tipping",
+        "formula": "tanθ_kr = d/h"
+      },
+      {
+        "code": "8.8",
+        "slug": "blok-sistemalari",
+        "title": "Blok sistemalari",
+        "scene": "pulleys",
+        "formula": "F = mg/n; s_arqon = n·h"
+      },
+      {
+        "code": "8.9",
+        "slug": "qiyalik",
+        "title": "Qiyalik (inclined plane)",
+        "scene": "incline",
+        "formula": "F∥ = mg·sinθ; N = mg·cosθ"
+      },
+      {
+        "code": "8.10",
+        "slug": "vint-mexanizmi",
+        "title": "Vint mexanizmi",
+        "scene": "screw",
+        "formula": "MA = 2πr/p"
+      }
+    ]
+  },
+  {
+    "section": "Suyuqlik mexanikasi",
+    "code": "9",
+    "topics": [
+      {
+        "code": "9.1",
+        "slug": "zichlik",
+        "title": "Zichlik va solishtirma og'irlik",
+        "scene": "density",
+        "formula": "ρ = m/V; γ = ρg"
+      },
+      {
+        "code": "9.2",
+        "slug": "gidrostatik-bosim",
+        "title": "Gidrostatik bosim",
+        "scene": "pressure",
+        "formula": "P = ρgh"
+      },
+      {
+        "code": "9.3",
+        "slug": "pascal-qonuni",
+        "title": "Paskal qonuni",
+        "scene": "hydraulic",
+        "formula": "F₂ = F₁·A₂/A₁"
+      },
+      {
+        "code": "9.4",
+        "slug": "ulanuvchi-idishlar",
+        "title": "Ulanuvchi idishlar",
+        "scene": "uTube",
+        "formula": "ρ₁h₁ = ρ₂h₂"
+      },
+      {
+        "code": "9.5",
+        "slug": "arximed-qonuni",
+        "title": "Arximed qonuni",
+        "scene": "buoyancy",
+        "formula": "F_A = ρ_s·g·V"
+      },
+      {
+        "code": "9.6",
+        "slug": "suzish-va-chokish",
+        "title": "Suzish va cho'kish shartlari",
+        "scene": "buoyancy",
+        "formula": "V_bot/V = ρ_j/ρ_s"
+      },
+      {
+        "code": "9.7",
+        "slug": "gidrostatik-paradoks",
+        "title": "Gidrostatik paradoks",
+        "scene": "paradox",
+        "formula": "P = ρgh; F = PS"
+      },
+      {
+        "code": "9.8",
+        "slug": "bernulli-tenglamasi",
+        "title": "Bernulli tenglamasi",
+        "scene": "venturi",
+        "formula": "P₁ + ρv₁²/2 = P₂ + ρv₂²/2"
+      },
+      {
+        "code": "9.9",
+        "slug": "venturi-effekti",
+        "title": "Venturi effekti",
+        "scene": "venturi",
+        "formula": "A₁v₁ = A₂v₂; ΔP = ρ(v₂²−v₁²)/2"
+      },
+      {
+        "code": "9.10",
+        "slug": "torricelli-qonuni",
+        "title": "Torricelli qonuni",
+        "scene": "torricelli",
+        "formula": "v = √(2gh); x = v√(2H/g)"
+      },
+      {
+        "code": "9.11",
+        "slug": "yopishqoqlik",
+        "title": "Yopishqoqlik (viscosity)",
+        "scene": "stokes",
+        "formula": "F = 6πηrv; v = 2(ρ_sh−ρ_s)gr²/(9η)"
+      },
+      {
+        "code": "9.12",
+        "slug": "laminar-turbulent-oqim",
+        "title": "Laminar va turbulent oqim",
+        "scene": "pipeFlow",
+        "formula": "Re = ρvD/η"
+      }
+    ]
+  },
+  {
+    "section": "Termodinamika",
+    "code": "10",
+    "topics": [
+      {
+        "code": "10.1",
+        "slug": "temperatura-va-issiqlik",
+        "title": "Temperatura va issiqlik miqdori",
+        "scene": "thermal",
+        "formula": "Q = nCv(T−T₀); Cv = 3R/2"
+      },
+      {
+        "code": "10.2",
+        "slug": "ideal-gaz-holat-tenglamasi",
+        "title": "Ideal gaz holat tenglamasi",
+        "scene": "gas",
+        "formula": "pV = nRT"
+      },
+      {
+        "code": "10.3",
+        "slug": "izojarayonlar",
+        "title": "Izojarayonlar",
+        "scene": "isoprocess",
+        "formula": "Izotermik: pV = const; izobarik: V/T = const; izoxorik: p/T = const"
+      },
+      {
+        "code": "10.4",
+        "slug": "molekulyar-kinetik-nazariya",
+        "title": "Molekulyar-kinetik nazariya",
+        "scene": "gas",
+        "formula": "p = nkBT; ⟨Ek⟩ = 3kBT/2"
+      },
+      {
+        "code": "10.5",
+        "slug": "ichki-energiya",
+        "title": "Ichki energiya",
+        "scene": "thermal",
+        "formula": "U = 3nRT/2"
+      },
+      {
+        "code": "10.6",
+        "slug": "termodinamika-birinchi-qonuni",
+        "title": "Termodinamikaning birinchi qonuni",
+        "scene": "firstLaw",
+        "formula": "ΔU = Q − W; W = pΔV"
+      },
+      {
+        "code": "10.7",
+        "slug": "agregat-holat-ozgarishi",
+        "title": "Agregat holat o'zgarishi",
+        "scene": "phase",
+        "formula": "Q = mcΔT; Qerish = mλ; Qbug‘ = mL"
+      },
+      {
+        "code": "10.8",
+        "slug": "issiqlik-uzatish-turlari",
+        "title": "Issiqlik uzatish turlari",
+        "scene": "heatTransfer",
+        "formula": "Pcond = kSΔT/L; Pconv = hSΔT; Prad = εσS(T⁴−T₀⁴)"
+      },
+      {
+        "code": "10.9",
+        "slug": "issiqlik-dvigateli",
+        "title": "Issiqlik dvigateli va FIK",
+        "scene": "engine",
+        "formula": "W = Q₁−Q₂; η = 1−Q₂/Q₁"
+      },
+      {
+        "code": "10.10",
+        "slug": "karno-sikli",
+        "title": "Karno sikli",
+        "scene": "carnot",
+        "formula": "ηmax = 1−Tc/Th; ThVh^(γ−1) = TcVc^(γ−1)"
+      },
+      {
+        "code": "10.11",
+        "slug": "termodinamika-ikkinchi-qonuni",
+        "title": "Termodinamikaning ikkinchi qonuni",
+        "scene": "entropy",
+        "formula": "ΔS = Q/T"
+      },
+      {
+        "code": "10.12",
+        "slug": "namlik-va-buglanish",
+        "title": "Havo namligi va bug'lanish",
+        "scene": "humidity",
+        "formula": "φ = pv/psat; psat ≈ 610.94 exp(17.625T/(T+243.04))"
+      }
+    ]
+  },
+  {
+    "section": "Elektr va magnetizm",
+    "code": "11",
+    "topics": [
+      {
+        "code": "11.1",
+        "slug": "kulon-qonuni",
+        "title": "Elektr zaryadi va Kulon qonuni",
+        "scene": "charge",
+        "formula": "F = kq₁q₂/r²"
+      },
+      {
+        "code": "11.2",
+        "slug": "elektr-maydoni",
+        "title": "Elektr maydoni",
+        "scene": "dipole",
+        "formula": "E = Σ kqi ri/|ri|³"
+      },
+      {
+        "code": "11.3",
+        "slug": "elektr-potensiali",
+        "title": "Potensial va kuchlanish",
+        "scene": "plates",
+        "formula": "E = U/d; W = qU"
+      },
+      {
+        "code": "11.4",
+        "slug": "kondensatorlar",
+        "title": "Kondensatorlar",
+        "scene": "capacitor",
+        "formula": "q = CU; W = CU²/2"
+      },
+      {
+        "code": "11.5",
+        "slug": "elektr-toki",
+        "title": "Elektr toki va tok kuchi",
+        "scene": "circuit",
+        "formula": "I = q/Δt"
+      },
+      {
+        "code": "11.6",
+        "slug": "om-qonuni",
+        "title": "Om qonuni",
+        "scene": "circuit",
+        "formula": "I = U/R; P = U²/R"
+      },
+      {
+        "code": "11.7",
+        "slug": "ketma-ket-va-parallel-ulanish",
+        "title": "Ketma-ket va parallel ulanish",
+        "scene": "network",
+        "formula": "Rs = R₁+R₂; Rp = R₁R₂/(R₁+R₂)"
+      },
+      {
+        "code": "11.8",
+        "slug": "tok-ishi-va-quvvati",
+        "title": "Tok ishi va quvvati",
+        "scene": "circuit",
+        "formula": "P = UI; W = UIt"
+      },
+      {
+        "code": "11.9",
+        "slug": "magnit-maydoni",
+        "title": "Magnit maydoni",
+        "scene": "wire",
+        "formula": "B = μ₀I/(2πr)"
+      },
+      {
+        "code": "11.10",
+        "slug": "amper-kuchi",
+        "title": "Amper kuchi",
+        "scene": "ampere",
+        "formula": "F = BIl sinα"
+      },
+      {
+        "code": "11.11",
+        "slug": "lorens-kuchi",
+        "title": "Lorens kuchi",
+        "scene": "lorentz",
+        "formula": "F = qvB; r = mv/(qB); T = 2πm/(qB)"
+      },
+      {
+        "code": "11.12",
+        "slug": "elektromagnit-induksiya",
+        "title": "Elektromagnit induksiya",
+        "scene": "induction",
+        "formula": "ε = Blv; Φ = Blx; I = ε/R"
+      }
+    ]
+  },
+  {
+    "section": "Optika",
+    "code": "12",
+    "topics": [
+      {
+        "code": "12.1",
+        "slug": "yoruglikning-togri-chiziqli-tarqalishi",
+        "title": "Yorug'likning to'g'ri chiziqli tarqalishi",
+        "scene": "lightPaths",
+        "formula": "v = c/n"
+      },
+      {
+        "code": "12.2",
+        "slug": "yoruglikning-qaytishi",
+        "title": "Yorug'likning qaytish qonuni",
+        "scene": "mirror",
+        "formula": "α = β"
+      },
+      {
+        "code": "12.3",
+        "slug": "yoruglikning-sinishi",
+        "title": "Yorug'likning sinish qonuni",
+        "scene": "refraction",
+        "formula": "n₁sinα = n₂sinβ"
+      },
+      {
+        "code": "12.4",
+        "slug": "toliq-ichki-qaytish",
+        "title": "To'liq ichki qaytish",
+        "scene": "refraction",
+        "formula": "sinα₀ = 1/n"
+      },
+      {
+        "code": "12.5",
+        "slug": "linzalar",
+        "title": "Linzalar",
+        "scene": "lens",
+        "formula": "D = 1/F = (n−1)(2/R)"
+      },
+      {
+        "code": "12.6",
+        "slug": "linza-formulasi",
+        "title": "Linza formulasi va tasvir",
+        "scene": "lensImage",
+        "formula": "1/F = 1/d + 1/f"
+      },
+      {
+        "code": "12.7",
+        "slug": "yoruglik-dispersiyasi",
+        "title": "Yorug'lik dispersiyasi",
+        "scene": "prism",
+        "formula": "n(λ) = A + B/λ² (Koshi); δ = α₁+α₂−60°"
+      },
+      {
+        "code": "12.8",
+        "slug": "yoruglik-interferensiyasi",
+        "title": "Yorug'lik interferensiyasi",
+        "scene": "doubleSlit",
+        "formula": "Δx = λL/d"
+      },
+      {
+        "code": "12.9",
+        "slug": "yoruglik-difraksiyasi",
+        "title": "Yorug'lik difraksiyasi",
+        "scene": "grating",
+        "formula": "d·sinφ = mλ"
+      },
+      {
+        "code": "12.10",
+        "slug": "yoruglik-polarizatsiyasi",
+        "title": "Yorug'lik polarizatsiyasi",
+        "scene": "polarizer",
+        "formula": "I = I₀cos²φ"
+      }
+    ]
+  },
+  {
+    "section": "Atom va yadro fizikasi",
+    "code": "13",
+    "topics": [
+      {
+        "code": "13.1",
+        "slug": "yoruglik-kvantlari",
+        "title": "Yorug'lik kvantlari",
+        "scene": "photons",
+        "formula": "E = hc/λ; P = N·E"
+      },
+      {
+        "code": "13.2",
+        "slug": "fotoeffekt",
+        "title": "Fotoeffekt",
+        "scene": "photoeffect",
+        "formula": "hν = A + Eₖ"
+      },
+      {
+        "code": "13.3",
+        "slug": "bor-atom-modeli",
+        "title": "Bor atom modeli",
+        "scene": "bohr",
+        "formula": "Eₙ = −13.6Z²/n² eV; rₙ = a₀n²/Z"
+      },
+      {
+        "code": "13.4",
+        "slug": "atom-spektrlari",
+        "title": "Atom spektrlari",
+        "scene": "bohr",
+        "formula": "1/λ = R(1/m² − 1/n²)"
+      },
+      {
+        "code": "13.5",
+        "slug": "de-broyl-tolqinlari",
+        "title": "De-Broyl to'lqinlari",
+        "scene": "matterWave",
+        "formula": "λ = h/(mv)"
+      },
+      {
+        "code": "13.6",
+        "slug": "atom-yadrosi",
+        "title": "Atom yadrosi tuzilishi",
+        "scene": "nucleus",
+        "formula": "A = Z + N; r = 1.2·A^(1/3) fm"
+      },
+      {
+        "code": "13.7",
+        "slug": "boglanish-energiyasi",
+        "title": "Yadro bog'lanish energiyasi",
+        "scene": "nucleus",
+        "formula": "E = Δm·c²; 1 a.m.b. = 931.494 MeV"
+      },
+      {
+        "code": "13.8",
+        "slug": "radioaktivlik",
+        "title": "Radioaktivlik",
+        "scene": "decay",
+        "formula": "A = λN; N = N₀e^(−λt)"
+      },
+      {
+        "code": "13.9",
+        "slug": "yarim-yemirilish-davri",
+        "title": "Yarim yemirilish davri",
+        "scene": "decay",
+        "formula": "N = N₀·2^(−t/T)"
+      },
+      {
+        "code": "13.10",
+        "slug": "yadro-reaksiyalari",
+        "title": "Yadro reaksiyalari",
+        "scene": "chain",
+        "formula": "N_g = N₀k^g; Q ≈ 200 MeV/bo‘linish"
+      }
+    ]
+  }
+]

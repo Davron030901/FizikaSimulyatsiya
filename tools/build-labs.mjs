@@ -6,7 +6,7 @@ import vm from 'node:vm';
 import {createRequire} from 'node:module';
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 const dir=resolve(root,'apps/api/prisma/data');
-const out=resolve(root,'apps/web/public/laboratoriya');
+const out=resolve(root,'apps/web/public/lab3d');
 mkdirSync(out,{recursive:true});
 export const sections=readdirSync(dir).filter(n=>/^\d\d-.*\.ts$/.test(n)).sort().map(file=>{
  const source=stripTypeScriptTypes(readFileSync(resolve(dir,file),'utf8')).replace(/export const (\w+)/,'const $1');
@@ -19,7 +19,7 @@ console.log(sections.map(s=>s.code+' '+s.titleUz+': '+s.topics.length).join('\n'
 console.log('TOTAL',sections.reduce((n,s)=>n+s.topics.length,0));
 if(process.argv.includes('--list'))for(const s of sections)for(const t of s.topics)console.log(t.code+' '+t.slug+' '+JSON.stringify([t.sim.paramA,t.sim.paramB]));
 const require=createRequire(import.meta.url);
-for(const file of ['engine','mechanics','fields-fluids','thermal-electric','optics-quantum','scenes'])require(resolve(out,file+'.js'));
+for(const file of ['engine','mechanics','fields-fluids','thermal-electric','optics-quantum','scene-kit','scenes-mechanics','scenes-fields','scenes-modern'])require(resolve(out,file+'.js'));
 const topics=sections.flatMap(s=>s.topics.map(t=>({...t,sectionSlug:s.slug,sectionTitle:s.titleUz})));
 const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const shell=readFileSync(resolve(out,'shell.html'),'utf8');
