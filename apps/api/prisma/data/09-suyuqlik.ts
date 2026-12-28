@@ -523,7 +523,7 @@ Sovuq havoda motor moyi quyuqlashadi va dvigatelni ishga tushirish qiyinlashadi.
           min: 0.001,
           max: 2,
           step: 0.001,
-          value: 0.1,
+          value: 1.4,
         },
         paramB: {
           key: 'r',
@@ -532,7 +532,7 @@ Sovuq havoda motor moyi quyuqlashadi va dvigatelni ishga tushirish qiyinlashadi.
           min: 0.5,
           max: 20,
           step: 0.5,
-          value: 5,
+          value: 2,
         },
       },
     },

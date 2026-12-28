@@ -182,7 +182,7 @@ Lupa — oddiy yig'uvchi linza. Uni quyoshga tutsangiz, nurlar fokusda to'planib
         demoType: 'ray',
         accent: ACCENT,
         formula: 'D = \\frac{1}{F}',
-        paramA: { key: 'alpha', label: 'Nur burchagi', unit: '°', min: 0, max: 85, step: 1, value: 25 },
+        paramA: { key: 'alpha', label: 'Nur burchagi', unit: '°', min: 0, max: 85, step: 1, value: 10 },
         paramB: { key: 'n', label: 'Linza materiali n', unit: '', min: 1.3, max: 2, step: 0.05, value: 1.5 },
       },
     },

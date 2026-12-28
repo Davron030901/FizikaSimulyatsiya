@@ -650,7 +650,7 @@
         "slug": "termodinamika-birinchi-qonuni",
         "title": "Termodinamikaning birinchi qonuni",
         "scene": "firstLaw",
-        "formula": "ΔU = Q − W; W = pΔV"
+        "formula": "ΔU = Q − A; A = pΔV"
       },
       {
         "code": "10.7",
@@ -671,7 +671,7 @@
         "slug": "issiqlik-dvigateli",
         "title": "Issiqlik dvigateli va FIK",
         "scene": "engine",
-        "formula": "W = Q₁−Q₂; η = 1−Q₂/Q₁"
+        "formula": "A = Q₁−Q₂; η = 1−Q₂/Q₁"
       },
       {
         "code": "10.10",
@@ -754,7 +754,7 @@
         "slug": "tok-ishi-va-quvvati",
         "title": "Tok ishi va quvvati",
         "scene": "circuit",
-        "formula": "P = UI; W = UIt"
+        "formula": "P = UI; A = UIt"
       },
       {
         "code": "11.9",

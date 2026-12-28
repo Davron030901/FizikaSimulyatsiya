@@ -33,6 +33,14 @@ for(const section of catalog)test(section.code+' '+section.titleUz+': all parame
 test('Every parameter sweep used by graphs is defined; no NaN/Infinity',()=>{
  for(const topic of topics){const model=models[topic.code],base=defaults(topic.code);for(const p of parameters(topic))for(let i=0;i<=40;i++){let value=p.min+(p.max-p.min)*i/40;if(['n','Z','N','A','m'].includes(p.key)&&['6.11','8.8','13.3','13.4','13.6','13.7'].includes(topic.code))value=Math.round(value);const input={...base,[p.key]:value};const result=model.evaluate(input,model.duration(input)/2);finiteTree(result,topic.code+' '+p.key);}}
 });
+test('Opening values lie inside each formula’s range: no topic starts with a warning',()=>{
+ for(const topic of topics){const model=models[topic.code],p=defaults(topic.code),end=model.duration(p);for(const time of [0,end/2,end])assert.equal(model.evaluate(p,time).warning||'','',topic.code);}
+});
+test('Momentum: recoiling carts sum to exactly zero, and the 3D label carries the sign of the velocity',()=>{
+ for(const m1 of [.5,1.3,7.7,20])for(const m2 of [.5,2.9,20])for(const E0 of [1,37,200])assert.equal(calc('4.3',{m1,m2,E0},2).metrics[2].value,0);
+ const p={m:.1,v:-30},scene=PhysicsScenes.create(models['4.1'],0x3b82f6),labels=[];scene.update(p,models['4.1'].evaluate(p,1),1,0);scene.root.traverse(o=>{if(o.userData.txt)labels.push(o.userData.txt);});scene.dispose();
+ near(calc('4.1',p,1).metrics[0].value,-3);assert.ok(labels.includes('p = -3 kg·m/s'),labels.join(' | '));
+});
 test('Projectile landing, complementary ranges, free-fall energy',()=>{
  const a=calc('1.5',{v0:20,theta:30}),b=calc('1.5',{v0:20,theta:60});near(a.scene.range,b.scene.range);
  near(calc('1.5',{v0:20,theta:30},a.scene.flight).scene.y,0);
