@@ -11,11 +11,11 @@ const sind=x=>tidy(Math.sin(rad(x))),cosd=x=>tidy(Math.cos(rad(x)));
 const param=(key,label,unit,min,max,step,value)=>({key,label,unit,min,max,step,value});
 const metric=(label,value,unit='')=>({label,value,unit});
 const result=(scene,...metrics)=>({scene,metrics});
-/** opts: extra (qo'shimcha parametrlar), dynamic (vaqtga bog'liq), timeUnit, duration(p), hold (oxirida to'xtab turish) */
+/** opts: extra (qo'shimcha parametrlar), dynamic (vaqtga bog'liq), timeUnit, duration(p), once, integer (butun son bo'lishi shart parametrlar kaliti) */
 function define(code,kind,formula,assumptions,evaluate,opts={}){
  if(models[code])throw Error('Takroriy model: '+code);
  models[code]={code,kind,formula,assumptions,evaluate:(p,t=0)=>evaluate(p,t),extra:opts.extra||[],parameters:opts.parameters||null,
-  dynamic:!!opts.dynamic,once:!!opts.once,timeUnit:opts.timeUnit||'s',duration:p=>opts.duration?opts.duration(p):10};
+  integer:opts.integer||[],dynamic:!!opts.dynamic,once:!!opts.once,timeUnit:opts.timeUnit||'s',duration:p=>opts.duration?opts.duration(p):10};
 }
 /** Bir o'lchovli to'qnashish; e — tiklanish koeffitsiyenti. */
 function collision(m1,m2,v1,v2,e){
@@ -35,5 +35,15 @@ function kepler(a,e,M){
  for(let i=0;i<60;i++){const f=E-e*Math.sin(E)-M;if(f>0)hi=E;else lo=E;let n=E-f/(1-e*Math.cos(E));if(!(n>=lo&&n<=hi))n=(lo+hi)/2;if(Math.abs(n-E)<1e-14){E=n;break;}E=n;}
  return {E,x:a*(Math.cos(E)-e),y:a*Math.sqrt(1-e*e)*Math.sin(E),r:a*(1-e*Math.cos(E))};
 }
-globalThis.PhysicsEngine={C,models,define,param,metric,result,rad,deg,clamp,tidy,sind,cosd,collision,damped,kepler};
+/** Formulasi yo'q harakat: y' = f(y) ni Runge–Kutta usulida qadamlab yechadi. Natija xotirada turadi va faqat so'ralgan vaqtgacha hisoblanadi.
+    parts(y) — bitta qadamni nechta mayda qadamga bo'lish kerakligi (jismlar yaqinlashganda). */
+const tracks=new Map();
+function track(key,y0,f,dt,parts){
+ let q=tracks.get(key);if(!q){q=[y0];tracks.set(key,q);if(tracks.size>8)tracks.delete(tracks.keys().next().value);}
+ const mix=(a,b,h)=>a.map((x,i)=>x+h*b[i]);
+ return t=>{const n=Math.max(0,t/dt),i=Math.floor(n);
+  while(q.length<i+2){let y=q[q.length-1];const m=parts?parts(y):1,h=dt/m;for(let j=0;j<m;j++){const a=f(y),b=f(mix(y,a,h/2)),c=f(mix(y,b,h/2)),d=f(mix(y,c,h));y=y.map((x,k)=>x+h/6*(a[k]+2*b[k]+2*c[k]+d[k]));}q.push(y);}
+  return q[i].map((x,k)=>x+(q[i+1][k]-x)*(n-i));};
+}
+globalThis.PhysicsEngine={C,models,define,param,metric,result,rad,deg,clamp,tidy,sind,cosd,collision,damped,kepler,track};
 })();

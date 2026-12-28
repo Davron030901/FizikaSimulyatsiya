@@ -581,5 +581,128 @@ Jo'mrakni sekin ochsangiz suv silliq va shaffof oqadi. Kuchli ochilganda oqim oq
         },
       },
     },
+    {
+      code: '9.13',
+      slug: 'sirt-taranglik',
+      order: 13,
+      titleUz: 'Sirt taranglik',
+      titleEn: 'Surface tension',
+      difficulty: 'ORTA',
+      summary: 'Suyuqlik sirti tarang parda kabi qisqarishga intiladi.',
+      keywords: ['sirt taranglik', 'sovun pardasi', 'molekulyar kuchlar', 'tomchi', 'surface tension'],
+      theory: `Suyuqlik ichidagi molekulani qo'shnilari har tomondan teng tortadi. Sirtdagi molekulaning esa tepasida deyarli qo'shni yo'q, shuning uchun u ichkariga tortiladi. Natijada suyuqlik sirtini mumkin qadar kichraytirishga intiladi va tarang parda kabi harakat qiladi.
+
+Sirt chegarasining uzunlik birligiga to'g'ri kelgan kuch **sirt taranglik koeffitsiyenti** deyiladi. Suv uchun u 20 °C da 0,073 N/m, sovunli suvda esa taxminan uch marta kichik.
+
+Simli ramkadagi sovun pardasining ikkita sirti bor, shuning uchun qo'zg'aluvchan simga ta'sir qiluvchi kuch ikki baravar bo'ladi. Muhimi, bu kuch parda cho'zilganda ham **o'zgarmaydi**. Sirt tarangligi prujinadan shu bilan farq qiladi: sirt kattalashganda unga ichkaridan yangi molekulalar chiqadi.
+
+### Hayotiy misol
+Suv o'lchagich hasharotlar suv ustida bemalol yuradi, chunki oyoqlari sirtni yirtmasdan faqat egadi. Tomchining sharsimon bo'lishi ham shundan: bir xil hajmda sharning sirti eng kichik.`,
+      formulas: [
+        { latex: 'F = 2 \\sigma l', label: 'Ikki sirtli pardaning kuchi' },
+        { latex: '\\sigma = \\frac{F}{l}', label: 'Sirt taranglik koeffitsiyenti' },
+        { latex: 'A = \\sigma \\Delta S', label: 'Sirtni kattalashtirish ishi' },
+        { latex: '\\Delta p = \\frac{4\\sigma}{r}', label: 'Sovun pufagi ichidagi ortiqcha bosim' },
+      ],
+      sim: {
+        demoType: 'fluid',
+        accent: ACCENT,
+        formula: 'F = 2 \\sigma l',
+        paramA: { key: 'sigma', label: 'Sirt taranglik σ', unit: 'mN/m', min: 10, max: 500, step: 1, value: 25 },
+        paramB: { key: 'L', label: 'Sim uzunligi l', unit: 'cm', min: 1, max: 10, step: 0.1, value: 5 },
+      },
+    },
+    {
+      code: '9.14',
+      slug: 'kapillyarlik',
+      order: 14,
+      titleUz: 'Kapillyarlik',
+      titleEn: 'Capillarity',
+      difficulty: 'ORTA',
+      summary: "Ingichka naychada suyuqlik ho'llashiga qarab ko'tariladi yoki pasayadi.",
+      keywords: ['kapillyar', "ho'llash", 'menisk', 'Jyuren formulasi', 'capillary'],
+      theory: `Ingichka naychani suvga botirsangiz, suv naychada atrofdagi sathdan yuqoriga ko'tariladi. Simobda esa aksincha, sath pasayadi. Bunga sirt taranglik va suyuqlikning devorga yopishishi sabab.
+
+Suyuqlik molekulalari shishaga bir-biridan ko'ra kuchliroq tortilsa, u devorni **ho'llaydi**: chegara burchagi 90° dan kichik, menisk botiq bo'ladi va sirt taranglik ustunni yuqoriga tortadi. Ho'llamasa, menisk qavariq va ustun pasayadi.
+
+Ko'tarilish ustun og'irligi sirt taranglik kuchiga tenglashguncha davom etadi. Kuch naycha perimetriga, og'irlik esa kesim yuzasiga proporsional. Shu sababli balandlik radiusga **teskari** bog'liq: naycha ikki marta ingichka bo'lsa, suyuqlik ikki marta balandroq chiqadi.
+
+### Hayotiy misol
+Sochiq, qog'oz salfetka va sham piligi suyuqlikni kapillyarlar orqali shimadi. O'simlik ildizidan suv ko'tarilishida, tuproqdagi namlikning yer yuziga chiqishida ham shu hodisa ishtirok etadi. Yerni yumshatish kapillyarlarni buzib, namlikni saqlaydi.`,
+      formulas: [
+        { latex: 'h = \\frac{2 \\sigma \\cos\\theta}{\\rho g r}', label: "Ko'tarilish balandligi (Jyuren)" },
+        { latex: 'F = 2\\pi r \\sigma \\cos\\theta', label: "Ko'taruvchi kuch" },
+        { latex: '\\Delta p = \\frac{2 \\sigma \\cos\\theta}{r}', label: 'Menisk ostidagi bosim farqi' },
+      ],
+      sim: {
+        demoType: 'fluid',
+        accent: ACCENT,
+        formula: 'h = \\frac{2 \\sigma \\cos\\theta}{\\rho g r}',
+        paramA: { key: 'r', label: 'Naycha radiusi r', unit: 'mm', min: 0.05, max: 2, step: 0.05, value: 0.5 },
+        paramB: { key: 'theta', label: 'Chegara burchagi θ', unit: '°', min: 0, max: 180, step: 1, value: 0 },
+      },
+    },
+    {
+      code: '9.15',
+      slug: 'stoks-qonuni',
+      order: 15,
+      titleUz: 'Stoks qonuni',
+      titleEn: "Stokes' law",
+      difficulty: 'QIYIN',
+      summary: "Yopishqoq suyuqlikda sharning cho'kish tezligi radius kvadratiga proporsional.",
+      keywords: ['Stoks qonuni', "cho'kish tezligi", 'qovushqoqlik', 'viskozimetr', 'Stokes law'],
+      theory: `Yopishqoq suyuqlikda sekin harakatlanayotgan sharga tezlikka **to'g'ri proporsional** qarshilik kuchi ta'sir qiladi. Bu Stoks qonuni. U oqim shar atrofida silliq, girdobsiz bo'lgandagina, ya'ni Reynolds soni 1 dan kichik bo'lganda to'g'ri.
+
+Cho'kayotgan sharga uch kuch ta'sir qiladi: og'irlik pastga, Arximed va qarshilik kuchlari yuqoriga. Ular juda tez muvozanatlashadi va shar o'zgarmas tezlikda cho'kadi.
+
+Og'irlik radius kubiga, qarshilik esa radiusga proporsional. Shuning uchun barqaror tezlik **radius kvadratiga** proporsional chiqadi. Sahnada yonma-yon cho'kayotgan ikki shardan ikki marta kattasi to'rt marta tez tushadi.
+
+### Hayotiy misol
+Tuman tomchilari shu qadar mayda-ki, sekundiga bir santimetrcha tushadi va havoda muallaq turgandek ko'rinadi. Tibbiyotda eritrotsitlarning cho'kish tezligi (ECHT), texnikada moy qovushqoqligi shu tamoyil asosida o'lchanadi. Robert Milliken elektron zaryadini topishda ham Stoks qonunidan foydalangan.`,
+      formulas: [
+        { latex: 'F = 6 \\pi \\eta r v', label: 'Stoks kuchi' },
+        { latex: 'v = \\frac{2 r^2 g (\\rho_j - \\rho_s)}{9 \\eta}', label: "Barqaror cho'kish tezligi" },
+        { latex: '\\eta = \\frac{2 r^2 g (\\rho_j - \\rho_s)}{9 v}', label: "Qovushqoqlikni o'lchash" },
+        { latex: 'Re = \\frac{2 \\rho_s v r}{\\eta} < 1', label: "Qo'llanish sharti" },
+      ],
+      sim: {
+        demoType: 'fluid',
+        accent: ACCENT,
+        formula: 'F = 6 \\pi \\eta r v',
+        paramA: { key: 'r', label: 'Kichik shar radiusi r', unit: 'mm', min: 0.2, max: 3, step: 0.05, value: 1 },
+        paramB: { key: 'eta', label: 'Qovushqoqlik η', unit: 'Pa·s', min: 0.2, max: 10, step: 0.1, value: 1.5 },
+      },
+    },
+    {
+      code: '9.16',
+      slug: 'qanotning-kotarish-kuchi',
+      order: 16,
+      titleUz: "Qanotning ko'tarish kuchi",
+      titleEn: 'Lift of a wing',
+      difficulty: 'QIYIN',
+      summary: 'Qanot havoni pastga buradi, havo esa qanotni yuqoriga itaradi.',
+      keywords: ["ko'tarish kuchi", 'hujum burchagi', 'qanot', 'oqim uzilishi', 'aerodynamic lift'],
+      theory: `Qanot o'z shakli va qiyaligi bilan havo oqimini pastga buradi. Nyutonning uchinchi qonuniga ko'ra havo qanotni yuqoriga itaradi. Bernulli tili bilan aytganda, qanot ustida havo tezroq oqadi va bosim kamayadi, ostida esa bosim kattaroq. Bu ikki tushuntirish bitta hodisaning ikki tomoni.
+
+Keng tarqalgan xato: «ustki yo'l uzunroq, shuning uchun havo pastdagisi bilan bir vaqtda yetib kelishga shoshiladi». Aslida ustki havo **oldinroq** yetib keladi.
+
+Ko'tarish kuchi tezlik kvadratiga va qanot yuzasiga proporsional. **Hujum burchagi** kattalashganda u avval ortadi, lekin taxminan 15° dan keyin oqim qanot ustidan uzilib ketadi va kuch keskin kamayadi. Bu holat samolyot uchun xavfli.
+
+### Hayotiy misol
+Tik uchgan samolyot ham, teskari uchgan sport samolyoti ham hujum burchagi hisobiga havoda turadi. Qo'nishda zakrilkalar chiqarilib, past tezlikda ham yetarli ko'tarish kuchi olinadi.`,
+      formulas: [
+        { latex: 'F_y = C_y \\frac{\\rho v^2}{2} S', label: "Ko'tarish kuchi" },
+        { latex: 'C_y \\approx 0{,}1 (\\alpha + 2^\\circ)', label: 'Kichik burchakdagi koeffitsiyent (model)' },
+        { latex: 'p + \\frac{\\rho v^2}{2} = \\text{const}', label: 'Bernulli tenglamasi' },
+        { latex: 'F_y = m g', label: 'Gorizontal uchish sharti' },
+      ],
+      sim: {
+        demoType: 'fluid',
+        accent: ACCENT,
+        formula: 'F_y = C_y \\frac{\\rho v^2}{2} S',
+        paramA: { key: 'v', label: 'Uchish tezligi v', unit: 'm/s', min: 10, max: 250, step: 1, value: 70 },
+        paramB: { key: 'alpha', label: 'Hujum burchagi α', unit: '°', min: -5, max: 25, step: 0.5, value: 5 },
+      },
+    },
   ],
 };

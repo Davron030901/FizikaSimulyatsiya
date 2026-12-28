@@ -19,10 +19,10 @@ console.log(sections.map(s=>s.code+' '+s.titleUz+': '+s.topics.length).join('\n'
 console.log('TOTAL',sections.reduce((n,s)=>n+s.topics.length,0));
 if(process.argv.includes('--list'))for(const s of sections)for(const t of s.topics)console.log(t.code+' '+t.slug+' '+JSON.stringify([t.sim.paramA,t.sim.paramB]));
 const require=createRequire(import.meta.url);
-for(const file of ['engine','mechanics','fields-fluids','thermal-electric','optics-quantum','scene-kit','scenes-mechanics','scenes-fields','scenes-modern'])require(resolve(out,file+'.js'));
+for(const file of ['engine','mechanics','fields-fluids','thermal-electric','optics-quantum','mechanics-2','modern-2','scene-kit','scenes-mechanics','scenes-fields','scenes-modern','scenes-mechanics-2','scenes-fields-2','scenes-electric-2','scenes-modern-2'])require(resolve(out,file+'.js'));
 const topics=sections.flatMap(s=>s.topics.map(t=>({...t,sectionSlug:s.slug,sectionTitle:s.titleUz})));
 const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const shell=readFileSync(resolve(out,'shell.html'),'utf8');
+const shell=readFileSync(resolve(out,'shell.html'),'utf8').replaceAll('{{sections}}',sections.length).replaceAll('{{topics}}',topics.length);
 // Every topic page carries its own heading and neighbours, so a slow connection does not show the catalog until app.js arrives. app.js writes the same text again.
 function put(html,from,to){if(!html.includes(from))throw Error('Not found in shell.html: '+from);return html.replace(from,()=>to);}
 function neighbour(id,t){
@@ -35,8 +35,8 @@ topics.forEach((t,i)=>{
  if(!model||!globalThis.PhysicsScenes.kinds.has(model.kind))throw Error('Missing implementation: '+t.code);
  const html=[
   ['data-topic=""','data-topic="'+escape(t.slug)+'"'],
-  ['<title>PhysicsLab — 123 interaktiv tajriba</title>','<title>'+escape(t.code+' '+t.titleUz)+' — PhysicsLab</title>'],
-  ['13 bo‘lim, 123 mavzu: o‘zbekcha 3D interaktiv fizika laboratoriyasi. Modellar, grafiklar va boshqariladigan tajribalar.',escape(t.summary)+' O‘zbekcha 3D interaktiv tajriba: parametrlar, grafik, formula va tushuntirish.'],
+  ['<title>PhysicsLab — '+topics.length+' interaktiv tajriba</title>','<title>'+escape(t.code+' '+t.titleUz)+' — PhysicsLab</title>'],
+  [sections.length+' bo‘lim, '+topics.length+' mavzu: o‘zbekcha 3D interaktiv fizika laboratoriyasi. Modellar, grafiklar va boshqariladigan tajribalar.',escape(t.summary)+' O‘zbekcha 3D interaktiv tajriba: parametrlar, grafik, formula va tushuntirish.'],
   ['<section id="catalog-view">','<section id="catalog-view" hidden>'],
   ['<section id="detail-view" hidden>','<section id="detail-view">'],
   ['<b id="breadcrumb">Barcha tajribalar</b>','<b id="breadcrumb">'+escape(t.titleUz)+'</b>'],

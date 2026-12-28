@@ -40,6 +40,31 @@
     "section": "kinematika"
   },
   {
+    "slug": "erkin-tushish",
+    "title": "Erkin tushish",
+    "section": "kinematika"
+  },
+  {
+    "slug": "yuqoriga-tik-otilgan-jism",
+    "title": "Yuqoriga tik otilgan jism",
+    "section": "kinematika"
+  },
+  {
+    "slug": "aylana-boylab-tekis-harakat",
+    "title": "Aylana bo'ylab tekis harakat",
+    "section": "kinematika"
+  },
+  {
+    "slug": "harakat-grafiklari",
+    "title": "Harakat grafiklari",
+    "section": "kinematika"
+  },
+  {
+    "slug": "koriolis-effekti",
+    "title": "Koriolis effekti",
+    "section": "kinematika"
+  },
+  {
     "slug": "nyuton-birinchi-qonuni",
     "title": "Nyutonning birinchi qonuni",
     "section": "dinamika"
@@ -77,6 +102,26 @@
   {
     "slug": "kuchlar-muvozanati",
     "title": "Kuchlar muvozanati",
+    "section": "dinamika"
+  },
+  {
+    "slug": "havo-qarshiligi-va-chegaraviy-tezlik",
+    "title": "Havo qarshiligi va chegaraviy tezlik",
+    "section": "dinamika"
+  },
+  {
+    "slug": "liftdagi-vazn-va-vaznsizlik",
+    "title": "Liftdagi vazn va vaznsizlik",
+    "section": "dinamika"
+  },
+  {
+    "slug": "atvud-mashinasi",
+    "title": "Atvud mashinasi",
+    "section": "dinamika"
+  },
+  {
+    "slug": "avtomobilning-burilishdagi-harakati",
+    "title": "Avtomobilning burilishdagi harakati",
     "section": "dinamika"
   },
   {
@@ -145,6 +190,21 @@
     "section": "impuls-toqnashish"
   },
   {
+    "slug": "reaktiv-harakat-va-raketa",
+    "title": "Reaktiv harakat va raketa",
+    "section": "impuls-toqnashish"
+  },
+  {
+    "slug": "nyuton-beshigi",
+    "title": "Nyuton beshigi",
+    "section": "impuls-toqnashish"
+  },
+  {
+    "slug": "ballistik-mayatnik",
+    "title": "Ballistik mayatnik",
+    "section": "impuls-toqnashish"
+  },
+  {
     "slug": "markazga-intiluvchi-kuch",
     "title": "Markazga intiluvchi kuch",
     "section": "aylanma-harakat"
@@ -177,6 +237,16 @@
   {
     "slug": "giroskop-effekti",
     "title": "Giroskop effekti",
+    "section": "aylanma-harakat"
+  },
+  {
+    "slug": "qiyalikdan-dumalash",
+    "title": "Qiyalikdan dumalash",
+    "section": "aylanma-harakat"
+  },
+  {
+    "slug": "maksvell-mayatnigi",
+    "title": "Maksvell mayatnigi",
     "section": "aylanma-harakat"
   },
   {
@@ -235,6 +305,41 @@
     "section": "tebranish-tolqinlar"
   },
   {
+    "slug": "boglangan-mayatniklar",
+    "title": "Bog'langan mayatniklar",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "qosh-mayatnik-va-xaos",
+    "title": "Qo'sh mayatnik va xaos",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "lissaju-shakllari",
+    "title": "Lissaju shakllari",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "tovush-tepkisi",
+    "title": "Tovush tepkisi (aks sado)",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "tovush-balandligi-va-tembri",
+    "title": "Tovush balandligi va tembri",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "dopler-effekti",
+    "title": "Dopler effekti",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "zarba-tolqini",
+    "title": "Zarba to'lqini",
+    "section": "tebranish-tolqinlar"
+  },
+  {
     "slug": "umumiy-gravitatsiya-qonuni",
     "title": "Umumiy gravitatsiya qonuni",
     "section": "gravitatsiya"
@@ -282,6 +387,26 @@
   {
     "slug": "tidal-kuchlar",
     "title": "Tidal kuchlar",
+    "section": "gravitatsiya"
+  },
+  {
+    "slug": "quyosh-sistemasi",
+    "title": "Quyosh sistemasi",
+    "section": "gravitatsiya"
+  },
+  {
+    "slug": "quyosh-va-oy-tutilishi",
+    "title": "Quyosh va Oy tutilishi",
+    "section": "gravitatsiya"
+  },
+  {
+    "slug": "orbitalararo-uchish",
+    "title": "Orbitalararo uchish",
+    "section": "gravitatsiya"
+  },
+  {
+    "slug": "uch-jism-masalasi",
+    "title": "Uch jism masalasi",
     "section": "gravitatsiya"
   },
   {
@@ -395,6 +520,26 @@
     "section": "suyuqlik-mexanikasi"
   },
   {
+    "slug": "sirt-taranglik",
+    "title": "Sirt taranglik",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "kapillyarlik",
+    "title": "Kapillyarlik",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "stoks-qonuni",
+    "title": "Stoks qonuni",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "qanotning-kotarish-kuchi",
+    "title": "Qanotning ko'tarish kuchi",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
     "slug": "temperatura-va-issiqlik",
     "title": "Temperatura va issiqlik miqdori",
     "section": "termodinamika"
@@ -452,6 +597,36 @@
   {
     "slug": "namlik-va-buglanish",
     "title": "Havo namligi va bug'lanish",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "broun-harakati",
+    "title": "Broun harakati",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "diffuziya",
+    "title": "Diffuziya",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "maksvell-taqsimoti",
+    "title": "Maksvell taqsimoti",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "adiabatik-jarayon",
+    "title": "Adiabatik jarayon",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "real-gaz",
+    "title": "Real gaz",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "issiqlikdan-kengayish",
+    "title": "Issiqlikdan kengayish",
     "section": "termodinamika"
   },
   {
@@ -515,6 +690,56 @@
     "section": "elektr-va-magnetizm"
   },
   {
+    "slug": "elektrostatik-induksiya",
+    "title": "Elektrostatik induksiya",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "kirxgof-qoidalari",
+    "title": "Kirxgof qoidalari",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "rc-zanjir",
+    "title": "RC zanjir",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "ozgaruvchan-tok",
+    "title": "O'zgaruvchan tok",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "rlc-rezonansi",
+    "title": "RLC rezonansi",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "transformator",
+    "title": "Transformator",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "generator-va-elektr-dvigatel",
+    "title": "Generator va elektr dvigatel",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "elektromagnit-tolqinlar",
+    "title": "Elektromagnit to'lqinlar",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "diod-va-tranzistor",
+    "title": "Diod va tranzistor",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "elektroliz",
+    "title": "Elektroliz",
+    "section": "elektr-va-magnetizm"
+  },
+  {
     "slug": "yoruglikning-togri-chiziqli-tarqalishi",
     "title": "Yorug'likning to'g'ri chiziqli tarqalishi",
     "section": "optika"
@@ -562,6 +787,31 @@
   {
     "slug": "yoruglik-polarizatsiyasi",
     "title": "Yorug'lik polarizatsiyasi",
+    "section": "optika"
+  },
+  {
+    "slug": "kozgular",
+    "title": "Sferik ko'zgular",
+    "section": "optika"
+  },
+  {
+    "slug": "koz-va-kozoynak",
+    "title": "Ko'z va ko'zoynak",
+    "section": "optika"
+  },
+  {
+    "slug": "mikroskop-va-teleskop",
+    "title": "Mikroskop va teleskop",
+    "section": "optika"
+  },
+  {
+    "slug": "difraksion-panjara",
+    "title": "Difraksion panjara",
+    "section": "optika"
+  },
+  {
+    "slug": "nyuton-halqalari",
+    "title": "Nyuton halqalari",
     "section": "optika"
   },
   {
@@ -613,5 +863,80 @@
     "slug": "yadro-reaksiyalari",
     "title": "Yadro reaksiyalari",
     "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "qora-jism-nurlanishi",
+    "title": "Qora jism nurlanishi",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "kompton-effekti",
+    "title": "Kompton effekti",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "tunnel-effekti",
+    "title": "Tunnel effekti",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "noaniqlik-prinsipi",
+    "title": "Noaniqlik prinsipi",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "rezerford-tajribasi",
+    "title": "Rezerford tajribasi",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "lazer",
+    "title": "Lazer",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "rentgen-nurlari",
+    "title": "Rentgen nurlari",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "zanjir-reaksiya-va-reaktor",
+    "title": "Zanjir reaksiya va reaktor",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "termoyadro-sintezi",
+    "title": "Termoyadro sintezi",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "siklotron",
+    "title": "Siklotron",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "vaqt-sekinlashishi",
+    "title": "Vaqt sekinlashishi",
+    "section": "nisbiylik-va-kosmologiya"
+  },
+  {
+    "slug": "uzunlik-qisqarishi",
+    "title": "Uzunlik qisqarishi",
+    "section": "nisbiylik-va-kosmologiya"
+  },
+  {
+    "slug": "massa-va-energiya-boglanishi",
+    "title": "Massa va energiya bog'lanishi",
+    "section": "nisbiylik-va-kosmologiya"
+  },
+  {
+    "slug": "qora-tuynuk",
+    "title": "Qora tuynuk",
+    "section": "nisbiylik-va-kosmologiya"
+  },
+  {
+    "slug": "koinot-kengayishi",
+    "title": "Koinot kengayishi",
+    "section": "nisbiylik-va-kosmologiya"
   }
 ]

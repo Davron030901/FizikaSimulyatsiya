@@ -504,5 +504,131 @@ Saturn halqalari, ehtimol, Rosh chegarasidan ichkariga kirib parchalanib ketgan 
         },
       },
     },
+    {
+      code: '7.11',
+      slug: 'quyosh-sistemasi',
+      order: 11,
+      titleUz: 'Quyosh sistemasi',
+      titleEn: 'Solar System',
+      difficulty: 'OSON',
+      summary:
+        'Sakkiz sayyoraning harakati: Quyoshdan uzoqlashgan sari yil uzayadi, tezlik kamayadi.',
+      keywords: ['Quyosh sistemasi', 'sayyoralar', 'astronomik birlik', 'orbita davri', 'planets'],
+      theory: `Quyosh sistemasida sakkizta sayyora bor: Merkuriy, Venera, Yer, Mars, Yupiter, Saturn, Uran va Neptun. Ularning hammasi Quyosh atrofida bir tomonga, deyarli bir tekislikda aylanadi.
+
+Quyosh butun sistema massasining 99,8 foizini tashkil qiladi, shuning uchun harakatni asosan uning tortishishi belgilaydi. Uzoqdagi sayyorani Quyosh kuchsizroq tortadi, u sekinroq harakatlanadi va yo'li ham uzunroq. Natijada davr masofadan tezroq o'sadi: Merkuriy yili 88 sutka, Neptunniki esa 165 yil.
+
+Masofalar **astronomik birlik**da o'lchanadi: 1 a.b. — Yerdan Quyoshgacha o'rtacha masofa, taxminan 150 million kilometr.
+
+Ichki to'rt sayyora kichik va toshli, tashqi to'rttasi ulkan bo'lib, asosan gaz va muzdan iborat.
+
+### Hayotiy misol
+Quyosh nuri Yerga 8 minut 20 sekundda, Neptunga esa 4 soatdan ko'proq vaqtda yetib boradi. Voyajer-2 apparati Neptungacha 12 yil uchgan.`,
+      formulas: [
+        { latex: 'T^2 = a^3', label: 'Davr (yil) va masofa (a.b.)' },
+        { latex: 'v = \\frac{2\\pi a}{T}', label: "Orbita bo'ylab tezlik" },
+        { latex: 'v \\approx \\frac{29{,}8}{\\sqrt{a}}\\ \\text{km/s}', label: 'Tezlik masofa orqali' },
+        { latex: '1\\ \\text{a.b.} = 1{,}496 \\cdot 10^{11}\\ \\text{m}', label: 'Astronomik birlik' },
+      ],
+      sim: {
+        demoType: 'orbit',
+        accent: ACCENT,
+        formula: 'T^2 = a^3',
+        paramA: { key: 'n', label: 'Sayyora tartib raqami n', unit: '', min: 1, max: 8, step: 1, value: 3 },
+        paramB: { key: 'years', label: 'Kuzatish muddati', unit: 'yil', min: 0.5, max: 165, step: 0.5, value: 3 },
+      },
+    },
+    {
+      code: '7.12',
+      slug: 'quyosh-va-oy-tutilishi',
+      order: 12,
+      titleUz: 'Quyosh va Oy tutilishi',
+      titleEn: 'Solar and lunar eclipses',
+      difficulty: 'ORTA',
+      summary: 'Oy soyasi Yerga tushsa Quyosh tutiladi, Yer soyasi Oyga tushsa Oy tutiladi.',
+      keywords: ['tutilish', 'soya', 'yarim soya', 'yangi oy', "to'lin oy", 'eclipse'],
+      theory: `Yer, Oy va Quyosh bir chiziqda joylashganda tutilish yuz beradi. **Quyosh tutilishi** faqat yangi oyda bo'ladi: Oy o'rtada turib, Yerga soya tashlaydi. **Oy tutilishi** faqat to'lin oyda bo'ladi: Oy Yer soyasiga kiradi.
+
+Unda nega tutilish har oy takrorlanmaydi? Chunki Oy orbitasi Yer orbitasi tekisligiga nisbatan 5° ga og'gan. Ko'pincha Oy soyaning ustidan yoki ostidan o'tib ketadi. Tutilish uchun Oy shu vaqtda ikki tekislik kesishgan joyga yaqin bo'lishi kerak.
+
+Oy goh yaqinroq, goh uzoqroq bo'ladi. Yaqin bo'lsa, to'liq Quyosh tutilishi kuzatiladi. Uzoq bo'lsa, uning diski Quyoshni to'liq yopa olmaydi va atrofida yorqin halqa qoladi — **halqasimon tutilish**.
+
+### Hayotiy misol
+Oy tutilishini Yerning tungi tomonidagi hamma ko'radi va bu ko'z uchun xavfsiz. To'liq Quyosh tutilishi esa eni 100–200 km li tor yo'lakda, bir necha minutgina ko'rinadi. Quyoshga maxsus filtrsiz qarash mumkin emas.`,
+      formulas: [
+        { latex: 'd = r \\sin\\beta', label: "Oyning soya o'qidan uzoqligi" },
+        { latex: 'R_s = R_Y - r \\frac{R_Q - R_Y}{D}', label: 'Oy masofasidagi Yer soyasining radiusi' },
+        { latex: 'k = \\frac{1 - \\cos\\varphi}{2}', label: 'Oy diskining yoritilgan ulushi' },
+        { latex: '\\delta = 2 \\arctan\\frac{R_{Oy}}{r}', label: 'Oyning burchak diametri' },
+      ],
+      sim: {
+        demoType: 'orbit',
+        accent: ACCENT,
+        formula: 'd = r \\sin\\beta',
+        paramA: { key: 'beta', label: "Oyning soya o'qidan og'ishi β", unit: '°', min: 0, max: 5, step: 0.05, value: 0.2 },
+        paramB: { key: 'r', label: 'Oygacha masofa r', unit: '×10³ km', min: 356, max: 407, step: 1, value: 370 },
+      },
+    },
+    {
+      code: '7.13',
+      slug: 'orbitalararo-uchish',
+      order: 13,
+      titleUz: 'Orbitalararo uchish',
+      titleEn: 'Hohmann transfer',
+      difficulty: 'QIYIN',
+      summary: "Eng tejamli yo'l — ikki orbitaga urinma bo'lgan yarim ellips.",
+      keywords: ['Goman trayektoriyasi', 'kosmik apparat', 'tezlik orttirmasi', 'Marsga parvoz', 'Hohmann transfer'],
+      theory: `Bir orbitadan boshqasiga o'tish uchun apparat nishonga qarab to'g'ri uchmaydi. Eng kam yoqilg'i talab qiladigan yo'l — ikkala doiraviy orbitaga urinib o'tuvchi **yarim ellips**. Uni 1925-yilda Valter Goman hisoblagan.
+
+Parvozda dvigatel faqat ikki marta ishlaydi. Birinchi turtki apparatni ellipsga o'tkazadi, ikkinchisi esa manzilda uning tezligini yangi orbita tezligiga tenglashtiradi. Oradagi bir necha oyda dvigatel o'chiq bo'ladi va apparat Quyosh tortishishi ta'sirida o'zi uchadi.
+
+Nishon sayyora ham harakatlanadi, shuning uchun u kelishuv nuqtasiga apparat bilan bir vaqtda yetib borishi kerak. Mos joylashuv ma'lum davrda bir marta takrorlanadi: Mars uchun **uchirish oynasi** taxminan har 26 oyda ochiladi.
+
+### Hayotiy misol
+Marsga ketgan apparatlar odatda 7–9 oy yo'lda bo'ladi. Goman yo'li uchun hisob taxminan 259 sutka beradi. Yer atrofida yo'ldoshni past orbitadan geostatsionar orbitaga ham shu usulda ko'tarishadi.`,
+      formulas: [
+        { latex: 'a = \\frac{r_1 + r_2}{2}', label: "O'tish ellipsining katta yarim o'qi" },
+        { latex: 't = \\pi \\sqrt{\\frac{a^3}{G M}}', label: 'Uchish vaqti' },
+        { latex: '\\Delta v_1 = \\sqrt{\\frac{GM}{r_1}} \\left( \\sqrt{\\frac{2 r_2}{r_1 + r_2}} - 1 \\right)', label: 'Birinchi turtki' },
+        { latex: '\\Delta v_2 = \\sqrt{\\frac{GM}{r_2}} \\left( 1 - \\sqrt{\\frac{2 r_1}{r_1 + r_2}} \\right)', label: 'Ikkinchi turtki' },
+      ],
+      sim: {
+        demoType: 'orbit',
+        accent: ACCENT,
+        formula: 't = \\pi \\sqrt{\\frac{a^3}{G M}}',
+        paramA: { key: 'r2', label: 'Manzil orbitasi r2', unit: 'a.b.', min: 0.3, max: 6, step: 0.01, value: 1.52 },
+        paramB: { key: 'r1', label: "Boshlang'ich orbita r1", unit: 'a.b.', min: 0.3, max: 2, step: 0.01, value: 1 },
+      },
+    },
+    {
+      code: '7.14',
+      slug: 'uch-jism-masalasi',
+      order: 14,
+      titleUz: 'Uch jism masalasi',
+      titleEn: 'Three-body problem',
+      difficulty: 'QIYIN',
+      summary: "Uch jism bir-birini tortadi: umumiy formula yo'q, kichik o'zgarish hammasini buzadi.",
+      keywords: ['uch jism masalasi', 'xaos', 'sonli yechim', 'sakkizlik orbita', 'three-body'],
+      theory: `Ikki jismning gravitatsion harakatini Nyuton to'liq yechgan: ular konus kesimlari bo'ylab harakatlanadi. Uchinchi jism qo'shilsa, vaziyat tubdan o'zgaradi. Anri Puankare XIX asr oxirida bunday sistema umuman olganda **xaotik** bo'lishini ko'rsatgan.
+
+Istalgan paytdagi holatni beradigan sodda formula yo'q. Kompyuter harakatni juda kichik qadamlar bilan hisoblaydi: kuchlarni topadi, tezlikni yangilaydi, jismlarni suradi va yana takrorlaydi.
+
+Shunga qaramay, maxsus tartibli yechimlar bor. Sahnada boshlang'ich holatda uchta teng massa bitta **sakkizlik** bo'ylab ketma-ket yuradi. Bu chiroyli orbita 1993-yilda topilgan. Massani yoki tezlikni ozgina o'zgartirsangiz, raqs buziladi va jismlardan biri uchib ketishi ham mumkin.
+
+### Hayotiy misol
+Quyosh, Yer va Oy ham uch jismli sistema, lekin Quyosh juda og'ir bo'lgani uchun u barqaror. Jeyms Uebb teleskopi Quyosh va Yer tortishishi muvozanatlashadigan L2 nuqtasi atrofida uchadi.`,
+      formulas: [
+        { latex: 'm_i \\vec{a}_i = \\sum G \\frac{m_i m_j}{r_{ij}^3} \\vec{r}_{ij}', label: "Har bir jismga ta'sir qiluvchi kuch" },
+        { latex: 'E = \\sum \\frac{m_i v_i^2}{2} - \\sum \\frac{G m_i m_j}{r_{ij}}', label: "Saqlanadigan to'liq energiya" },
+        { latex: '\\sum m_i \\vec{v}_i = \\text{const}', label: 'Impuls saqlanishi' },
+      ],
+      sim: {
+        demoType: 'orbit',
+        accent: ACCENT,
+        formula: 'E = \\sum \\frac{m_i v_i^2}{2} - \\sum \\frac{G m_i m_j}{r_{ij}}',
+        paramA: { key: 'm3', label: 'Uchinchi jism massasi m3', unit: 'm', min: 0.5, max: 2, step: 0.01, value: 1 },
+        paramB: { key: 's', label: "Boshlang'ich tezlik koeffitsiyenti", unit: '×', min: 0.8, max: 1.2, step: 0.01, value: 1 },
+      },
+    },
   ],
 };

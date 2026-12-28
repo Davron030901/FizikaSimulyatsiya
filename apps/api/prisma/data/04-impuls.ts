@@ -360,5 +360,98 @@ Billiard sharlarining urilishi, atom yadrolarining sochilish tajribalari va yo'l
         },
       },
     },
+    {
+      code: '4.8',
+      slug: 'reaktiv-harakat-va-raketa',
+      order: 8,
+      titleUz: 'Reaktiv harakat va raketa',
+      titleEn: 'Jet propulsion and rockets',
+      difficulty: 'QIYIN',
+      summary: 'Raketa gazni orqaga otib tezlashadi: Siolkovskiy formulasi.',
+      keywords: ['reaktiv harakat', 'raketa', 'Siolkovskiy', 'tortish kuchi', 'rocket equation'],
+      theory: `Raketa o'zidan orqaga katta tezlikda gaz otadi. Impuls saqlanish qonuniga ko'ra gaz olgan impulsga teng, lekin qarama-qarshi impulsni raketaning o'zi oladi. Itarilish uchun atrofda havo kerak emas, shuning uchun raketa bo'shliqda ham tezlashadi.
+
+Yoqilg'i yongan sari raketa yengillashadi va xuddi shu tortish kuchi uni tobora kattaroq tezlanish bilan tezlatadi. Shu sababli oxirgi tezlik yoqilg'i massasiga chiziqli emas, **logarifmik** bog'langan. Bu bog'lanishni Konstantin Siolkovskiy topgan.
+
+Formuladan ikki xulosa chiqadi: gazning chiqish tezligini oshirish juda foydali, yoqilg'ini ko'paytirish esa borgan sari kam samara beradi. Orbitaga chiqish uchun raketa massasining taxminan 90 foizi yoqilg'i bo'lishi kerak. Shu qiyinchilikni yengish uchun raketalar **pog'onali** qilib quriladi.
+
+### Hayotiy misol
+Shishirilgan sharni qo'yib yuborsangiz, u havoni orqaga otib, xona bo'ylab uchadi. Kalmar ham suvni oqim qilib otib, xuddi shunday suzadi.`,
+      formulas: [
+        { latex: '\\Delta v = u \\ln \\frac{m_0}{m}', label: 'Siolkovskiy formulasi' },
+        { latex: 'F = u \\frac{\\Delta m}{\\Delta t}', label: 'Reaktiv tortish kuchi' },
+        { latex: 'm v = m_g u', label: 'Impuls saqlanishi (kichik portsiya uchun)' },
+      ],
+      sim: {
+        demoType: 'motion',
+        accent: ACCENT,
+        formula: '\\Delta v = u \\ln \\frac{m_0}{m}',
+        paramA: { key: 'u', label: 'Gaz chiqish tezligi u', unit: 'm/s', min: 500, max: 4500, step: 50, value: 3000 },
+        paramB: { key: 'k', label: 'Massalar nisbati m0/m', unit: '', min: 1.1, max: 20, step: 0.1, value: 5 },
+      },
+    },
+    {
+      code: '4.9',
+      slug: 'nyuton-beshigi',
+      order: 9,
+      titleUz: 'Nyuton beshigi',
+      titleEn: "Newton's cradle",
+      difficulty: 'OSON',
+      summary:
+        "Nechta shar urilsa, qarshi tomondan shuncha shar ko'tariladi: impuls va energiya birga saqlanadi.",
+      keywords: ['Nyuton beshigi', 'elastik zarba', 'impuls', 'energiya', "Newton's cradle"],
+      theory: `Nyuton beshigi — bir qatorga osilgan, bir-biriga tegib turgan bir xil po'lat sharlar. Chetdagi sharni ko'tarib qo'yib yuborsangiz, u qatorga uriladi va to'xtaydi, qarshi tomondagi shar esa xuddi shunday balandlikka ko'tariladi. O'rtadagilar deyarli qimirlamaydi.
+
+Nega bitta shar urilganda ikkita shar yarim tezlik bilan uchib chiqmaydi? Bunda impuls saqlanardi, lekin kinetik energiya ikki marta kamayib qolardi. Elastik zarbada **impuls va kinetik energiya birga** saqlanishi kerak. Ikkala shart faqat urilgan sharlar soni chiqqan sharlar soniga teng bo'lganda bajariladi.
+
+Zarba qator bo'ylab siqilish to'lqini ko'rinishida juda tez uzatiladi. Haqiqiy asbobda har zarbada energiyaning kichik qismi tovush va issiqlikka aylanadi, shuning uchun tebranish asta-sekin so'nadi.
+
+### Hayotiy misol
+Bilyardda to'g'ri urilgan oq shar to'xtab, oldidagi shar uning tezligi bilan ketadi. Temir yo'lda manyovr paytida turtki vagonlar qatoridan xuddi shunday uzatiladi.`,
+      formulas: [
+        { latex: "n m v = n' m v'", label: 'Impuls saqlanishi' },
+        { latex: "\\frac{n m v^2}{2} = \\frac{n' m v'^2}{2}", label: 'Kinetik energiya saqlanishi' },
+        { latex: 'v = \\sqrt{2 g l (1 - \\cos\\alpha)}', label: 'Urilish tezligi' },
+        { latex: "n' = n", label: 'Ikkala shartning yechimi' },
+      ],
+      sim: {
+        demoType: 'motion',
+        accent: ACCENT,
+        formula: 'v = \\sqrt{2 g l (1 - \\cos\\alpha)}',
+        paramA: { key: 'alpha', label: "Og'dirish burchagi α", unit: '°', min: 5, max: 60, step: 1, value: 35 },
+        paramB: { key: 'n', label: "Ko'tarilgan sharlar soni n", unit: '', min: 1, max: 4, step: 1, value: 1 },
+      },
+    },
+    {
+      code: '4.10',
+      slug: 'ballistik-mayatnik',
+      order: 10,
+      titleUz: 'Ballistik mayatnik',
+      titleEn: 'Ballistic pendulum',
+      difficulty: 'ORTA',
+      summary: "O'q tezligini mayatnik ko'tarilgan balandlikdan topish usuli.",
+      keywords: ['ballistik mayatnik', 'noelastik zarba', "o'q tezligi", 'impuls saqlanishi', 'ballistic pendulum'],
+      theory: `Ballistik mayatnik — o'q tezligini soat va chizg'ichsiz deyarli bir zarbada o'lchash usuli. O'q ipga osilgan og'ir yog'och bo'lakka kirib qoladi va ular birga ko'tariladi. Ko'tarilish balandligidan o'q tezligi topiladi.
+
+Masalaning nozik joyi — har bosqichda boshqa qonun ishlashi. **Zarba paytida** impuls saqlanadi, mexanik energiya esa saqlanmaydi: uning 99 foizidan ko'pi yog'ochni teshish va qizdirishga ketadi. **Zarbadan keyin** aksincha, o'q kirgan bo'lak ko'tarilayotganda mexanik energiya saqlanadi.
+
+Agar energiya saqlanish qonunini butun jarayonga qo'llasangiz, tezlik o'nlab marta noto'g'ri chiqadi. Bu fizikada eng ko'p uchraydigan xatolardan biri.
+
+### Hayotiy misol
+Ingliz muhandisi Benjamin Robins 1742-yilda shu usul bilan miltiq o'qi tezligini birinchi marta aniq o'lchagan. Bugun elektron datchiklar bor, lekin tajriba universitet laboratoriyalarida hali ham bajariladi.`,
+      formulas: [
+        { latex: 'm v = (m + M) V', label: 'Zarba: impuls saqlanadi' },
+        { latex: '\\frac{(m+M)V^2}{2} = (m+M) g h', label: "Ko'tarilish: energiya saqlanadi" },
+        { latex: 'v = \\frac{m + M}{m} \\sqrt{2 g h}', label: "O'q tezligi" },
+        { latex: '\\frac{Q}{E_k} = \\frac{M}{m + M}', label: 'Issiqlikka aylangan ulush' },
+      ],
+      sim: {
+        demoType: 'motion',
+        accent: ACCENT,
+        formula: 'v = \\frac{m + M}{m} \\sqrt{2 g h}',
+        paramA: { key: 'v', label: "O'q tezligi v", unit: 'm/s', min: 50, max: 800, step: 10, value: 400 },
+        paramB: { key: 'm', label: "O'q massasi m", unit: 'g', min: 1, max: 20, step: 0.5, value: 9 },
+      },
+    },
   ],
 };

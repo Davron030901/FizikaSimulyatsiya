@@ -492,5 +492,225 @@ Gitara torini bosib qisqartirganda uzunlik kamayadi va chastota ortadi — shu t
         paramB: { key: 'n', label: 'Garmonika raqami n', unit: '', min: 1, max: 8, step: 1, value: 3 },
       },
     },
+    {
+      code: '6.12',
+      slug: 'boglangan-mayatniklar',
+      order: 12,
+      titleUz: "Bog'langan mayatniklar",
+      titleEn: 'Coupled pendulums',
+      difficulty: 'QIYIN',
+      summary:
+        "Prujina bilan bog'langan ikki mayatnik energiyani navbatma-navbat bir-biriga uzatadi.",
+      keywords: ["bog'langan tebranish", 'energiya uzatilishi', 'normal modalar', 'bienie', 'coupled oscillators'],
+      theory: `Ikki bir xil mayatnik kuchsiz prujina bilan bog'langan. Birini og'dirib qo'yib yuborsangiz, u asta-sekin to'xtaydi, ikkinchisi esa tebranib ketadi. Keyin hammasi teskari takrorlanadi: energiya u tomondan bu tomonga ko'chib yuradi.
+
+Sistemaning ikkita alohida, «sof» tebranish turi bor — ular **normal modalar** deyiladi. Birinchisida mayatniklar birga tebranadi, prujina cho'zilmaydi va chastota yakka mayatniknikiga teng. Ikkinchisida ular qarama-qarshi tebranadi, prujina yordam beradi va chastota yuqoriroq bo'ladi.
+
+Bitta mayatnikni og'dirish ikkala modani teng qo'zg'atadi. Chastotalari ozgina farq qilgani uchun ularning yig'indisi navbatma-navbat kuchayib va susayib turadi. Prujina qattiqroq bo'lsa, energiya tezroq ko'chadi.
+
+### Hayotiy misol
+Molekuladagi atomlar ham prujina bilan bog'langandek tebranadi va energiyani bir-biriga uzatadi. Bitta ipga osilgan ikki arg'imchoqdan birini uchirsangiz, birozdan keyin ikkinchisi ham tebrana boshlaydi.`,
+      formulas: [
+        { latex: '\\omega_1 = \\sqrt{\\frac{g}{l}}', label: 'Birga tebranish (sinfaz moda)' },
+        { latex: '\\omega_2 = \\sqrt{\\frac{g}{l} + \\frac{2k}{m}}', label: 'Qarama-qarshi tebranish' },
+        { latex: 'x_1 = A \\cos\\frac{\\omega_2 - \\omega_1}{2}t \\cdot \\cos\\frac{\\omega_1 + \\omega_2}{2}t', label: 'Birinchi mayatnik' },
+        { latex: '\\tau = \\frac{\\pi}{\\omega_2 - \\omega_1}', label: "Energiya to'liq ko'chadigan vaqt" },
+      ],
+      sim: {
+        demoType: 'wave',
+        accent: ACCENT,
+        formula: '\\omega_1 = \\sqrt{\\frac{g}{l}}',
+        paramA: { key: 'l', label: 'Mayatnik uzunligi l', unit: 'm', min: 0.3, max: 3, step: 0.1, value: 1 },
+        paramB: { key: 'k', label: 'Prujina bikrligi k', unit: 'N/m', min: 0.5, max: 10, step: 0.1, value: 2 },
+      },
+    },
+    {
+      code: '6.13',
+      slug: 'qosh-mayatnik-va-xaos',
+      order: 13,
+      titleUz: "Qo'sh mayatnik va xaos",
+      titleEn: 'Double pendulum and chaos',
+      difficulty: 'QIYIN',
+      summary:
+        "Boshlang'ich burchakdagi 0,1° farq bir necha sekundda butunlay boshqa harakatga olib keladi.",
+      keywords: ['xaos', "qo'sh mayatnik", "boshlang'ich shart", 'kapalak effekti', 'double pendulum'],
+      theory: `Qo'sh mayatnik — bir mayatnik uchiga osilgan ikkinchi mayatnik. Tuzilishi juda sodda, harakat qonunlari ham aniq, lekin katta burchaklarda uning harakatini uzoq muddatga oldindan aytib bo'lmaydi.
+
+Sahnada ikkita qo'sh mayatnik deyarli bir xil holatdan boshlaydi: farq bor-yo'g'i 0,1°. Dastlab ular birga harakatlanadi, keyin yo'llari keskin ajraladi. Bunday hodisa **deterministik xaos** deyiladi: tasodif yo'q, ammo kichik xato vaqt o'tishi bilan eksponensial o'sadi.
+
+Kichik burchaklarda xaos yo'qoladi va harakat ikki oddiy tebranishning yig'indisiga aylanadi. Demak, xaos energiya yetarlicha katta bo'lgandagina paydo bo'ladi.
+
+Harakat qanchalik chalkash ko'rinmasin, ishqalanish bo'lmasa, to'liq mexanik energiya saqlanadi.
+
+### Hayotiy misol
+Ob-havo ham xaotik sistema. Shuning uchun uch kunlik prognoz ishonchli, bir oylik aniq prognoz esa superkompyuterda ham imkonsiz: o'lchashdagi mayda xatolar juda tez kattalashadi.`,
+      formulas: [
+        { latex: '\\delta(t) \\approx \\delta_0 e^{\\lambda t}', label: "Farqning o'sishi (Lyapunov)" },
+        { latex: 'E = E_k + E_p', label: "Saqlanadigan to'liq energiya" },
+        { latex: 'E_p = m g l (3 - 2\\cos\\theta_1 - \\cos\\theta_2)', label: 'Potensial energiya (teng massa va uzunlik)' },
+      ],
+      sim: {
+        demoType: 'motion',
+        accent: ACCENT,
+        formula: 'E_p = m g l (3 - 2\\cos\\theta_1 - \\cos\\theta_2)',
+        paramA: { key: 'th1', label: 'Birinchi burchak θ1', unit: '°', min: 5, max: 175, step: 1, value: 120 },
+        paramB: { key: 'th2', label: 'Ikkinchi burchak θ2', unit: '°', min: -175, max: 175, step: 1, value: 150 },
+      },
+    },
+    {
+      code: '6.14',
+      slug: 'lissaju-shakllari',
+      order: 14,
+      titleUz: 'Lissaju shakllari',
+      titleEn: 'Lissajous figures',
+      difficulty: 'ORTA',
+      summary: "Ikki o'zaro perpendikulyar tebranish qo'shilganda chiziladigan yopiq egri chiziqlar.",
+      keywords: ['Lissaju', "tebranishlarni qo'shish", 'ossillograf', 'faza', 'Lissajous'],
+      theory: `Nuqta bir vaqtda gorizontal va vertikal garmonik tebranishda qatnashsa, uning izi Lissaju shakli deb ataladigan egri chiziqni chizadi. Shakl ikki narsaga bog'liq: chastotalar nisbati va fazalar farqiga.
+
+Chastotalar teng bo'lsa, faza farqiga qarab to'g'ri chiziq, ellips yoki aylana hosil bo'ladi. Nisbat 1:2 bo'lsa, sakkiz raqamiga o'xshash shakl, 2:3 yoki 3:4 da esa murakkab to'r chiqadi.
+
+Nisbat butun sonlar nisbati bo'lsa, egri chiziq **yopiladi** va qayta-qayta takrorlanadi. Shaklning gorizontal va vertikal chetlarga tegish nuqtalarini sanab, chastotalar nisbatini darhol aniqlash mumkin.
+
+Faza farqi asta o'zgarsa, shakl fazoda aylanayotgandek ko'rinadi, garchi u tekislikda yotsa ham.
+
+### Hayotiy misol
+Ossillografda noma'lum chastotani ma'lum generator bilan taqqoslash uchun Lissaju shaklidan foydalaniladi: shakl qotib turgan paytda chastotalar nisbati aniq butun sonlardan iborat bo'ladi. Lazerli shoularda ham shu shakllar chiziladi.`,
+      formulas: [
+        { latex: 'x = A \\sin(2\\pi a t + \\delta)', label: 'Gorizontal tebranish' },
+        { latex: 'y = A \\sin(2\\pi b t)', label: 'Vertikal tebranish' },
+        { latex: '\\frac{\\nu_x}{\\nu_y} = \\frac{a}{b}', label: 'Chastotalar nisbati' },
+        { latex: 'x^2 + y^2 = A^2', label: 'Teng chastota, faza farqi 90° — aylana' },
+      ],
+      sim: {
+        demoType: 'wave',
+        accent: ACCENT,
+        formula: '\\frac{\\nu_x}{\\nu_y} = \\frac{a}{b}',
+        paramA: { key: 'a', label: 'Gorizontal chastota a', unit: 'Hz', min: 1, max: 6, step: 1, value: 3 },
+        paramB: { key: 'b', label: 'Vertikal chastota b', unit: 'Hz', min: 1, max: 6, step: 1, value: 2 },
+      },
+    },
+    {
+      code: '6.15',
+      slug: 'tovush-tepkisi',
+      order: 15,
+      titleUz: 'Tovush tepkisi (aks sado)',
+      titleEn: 'Echo',
+      difficulty: 'OSON',
+      summary: "To'siqdan qaytgan tovush: masofani qaytish vaqtidan topish.",
+      keywords: ['aks sado', 'exo', 'tovush tezligi', 'exolot', 'echo'],
+      theory: `Tovush to'lqini qoya yoki devorga urilib qaytadi va biz uni aks sado sifatida eshitamiz. Tovush to'siqqa borib kelgani uchun u ikki baravar masofani bosadi.
+
+Quloq ikki tovushni ular orasida kamida 0,1 sekund o'tgandagina alohida eshitadi. Shuning uchun aks sado to'siq taxminan 17 metrdan uzoq bo'lganda seziladi. Yaqin devordan qaytgan tovush asosiy tovushga qo'shilib, uni faqat cho'zadi: bu hodisa **reverberatsiya** deyiladi.
+
+Havodagi tovush tezligi temperaturaga bog'liq: 0 °C da 331 m/s, 20 °C da 343 m/s. Issiq havoda molekulalar tezroq harakatlanadi va siqilish to'lqini ham tezroq tarqaladi.
+
+### Hayotiy misol
+Ko'rshapalak ultratovush chiqarib, qaytgan sadodan hasharotning o'rnini topadi. Kema exoloti dengiz chuqurligini, ultratovush apparati esa ichki organlarning joylashuvini xuddi shu usulda aniqlaydi.`,
+      formulas: [
+        { latex: 't = \\frac{2d}{c}', label: 'Sadoning qaytish vaqti' },
+        { latex: 'd = \\frac{c t}{2}', label: "To'siqqacha masofa" },
+        { latex: 'c = 331{,}3 \\sqrt{1 + \\frac{T}{273{,}15}}', label: 'Havoda tovush tezligi (T — °C da)' },
+        { latex: 'd_{min} = \\frac{c \\cdot 0{,}1\\ \\text{s}}{2} \\approx 17\\ \\text{m}', label: 'Alohida eshitish chegarasi' },
+      ],
+      sim: {
+        demoType: 'wave',
+        accent: ACCENT,
+        formula: 't = \\frac{2d}{c}',
+        paramA: { key: 'd', label: "To'siqqacha masofa d", unit: 'm', min: 5, max: 500, step: 5, value: 170 },
+        paramB: { key: 'T', label: 'Havo temperaturasi', unit: '°C', min: -30, max: 50, step: 1, value: 20 },
+      },
+    },
+    {
+      code: '6.16',
+      slug: 'tovush-balandligi-va-tembri',
+      order: 16,
+      titleUz: 'Tovush balandligi va tembri',
+      titleEn: 'Pitch and timbre',
+      difficulty: 'ORTA',
+      summary: 'Chastota tovush balandligini, obertonlar tarkibi esa tembrni belgilaydi.',
+      keywords: ['tovush balandligi', 'tembr', 'oberton', 'garmonika', 'timbre'],
+      theory: `Musiqiy tovushning uchta asosiy belgisi bor. **Balandligi** asosiy chastotaga bog'liq: chastota katta bo'lsa, tovush ingichka. **Qattiqligi** tebranish amplitudasi bilan belgilanadi. **Tembri** esa ovozning «rangi» — skripka va nayni bir xil notada ham ajratib turadigan xususiyat.
+
+Haqiqiy tor yoki havo ustuni faqat bitta chastotada tebranmaydi. Asosiy ton bilan birga undan 2, 3, 4 va hokazo marta katta chastotali **obertonlar** ham hosil bo'ladi. Ularning nisbiy kuchi har bir asbobda har xil.
+
+Obertonlar qo'shilganda to'lqin shakli o'zgaradi, ammo davri o'zgarmaydi. Shuning uchun quloq bir xil balandlikni, lekin boshqa tembrni eshitadi. Obertonsiz toza sinus tovush kamertondagidek «quruq» eshitiladi.
+
+### Hayotiy misol
+Orkestr sozlanishda «lya» notasi — 440 Hz dan foydalanadi. Hamma asbob bir xil balandlikda chalsa ham, ularni ko'zni yumib farqlash mumkin. Sintezator esa obertonlarni qo'shib, istalgan asbob ovozini yasaydi.`,
+      formulas: [
+        { latex: 'T = \\frac{1}{\\nu}', label: 'Tebranish davri' },
+        { latex: '\\lambda = \\frac{c}{\\nu}', label: "To'lqin uzunligi" },
+        { latex: '\\nu_n = n \\nu_1', label: 'Obertonlar chastotasi' },
+        { latex: 'y = \\sum A_n \\sin(2\\pi n \\nu_1 t)', label: 'Murakkab tovush' },
+      ],
+      sim: {
+        demoType: 'wave',
+        accent: ACCENT,
+        formula: 'y = \\sum A_n \\sin(2\\pi n \\nu_1 t)',
+        paramA: { key: 'f', label: 'Asosiy chastota ν', unit: 'Hz', min: 100, max: 2000, step: 10, value: 440 },
+        paramB: { key: 'a2', label: 'Ikkinchi garmonika ulushi', unit: '', min: 0, max: 1, step: 0.05, value: 0.5 },
+      },
+    },
+    {
+      code: '6.17',
+      slug: 'dopler-effekti',
+      order: 17,
+      titleUz: 'Dopler effekti',
+      titleEn: 'Doppler effect',
+      difficulty: 'ORTA',
+      summary: "Manba yaqinlashganda tovush ingichkalashadi, uzoqlashganda yo'g'onlashadi.",
+      keywords: ['Dopler', 'chastota siljishi', 'harakatlanuvchi manba', 'tovush', 'Doppler'],
+      theory: `Tez yordam mashinasi yaqinlashayotganda sirenasi ingichkaroq, uzoqlashayotganda yo'g'onroq eshitiladi. Bu Dopler effekti: manba yoki kuzatuvchi harakatlanganda qabul qilinadigan chastota o'zgaradi.
+
+Harakatlanayotgan manba har bir keyingi to'lqin frontini oldinroq nuqtadan chiqaradi. Uning oldida frontlar **zichlashadi** — to'lqin uzunligi qisqaradi va chastota ortadi. Orqasida esa frontlar siyraklashadi va chastota kamayadi.
+
+Tovushning havodagi tezligi manba harakatidan o'zgarmaydi, o'zgaradigan narsa faqat to'lqin uzunligi. Manba tezligi tovush tezligiga yaqinlashganda oldingi frontlar bir joyga to'planib qoladi va formula o'z kuchini yo'qotadi.
+
+### Hayotiy misol
+Yo'l radari avtomobildan qaytgan to'lqin chastotasidan tezlikni aniqlaydi, shifokor esa ultratovushli Dopler bilan qon oqimini o'lchaydi. Astronomlar uzoq galaktikalar yorug'ligining qizilga siljishidan koinot kengayayotganini bilishgan.`,
+      formulas: [
+        { latex: '\\nu = \\nu_0 \\frac{c}{c - v}', label: 'Manba yaqinlashganda' },
+        { latex: '\\nu = \\nu_0 \\frac{c}{c + v}', label: 'Manba uzoqlashganda' },
+        { latex: '\\lambda = \\frac{c - v}{\\nu_0}', label: "Manba oldidagi to'lqin uzunligi" },
+      ],
+      sim: {
+        demoType: 'wave',
+        accent: ACCENT,
+        formula: '\\nu = \\nu_0 \\frac{c}{c - v}',
+        paramA: { key: 'v', label: 'Manba tezligi v', unit: 'm/s', min: 0, max: 300, step: 1, value: 100 },
+        paramB: { key: 'f0', label: 'Manba chastotasi ν0', unit: 'Hz', min: 100, max: 2000, step: 10, value: 440 },
+      },
+    },
+    {
+      code: '6.18',
+      slug: 'zarba-tolqini',
+      order: 18,
+      titleUz: "Zarba to'lqini",
+      titleEn: 'Shock wave',
+      difficulty: 'QIYIN',
+      summary: "Tovushdan tez uchgan jism orqasida konus shaklidagi zarba to'lqini hosil bo'ladi.",
+      keywords: ["zarba to'lqini", 'Max soni', 'Max konusi', 'tovushdan tez', 'sonic boom'],
+      theory: `Manba tovushdan tez harakatlansa, u o'zi chiqargan to'lqin frontlarini ortda qoldiradi. Barcha frontlarga urinma bo'lgan umumiy sirt — **Max konusi** hosil bo'ladi. Unda bosim, zichlik va temperatura keskin sakraydi: bu zarba to'lqini.
+
+Jism tezligining tovush tezligiga nisbati **Max soni** deyiladi. Max soni 1 dan kichik bo'lsa konus yo'q, 1 dan katta bo'lsa konus paydo bo'ladi va tezlik ortgan sari torayadi.
+
+Konus samolyot bilan birga harakatlanadi. Shuning uchun gumburlash samolyot tovush to'sig'ini kesib o'tgan bitta paytda emas, balki konus yetib borgan har bir joyda eshitiladi. Samolyot ustingizdan o'tib ketgandan keyingina tovush keladi.
+
+### Hayotiy misol
+Qamchi uchi tovushdan tez harakatlangani uchun qarsillaydi — bu kichik zarba to'lqini. Tez kema suvda qoldiradigan uchburchak iz ham shunga o'xshash tarzda hosil bo'ladi. Momaqaldiroq esa chaqmoq keskin qizdirgan havoning zarba to'lqinidir.`,
+      formulas: [
+        { latex: 'M = \\frac{v}{c}', label: 'Max soni' },
+        { latex: '\\sin\\alpha = \\frac{c}{v} = \\frac{1}{M}', label: 'Max konusining yarim burchagi' },
+        { latex: 'c = 331{,}3 \\sqrt{1 + \\frac{T}{273{,}15}}', label: 'Havoda tovush tezligi (T — °C da)' },
+      ],
+      sim: {
+        demoType: 'wave',
+        accent: ACCENT,
+        formula: '\\sin\\alpha = \\frac{c}{v} = \\frac{1}{M}',
+        paramA: { key: 'v', label: 'Samolyot tezligi v', unit: 'm/s', min: 100, max: 1200, step: 10, value: 500 },
+        paramB: { key: 'T', label: 'Havo temperaturasi', unit: '°C', min: -60, max: 40, step: 1, value: -50 },
+      },
+    },
   ],
 };

@@ -354,5 +354,166 @@ Polarizatsion ko'zoynak suv va asfaltdan qaytgan yorqin nurni to'sadi, chunki bu
         paramB: { key: 'I0', label: 'Boshlang\u2018ich intensivlik', unit: 'W/m²', min: 1, max: 100, step: 1, value: 50 },
       },
     },
+    {
+      code: '12.11',
+      slug: 'kozgular',
+      order: 11,
+      titleUz: "Sferik ko'zgular",
+      titleEn: 'Spherical mirrors',
+      difficulty: 'ORTA',
+      summary: "Botiq va qavariq ko'zguda tasvirning joyi, kattaligi va turi.",
+      keywords: ["botiq ko'zgu", "qavariq ko'zgu", 'fokus', 'tasvir', 'spherical mirror'],
+      theory: `Sferik ko'zgu — shar sirtining nur qaytaruvchi bo'lagi. **Botiq** ko'zgu parallel nurlarni oldidagi fokus nuqtasida yig'adi. **Qavariq** ko'zgu esa ularni sochadi, lekin qaytgan nurlarning davomi ko'zgu orqasidagi fokusda kesishadi. Fokus masofasi egrilik radiusining yarmiga teng.
+
+Botiq ko'zguda tasvir buyumning joyiga bog'liq. Buyum fokusdan uzoqda bo'lsa, tasvir haqiqiy va to'nkarilgan, uni ekranga tushirish mumkin. Fokusdan yaqinda bo'lsa, tasvir mavhum, to'g'ri va kattalashgan bo'ladi. Aynan fokusda nurlar parallel qaytadi va tasvir hosil bo'lmaydi.
+
+Qavariq ko'zgu har doim mavhum, to'g'ri va **kichraygan** tasvir beradi. Evaziga uning ko'rish maydoni keng.
+
+### Hayotiy misol
+Pardoz va tish shifokori ko'zgusi botiq — u yaqindagi narsani kattalashtiradi. Avtomobil yon oynasi va chorrahadagi ko'zgu qavariq: ko'proq joyni ko'rsatadi, lekin mashinalar uzoqroqdek tuyuladi.`,
+      formulas: [
+        { latex: '\\frac{1}{F} = \\frac{1}{d} + \\frac{1}{f}', label: "Ko'zgu formulasi" },
+        { latex: 'F = \\frac{R}{2}', label: 'Fokus masofasi' },
+        { latex: '\\Gamma = -\\frac{f}{d}', label: 'Kattalashtirish' },
+        { latex: 'F = -\\frac{R}{2}', label: "Qavariq ko'zgu uchun" },
+      ],
+      sim: {
+        demoType: 'ray',
+        accent: ACCENT,
+        formula: '\\frac{1}{F} = \\frac{1}{d} + \\frac{1}{f}',
+        paramA: { key: 'd', label: 'Buyumgacha masofa d', unit: 'cm', min: 2, max: 100, step: 1, value: 30 },
+        paramB: { key: 'R', label: 'Egrilik radiusi R', unit: 'cm', min: 10, max: 100, step: 1, value: 20 },
+      },
+    },
+    {
+      code: '12.12',
+      slug: 'koz-va-kozoynak',
+      order: 12,
+      titleUz: "Ko'z va ko'zoynak",
+      titleEn: 'The eye and glasses',
+      difficulty: 'ORTA',
+      summary: "Yaqindan va uzoqdan ko'rishda tasvir to'r pardaga tushmaydi, linza buni tuzatadi.",
+      keywords: ["ko'z", 'miopiya', 'gipermetropiya', 'dioptriya', 'eyeglasses'],
+      theory: `Ko'z — kichik fotoapparat: shox parda va gavhar nurlarni sindirib, tasvirni to'r pardaga tushiradi. Uning umumiy optik kuchi taxminan 59 dioptriya. Mushaklar gavhar qavariqligini o'zgartirib, yaqin va uzoqdagi buyumga moslashadi — bu **akkomodatsiya**.
+
+**Yaqindan ko'rishda** (miopiya) ko'z soqqasi cho'zilgan yoki optik kuch ortiqcha bo'ladi. Uzoqdagi buyumning tasviri to'r pardaning oldida hosil bo'ladi va xira ko'rinadi. Bunga sochuvchi, ya'ni manfiy linza kerak.
+
+**Uzoqdan ko'rishda** (gipermetropiya) tasvir to'r parda orqasiga tushadi. Bunga yig'uvchi, musbat linza yordam beradi.
+
+Ko'zoynak kuchi dioptriyada o'lchanadi: u fokus masofasiga (metrda) teskari son. −2 dioptriyali linza fokusi −0,5 m.
+
+### Hayotiy misol
+−3 dioptriya kerak bo'lgan odam ko'zoynaksiz faqat 33 santimetrgacha aniq ko'radi. Kontakt linza va lazer jarrohligi ham xuddi shu tuzatishni boshqa usulda bajaradi. Retseptni faqat shifokor yozadi.`,
+      formulas: [
+        { latex: 'D = \\frac{1}{F}', label: 'Optik kuch (dioptriya)' },
+        { latex: 'D = \\frac{1}{d} + \\frac{1}{f}', label: 'Linza formulasi' },
+        { latex: 'D_{um} = D_{koz} + D_{linza}', label: "Ko'z va ko'zoynakning umumiy kuchi" },
+        { latex: 'd_{uzoq} = \\frac{1}{|D|}', label: "Yaqindan ko'rishda eng uzoq aniq nuqta" },
+      ],
+      sim: {
+        demoType: 'ray',
+        accent: ACCENT,
+        formula: 'D_{um} = D_{koz} + D_{linza}',
+        paramA: { key: 'E', label: 'Kerakli tuzatish (retsept)', unit: 'dptr', min: -8, max: 8, step: 0.25, value: -3 },
+        paramB: { key: 'P', label: "Taqilgan ko'zoynak kuchi", unit: 'dptr', min: -8, max: 8, step: 0.25, value: 0 },
+      },
+    },
+    {
+      code: '12.13',
+      slug: 'mikroskop-va-teleskop',
+      order: 13,
+      titleUz: 'Mikroskop va teleskop',
+      titleEn: 'Microscope and telescope',
+      difficulty: 'ORTA',
+      summary: 'Ikki linzali asboblar: biri mayda narsani, ikkinchisi uzoqdagini kattalashtiradi.',
+      keywords: ['mikroskop', 'teleskop', 'obyektiv', 'okulyar', 'kattalashtirish', 'telescope'],
+      theory: `Mikroskop ham, teleskop ham ikki yig'uvchi linzadan iborat: **obyektiv** oraliq tasvir hosil qiladi, **okulyar** esa shu tasvirni lupa kabi kattalashtiradi. Farq obyektivda.
+
+Teleskopda buyum juda uzoqda, undan parallel nurlar keladi. Obyektiv ularni o'z fokusida yig'adi, shuning uchun fokus masofasi **katta** bo'lishi kerak. Kattalashtirish ikki fokus masofasining nisbatiga teng.
+
+Mikroskopda buyum obyektiv fokusidan sal nariga qo'yiladi. Obyektiv fokusi juda **kichik** bo'lib, u buyumning o'nlab marta kattalashgan tasvirini beradi.
+
+Kattalashtirishni cheksiz oshirib bo'lmaydi: yorug'likning to'lqin tabiati, ya'ni difraksiya mayda tafsilotlarni qo'shib yuboradi. Yorug'lik mikroskopi 0,2 mikrometrdan kichik narsani ajrata olmaydi.
+
+### Hayotiy misol
+Galiley 1610-yilda o'zi yasagan, taxminan 20 marta kattalashtiradigan teleskopda Yupiterning to'rt yo'ldoshini ko'rgan. Levenguk esa mikroskopda birinchi bo'lib bakteriyalarni kuzatgan.`,
+      formulas: [
+        { latex: '\\Gamma_T = \\frac{F_{ob}}{F_{ok}}', label: 'Teleskop kattalashtirishi' },
+        { latex: '\\Gamma_M = \\frac{\\Delta \\cdot d_0}{F_{ob} F_{ok}}', label: 'Mikroskop kattalashtirishi' },
+        { latex: 'L = F_{ob} + F_{ok}', label: 'Teleskop uzunligi' },
+        { latex: 'd_0 = 25\\ \\text{cm}', label: "Eng yaxshi ko'rish masofasi" },
+      ],
+      sim: {
+        demoType: 'ray',
+        accent: ACCENT,
+        formula: '\\Gamma_T = \\frac{F_{ob}}{F_{ok}}',
+        paramA: { key: 'Fob', label: 'Teleskop obyektivi fokusi', unit: 'cm', min: 20, max: 200, step: 1, value: 100 },
+        paramB: { key: 'Fok', label: 'Okulyar fokusi (ikkalasida)', unit: 'cm', min: 1, max: 10, step: 0.1, value: 2.5 },
+      },
+    },
+    {
+      code: '12.14',
+      slug: 'difraksion-panjara',
+      order: 14,
+      titleUz: 'Difraksion panjara',
+      titleEn: 'Diffraction grating',
+      difficulty: 'ORTA',
+      summary: "Minglab tirqishli panjara oq yorug'likni ranglarga aniq ajratadi.",
+      keywords: ['difraksion panjara', 'spektr', 'panjara doimiysi', 'spektroskop', 'diffraction grating'],
+      theory: `Difraksion panjara — bir-biriga juda yaqin joylashgan minglab bir xil tirqishlar. Har bir tirqishdan chiqqan to'lqinlar qo'shiladi. Qo'shni tirqishlar orasidagi yo'l farqi to'lqin uzunligiga karrali bo'lgan burchaklarda hammasi bir-birini kuchaytiradi, boshqa hamma joyda esa deyarli to'liq so'ndiradi.
+
+Maksimum burchagi to'lqin uzunligiga bog'liq. Shu sababli oq yorug'lik tushsa, har bir tartibda **spektr** hosil bo'ladi: binafsha markazga yaqin, qizil uzoqroq. Prizmada tartib teskari: u binafshani ko'proq og'diradi. Markaziy, nolinchi maksimum oq bo'lib qoladi.
+
+Bir millimetrdagi chiziqlar qancha ko'p bo'lsa, spektr shuncha keng yoyiladi, lekin ko'rinadigan tartiblar soni kamayadi. Yuqori tartiblarda qo'shni spektrlar bir-birining ustiga tushadi.
+
+### Hayotiy misol
+Kompakt-disk sirtidagi yo'lakchalar orasi 1,6 mikrometr, shuning uchun u kamalakdek tovlanadi. Astronomlar yulduz tarkibini, kimyogarlar esa modda tarkibini panjarali spektrometrda aniqlaydi.`,
+      formulas: [
+        { latex: 'd \\sin\\varphi = m \\lambda', label: 'Bosh maksimumlar sharti' },
+        { latex: 'd = \\frac{1}{N}', label: 'Panjara doimiysi' },
+        { latex: 'm_{max} = \\frac{d}{\\lambda}', label: 'Eng katta tartib (butun qismi)' },
+        { latex: '\\frac{\\lambda}{\\Delta\\lambda} = m N_{um}', label: 'Ajrata olish qobiliyati' },
+      ],
+      sim: {
+        demoType: 'ray',
+        accent: ACCENT,
+        formula: 'd \\sin\\varphi = m \\lambda',
+        paramA: { key: 'N', label: 'Chiziqlar soni N', unit: '1/mm', min: 50, max: 1200, step: 10, value: 300 },
+        paramB: { key: 'lambda', label: "To'lqin uzunligi λ", unit: 'nm', min: 380, max: 780, step: 1, value: 550 },
+      },
+    },
+    {
+      code: '12.15',
+      slug: 'nyuton-halqalari',
+      order: 15,
+      titleUz: 'Nyuton halqalari',
+      titleEn: "Newton's rings",
+      difficulty: 'QIYIN',
+      summary: 'Linza va shisha orasidagi yupqa havo qatlamida interferensiya halqalari.',
+      keywords: ['Nyuton halqalari', 'yupqa parda', 'interferensiya', 'egrilik radiusi', "Newton's rings"],
+      theory: `Yassi-qavariq linza qavariq tomoni bilan tekis shishaga qo'yilsa, ular orasida markazdan chetga qarab qalinlashib boruvchi havo qatlami qoladi. Yuqoridan yorug'lik tushganda ikki nur qaytadi: biri qatlamning ustki, ikkinchisi pastki chegarasidan. Ular qo'shilib, yorug' va qorong'i **halqalar** hosil qiladi.
+
+Halqalar chetga borgan sari zichlashadi: radius halqa raqamining kvadrat ildiziga proporsional, chunki qatlam chetda tezroq qalinlashadi.
+
+Markazda qalinlik nolga teng, demak yo'l farqi yo'q, lekin u yer **qorong'i**. Sababi — zichroq muhitdan, ya'ni shishadan qaytgan to'lqin fazasi yarim to'lqinga siljiydi va ikkinchi nurni so'ndiradi.
+
+Halqalar radiusini o'lchab, linzaning egriligini yoki yorug'likning to'lqin uzunligini topish mumkin.
+
+### Hayotiy misol
+Optik zavodlarda linza sirti namuna shishaga qo'yib tekshiriladi: halqalar qiyshaysa, sirtda mikrometrning o'ndan biricha nuqson bor. Suvdagi benzin dog'ining kamalak ranglari ham yupqa parda interferensiyasidir.`,
+      formulas: [
+        { latex: 'r_m = \\sqrt{m \\lambda R}', label: "Qorong'i halqalar radiusi" },
+        { latex: 'r_m = \\sqrt{(m - \\tfrac{1}{2}) \\lambda R}', label: "Yorug' halqalar radiusi" },
+        { latex: 'h = \\frac{r^2}{2R}', label: 'Havo qatlami qalinligi' },
+        { latex: 'R = \\frac{r_m^2 - r_n^2}{(m - n)\\lambda}', label: "Linza egriligini o'lchash" },
+      ],
+      sim: {
+        demoType: 'ray',
+        accent: ACCENT,
+        formula: 'r_m = \\sqrt{m \\lambda R}',
+        paramA: { key: 'R', label: 'Linza egrilik radiusi R', unit: 'm', min: 0.5, max: 20, step: 0.1, value: 5 },
+        paramB: { key: 'lambda', label: "To'lqin uzunligi λ", unit: 'nm', min: 380, max: 780, step: 1, value: 589 },
+      },
+    },
   ],
 };

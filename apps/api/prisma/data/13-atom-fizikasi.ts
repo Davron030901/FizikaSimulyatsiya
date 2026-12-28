@@ -369,5 +369,317 @@ Atom elektr stansiyalarida bo'linish ishlatiladi. Sintezni Yerda boshqarish hali
         paramB: { key: 'N', label: 'Boshlang\u2018ich yadrolar', unit: '×10¹⁸', min: 1, max: 50, step: 1, value: 10 },
       },
     },
+    {
+      code: '13.11',
+      slug: 'qora-jism-nurlanishi',
+      order: 11,
+      titleUz: 'Qora jism nurlanishi',
+      titleEn: 'Black-body radiation',
+      difficulty: 'QIYIN',
+      summary: "Qizigan jismning rangi va nurlanish quvvati faqat temperaturaga bog'liq.",
+      keywords: ['qora jism', 'Plank', 'Vin qonuni', 'Stefan-Bolsman', 'black body'],
+      theory: `Har qanday jism temperaturasiga qarab elektromagnit to'lqin chiqaradi. **Absolyut qora jism** o'ziga tushgan nurni to'liq yutadi, uning nurlanishi esa materialga emas, faqat temperaturaga bog'liq. Kichik teshikli yopiq bo'shliq bunga yaxshi o'xshaydi.
+
+Temperatura ortganda ikki narsa o'zgaradi. Nurlanish quvvati temperaturaning **to'rtinchi darajasiga** proporsional o'sadi: ikki marta qizigan jism o'n olti marta ko'p energiya sochadi. Spektr maksimumi esa qisqa to'lqinlar tomon siljiydi: jism avval qizil, keyin sariq, so'ng oq-ko'kish bo'lib yorishadi.
+
+Klassik fizika qisqa to'lqinlarda cheksiz energiya bashorat qilardi. Maks Plank 1900-yilda energiya faqat ulushlar — **kvantlar** bilan chiqariladi deb olib, spektrni aniq tushuntirdi. Kvant fizikasi shundan boshlangan.
+
+### Hayotiy misol
+Quyosh sirti 5800 K, shuning uchun uning maksimumi ko'rinadigan sohada. Odam tanasi 310 K da infraqizil nur sochadi — teplovizor va masofaviy termometr aynan shuni o'lchaydi.`,
+      formulas: [
+        { latex: '\\lambda_{max} = \\frac{b}{T}', label: 'Vin siljish qonuni' },
+        { latex: 'M = \\sigma T^4', label: 'Stefan–Bolsman qonuni' },
+        { latex: 'E = h \\nu', label: 'Kvant energiyasi' },
+        { latex: 'B_\\lambda = \\frac{2hc^2}{\\lambda^5} \\cdot \\frac{1}{e^{\\frac{hc}{\\lambda k T}} - 1}', label: 'Plank formulasi' },
+      ],
+      sim: {
+        demoType: 'wave',
+        accent: ACCENT,
+        formula: 'E = h \\nu',
+        paramA: { key: 'T', label: 'Temperatura T', unit: 'K', min: 1000, max: 12000, step: 50, value: 5800 },
+        paramB: { key: 'S', label: 'Nurlanuvchi yuza S', unit: 'cm²', min: 0.1, max: 10, step: 0.1, value: 1 },
+      },
+    },
+    {
+      code: '13.12',
+      slug: 'kompton-effekti',
+      order: 12,
+      titleUz: 'Kompton effekti',
+      titleEn: 'Compton effect',
+      difficulty: 'QIYIN',
+      summary:
+        "Rentgen fotoni elektronga urilib, energiyasining bir qismini beradi va to'lqin uzunligi ortadi.",
+      keywords: ['Kompton', 'foton impulsi', 'sochilish', 'rentgen', 'Compton scattering'],
+      theory: `1923-yilda Artur Kompton rentgen nurlari grafitda sochilganda ularning bir qismi uzunroq to'lqinli bo'lib qolishini topdi. To'lqin nazariyasi buni tushuntira olmaydi: to'lqin elektronni o'z chastotasida tebratishi va shu chastotada qayta chiqarishi kerak edi.
+
+Hammasi fotonni **zarra** deb qarasak joyiga tushadi. Foton elektronga bilyard shari kabi uriladi, unga energiya va impulsining bir qismini beradi. Energiyasi kamaygan fotonning chastotasi kichik, to'lqin uzunligi katta bo'ladi.
+
+To'lqin uzunligining o'zgarishi faqat **sochilish burchagiga** bog'liq, boshlang'ich to'lqin uzunligiga ham, moddaga ham bog'liq emas. U eng ko'pi bilan 4,85 pikometr, shuning uchun ko'rinadigan yorug'likda sezilmaydi, rentgen va gamma-nurlarda esa muhim.
+
+### Hayotiy misol
+Nur terapiyasida gamma-kvantlar to'qimaga energiyani asosan Kompton sochilishi orqali beradi. Aeroport va bojxona skanerlari ham orqaga sochilgan rentgen nuridan foydalanadi.`,
+      formulas: [
+        { latex: '\\Delta\\lambda = \\frac{h}{m_e c}(1 - \\cos\\theta)', label: "To'lqin uzunligi o'zgarishi" },
+        { latex: '\\lambda_C = \\frac{h}{m_e c} = 2{,}43\\ \\text{pm}', label: "Kompton to'lqin uzunligi" },
+        { latex: 'p = \\frac{h}{\\lambda}', label: 'Foton impulsi' },
+        { latex: "E_e = \\frac{hc}{\\lambda} - \\frac{hc}{\\lambda'}", label: 'Elektron olgan energiya' },
+      ],
+      sim: {
+        demoType: 'ray',
+        accent: ACCENT,
+        formula: '\\Delta\\lambda = \\frac{h}{m_e c}(1 - \\cos\\theta)',
+        paramA: { key: 'lambda', label: "Boshlang'ich to'lqin uzunligi λ", unit: 'pm', min: 1, max: 100, step: 0.5, value: 10 },
+        paramB: { key: 'theta', label: 'Sochilish burchagi θ', unit: '°', min: 0, max: 180, step: 1, value: 90 },
+      },
+    },
+    {
+      code: '13.13',
+      slug: 'tunnel-effekti',
+      order: 13,
+      titleUz: 'Tunnel effekti',
+      titleEn: 'Quantum tunnelling',
+      difficulty: 'QIYIN',
+      summary: "Zarra energiyasi yetmasa ham, yupqa to'siqdan o'tib keta oladi.",
+      keywords: ['tunnel effekti', "potensial to'siq", "to'lqin funksiyasi", 'ehtimollik', 'tunnelling'],
+      theory: `Klassik shar tepalikdan oshish uchun yetarli energiyaga ega bo'lmasa, albatta orqaga qaytadi. Kvant zarrada boshqacha: uning to'lqin funksiyasi to'siq ichida birdan uzilmaydi, balki **eksponensial so'nadi**. To'siq yupqa bo'lsa, narigi tomonda funksiyaning bir qismi qoladi, demak zarrani u yerda topish ehtimoli noldan farqli.
+
+Zarra to'siqdan o'tganda energiya yo'qotmaydi: to'siqning ikki tomonida to'lqin uzunligi bir xil, faqat amplituda kichrayadi.
+
+O'tish ehtimoli to'siq kengligiga nihoyatda sezgir. Kenglik atigi 0,1 nanometrga ortsa, ehtimol taxminan o'n marta kamayadi. Energiya to'siqdan baland bo'lsa ham, zarraning bir qismi **qaytishi** mumkin — klassik fizikada bunday hodisa yo'q.
+
+### Hayotiy misol
+Tunnel mikroskopi shu sezgirlik tufayli alohida atomlarni ko'radi. Quyoshdagi termoyadro reaksiyasi va alfa-yemirilish ham tunnel effektisiz bo'lmasdi. Fleshka xotirasiga ma'lumot elektronlarni tunnellash orqali yoziladi.`,
+      formulas: [
+        { latex: 'T \\approx e^{-2 \\kappa a}', label: "O'tish ehtimoli (qalin to'siq)" },
+        { latex: '\\kappa = \\frac{\\sqrt{2m(U - E)}}{\\hbar}', label: "So'nish koeffitsiyenti" },
+        { latex: 'T = \\left(1 + \\frac{U^2 \\text{sh}^2 \\kappa a}{4E(U - E)}\\right)^{-1}', label: 'Aniq formula (E < U)' },
+        { latex: 'R + T = 1', label: "Qaytish va o'tish yig'indisi" },
+      ],
+      sim: {
+        demoType: 'wave',
+        accent: ACCENT,
+        formula: 'T \\approx e^{-2 \\kappa a}',
+        paramA: { key: 'E', label: 'Zarra energiyasi E', unit: 'eV', min: 0.2, max: 10, step: 0.1, value: 3 },
+        paramB: { key: 'U', label: "To'siq balandligi U", unit: 'eV', min: 0.5, max: 10, step: 0.1, value: 5 },
+      },
+    },
+    {
+      code: '13.14',
+      slug: 'noaniqlik-prinsipi',
+      order: 14,
+      titleUz: 'Noaniqlik prinsipi',
+      titleEn: 'Uncertainty principle',
+      difficulty: 'QIYIN',
+      summary: "Zarraning o'rni qancha aniq bo'lsa, impulsi shuncha noaniq.",
+      keywords: ['Geyzenberg', 'noaniqlik', "to'lqin paketi", 'impuls', 'uncertainty'],
+      theory: `Verner Geyzenberg 1927-yilda zarraning koordinatasi va impulsini bir vaqtda istalgancha aniq bilib bo'lmasligini ko'rsatdi. Bu asboblarning kamchiligi emas, tabiatning o'z xossasi.
+
+Sabab zarraning to'lqin xossasida. Aniq impuls bitta to'lqin uzunligini bildiradi, bunday to'lqin esa butun fazoga yoyilgan — zarra qayerda ekani noma'lum. Zarrani kichik sohaga «qamash» uchun ko'p xil uzunlikdagi to'lqinlarni qo'shib, qisqa **to'lqin paketi** yasash kerak, unda esa impuls keng tarqoq bo'ladi.
+
+Noaniqliklar ko'paytmasi Plank doimiysining kichik ulushidan kam bo'la olmaydi. Plank doimiysi juda kichik, shuning uchun kundalik jismlarda bu chegara sezilmaydi, elektronda esa hal qiluvchi.
+
+### Hayotiy misol
+Elektron yadroga «yiqilib» tushmaydi: uni yadro o'lchamiga siqish impulsni va kinetik energiyani keskin oshirgan bo'lardi. Atomlarning o'lchami va moddaning siqilmasligi ham shu prinsip bilan bog'liq.`,
+      formulas: [
+        { latex: '\\Delta x \\cdot \\Delta p \\ge \\frac{\\hbar}{2}', label: 'Geyzenberg munosabati' },
+        { latex: '\\Delta p_{min} = \\frac{\\hbar}{2 \\Delta x}', label: 'Impulsning eng kichik noaniqligi' },
+        { latex: '\\Delta E \\cdot \\Delta t \\ge \\frac{\\hbar}{2}', label: 'Energiya va vaqt uchun' },
+        { latex: '\\hbar = \\frac{h}{2\\pi}', label: 'Keltirilgan Plank doimiysi' },
+      ],
+      sim: {
+        demoType: 'wave',
+        accent: ACCENT,
+        formula: '\\Delta p_{min} = \\frac{\\hbar}{2 \\Delta x}',
+        paramA: { key: 'dx', label: 'Koordinata noaniqligi Δx', unit: 'nm', min: 0.05, max: 5, step: 0.05, value: 0.5 },
+        paramB: { key: 'm', label: 'Zarra massasi (elektronnikiga nisbatan)', unit: 'mₑ', min: 1, max: 2000, step: 1, value: 1 },
+      },
+    },
+    {
+      code: '13.15',
+      slug: 'rezerford-tajribasi',
+      order: 15,
+      titleUz: 'Rezerford tajribasi',
+      titleEn: 'Rutherford scattering',
+      difficulty: 'QIYIN',
+      summary: "Alfa-zarralarning sochilishi atomda mitti va og'ir yadro borligini ko'rsatdi.",
+      keywords: ['Rezerford', 'alfa-zarra', 'yadro', 'sochilish', 'oltin folga'],
+      theory: `1909–1911-yillarda Ernest Rezerford rahbarligida Geyger va Marsden yupqa oltin folgaga alfa-zarralar yo'naltirdi. O'sha paytda atom musbat «bo'tqa» ichida elektronlar suzib yuradigan shar deb hisoblanardi, demak zarralar deyarli og'masdan o'tishi kerak edi.
+
+Ko'pchiligi haqiqatan to'g'ri o'tdi. Ammo taxminan sakkiz mingdan bittasi keskin burilib, hatto **orqaga** qaytdi. Rezerford buni papiros qog'ozga otilgan snaryad qaytib kelganiga o'xshatgan.
+
+Xulosa bitta: atomning musbat zaryadi va deyarli butun massasi juda kichik **yadroda** to'plangan, qolgan hajm deyarli bo'sh. Yadro yaqinidan o'tgan zarra kuchli itariladi va giperbola bo'ylab buriladi. Zarra yadroga qancha yaqin yo'nalsa, shuncha katta burchakka og'adi.
+
+### Hayotiy misol
+Agar atom stadion kattaligida bo'lsa, yadro uning markazidagi no'xatdek bo'lardi. Bugun ham ionlarning orqaga sochilishi yupqa qatlamlar tarkibini tekshirishda qo'llanadi.`,
+      formulas: [
+        { latex: '\\tan\\frac{\\theta}{2} = \\frac{k Z_1 Z_2 e^2}{2 E b}', label: 'Sochilish burchagi' },
+        { latex: 'd = \\frac{k Z_1 Z_2 e^2}{E}', label: 'Eng yaqin masofa (markaziy zarba)' },
+        { latex: '\\frac{\\Delta N}{N} \\propto \\frac{1}{\\sin^4 (\\theta / 2)}', label: 'Rezerford formulasi' },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: '\\tan\\frac{\\theta}{2} = \\frac{k Z_1 Z_2 e^2}{2 E b}',
+        paramA: { key: 'E', label: 'Alfa-zarra energiyasi E', unit: 'MeV', min: 1, max: 10, step: 0.1, value: 5 },
+        paramB: { key: 'Z', label: 'Nishon yadro zaryadi Z', unit: '', min: 13, max: 92, step: 1, value: 79 },
+      },
+    },
+    {
+      code: '13.16',
+      slug: 'lazer',
+      order: 16,
+      titleUz: 'Lazer',
+      titleEn: 'Laser',
+      difficulty: 'ORTA',
+      summary: "Majburiy nurlanish fotonlarni nusxalaydi: bir xil rangli va bir yo'nalishli nur.",
+      keywords: ['lazer', 'majburiy nurlanish', 'inversiya', 'rezonator', 'laser'],
+      theory: `Uyg'ongan atom fotonni o'zicha, tasodifiy paytda va yo'nalishda chiqarishi mumkin. Lekin uning yonidan mos energiyali foton o'tsa, atom **majburiy** nurlanadi: xuddi shu chastotali, fazali va yo'nalishli ikkinchi foton chiqaradi. Bittadan ikkita, ikkitadan to'rtta foton hosil bo'ladi. Buni Eynshteyn 1916-yilda bashorat qilgan.
+
+Oddiy moddada uyg'onmagan atomlar ko'p va ular fotonlarni yutib yuboradi. Kuchaytirish uchun uyg'ongan atomlar ko'proq bo'lishi kerak — bu **inversiya**. Uni tashqi manba, ya'ni damlash hosil qiladi.
+
+Modda ikki ko'zgu orasiga joylanadi. Fotonlar ular orasida qayta-qayta yurib ko'payadi, bir qismi esa yarim shaffof ko'zgudan nur bo'lib chiqadi. Damlash chegaradan past bo'lsa, isrof kuchaytirishdan ustun keladi va lazer yonmaydi.
+
+### Hayotiy misol
+Lazer shtrix-kodni o'qiydi, optik tolada internet uzatadi, metallni kesadi va ko'z jarrohligida qo'llanadi. Kuchsiz lazer ko'rsatkichni ham ko'zga yo'naltirish mumkin emas.`,
+      formulas: [
+        { latex: 'h\\nu = E_2 - E_1', label: 'Foton energiyasi' },
+        { latex: 'N_2 > N_1', label: 'Inversiya sharti' },
+        { latex: 'P = \\eta (P_d - P_{ch})', label: 'Chiqish quvvati (chegaradan yuqorida)' },
+        { latex: 'N = \\frac{P \\lambda}{h c}', label: 'Bir sekunddagi fotonlar soni' },
+      ],
+      sim: {
+        demoType: 'ray',
+        accent: ACCENT,
+        formula: 'P = \\eta (P_d - P_{ch})',
+        paramA: { key: 'pump', label: 'Damlash quvvati', unit: 'W', min: 0, max: 20, step: 0.5, value: 8 },
+        paramB: { key: 'lambda', label: "To'lqin uzunligi λ", unit: 'nm', min: 400, max: 1100, step: 1, value: 633 },
+      },
+    },
+    {
+      code: '13.17',
+      slug: 'rentgen-nurlari',
+      order: 17,
+      titleUz: 'Rentgen nurlari',
+      titleEn: 'X-rays',
+      difficulty: 'ORTA',
+      summary: "Tez elektronlar metall anodga urilganda qisqa to'lqinli nurlanish hosil bo'ladi.",
+      keywords: ['rentgen', 'tormozlanish nurlanishi', 'xarakteristik nurlanish', 'anod', 'X-rays'],
+      theory: `Rentgen naychasida qizigan katoddan chiqqan elektronlar o'nlab kilovolt kuchlanishda tezlashib, metall anodga uriladi. Ular keskin sekinlashganda **tormozlanish nurlanishi** chiqadi. Uning spektri uzluksiz, lekin qisqa to'lqin tomonda aniq chegarasi bor: bitta foton elektronning butun energiyasidan ortiq energiya ola olmaydi.
+
+Bundan tashqari elektron anod atomining ichki qobig'idan elektronni urib chiqarishi mumkin. Bo'sh joyga yuqori qobiqdan elektron tushadi va energiyasi aniq belgilangan foton chiqadi. Bu **xarakteristik nurlanish**: spektrdagi o'tkir cho'qqilar anod moddasining «barmoq izi»dir.
+
+Elektronlar energiyasining 1 foizga yaqini nurga, qolgani issiqlikka aylanadi. Shuning uchun anod sovitiladi yoki aylantiriladi.
+
+### Hayotiy misol
+Suyak tarkibidagi kalsiy rentgen nurini yumshoq to'qimadan kuchliroq yutadi, shuning uchun suratda oq ko'rinadi. Vilgelm Rentgen 1895-yilda birinchi bo'lib rafiqasining qo'lini suratga olgan. Ortiqcha nurlanish zararli, shuning uchun tekshiruv faqat zarur bo'lganda qilinadi.`,
+      formulas: [
+        { latex: '\\lambda_{min} = \\frac{h c}{e U}', label: "Qisqa to'lqinli chegara" },
+        { latex: 'E_{K\\alpha} \\approx 10{,}2 (Z - 1)^2\\ \\text{eV}', label: 'Mozli qonuni' },
+        { latex: 'E_e = e U', label: 'Elektron energiyasi' },
+        { latex: 'I = I_0 e^{-\\mu x}', label: 'Moddada yutilish' },
+      ],
+      sim: {
+        demoType: 'ray',
+        accent: ACCENT,
+        formula: '\\lambda_{min} = \\frac{h c}{e U}',
+        paramA: { key: 'U', label: 'Anod kuchlanishi U', unit: 'kV', min: 10, max: 150, step: 1, value: 80 },
+        paramB: { key: 'Z', label: 'Anod moddasi Z', unit: '', min: 24, max: 79, step: 1, value: 74 },
+      },
+    },
+    {
+      code: '13.18',
+      slug: 'zanjir-reaksiya-va-reaktor',
+      order: 18,
+      titleUz: 'Zanjir reaksiya va reaktor',
+      titleEn: 'Chain reaction and reactor',
+      difficulty: 'QIYIN',
+      summary: 'Boshqaruv sterjenlari neytronlarni yutib, reaktor quvvatini ushlab turadi.',
+      keywords: ['yadro reaktori', 'kritik holat', 'boshqaruv sterjeni', 'sekinlatkich', 'nuclear reactor'],
+      theory: `Uran-235 yadrosi neytron yutib bo'linganda o'rtacha 2–3 ta yangi neytron chiqadi. Ulardan kamida bittasi keyingi yadroni bo'lsa, reaksiya o'z-o'zini davom ettiradi. **Ko'payish koeffitsiyenti** bir avloddagi neytronlar soni oldingisidan necha marta ko'pligini bildiradi.
+
+Koeffitsiyent 1 dan kichik bo'lsa, reaksiya so'nadi. Aynan 1 ga teng bo'lsa, quvvat o'zgarmaydi: bu **kritik** holat, reaktor shunday ishlaydi. 1 dan katta bo'lsa, quvvat o'sadi.
+
+Reaktorda uch narsa muhim. Sekinlatkich (odatda suv) neytronlarni sekinlatadi, chunki sekin neytron uranni oson bo'ladi. Boshqaruv sterjenlari ortiqcha neytronlarni yutadi. Kechikkan neytronlar esa jarayonni sekinlashtirib, uni boshqarishga imkon beradi.
+
+### Hayotiy misol
+Bir kilogramm uran-235 to'liq bo'linganda taxminan 2,5–3 ming tonna ko'mircha energiya beradi. Atom elektr stansiyasida bu issiqlik suvni bug'ga aylantiradi, bug' esa turbinani aylantiradi.`,
+      formulas: [
+        { latex: 'k = \\frac{N_{i+1}}{N_i}', label: "Ko'payish koeffitsiyenti" },
+        { latex: 'N = N_0 e^{\\frac{k - 1}{\\tau} t}', label: 'Neytronlar soni' },
+        { latex: 'T_2 = \\frac{\\tau \\ln 2}{k - 1}', label: 'Ikkilanish vaqti' },
+        { latex: '^{235}_{92}U + n \\to ^{141}_{56}Ba + ^{92}_{36}Kr + 3n', label: "Bo'linishga misol" },
+      ],
+      sim: {
+        demoType: 'particles',
+        accent: ACCENT,
+        formula: 'k = \\frac{N_{i+1}}{N_i}',
+        paramA: { key: 'x', label: 'Sterjenlar kiritilgan ulushi', unit: '%', min: 0, max: 100, step: 1, value: 50 },
+        paramB: { key: 'e', label: "Yoqilg'i boyitilishi", unit: '%', min: 2, max: 5, step: 0.1, value: 3 },
+      },
+    },
+    {
+      code: '13.19',
+      slug: 'termoyadro-sintezi',
+      order: 19,
+      titleUz: 'Termoyadro sintezi',
+      titleEn: 'Nuclear fusion',
+      difficulty: 'QIYIN',
+      summary: 'Yengil yadrolar birlashganda ulkan energiya ajraladi: Quyosh va tokamak.',
+      keywords: ['termoyadro', 'deyteriy', 'tritiy', 'plazma', 'tokamak', 'fusion'],
+      theory: `Yengil yadrolar birlashib og'irroq yadro hosil qilganda massaning bir qismi energiyaga aylanadi. Eng oson boradigan reaksiya — vodorodning og'ir izotoplari **deyteriy va tritiy** sintezi. Unda geliy yadrosi, neytron va 17,6 MeV energiya hosil bo'ladi.
+
+Yadrolar musbat zaryadlangan va bir-birini itaradi. Ular yaqinlashishi uchun modda yuz million darajadan yuqori qizdiriladi. Bunday temperaturada atomlar elektronlaridan ajralib, **plazma** hosil qiladi. Hech bir idish bunga chidamaydi, shuning uchun plazmani tokamakda magnit maydon ushlab turadi.
+
+Sintez foyda berishi uchun uch narsa ko'paytmasi — zichlik, temperatura va energiyani saqlash vaqti — yetarlicha katta bo'lishi kerak. Bu **Louson sharti**.
+
+### Hayotiy misol
+Quyosh markazida har sekundda 600 million tonnacha vodorod geliyga aylanadi. Fransiyada qurilayotgan ITER tokamagi sarflangan issiqlikdan o'n marta ko'p energiya olishni maqsad qilgan.`,
+      formulas: [
+        { latex: '^2_1H + ^3_1H \\to ^4_2He + n + 17{,}6\\ \\text{MeV}', label: 'D–T reaksiyasi' },
+        { latex: 'n T \\tau \\ge 3 \\cdot 10^{21}\\ \\text{keV·s/m}^3', label: 'Louson sharti' },
+        { latex: 'P = \\frac{n^2}{4} \\overline{\\sigma v} E', label: 'Sintez quvvati (1 m³)' },
+        { latex: 'E = \\Delta m c^2', label: 'Ajralgan energiya' },
+      ],
+      sim: {
+        demoType: 'particles',
+        accent: ACCENT,
+        formula: '^2_1H + ^3_1H \\to ^4_2He + n + 17{,}6\\ \\text{MeV}',
+        paramA: { key: 'T', label: 'Plazma temperaturasi T', unit: 'mln K', min: 10, max: 500, step: 5, value: 150 },
+        paramB: { key: 'n', label: 'Plazma zichligi n', unit: '10²⁰ m⁻³', min: 0.1, max: 5, step: 0.1, value: 1 },
+      },
+    },
+    {
+      code: '13.20',
+      slug: 'siklotron',
+      order: 20,
+      titleUz: 'Siklotron',
+      titleEn: 'Cyclotron',
+      difficulty: 'ORTA',
+      summary: 'Magnit maydon zarrani aylantiradi, elektr maydon esa har yarim aylanishda tezlatadi.',
+      keywords: ['siklotron', 'tezlatkich', 'duant', 'magnit maydon', 'cyclotron'],
+      theory: `Siklotron — zaryadli zarralarni tezlatuvchi ixcham qurilma. Uni 1930-yillar boshida Ernest Lourens yaratgan. U magnit qutblari orasiga joylangan ikki yarim doira shaklidagi ichi bo'sh elektroddan — **duantlardan** iborat.
+
+Duant ichida elektr maydon yo'q, zarra magnit maydonda yarim aylana chizadi. Duantlar orasidagi tirqishda esa u kuchlanish ta'sirida tezlashadi. Tezlik ortgani uchun keyingi yarim aylana kattaroq bo'ladi va yo'l **spiral**ga aylanadi.
+
+Eng muhimi — aylanish davri tezlikka ham, radiusga ham bog'liq emas: tez zarra uzunroq yo'lni xuddi shu vaqtda bosadi. Shuning uchun kuchlanish qutbini o'zgarmas chastota bilan almashtirish kifoya.
+
+Tezlik yorug'likka yaqinlashganda bu qoida buziladi, davr ortadi va oddiy siklotron ishlamay qoladi.
+
+### Hayotiy misol
+Kasalxonalardagi siklotronlar pozitron-emission tomografiya (PET) uchun qisqa yashovchi radioaktiv izotoplar tayyorlaydi. Protonli nur terapiyasida o'smaga yo'naltiriladigan protonlar ham siklotronda tezlatiladi.`,
+      formulas: [
+        { latex: '\\nu = \\frac{q B}{2\\pi m}', label: 'Siklotron chastotasi' },
+        { latex: 'r = \\frac{m v}{q B}', label: 'Orbita radiusi' },
+        { latex: 'E_{max} = \\frac{(q B R)^2}{2 m}', label: 'Eng katta energiya' },
+        { latex: 'n = \\frac{E_{max}}{2 q U}', label: "To'liq aylanishlar soni" },
+      ],
+      sim: {
+        demoType: 'orbit',
+        accent: ACCENT,
+        formula: 'E_{max} = \\frac{(q B R)^2}{2 m}',
+        paramA: { key: 'B', label: 'Magnit induksiya B', unit: 'T', min: 0.1, max: 2, step: 0.05, value: 1 },
+        paramB: { key: 'U', label: 'Duantlar kuchlanishi U', unit: 'kV', min: 10, max: 200, step: 5, value: 100 },
+      },
+    },
   ],
 };

@@ -98,4 +98,5 @@ S.add('ripples',k=>{k.cam([0,6.5,8],[0,0,.4]);k.view.fit=[[-4.9,0,-4],[4.9,0,-4]
  return f=>{const s=f.s,K=2*PI/(s.lambda*q);w.set({from:[-1.65,-3.2,1.65,-3.2],K,phase:s.wt,phi:s.phi,height:.2*min(1,s.lambda*q)});a.position.y=.35-.15*sin(s.wt);b.position.y=.35-.15*sin(s.wt+s.phi);};});
 S.add('standing',k=>{k.ground();k.cam([1.5,3.2,8.5],[0,1.6,0]);for(const x of [-4.4,4.4]){k.box(.4,2.4,.6,0x51646c,{at:[x,1.2,0]});k.cyl(.12,.12,.5,k.COL.gold,{at:[x,1.75,.35],rot:[PI/2,0,0]});}const r=k.path(140,.05,k.accent),g1=k.path(100,.012,0xffffff,{opacity:.35}),g2=k.path(100,.012,0xffffff,{opacity:.35}),nd=k.dots(9,.12,k.COL.red),l=k.label('',k.COL.white,.4,{at:[0,3.5,0]});
  return f=>{const s=f.s,A=u=>.95*sin(s.n*PI*u);r.fn(u=>[-4.2+8.4*u,1.75+A(u)*s.osc,0]);g1.fn(u=>[-4.2+8.4*u,1.75+A(u),0]);g2.fn(u=>[-4.2+8.4*u,1.75-A(u),0]);for(let i=0;i<9;i++)i<=s.n?nd.at(i,-4.2+8.4*i/s.n,1.75,0):nd.hide(i);l.text('n = '+s.n+',  L = '+k.fmt(s.L)+' m');};});
+Object.assign(S.parts,{road,stand});
 })(globalThis.PhysicsScenes);

@@ -108,6 +108,8 @@ normal=faceDirection*normalize((viewMatrix*vec4(-2.*uH*wv.y,1.,-2.*uH*wv.z,0.)).
 const builders={};
 globalThis.PhysicsScenes={
  kinds:new Set(),builders,createKit,fmt,
+ /** Bir nechta sahna faylida ishlatiladigan tayyor qismlar (batareya, sayyora, linza va h.k.). */
+ parts:{},
  add(kind,build){if(builders[kind])throw Error('Takroriy sahna: '+kind);builders[kind]=build;this.kinds.add(kind);},
  /** Sahna yaratadi: {root, view, update(frame), dispose()}. frame = {p,s,t,T,vt,ev(t)} */
  create(model,accent=0xb7f76b){const build=builders[model.kind];if(!build)throw Error('Sahna topilmadi: '+model.kind);const k=createKit(accent),update=build(k,model);return {root:k.root,view:k.view,dispose:k.dispose,

@@ -37,7 +37,7 @@ function index(){
 
 function detail(topic){
  const model=E.models[topic.code],params=(model.parameters||[topic.sim.paramA,topic.sim.paramB,...model.extra]).map(p=>({...p,label:named(p.label)})),accent=parseInt(topic.section.color.slice(1),16);
- const integer=p=>['n','Z','N','A','m'].includes(p.key)&&['6.11','8.8','13.3','13.4','13.6','13.7'].includes(topic.code);
+ const integer=p=>model.integer.includes(p.key);
  let values=Object.fromEntries(params.map(p=>[p.key,p.value])),t=0,vt=0,hold=0,playing=false,speed=1,duration=model.duration(values),snapshots=[],viewer=null,stale=true;
  // Real davomiylik 3–20 s bo'lsa real vaqtda, aks holda ~10 s ga moslab o'ynatiladi.
  const rate=()=>model.timeUnit==='s'&&duration>=3&&duration<=20?1:duration/k10();const k10=()=>model.timeUnit==='s'&&duration<3?6:10;

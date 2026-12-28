@@ -408,5 +408,193 @@ Sovuq shishaning tashqi yuzasida tomchi paydo bo'ladi: shisha yonidagi havo shud
         paramB: { key: 'phi', label: 'Nisbiy namlik', unit: '%', min: 0, max: 100, step: 1, value: 50 },
       },
     },
+    {
+      code: '10.13',
+      slug: 'broun-harakati',
+      order: 13,
+      titleUz: 'Broun harakati',
+      titleEn: 'Brownian motion',
+      difficulty: 'ORTA',
+      summary: "Ko'rinmas molekulalar zarbasi mayda zarrachani tartibsiz siltaydi.",
+      keywords: ['Broun harakati', 'Eynshteyn', 'molekulalar', 'diffuziya koeffitsiyenti', 'Brownian motion'],
+      theory: `1827-yilda botanik Robert Broun mikroskopda suvdagi gul changi zarrachalari tinimsiz va tartibsiz harakatlanishini ko'rgan. Zarrachalar tirik emas: ularni suv molekulalari har tomondan to'xtovsiz urib turadi.
+
+Katta jismda zarbalar bir-birini qoplaydi. Mikrondan kichik zarrachada esa har lahzada bir tomondagi zarbalar sal ko'proq bo'ladi va zarracha o'sha tomonga siljiydi. Yo'nalish tasodifiy o'zgaradi.
+
+Eynshteyn 1905-yilda bu harakatning qonunini topgan: zarrachaning o'rtacha siljishi vaqtga emas, vaqtning **kvadrat ildiziga** proporsional. To'rt marta uzoqroq kuzatsangiz, zarracha faqat ikki marta uzoqqa ketadi. Jan Perren shu qonunni tajribada tekshirib, atomlar haqiqatan borligini isbotlagan va Avogadro sonini aniqlagan.
+
+### Hayotiy misol
+Quyosh nuri tushgan xonada changlarning o'ynashi asosan havo oqimidan bo'ladi. Haqiqiy Broun harakatini ko'rish uchun mikroskopda suyultirilgan sut tomchisiga qarang: yog' zarrachalari titrab turadi.`,
+      formulas: [
+        { latex: 'D = \\frac{k T}{6 \\pi \\eta r}', label: 'Diffuziya koeffitsiyenti (Eynshteyn–Stoks)' },
+        { latex: 'r_{kv} = \\sqrt{6 D t}', label: "O'rtacha kvadratik siljish (fazoda)" },
+        { latex: 'E = \\frac{3}{2} k T', label: "Zarrachaning o'rtacha kinetik energiyasi" },
+      ],
+      sim: {
+        demoType: 'particles',
+        accent: ACCENT,
+        formula: 'E = \\frac{3}{2} k T',
+        paramA: { key: 'T', label: 'Temperatura T', unit: 'K', min: 275, max: 370, step: 1, value: 300 },
+        paramB: { key: 'r', label: 'Zarracha radiusi r', unit: 'μm', min: 0.05, max: 2, step: 0.05, value: 0.5 },
+      },
+    },
+    {
+      code: '10.14',
+      slug: 'diffuziya',
+      order: 14,
+      titleUz: 'Diffuziya',
+      titleEn: 'Diffusion',
+      difficulty: 'ORTA',
+      summary: "Zarrachalar konsentratsiyasi katta joydan kichik joyga o'z-o'zidan tarqaladi.",
+      keywords: ['diffuziya', 'konsentratsiya', 'Fik qonuni', 'aralashish', 'diffusion'],
+      theory: `Idish to'siq bilan ikkiga bo'lingan, chapda bir gaz, o'ngda boshqasi. To'siq olinsa, hech kim aralashtirmasa ham, gazlar bir-biriga kirib boradi va oxirida tekis aralashadi. Bu diffuziya.
+
+Hech bir molekula «kam joyga» intilmaydi. Har biri tasodifiy harakatlanadi. Ammo ko'p joydan chiqib ketuvchilar kam joydan kelayotganlardan ko'p, shuning uchun umumiy oqim konsentratsiya kamayadigan tomonga yo'naladi.
+
+Diffuziya vaqti masofaning **kvadratiga** proporsional. Shuning uchun u hujayra ichida millisekundlarda, xona bo'ylab esa soatlab davom etadi. Gazlarda diffuziya tez, suyuqliklarda taxminan o'n ming marta sekin, qattiq jismlarda deyarli sezilmaydi. Temperatura ortsa, u tezlashadi.
+
+### Hayotiy misol
+Atir hidi xonaga avval havo oqimi, keyin diffuziya bilan tarqaladi. O'pka pufakchalarida kislorod qonga, karbonat angidrid esa havoga diffuziya yo'li bilan o'tadi. Po'lat sirtini uglerodga to'yintirib mustahkamlash ham shunga asoslangan.`,
+      formulas: [
+        { latex: 'J = -D \\frac{\\Delta n}{\\Delta x}', label: 'Fik qonuni' },
+        { latex: '\\tau = \\frac{L^2}{\\pi^2 D}', label: 'Aralashish vaqti' },
+        { latex: '\\overline{x^2} = 2 D t', label: "Bir o'q bo'yicha siljish" },
+      ],
+      sim: {
+        demoType: 'particles',
+        accent: ACCENT,
+        formula: '\\tau = \\frac{L^2}{\\pi^2 D}',
+        paramA: { key: 'D', label: 'Diffuziya koeffitsiyenti D', unit: 'cm²/s', min: 0.05, max: 1, step: 0.01, value: 0.2 },
+        paramB: { key: 'L', label: 'Idish uzunligi L', unit: 'cm', min: 10, max: 100, step: 1, value: 40 },
+      },
+    },
+    {
+      code: '10.15',
+      slug: 'maksvell-taqsimoti',
+      order: 15,
+      titleUz: 'Maksvell taqsimoti',
+      titleEn: 'Maxwell distribution',
+      difficulty: 'QIYIN',
+      summary: 'Bir xil temperaturada ham molekulalarning tezligi har xil: ularning taqsimlanishi.',
+      keywords: ['Maksvell taqsimoti', 'ehtimoliy tezlik', 'molekulalar tezligi', "o'rtacha tezlik", 'Maxwell distribution'],
+      theory: `Gazdagi molekulalar bir-biri bilan sekundiga milliardlab marta to'qnashadi va tezliklari doim o'zgarib turadi. Bitta molekula tezligini aytib bo'lmaydi, lekin ularning qancha ulushi qaysi tezlikda ekanini aniq aytish mumkin. Buni Jeyms Maksvell 1860-yilda topgan.
+
+Taqsimot egri chizig'i nosimmetrik: juda sekin molekulalar kam, eng ko'pi o'rtacha tezliklar atrofida, juda tezlarining «dumi» esa uzoqqa cho'ziladi.
+
+Uchta xarakterli tezlik bor: eng ehtimoliy, o'rtacha va o'rtacha kvadratik. Ular bir-biriga yaqin, lekin teng emas.
+
+Temperatura ortsa, egri chiziq o'ngga suriladi va yassilashadi, ostidagi yuza esa o'zgarmaydi — u barcha molekulalarni bildiradi. Yengil gaz molekulalari bir xil temperaturada og'irlaridan tezroq.
+
+### Hayotiy misol
+Suv 100 °C dan pastda ham bug'lanadi, chunki eng tez molekulalar sirtdan uzilib chiqa oladi. Vodorod va geliy tez bo'lgani uchun Yer atmosferasidan asta-sekin kosmosga uchib ketgan, azot va kislorod esa qolgan.`,
+      formulas: [
+        { latex: 'f(v) = 4\\pi \\left(\\frac{M}{2\\pi R T}\\right)^{3/2} v^2 e^{-\\frac{M v^2}{2RT}}', label: 'Taqsimot funksiyasi' },
+        { latex: 'v_e = \\sqrt{\\frac{2RT}{M}}', label: 'Eng ehtimoliy tezlik' },
+        { latex: '\\overline{v} = \\sqrt{\\frac{8RT}{\\pi M}}', label: "O'rtacha tezlik" },
+        { latex: 'v_{kv} = \\sqrt{\\frac{3RT}{M}}', label: "O'rtacha kvadratik tezlik" },
+      ],
+      sim: {
+        demoType: 'particles',
+        accent: ACCENT,
+        formula: 'v_e = \\sqrt{\\frac{2RT}{M}}',
+        paramA: { key: 'T', label: 'Temperatura T', unit: 'K', min: 100, max: 2000, step: 10, value: 300 },
+        paramB: { key: 'M', label: 'Molyar massa M', unit: 'g/mol', min: 2, max: 132, step: 1, value: 28 },
+      },
+    },
+    {
+      code: '10.16',
+      slug: 'adiabatik-jarayon',
+      order: 16,
+      titleUz: 'Adiabatik jarayon',
+      titleEn: 'Adiabatic process',
+      difficulty: 'ORTA',
+      summary: 'Issiqlik almashmasdan siqilgan gaz qiziydi, kengaygan gaz soviydi.',
+      keywords: ['adiabata', 'Puasson tenglamasi', 'siqish', 'dizel', 'adiabatic'],
+      theory: `Adiabatik jarayonda gaz atrof bilan issiqlik almashmaydi. Bunga yaxshi izolyatsiya yoki jarayonning juda tez borishi bilan erishiladi: issiqlik chiqib ulgurmaydi.
+
+Termodinamikaning birinchi qonuniga ko'ra bu holda ish faqat **ichki energiya** hisobiga bajariladi. Gaz kengaysa, o'zi ish bajaradi va soviydi. Siqilsa, tashqi kuch ish bajaradi va gaz qiziydi — hech qanday isitgich bo'lmasa ham.
+
+Hajm kichrayganda bosim ikki sababdan ortadi: molekulalar zichlashadi va tezlashadi. Shuning uchun adiabata grafigi izotermadan **tikroq** bo'ladi. Qanchalik tik bo'lishini adiabata ko'rsatkichi belgilaydi: bir atomli gazda 1,67, havoda 1,4.
+
+### Hayotiy misol
+Dizel dvigatelida havo taxminan 15–20 marta siqilib, 500 °C dan oshadi va purkalgan yoqilg'i uchqunsiz alanganadi. Velosiped nasosi qizishi ham shundan. Ko'tarilayotgan havo esa kengayib soviydi va bulut hosil qiladi.`,
+      formulas: [
+        { latex: 'p V^\\gamma = \\text{const}', label: 'Puasson tenglamasi' },
+        { latex: 'T_2 = T_1 \\left(\\frac{V_1}{V_2}\\right)^{\\gamma - 1}', label: 'Oxirgi temperatura' },
+        { latex: 'A = \\nu C_v (T_1 - T_2)', label: 'Gaz bajargan ish' },
+        { latex: '\\gamma = \\frac{C_p}{C_v}', label: "Adiabata ko'rsatkichi" },
+      ],
+      sim: {
+        demoType: 'particles',
+        accent: ACCENT,
+        formula: 'T_2 = T_1 \\left(\\frac{V_1}{V_2}\\right)^{\\gamma - 1}',
+        paramA: { key: 'x', label: 'Hajmlar nisbati V2/V1', unit: '', min: 0.05, max: 4, step: 0.05, value: 0.2 },
+        paramB: { key: 'gamma', label: "Adiabata ko'rsatkichi γ", unit: '', min: 1.1, max: 1.67, step: 0.01, value: 1.4 },
+      },
+    },
+    {
+      code: '10.17',
+      slug: 'real-gaz',
+      order: 17,
+      titleUz: 'Real gaz',
+      titleEn: 'Real gas',
+      difficulty: 'QIYIN',
+      summary: 'Van-der-Vaals tenglamasi: molekulalar hajmi va tortishishi hisobga olinadi.',
+      keywords: ['real gaz', 'Van-der-Vaals', 'kritik temperatura', 'suyuqlanish', 'real gas'],
+      theory: `Ideal gaz modelida molekulalar nuqta deb olinadi va bir-birini tortmaydi. Siyrak gazda bu yaxshi ishlaydi, siqilgan yoki sovitilgan gazda esa yo'q.
+
+Yoxannes Van-der-Vaals ikkita tuzatma kiritgan. Molekulalar joy egallaydi, shuning uchun harakatga qolgan hajm kichikroq. Molekulalar bir-birini tortadi, shuning uchun idish devoriga bosim ideal gaznikidan kichikroq bo'ladi. Juda zich gazda esa birinchi ta'sir g'olib chiqadi va bosim, aksincha, kattalashadi.
+
+Model gazning suyuqlikka aylanishini ham bashorat qiladi. **Kritik temperatura**dan yuqorida gazni hech qanday bosim bilan suyuqlantirib bo'lmaydi. Undan pastda izotermada to'lqinsimon qism paydo bo'ladi: bu yerda bir jinsli gaz beqaror va u suyuqlik bilan bug'ga ajraladi.
+
+### Hayotiy misol
+Karbonat angidridning kritik temperaturasi 31 °C, shuning uchun u o't o'chirgich ballonida suyuq holda saqlanadi. Azotniki −147 °C, uni suyuqlantirish uchun avval qattiq sovitish kerak.`,
+      formulas: [
+        { latex: '\\left(p + \\frac{a}{V^2}\\right)(V - b) = RT', label: 'Van-der-Vaals tenglamasi (1 mol)' },
+        { latex: 'p = \\frac{RT}{V - b} - \\frac{a}{V^2}', label: 'Bosim' },
+        { latex: 'T_k = \\frac{8a}{27Rb}', label: 'Kritik temperatura' },
+        { latex: 'Z = \\frac{pV}{RT}', label: 'Siqiluvchanlik koeffitsiyenti' },
+      ],
+      sim: {
+        demoType: 'particles',
+        accent: ACCENT,
+        formula: 'p = \\frac{RT}{V - b} - \\frac{a}{V^2}',
+        paramA: { key: 'T', label: 'Temperatura T', unit: 'K', min: 250, max: 500, step: 1, value: 320 },
+        paramB: { key: 'V', label: 'Molyar hajm V', unit: 'l/mol', min: 0.07, max: 1, step: 0.01, value: 0.3 },
+      },
+    },
+    {
+      code: '10.18',
+      slug: 'issiqlikdan-kengayish',
+      order: 18,
+      titleUz: 'Issiqlikdan kengayish',
+      titleEn: 'Thermal expansion',
+      difficulty: 'OSON',
+      summary: "Qizigan jism uzayadi: relslar, ko'priklar va bimetall plastina.",
+      keywords: ['issiqlikdan kengayish', 'chiziqli kengayish', 'bimetall', 'rels', 'thermal expansion'],
+      theory: `Qattiq jism qiziganda atomlari kuchliroq tebranadi va ular orasidagi o'rtacha masofa ortadi. Natijada jism hamma yo'nalishda kengayadi.
+
+Uzayish boshlang'ich uzunlikka va temperatura o'zgarishiga proporsional. Proporsionallik koeffitsiyenti moddaga bog'liq: po'lat uchun 12·10⁻⁶, alyuminiy uchun 23·10⁻⁶ K⁻¹. Son juda kichik ko'rinadi, lekin yuzlab metrli inshootda bu santimetrlarga aylanadi.
+
+Agar jismga kengayishga yo'l qo'yilmasa, ichida juda katta **mexanik kuchlanish** paydo bo'ladi. Mahkam qisilgan po'lat 100 °C ga qizisa, kuchlanish 240 MPa ga yetadi — bu ko'plab po'lat navlarini egib yuborishga yetarli.
+
+Ikki xil metalldan yopishtirilgan **bimetall** plastina qiziganda egiladi, chunki qatlamlardan biri ko'proq uzayadi.
+
+### Hayotiy misol
+Ko'priklarda kengayish choklari qoldiriladi, elektr simlari yozda osilib, qishda tortilib turadi. Dazmol va choynak termostatida bimetall plastina egilib, tokni uzadi.`,
+      formulas: [
+        { latex: '\\Delta l = \\alpha l_0 \\Delta T', label: 'Uzayish' },
+        { latex: 'l = l_0 (1 + \\alpha \\Delta T)', label: 'Yangi uzunlik' },
+        { latex: '\\sigma = E \\alpha \\Delta T', label: 'Qisilgan jismdagi kuchlanish' },
+        { latex: '\\Delta V = 3 \\alpha V_0 \\Delta T', label: 'Hajmiy kengayish' },
+      ],
+      sim: {
+        demoType: 'motion',
+        accent: ACCENT,
+        formula: '\\Delta l = \\alpha l_0 \\Delta T',
+        paramA: { key: 'dT', label: "Temperatura o'zgarishi ΔT", unit: '°C', min: -60, max: 300, step: 5, value: 60 },
+        paramB: { key: 'alpha', label: 'Kengayish koeffitsiyenti α', unit: '10⁻⁶ K⁻¹', min: 1, max: 30, step: 0.5, value: 12 },
+      },
+    },
   ],
 };

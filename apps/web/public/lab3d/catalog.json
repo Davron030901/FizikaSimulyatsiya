@@ -474,6 +474,296 @@
             "value": 25
           }
         }
+      },
+      {
+        "code": "1.9",
+        "slug": "erkin-tushish",
+        "order": 9,
+        "titleUz": "Erkin tushish",
+        "titleEn": "Free fall",
+        "difficulty": "OSON",
+        "summary": "Faqat og'irlik kuchi ta'sirida tushish: tezlik va yo'l massaga bog'liq emas.",
+        "keywords": [
+          "erkin tushish",
+          "og'irlik kuchi tezlanishi",
+          "Galiley",
+          "vakuum",
+          "free fall"
+        ],
+        "theory": "Erkin tushish — jismning faqat og'irlik kuchi ta'siridagi harakati. Havo qarshiligi bo'lmasa, barcha jismlar bir joyda bir xil tezlanish bilan tushadi: og'ir temir shar ham, yengil pat ham yerga bir vaqtda yetadi.\n\nSababi oddiy. Massasi katta jismni Yer kuchliroq tortadi, lekin uni tezlatish ham shuncha marta qiyinroq. Bu ikki ta'sir bir-birini aniq qoplaydi va massa formuladan qisqarib ketadi.\n\nTinch holatdan tushgan jism teng vaqt oraliqlarida 1 : 3 : 5 : 7 nisbatdagi masofalarni bosadi. Tushish vaqti balandlikning kvadrat ildiziga proporsional: balandlik to'rt marta ortsa, vaqt faqat ikki marta ortadi.\n\nErkin tushish tezlanishi sayyoraga bog'liq: Yerda 9,8, Oyda 1,6, Yupiterda taxminan 25 m/s².\n\n### Hayotiy misol\n1971-yilda Oyda astronavt Devid Skott bolg'a va patni bir vaqtda qo'yib yubordi. Havo yo'q joyda ikkisi ham Oy sirtiga bir paytda tushdi.",
+        "formulas": [
+          {
+            "latex": "h = \\frac{g t^2}{2}",
+            "label": "Bosib o'tilgan balandlik"
+          },
+          {
+            "latex": "t = \\sqrt{\\frac{2h}{g}}",
+            "label": "Tushish vaqti"
+          },
+          {
+            "latex": "v = \\sqrt{2gh}",
+            "label": "Yerga urilish tezligi"
+          },
+          {
+            "latex": "v = g t",
+            "label": "Oniy tezlik"
+          }
+        ],
+        "sim": {
+          "demoType": "motion",
+          "accent": "#3B82F6",
+          "formula": "h = \\frac{g t^2}{2}",
+          "paramA": {
+            "key": "h",
+            "label": "Balandlik h",
+            "unit": "m",
+            "min": 1,
+            "max": 100,
+            "step": 1,
+            "value": 45
+          },
+          "paramB": {
+            "key": "g",
+            "label": "Erkin tushish tezlanishi g",
+            "unit": "m/s²",
+            "min": 1.6,
+            "max": 25,
+            "step": 0.1,
+            "value": 9.8
+          }
+        }
+      },
+      {
+        "code": "1.10",
+        "slug": "yuqoriga-tik-otilgan-jism",
+        "order": 10,
+        "titleUz": "Yuqoriga tik otilgan jism",
+        "titleEn": "Vertical throw",
+        "difficulty": "OSON",
+        "summary": "Jism yuqoriga sekinlanib ko'tariladi, to'xtaydi va tezlanib qaytib tushadi.",
+        "keywords": [
+          "tik otish",
+          "maksimal balandlik",
+          "ko'tarilish vaqti",
+          "simmetriya",
+          "vertical motion"
+        ],
+        "theory": "Yuqoriga tik otilgan jismga uchish davomida faqat og'irlik kuchi ta'sir qiladi. Shuning uchun uning tezlanishi ko'tarilishda ham, eng yuqori nuqtada ham, tushishda ham bir xil: pastga yo'nalgan g.\n\nKo'tarilishda tezlik har sekundda 9,8 m/s ga kamayadi va eng yuqori nuqtada nolga teng bo'ladi. Shu nuqtada tezlik nol, ammo **tezlanish nol emas** — aks holda jism havoda osilib qolardi.\n\nHarakat simmetrik. Otilgan sathga qaytganda tezlik moduli boshlang'ich tezlikka teng, ko'tarilish va shu sathgacha tushish vaqtlari ham teng. Maksimal balandlik boshlang'ich tezlikning kvadratiga proporsional: ikki marta tez otilgan jism to'rt marta balandroqqa chiqadi.\n\n### Hayotiy misol\nKoptokni 10 m/s tezlik bilan tepaga otsangiz, u qo'lingizdan taxminan 5 metr yuqoriga ko'tariladi va 2 sekunddan keyin qaytib keladi. Favvora suvi ham xuddi shu qonun bilan ko'tarilib tushadi.",
+        "formulas": [
+          {
+            "latex": "v = v_0 - g t",
+            "label": "Oniy tezlik"
+          },
+          {
+            "latex": "y = h_0 + v_0 t - \\frac{g t^2}{2}",
+            "label": "Balandlik"
+          },
+          {
+            "latex": "H = h_0 + \\frac{v_0^2}{2g}",
+            "label": "Maksimal balandlik"
+          },
+          {
+            "latex": "t_k = \\frac{v_0}{g}",
+            "label": "Ko'tarilish vaqti"
+          }
+        ],
+        "sim": {
+          "demoType": "motion",
+          "accent": "#3B82F6",
+          "formula": "H = h_0 + \\frac{v_0^2}{2g}",
+          "paramA": {
+            "key": "v0",
+            "label": "Boshlang'ich tezlik v0",
+            "unit": "m/s",
+            "min": 1,
+            "max": 40,
+            "step": 0.5,
+            "value": 15
+          },
+          "paramB": {
+            "key": "h0",
+            "label": "Otish balandligi h0",
+            "unit": "m",
+            "min": 0,
+            "max": 20,
+            "step": 0.5,
+            "value": 2
+          }
+        }
+      },
+      {
+        "code": "1.11",
+        "slug": "aylana-boylab-tekis-harakat",
+        "order": 11,
+        "titleUz": "Aylana bo'ylab tekis harakat",
+        "titleEn": "Uniform circular motion",
+        "difficulty": "OSON",
+        "summary": "Tezlik moduli o'zgarmaydi, yo'nalishi esa uzluksiz o'zgaradi: davr, chastota va chiziqli tezlik.",
+        "keywords": [
+          "aylanish davri",
+          "chastota",
+          "chiziqli tezlik",
+          "charxpalak",
+          "circular motion"
+        ],
+        "theory": "Aylana bo'ylab tekis harakatda jism teng vaqtlarda teng yoylarni bosadi. Uning tezligi kattaligi bo'yicha o'zgarmaydi, lekin yo'nalishi har lahzada burilib turadi: tezlik vektori doim aylanaga urinma bo'ladi.\n\nTo'liq bir aylanishga ketgan vaqt **davr**, bir sekunddagi aylanishlar soni **chastota** deyiladi. Ular bir-biriga teskari kattaliklar.\n\nTezlik yo'nalishi o'zgargani uchun harakat tezlanishga ega. Bu tezlanish markazga yo'nalgan bo'lib, normal yoki markazga intilma tezlanish deb ataladi. Demak, «tekis» so'zi bu yerda tezlanish yo'qligini anglatmaydi.\n\nBir jismning markazdan uzoqroq nuqtalari bir xil davrda uzunroq yo'l bosadi, ya'ni ularning chiziqli tezligi katta, burchak tezligi esa bir xil bo'ladi.\n\n### Hayotiy misol\nCharxpalakdagi barcha kabinalar bir xil davr bilan aylanadi. Radiusi 20 m, davri 60 s bo'lgan charxpalakda kabina taxminan 2 m/s tezlik bilan, ya'ni tez yurgan odamdek harakatlanadi.",
+        "formulas": [
+          {
+            "latex": "v = \\frac{2\\pi r}{T}",
+            "label": "Chiziqli tezlik"
+          },
+          {
+            "latex": "\\nu = \\frac{1}{T}",
+            "label": "Aylanish chastotasi"
+          },
+          {
+            "latex": "\\omega = \\frac{2\\pi}{T}",
+            "label": "Burchak tezlik"
+          },
+          {
+            "latex": "a_n = \\frac{v^2}{r} = \\frac{4\\pi^2 r}{T^2}",
+            "label": "Normal tezlanish"
+          }
+        ],
+        "sim": {
+          "demoType": "orbit",
+          "accent": "#3B82F6",
+          "formula": "v = \\frac{2\\pi r}{T}",
+          "paramA": {
+            "key": "r",
+            "label": "Radius r",
+            "unit": "m",
+            "min": 1,
+            "max": 60,
+            "step": 1,
+            "value": 20
+          },
+          "paramB": {
+            "key": "T",
+            "label": "Aylanish davri T",
+            "unit": "s",
+            "min": 2,
+            "max": 120,
+            "step": 1,
+            "value": 20
+          }
+        }
+      },
+      {
+        "code": "1.12",
+        "slug": "harakat-grafiklari",
+        "order": 12,
+        "titleUz": "Harakat grafiklari",
+        "titleEn": "Motion graphs",
+        "difficulty": "ORTA",
+        "summary": "Koordinata, tezlik va tezlanishning vaqtga bog'lanishi: bitta harakatning uchta grafigi.",
+        "keywords": [
+          "grafik",
+          "koordinata",
+          "qiyalik",
+          "grafik ostidagi yuza",
+          "motion graph"
+        ],
+        "theory": "Bitta harakatni uchta grafik bilan tasvirlash mumkin: koordinata x(t), tezlik v(t) va tezlanish a(t). Ular mustaqil emas — har biri keyingisini aniqlaydi.\n\nKoordinata grafigining **qiyaligi** tezlikni beradi: grafik tik ko'tarilsa, jism tez harakatlanadi, gorizontal bo'lsa, tinch turadi. Tezlik grafigining qiyaligi esa tezlanishga teng.\n\nTeskari yo'nalishda **yuza** ishlaydi. Tezlik grafigi ostidagi yuza ko'chishga, tezlanish grafigi ostidagi yuza tezlik o'zgarishiga teng. Vaqt o'qidan pastdagi yuza manfiy hisoblanadi.\n\nO'zgarmas tezlanishda a(t) gorizontal chiziq, v(t) og'ma to'g'ri chiziq, x(t) esa parabola bo'ladi. Parabolaning uchi jism to'xtab, orqaga qaytgan paytga to'g'ri keladi: aynan shu paytda v(t) grafigi nolni kesib o'tadi.\n\n### Hayotiy misol\nAvtomobil taxografi tezlik grafigini yozib boradi. Grafik ostidagi yuzadan bosib o'tilgan yo'l, keskin tushgan joylaridan esa qattiq tormozlash bilinadi.",
+        "formulas": [
+          {
+            "latex": "x = v_0 t + \\frac{a t^2}{2}",
+            "label": "Koordinata grafigi — parabola"
+          },
+          {
+            "latex": "v = v_0 + a t",
+            "label": "Tezlik grafigi — to'g'ri chiziq"
+          },
+          {
+            "latex": "v = \\frac{\\Delta x}{\\Delta t}",
+            "label": "x(t) grafigining qiyaligi"
+          },
+          {
+            "latex": "t_0 = -\\frac{v_0}{a}",
+            "label": "To'xtash payti"
+          }
+        ],
+        "sim": {
+          "demoType": "motion",
+          "accent": "#3B82F6",
+          "formula": "x = v_0 t + \\frac{a t^2}{2}",
+          "paramA": {
+            "key": "v0",
+            "label": "Boshlang'ich tezlik v0",
+            "unit": "m/s",
+            "min": -10,
+            "max": 10,
+            "step": 0.5,
+            "value": 5
+          },
+          "paramB": {
+            "key": "a",
+            "label": "Tezlanish a",
+            "unit": "m/s²",
+            "min": -4,
+            "max": 4,
+            "step": 0.1,
+            "value": -1.5
+          }
+        }
+      },
+      {
+        "code": "1.13",
+        "slug": "koriolis-effekti",
+        "order": 13,
+        "titleUz": "Koriolis effekti",
+        "titleEn": "Coriolis effect",
+        "difficulty": "QIYIN",
+        "summary": "Aylanayotgan platformada to'g'ri uchayotgan jism yo'lidan burilgandek ko'rinadi.",
+        "keywords": [
+          "Koriolis",
+          "aylanuvchi sanoq sistemasi",
+          "inersiya kuchi",
+          "siklon",
+          "Coriolis"
+        ],
+        "theory": "Aylanayotgan platformada turgan kuzatuvchi uchun erkin uchayotgan shar to'g'ri yo'ldan chetga buriladi. Tashqaridan qaragan odam esa sharning to'g'ri chiziq bo'ylab ketayotganini, platforma uning ostida burilayotganini ko'radi.\n\nAylanuvchi sanoq sistemasida shu burilishni tushuntirish uchun **Koriolis kuchi** kiritiladi. U inersiya kuchi: uni boshqa jism hosil qilmaydi, u faqat sanoq sistemasi aylangani uchun paydo bo'ladi.\n\nKoriolis tezlanishi burchak tezlikka va jismning platformaga nisbatan tezligiga proporsional hamda tezlikka perpendikulyar. Shu sababli u tezlik modulini o'zgartirmaydi, faqat yo'nalishni buradi. Platforma soat miliga teskari aylansa, jism o'ngga og'adi.\n\nYer sekin aylangani uchun effekt kundalik masofalarda sezilmaydi, lekin yuzlab kilometrlarda hal qiluvchi bo'ladi.\n\n### Hayotiy misol\nShimoliy yarimsharda shamollar o'ngga og'adi, shuning uchun siklonlar soat miliga teskari aylanadi. Janubiy yarimsharda esa hammasi aksincha. Vannadagi suv girdobi bunga aloqador emas: unda effekt juda kichik.",
+        "formulas": [
+          {
+            "latex": "a_K = 2 \\omega v",
+            "label": "Koriolis tezlanishi (v aylanish o'qiga tik)"
+          },
+          {
+            "latex": "\\vec{F}_K = -2m\\, \\vec{\\omega} \\times \\vec{v}",
+            "label": "Koriolis kuchi"
+          },
+          {
+            "latex": "s = \\omega R \\cdot \\frac{R}{v}",
+            "label": "Platforma chetidagi og'ish yoyi"
+          },
+          {
+            "latex": "t = \\frac{R}{v}",
+            "label": "Chetga yetish vaqti"
+          }
+        ],
+        "sim": {
+          "demoType": "orbit",
+          "accent": "#3B82F6",
+          "formula": "a_K = 2 \\omega v",
+          "paramA": {
+            "key": "omega",
+            "label": "Burchak tezlik ω",
+            "unit": "rad/s",
+            "min": 0,
+            "max": 3,
+            "step": 0.05,
+            "value": 1
+          },
+          "paramB": {
+            "key": "v",
+            "label": "Shar tezligi v",
+            "unit": "m/s",
+            "min": 0.5,
+            "max": 10,
+            "step": 0.1,
+            "value": 2
+          }
+        }
       }
     ]
   },
@@ -939,6 +1229,234 @@
             "max": 180,
             "step": 1,
             "value": 90
+          }
+        }
+      },
+      {
+        "code": "2.9",
+        "slug": "havo-qarshiligi-va-chegaraviy-tezlik",
+        "order": 9,
+        "titleUz": "Havo qarshiligi va chegaraviy tezlik",
+        "titleEn": "Air drag and terminal velocity",
+        "difficulty": "ORTA",
+        "summary": "Tezlik ortgan sari havo qarshiligi ham ortadi va og'irlik kuchiga tenglashganda tushish tekis bo'ladi.",
+        "keywords": [
+          "havo qarshiligi",
+          "chegaraviy tezlik",
+          "parashyut",
+          "qarshilik koeffitsiyenti",
+          "terminal velocity"
+        ],
+        "theory": "Havoda tushayotgan jismga pastga og'irlik kuchi, yuqoriga havo qarshiligi ta'sir qiladi. Katta tezliklarda qarshilik kuchi tezlikning **kvadratiga** proporsional.\n\nTushishning boshida tezlik kichik, qarshilik ham kichik va jism deyarli erkin tushadi. Tezlik ortgan sari qarshilik kuchayadi, tezlanish esa kamayadi. Qarshilik og'irlik kuchiga tenglashganda tezlanish nolga aylanadi va jism o'zgarmas tezlik bilan tushadi. Bu tezlik **chegaraviy tezlik** deyiladi.\n\nChegaraviy tezlik massaning kvadrat ildiziga to'g'ri, ko'ndalang yuzaning kvadrat ildiziga teskari proporsional. Shuning uchun havoda og'ir va ixcham jism yengil va yoyiq jismdan tezroq tushadi.\n\n### Hayotiy misol\nParashyutchi ochilmagan parashyut bilan taxminan 50–60 m/s tezlikda tushadi. Yuzasi 40–50 m² li gumbaz ochilgach, chegaraviy tezlik 5–6 m/s gacha kamayadi — bu bir yarim metrdan sakragandek qo'nish degani.",
+        "formulas": [
+          {
+            "latex": "F_q = \\frac{C \\rho S v^2}{2}",
+            "label": "Havo qarshiligi kuchi"
+          },
+          {
+            "latex": "v_{ch} = \\sqrt{\\frac{2 m g}{C \\rho S}}",
+            "label": "Chegaraviy tezlik"
+          },
+          {
+            "latex": "m a = m g - F_q",
+            "label": "Harakat tenglamasi"
+          }
+        ],
+        "sim": {
+          "demoType": "motion",
+          "accent": "#EF4444",
+          "formula": "v_{ch} = \\sqrt{\\frac{2 m g}{C \\rho S}}",
+          "paramA": {
+            "key": "m",
+            "label": "Massa m",
+            "unit": "kg",
+            "min": 40,
+            "max": 150,
+            "step": 1,
+            "value": 80
+          },
+          "paramB": {
+            "key": "S",
+            "label": "Ko'ndalang yuza S",
+            "unit": "m²",
+            "min": 0.5,
+            "max": 60,
+            "step": 0.5,
+            "value": 0.5
+          }
+        }
+      },
+      {
+        "code": "2.10",
+        "slug": "liftdagi-vazn-va-vaznsizlik",
+        "order": 10,
+        "titleUz": "Liftdagi vazn va vaznsizlik",
+        "titleEn": "Weight in an elevator and weightlessness",
+        "difficulty": "ORTA",
+        "summary": "Lift tezlansa vazn ortadi, tormozlansa kamayadi, erkin tushsa yo'qoladi.",
+        "keywords": [
+          "vazn",
+          "vaznsizlik",
+          "yuklanish",
+          "lift",
+          "weightlessness"
+        ],
+        "theory": "Vazn — jismning tayanchga yoki osmaga ta'sir kuchi. U og'irlik kuchidan farq qiladi: og'irlik kuchi har doim mg, vazn esa tayanch qanday harakatlanayotganiga bog'liq.\n\nLift yuqoriga qo'zg'alayotganda tezlanish yuqoriga yo'nalgan va vazn mg dan katta bo'ladi. O'zgarmas tezlikda, u qanchalik katta bo'lmasin, vazn mg ga teng. Yuqoridagi qavat oldida tormozlanganda tezlanish pastga yo'naladi va vazn kamayadi.\n\nTezlanish pastga yo'nalib, g ga tenglashsa, tayanch jismga umuman ta'sir qilmaydi: **vaznsizlik** boshlanadi. Bunda og'irlik kuchi yo'qolmaydi, u jism va tayanchni birgalikda, bir xil tezlanish bilan harakatlantiradi.\n\n### Hayotiy misol\nOrbitadagi kosmonavtlar vaznsiz, garchi u yerda og'irlik kuchi Yerdagining 90 foizicha bo'lsa ham. Stansiya va uning ichidagilar Yer atrofida birga «tushib» yuradi, shuning uchun hech narsa polga bosmaydi.",
+        "formulas": [
+          {
+            "latex": "P = m(g + a)",
+            "label": "Tezlanish yuqoriga"
+          },
+          {
+            "latex": "P = m(g - a)",
+            "label": "Tezlanish pastga"
+          },
+          {
+            "latex": "a = g \\Rightarrow P = 0",
+            "label": "Vaznsizlik sharti"
+          },
+          {
+            "latex": "n = \\frac{P}{mg}",
+            "label": "Yuklanish"
+          }
+        ],
+        "sim": {
+          "demoType": "vector",
+          "accent": "#EF4444",
+          "formula": "P = m(g + a)",
+          "paramA": {
+            "key": "m",
+            "label": "Yuk massasi m",
+            "unit": "kg",
+            "min": 1,
+            "max": 100,
+            "step": 1,
+            "value": 60
+          },
+          "paramB": {
+            "key": "a",
+            "label": "Tezlanish moduli a",
+            "unit": "m/s²",
+            "min": 0.2,
+            "max": 9.8,
+            "step": 0.1,
+            "value": 2
+          }
+        }
+      },
+      {
+        "code": "2.11",
+        "slug": "atvud-mashinasi",
+        "order": 11,
+        "titleUz": "Atvud mashinasi",
+        "titleEn": "Atwood machine",
+        "difficulty": "ORTA",
+        "summary": "Blok orqali o'tgan ipga osilgan ikki yuk: tezlanish massalar farqiga bog'liq.",
+        "keywords": [
+          "Atvud mashinasi",
+          "ip tarangligi",
+          "blok",
+          "ikki yuk",
+          "Atwood"
+        ],
+        "theory": "Atvud mashinasi — qo'zg'almas blokdan o'tkazilgan ip va uning uchlariga osilgan ikki yukdan iborat qurilma. Uni 1784-yilda ingliz fizigi Jorj Atvud Nyutonning ikkinchi qonunini tekshirish uchun yaratgan.\n\nIp cho'zilmasa, ikkala yuk bir xil modulli tezlanish bilan harakatlanadi: og'iri pastga, yengili yuqoriga. Harakatni massalar **farqi**ga ta'sir qiluvchi og'irlik kuchi yuzaga keltiradi, inersiyani esa ikkala massa **yig'indisi** belgilaydi.\n\nMassalar teng bo'lsa, tezlanish nolga teng va sistema tinch turadi yoki tekis harakatlanadi. Farq kichik bo'lsa, tezlanish ham kichik bo'ladi — erkin tushishni «sekinlashtirib» o'lchash mumkin.\n\nIp tarangligi har doim ikki yukning og'irliklari orasida bo'ladi: yengil yuknikidan katta, og'ir yuknikidan kichik.\n\n### Hayotiy misol\nLift kabinasi og'ir posangi bilan muvozanatlanadi. Dvigatel butun kabinani emas, faqat kabina va posangi orasidagi farqni ko'taradi, shuning uchun energiya ancha tejaladi.",
+        "formulas": [
+          {
+            "latex": "a = g \\frac{m_2 - m_1}{m_1 + m_2}",
+            "label": "Yuklar tezlanishi"
+          },
+          {
+            "latex": "T = \\frac{2 m_1 m_2 g}{m_1 + m_2}",
+            "label": "Ip tarangligi"
+          },
+          {
+            "latex": "m_2 g - T = m_2 a",
+            "label": "Pastga tushuvchi yuk uchun"
+          },
+          {
+            "latex": "T - m_1 g = m_1 a",
+            "label": "Ko'tariluvchi yuk uchun"
+          }
+        ],
+        "sim": {
+          "demoType": "motion",
+          "accent": "#EF4444",
+          "formula": "a = g \\frac{m_2 - m_1}{m_1 + m_2}",
+          "paramA": {
+            "key": "m2",
+            "label": "Ikkinchi yuk m2",
+            "unit": "kg",
+            "min": 0.5,
+            "max": 10,
+            "step": 0.1,
+            "value": 3
+          },
+          "paramB": {
+            "key": "m1",
+            "label": "Birinchi yuk m1",
+            "unit": "kg",
+            "min": 0.5,
+            "max": 10,
+            "step": 0.1,
+            "value": 2
+          }
+        }
+      },
+      {
+        "code": "2.12",
+        "slug": "avtomobilning-burilishdagi-harakati",
+        "order": 12,
+        "titleUz": "Avtomobilning burilishdagi harakati",
+        "titleEn": "Car on a curve",
+        "difficulty": "ORTA",
+        "summary": "Burilishda markazga intiluvchi kuchni ishqalanish va yo'l qiyaligi beradi.",
+        "keywords": [
+          "burilish",
+          "ishqalanish",
+          "yo'l qiyaligi",
+          "xavfsiz tezlik",
+          "banked curve"
+        ],
+        "theory": "Avtomobil burilishda aylana yoyi bo'ylab harakatlanadi, demak unga markazga yo'nalgan kuch kerak. Gorizontal yo'lda bu kuchni faqat shinalarning yo'l bilan ishqalanishi beradi.\n\nKerakli kuch tezlik **kvadratiga** proporsional: tezlik ikki marta ortsa, kuch to'rt marta ortadi. Ishqalanish esa cheklangan. Tezlik chegaradan oshsa, ishqalanish yetmay qoladi va avtomobil burilishning tashqi tomoniga sirpanib chiqadi. Mashhur «markazdan qochuvchi kuch» avtomobilni itarmaydi — u shunchaki to'g'ri ketishda davom etadi.\n\nYo'l qiyaroq qilib qurilsa, tayanch reaksiyasining gorizontal qismi ham markazga tortadi va xavfsiz tezlik ortadi. Maxsus bitta tezlikda ishqalanish umuman kerak bo'lmaydi.\n\nChegaraviy tezlik avtomobil massasiga bog'liq emas.\n\n### Hayotiy misol\nQuruq asfaltda ishqalanish koeffitsiyenti 0,7–0,8, muzda esa 0,1 atrofida. Shuning uchun muzlagan burilishda xavfsiz tezlik quruq yo'ldagidan qariyb uch marta kichik.",
+        "formulas": [
+          {
+            "latex": "F_m = \\frac{m v^2}{r}",
+            "label": "Markazga intiluvchi kuch"
+          },
+          {
+            "latex": "v_{max} = \\sqrt{\\mu g r}",
+            "label": "Gorizontal yo'ldagi chegaraviy tezlik"
+          },
+          {
+            "latex": "v_{max} = \\sqrt{g r \\frac{\\mu + \\tan\\theta}{1 - \\mu \\tan\\theta}}",
+            "label": "Qiya yo'ldagi chegaraviy tezlik"
+          },
+          {
+            "latex": "\\tan\\theta_0 = \\frac{v^2}{g r}",
+            "label": "Ishqalanish kerak bo'lmaydigan qiyalik"
+          }
+        ],
+        "sim": {
+          "demoType": "orbit",
+          "accent": "#EF4444",
+          "formula": "v_{max} = \\sqrt{\\mu g r}",
+          "paramA": {
+            "key": "v",
+            "label": "Tezlik v",
+            "unit": "m/s",
+            "min": 1,
+            "max": 50,
+            "step": 0.5,
+            "value": 15
+          },
+          "paramB": {
+            "key": "r",
+            "label": "Burilish radiusi r",
+            "unit": "m",
+            "min": 10,
+            "max": 200,
+            "step": 1,
+            "value": 50
           }
         }
       }
@@ -1713,6 +2231,176 @@
             "value": 30
           }
         }
+      },
+      {
+        "code": "4.8",
+        "slug": "reaktiv-harakat-va-raketa",
+        "order": 8,
+        "titleUz": "Reaktiv harakat va raketa",
+        "titleEn": "Jet propulsion and rockets",
+        "difficulty": "QIYIN",
+        "summary": "Raketa gazni orqaga otib tezlashadi: Siolkovskiy formulasi.",
+        "keywords": [
+          "reaktiv harakat",
+          "raketa",
+          "Siolkovskiy",
+          "tortish kuchi",
+          "rocket equation"
+        ],
+        "theory": "Raketa o'zidan orqaga katta tezlikda gaz otadi. Impuls saqlanish qonuniga ko'ra gaz olgan impulsga teng, lekin qarama-qarshi impulsni raketaning o'zi oladi. Itarilish uchun atrofda havo kerak emas, shuning uchun raketa bo'shliqda ham tezlashadi.\n\nYoqilg'i yongan sari raketa yengillashadi va xuddi shu tortish kuchi uni tobora kattaroq tezlanish bilan tezlatadi. Shu sababli oxirgi tezlik yoqilg'i massasiga chiziqli emas, **logarifmik** bog'langan. Bu bog'lanishni Konstantin Siolkovskiy topgan.\n\nFormuladan ikki xulosa chiqadi: gazning chiqish tezligini oshirish juda foydali, yoqilg'ini ko'paytirish esa borgan sari kam samara beradi. Orbitaga chiqish uchun raketa massasining taxminan 90 foizi yoqilg'i bo'lishi kerak. Shu qiyinchilikni yengish uchun raketalar **pog'onali** qilib quriladi.\n\n### Hayotiy misol\nShishirilgan sharni qo'yib yuborsangiz, u havoni orqaga otib, xona bo'ylab uchadi. Kalmar ham suvni oqim qilib otib, xuddi shunday suzadi.",
+        "formulas": [
+          {
+            "latex": "\\Delta v = u \\ln \\frac{m_0}{m}",
+            "label": "Siolkovskiy formulasi"
+          },
+          {
+            "latex": "F = u \\frac{\\Delta m}{\\Delta t}",
+            "label": "Reaktiv tortish kuchi"
+          },
+          {
+            "latex": "m v = m_g u",
+            "label": "Impuls saqlanishi (kichik portsiya uchun)"
+          }
+        ],
+        "sim": {
+          "demoType": "motion",
+          "accent": "#8B5CF6",
+          "formula": "\\Delta v = u \\ln \\frac{m_0}{m}",
+          "paramA": {
+            "key": "u",
+            "label": "Gaz chiqish tezligi u",
+            "unit": "m/s",
+            "min": 500,
+            "max": 4500,
+            "step": 50,
+            "value": 3000
+          },
+          "paramB": {
+            "key": "k",
+            "label": "Massalar nisbati m0/m",
+            "unit": "",
+            "min": 1.1,
+            "max": 20,
+            "step": 0.1,
+            "value": 5
+          }
+        }
+      },
+      {
+        "code": "4.9",
+        "slug": "nyuton-beshigi",
+        "order": 9,
+        "titleUz": "Nyuton beshigi",
+        "titleEn": "Newton's cradle",
+        "difficulty": "OSON",
+        "summary": "Nechta shar urilsa, qarshi tomondan shuncha shar ko'tariladi: impuls va energiya birga saqlanadi.",
+        "keywords": [
+          "Nyuton beshigi",
+          "elastik zarba",
+          "impuls",
+          "energiya",
+          "Newton's cradle"
+        ],
+        "theory": "Nyuton beshigi — bir qatorga osilgan, bir-biriga tegib turgan bir xil po'lat sharlar. Chetdagi sharni ko'tarib qo'yib yuborsangiz, u qatorga uriladi va to'xtaydi, qarshi tomondagi shar esa xuddi shunday balandlikka ko'tariladi. O'rtadagilar deyarli qimirlamaydi.\n\nNega bitta shar urilganda ikkita shar yarim tezlik bilan uchib chiqmaydi? Bunda impuls saqlanardi, lekin kinetik energiya ikki marta kamayib qolardi. Elastik zarbada **impuls va kinetik energiya birga** saqlanishi kerak. Ikkala shart faqat urilgan sharlar soni chiqqan sharlar soniga teng bo'lganda bajariladi.\n\nZarba qator bo'ylab siqilish to'lqini ko'rinishida juda tez uzatiladi. Haqiqiy asbobda har zarbada energiyaning kichik qismi tovush va issiqlikka aylanadi, shuning uchun tebranish asta-sekin so'nadi.\n\n### Hayotiy misol\nBilyardda to'g'ri urilgan oq shar to'xtab, oldidagi shar uning tezligi bilan ketadi. Temir yo'lda manyovr paytida turtki vagonlar qatoridan xuddi shunday uzatiladi.",
+        "formulas": [
+          {
+            "latex": "n m v = n' m v'",
+            "label": "Impuls saqlanishi"
+          },
+          {
+            "latex": "\\frac{n m v^2}{2} = \\frac{n' m v'^2}{2}",
+            "label": "Kinetik energiya saqlanishi"
+          },
+          {
+            "latex": "v = \\sqrt{2 g l (1 - \\cos\\alpha)}",
+            "label": "Urilish tezligi"
+          },
+          {
+            "latex": "n' = n",
+            "label": "Ikkala shartning yechimi"
+          }
+        ],
+        "sim": {
+          "demoType": "motion",
+          "accent": "#8B5CF6",
+          "formula": "v = \\sqrt{2 g l (1 - \\cos\\alpha)}",
+          "paramA": {
+            "key": "alpha",
+            "label": "Og'dirish burchagi α",
+            "unit": "°",
+            "min": 5,
+            "max": 60,
+            "step": 1,
+            "value": 35
+          },
+          "paramB": {
+            "key": "n",
+            "label": "Ko'tarilgan sharlar soni n",
+            "unit": "",
+            "min": 1,
+            "max": 4,
+            "step": 1,
+            "value": 1
+          }
+        }
+      },
+      {
+        "code": "4.10",
+        "slug": "ballistik-mayatnik",
+        "order": 10,
+        "titleUz": "Ballistik mayatnik",
+        "titleEn": "Ballistic pendulum",
+        "difficulty": "ORTA",
+        "summary": "O'q tezligini mayatnik ko'tarilgan balandlikdan topish usuli.",
+        "keywords": [
+          "ballistik mayatnik",
+          "noelastik zarba",
+          "o'q tezligi",
+          "impuls saqlanishi",
+          "ballistic pendulum"
+        ],
+        "theory": "Ballistik mayatnik — o'q tezligini soat va chizg'ichsiz deyarli bir zarbada o'lchash usuli. O'q ipga osilgan og'ir yog'och bo'lakka kirib qoladi va ular birga ko'tariladi. Ko'tarilish balandligidan o'q tezligi topiladi.\n\nMasalaning nozik joyi — har bosqichda boshqa qonun ishlashi. **Zarba paytida** impuls saqlanadi, mexanik energiya esa saqlanmaydi: uning 99 foizidan ko'pi yog'ochni teshish va qizdirishga ketadi. **Zarbadan keyin** aksincha, o'q kirgan bo'lak ko'tarilayotganda mexanik energiya saqlanadi.\n\nAgar energiya saqlanish qonunini butun jarayonga qo'llasangiz, tezlik o'nlab marta noto'g'ri chiqadi. Bu fizikada eng ko'p uchraydigan xatolardan biri.\n\n### Hayotiy misol\nIngliz muhandisi Benjamin Robins 1742-yilda shu usul bilan miltiq o'qi tezligini birinchi marta aniq o'lchagan. Bugun elektron datchiklar bor, lekin tajriba universitet laboratoriyalarida hali ham bajariladi.",
+        "formulas": [
+          {
+            "latex": "m v = (m + M) V",
+            "label": "Zarba: impuls saqlanadi"
+          },
+          {
+            "latex": "\\frac{(m+M)V^2}{2} = (m+M) g h",
+            "label": "Ko'tarilish: energiya saqlanadi"
+          },
+          {
+            "latex": "v = \\frac{m + M}{m} \\sqrt{2 g h}",
+            "label": "O'q tezligi"
+          },
+          {
+            "latex": "\\frac{Q}{E_k} = \\frac{M}{m + M}",
+            "label": "Issiqlikka aylangan ulush"
+          }
+        ],
+        "sim": {
+          "demoType": "motion",
+          "accent": "#8B5CF6",
+          "formula": "v = \\frac{m + M}{m} \\sqrt{2 g h}",
+          "paramA": {
+            "key": "v",
+            "label": "O'q tezligi v",
+            "unit": "m/s",
+            "min": 50,
+            "max": 800,
+            "step": 10,
+            "value": 400
+          },
+          "paramB": {
+            "key": "m",
+            "label": "O'q massasi m",
+            "unit": "g",
+            "min": 1,
+            "max": 20,
+            "step": 0.5,
+            "value": 9
+          }
+        }
       }
     ]
   },
@@ -2125,6 +2813,122 @@
             "max": 20,
             "step": 0.1,
             "value": 2
+          }
+        }
+      },
+      {
+        "code": "5.8",
+        "slug": "qiyalikdan-dumalash",
+        "order": 8,
+        "titleUz": "Qiyalikdan dumalash",
+        "titleEn": "Rolling down an incline",
+        "difficulty": "ORTA",
+        "summary": "Dumalovchi jism sirpanuvchidan sekinroq tushadi: energiyaning bir qismi aylanishga ketadi.",
+        "keywords": [
+          "dumalash",
+          "inersiya momenti",
+          "aylanish energiyasi",
+          "qiyalik",
+          "rolling"
+        ],
+        "theory": "Jism qiyalikdan sirpanmasdan dumalaganda uning potensial energiyasi ikki xil harakatga taqsimlanadi: ilgarilanma va aylanma. Aylanishga ketgan ulush qancha katta bo'lsa, jism shuncha sekin tushadi.\n\nUlush massaga ham, radiusga ham bog'liq emas, faqat **shaklga** bog'liq. Uni shakl koeffitsiyenti ifodalaydi: shar uchun 0,4, disk uchun 0,5, halqa uchun 1. Shuning uchun poygada shar diskni, disk esa halqani doim ortda qoldiradi. Ishqalanishsiz sirpanuvchi jism hammasidan tez.\n\nDumalashni ishqalanish kuchi ta'minlaydi, ammo sirpanish bo'lmagani uchun u energiyani issiqlikka aylantirmaydi. Qiyalik juda tik bo'lib, ishqalanish yetmasa, jism dumalash o'rniga qisman sirpana boshlaydi.\n\n### Hayotiy misol\nBir xil ikki bankadan biriga suyuq sho'rva, ikkinchisiga quyuq pyure solib qiyalikdan dumalating. Suyuqlik banka bilan birga aylanmaydi, shuning uchun sho'rvali banka oldinroq yetib keladi.",
+        "formulas": [
+          {
+            "latex": "a = \\frac{g \\sin\\theta}{1 + \\beta}",
+            "label": "Dumalashdagi tezlanish"
+          },
+          {
+            "latex": "I = \\beta m r^2",
+            "label": "Inersiya momenti"
+          },
+          {
+            "latex": "m g h = \\frac{m v^2}{2} + \\frac{I \\omega^2}{2}",
+            "label": "Energiya saqlanishi"
+          },
+          {
+            "latex": "\\mu \\ge \\frac{\\beta}{1 + \\beta} \\tan\\theta",
+            "label": "Sirpanmaslik sharti"
+          }
+        ],
+        "sim": {
+          "demoType": "motion",
+          "accent": "#06B6D4",
+          "formula": "a = \\frac{g \\sin\\theta}{1 + \\beta}",
+          "paramA": {
+            "key": "theta",
+            "label": "Qiyalik burchagi θ",
+            "unit": "°",
+            "min": 2,
+            "max": 45,
+            "step": 1,
+            "value": 20
+          },
+          "paramB": {
+            "key": "beta",
+            "label": "Shakl koeffitsiyenti β",
+            "unit": "",
+            "min": 0,
+            "max": 1,
+            "step": 0.05,
+            "value": 0.5
+          }
+        }
+      },
+      {
+        "code": "5.9",
+        "slug": "maksvell-mayatnigi",
+        "order": 9,
+        "titleUz": "Maksvell mayatnigi",
+        "titleEn": "Maxwell's wheel",
+        "difficulty": "QIYIN",
+        "summary": "Ipga o'ralgan disk juda sekin tushib, yana ko'tariladi: energiya aylanishga o'tadi.",
+        "keywords": [
+          "Maksvell mayatnigi",
+          "yo-yo",
+          "aylanma energiya",
+          "ip tarangligi",
+          "Maxwell wheel"
+        ],
+        "theory": "Maksvell mayatnigi — ingichka o'qqa kiydirilgan og'ir disk. O'qqa ip o'raladi va disk qo'yib yuboriladi: u ipdan yozilib tushadi, pastga yetgach esa inersiya bilan ipni qayta o'rab, yuqoriga ko'tariladi.\n\nDisk erkin tushgan jismga qaraganda o'nlab marta sekin harakatlanadi. Sababi shuki, o'q ingichka bo'lgani uchun kichik ilgarilanma tezlikka juda katta burchak tezlik mos keladi va potensial energiyaning deyarli hammasi **aylanma harakatga** o'tadi.\n\nTezlanish disk radiusining o'q radiusiga nisbatiga bog'liq. Nisbat qancha katta bo'lsa, tushish shuncha sekin. Ip tarangligi og'irlik kuchidan ozgina kichik va tushishda ham, ko'tarilishda ham bir xil: ikkala holda tezlanish pastga yo'nalgan.\n\n### Hayotiy misol\nYo-yo o'yinchog'i aynan Maksvell mayatnigidir. O'yinchi har safar ipni ozgina tortib, havo qarshiligi va ishqalanishga ketgan energiyani qaytaradi, shuning uchun u to'xtamaydi.",
+        "formulas": [
+          {
+            "latex": "a = \\frac{g}{1 + \\frac{I}{m r^2}}",
+            "label": "Tushish tezlanishi"
+          },
+          {
+            "latex": "I = \\frac{m R^2}{2}",
+            "label": "Disk inersiya momenti"
+          },
+          {
+            "latex": "T = m (g - a)",
+            "label": "Ip tarangligi"
+          },
+          {
+            "latex": "m g h = \\frac{m v^2}{2} + \\frac{I \\omega^2}{2}",
+            "label": "Energiya saqlanishi"
+          }
+        ],
+        "sim": {
+          "demoType": "motion",
+          "accent": "#06B6D4",
+          "formula": "a = \\frac{g}{1 + \\frac{I}{m r^2}}",
+          "paramA": {
+            "key": "r",
+            "label": "O'q radiusi r",
+            "unit": "mm",
+            "min": 2,
+            "max": 20,
+            "step": 0.5,
+            "value": 5
+          },
+          "paramB": {
+            "key": "R",
+            "label": "Disk radiusi R",
+            "unit": "cm",
+            "min": 3,
+            "max": 15,
+            "step": 0.5,
+            "value": 6
           }
         }
       }
@@ -2777,6 +3581,400 @@
             "value": 3
           }
         }
+      },
+      {
+        "code": "6.12",
+        "slug": "boglangan-mayatniklar",
+        "order": 12,
+        "titleUz": "Bog'langan mayatniklar",
+        "titleEn": "Coupled pendulums",
+        "difficulty": "QIYIN",
+        "summary": "Prujina bilan bog'langan ikki mayatnik energiyani navbatma-navbat bir-biriga uzatadi.",
+        "keywords": [
+          "bog'langan tebranish",
+          "energiya uzatilishi",
+          "normal modalar",
+          "bienie",
+          "coupled oscillators"
+        ],
+        "theory": "Ikki bir xil mayatnik kuchsiz prujina bilan bog'langan. Birini og'dirib qo'yib yuborsangiz, u asta-sekin to'xtaydi, ikkinchisi esa tebranib ketadi. Keyin hammasi teskari takrorlanadi: energiya u tomondan bu tomonga ko'chib yuradi.\n\nSistemaning ikkita alohida, «sof» tebranish turi bor — ular **normal modalar** deyiladi. Birinchisida mayatniklar birga tebranadi, prujina cho'zilmaydi va chastota yakka mayatniknikiga teng. Ikkinchisida ular qarama-qarshi tebranadi, prujina yordam beradi va chastota yuqoriroq bo'ladi.\n\nBitta mayatnikni og'dirish ikkala modani teng qo'zg'atadi. Chastotalari ozgina farq qilgani uchun ularning yig'indisi navbatma-navbat kuchayib va susayib turadi. Prujina qattiqroq bo'lsa, energiya tezroq ko'chadi.\n\n### Hayotiy misol\nMolekuladagi atomlar ham prujina bilan bog'langandek tebranadi va energiyani bir-biriga uzatadi. Bitta ipga osilgan ikki arg'imchoqdan birini uchirsangiz, birozdan keyin ikkinchisi ham tebrana boshlaydi.",
+        "formulas": [
+          {
+            "latex": "\\omega_1 = \\sqrt{\\frac{g}{l}}",
+            "label": "Birga tebranish (sinfaz moda)"
+          },
+          {
+            "latex": "\\omega_2 = \\sqrt{\\frac{g}{l} + \\frac{2k}{m}}",
+            "label": "Qarama-qarshi tebranish"
+          },
+          {
+            "latex": "x_1 = A \\cos\\frac{\\omega_2 - \\omega_1}{2}t \\cdot \\cos\\frac{\\omega_1 + \\omega_2}{2}t",
+            "label": "Birinchi mayatnik"
+          },
+          {
+            "latex": "\\tau = \\frac{\\pi}{\\omega_2 - \\omega_1}",
+            "label": "Energiya to'liq ko'chadigan vaqt"
+          }
+        ],
+        "sim": {
+          "demoType": "wave",
+          "accent": "#10B981",
+          "formula": "\\omega_1 = \\sqrt{\\frac{g}{l}}",
+          "paramA": {
+            "key": "l",
+            "label": "Mayatnik uzunligi l",
+            "unit": "m",
+            "min": 0.3,
+            "max": 3,
+            "step": 0.1,
+            "value": 1
+          },
+          "paramB": {
+            "key": "k",
+            "label": "Prujina bikrligi k",
+            "unit": "N/m",
+            "min": 0.5,
+            "max": 10,
+            "step": 0.1,
+            "value": 2
+          }
+        }
+      },
+      {
+        "code": "6.13",
+        "slug": "qosh-mayatnik-va-xaos",
+        "order": 13,
+        "titleUz": "Qo'sh mayatnik va xaos",
+        "titleEn": "Double pendulum and chaos",
+        "difficulty": "QIYIN",
+        "summary": "Boshlang'ich burchakdagi 0,1° farq bir necha sekundda butunlay boshqa harakatga olib keladi.",
+        "keywords": [
+          "xaos",
+          "qo'sh mayatnik",
+          "boshlang'ich shart",
+          "kapalak effekti",
+          "double pendulum"
+        ],
+        "theory": "Qo'sh mayatnik — bir mayatnik uchiga osilgan ikkinchi mayatnik. Tuzilishi juda sodda, harakat qonunlari ham aniq, lekin katta burchaklarda uning harakatini uzoq muddatga oldindan aytib bo'lmaydi.\n\nSahnada ikkita qo'sh mayatnik deyarli bir xil holatdan boshlaydi: farq bor-yo'g'i 0,1°. Dastlab ular birga harakatlanadi, keyin yo'llari keskin ajraladi. Bunday hodisa **deterministik xaos** deyiladi: tasodif yo'q, ammo kichik xato vaqt o'tishi bilan eksponensial o'sadi.\n\nKichik burchaklarda xaos yo'qoladi va harakat ikki oddiy tebranishning yig'indisiga aylanadi. Demak, xaos energiya yetarlicha katta bo'lgandagina paydo bo'ladi.\n\nHarakat qanchalik chalkash ko'rinmasin, ishqalanish bo'lmasa, to'liq mexanik energiya saqlanadi.\n\n### Hayotiy misol\nOb-havo ham xaotik sistema. Shuning uchun uch kunlik prognoz ishonchli, bir oylik aniq prognoz esa superkompyuterda ham imkonsiz: o'lchashdagi mayda xatolar juda tez kattalashadi.",
+        "formulas": [
+          {
+            "latex": "\\delta(t) \\approx \\delta_0 e^{\\lambda t}",
+            "label": "Farqning o'sishi (Lyapunov)"
+          },
+          {
+            "latex": "E = E_k + E_p",
+            "label": "Saqlanadigan to'liq energiya"
+          },
+          {
+            "latex": "E_p = m g l (3 - 2\\cos\\theta_1 - \\cos\\theta_2)",
+            "label": "Potensial energiya (teng massa va uzunlik)"
+          }
+        ],
+        "sim": {
+          "demoType": "motion",
+          "accent": "#10B981",
+          "formula": "E_p = m g l (3 - 2\\cos\\theta_1 - \\cos\\theta_2)",
+          "paramA": {
+            "key": "th1",
+            "label": "Birinchi burchak θ1",
+            "unit": "°",
+            "min": 5,
+            "max": 175,
+            "step": 1,
+            "value": 120
+          },
+          "paramB": {
+            "key": "th2",
+            "label": "Ikkinchi burchak θ2",
+            "unit": "°",
+            "min": -175,
+            "max": 175,
+            "step": 1,
+            "value": 150
+          }
+        }
+      },
+      {
+        "code": "6.14",
+        "slug": "lissaju-shakllari",
+        "order": 14,
+        "titleUz": "Lissaju shakllari",
+        "titleEn": "Lissajous figures",
+        "difficulty": "ORTA",
+        "summary": "Ikki o'zaro perpendikulyar tebranish qo'shilganda chiziladigan yopiq egri chiziqlar.",
+        "keywords": [
+          "Lissaju",
+          "tebranishlarni qo'shish",
+          "ossillograf",
+          "faza",
+          "Lissajous"
+        ],
+        "theory": "Nuqta bir vaqtda gorizontal va vertikal garmonik tebranishda qatnashsa, uning izi Lissaju shakli deb ataladigan egri chiziqni chizadi. Shakl ikki narsaga bog'liq: chastotalar nisbati va fazalar farqiga.\n\nChastotalar teng bo'lsa, faza farqiga qarab to'g'ri chiziq, ellips yoki aylana hosil bo'ladi. Nisbat 1:2 bo'lsa, sakkiz raqamiga o'xshash shakl, 2:3 yoki 3:4 da esa murakkab to'r chiqadi.\n\nNisbat butun sonlar nisbati bo'lsa, egri chiziq **yopiladi** va qayta-qayta takrorlanadi. Shaklning gorizontal va vertikal chetlarga tegish nuqtalarini sanab, chastotalar nisbatini darhol aniqlash mumkin.\n\nFaza farqi asta o'zgarsa, shakl fazoda aylanayotgandek ko'rinadi, garchi u tekislikda yotsa ham.\n\n### Hayotiy misol\nOssillografda noma'lum chastotani ma'lum generator bilan taqqoslash uchun Lissaju shaklidan foydalaniladi: shakl qotib turgan paytda chastotalar nisbati aniq butun sonlardan iborat bo'ladi. Lazerli shoularda ham shu shakllar chiziladi.",
+        "formulas": [
+          {
+            "latex": "x = A \\sin(2\\pi a t + \\delta)",
+            "label": "Gorizontal tebranish"
+          },
+          {
+            "latex": "y = A \\sin(2\\pi b t)",
+            "label": "Vertikal tebranish"
+          },
+          {
+            "latex": "\\frac{\\nu_x}{\\nu_y} = \\frac{a}{b}",
+            "label": "Chastotalar nisbati"
+          },
+          {
+            "latex": "x^2 + y^2 = A^2",
+            "label": "Teng chastota, faza farqi 90° — aylana"
+          }
+        ],
+        "sim": {
+          "demoType": "wave",
+          "accent": "#10B981",
+          "formula": "\\frac{\\nu_x}{\\nu_y} = \\frac{a}{b}",
+          "paramA": {
+            "key": "a",
+            "label": "Gorizontal chastota a",
+            "unit": "Hz",
+            "min": 1,
+            "max": 6,
+            "step": 1,
+            "value": 3
+          },
+          "paramB": {
+            "key": "b",
+            "label": "Vertikal chastota b",
+            "unit": "Hz",
+            "min": 1,
+            "max": 6,
+            "step": 1,
+            "value": 2
+          }
+        }
+      },
+      {
+        "code": "6.15",
+        "slug": "tovush-tepkisi",
+        "order": 15,
+        "titleUz": "Tovush tepkisi (aks sado)",
+        "titleEn": "Echo",
+        "difficulty": "OSON",
+        "summary": "To'siqdan qaytgan tovush: masofani qaytish vaqtidan topish.",
+        "keywords": [
+          "aks sado",
+          "exo",
+          "tovush tezligi",
+          "exolot",
+          "echo"
+        ],
+        "theory": "Tovush to'lqini qoya yoki devorga urilib qaytadi va biz uni aks sado sifatida eshitamiz. Tovush to'siqqa borib kelgani uchun u ikki baravar masofani bosadi.\n\nQuloq ikki tovushni ular orasida kamida 0,1 sekund o'tgandagina alohida eshitadi. Shuning uchun aks sado to'siq taxminan 17 metrdan uzoq bo'lganda seziladi. Yaqin devordan qaytgan tovush asosiy tovushga qo'shilib, uni faqat cho'zadi: bu hodisa **reverberatsiya** deyiladi.\n\nHavodagi tovush tezligi temperaturaga bog'liq: 0 °C da 331 m/s, 20 °C da 343 m/s. Issiq havoda molekulalar tezroq harakatlanadi va siqilish to'lqini ham tezroq tarqaladi.\n\n### Hayotiy misol\nKo'rshapalak ultratovush chiqarib, qaytgan sadodan hasharotning o'rnini topadi. Kema exoloti dengiz chuqurligini, ultratovush apparati esa ichki organlarning joylashuvini xuddi shu usulda aniqlaydi.",
+        "formulas": [
+          {
+            "latex": "t = \\frac{2d}{c}",
+            "label": "Sadoning qaytish vaqti"
+          },
+          {
+            "latex": "d = \\frac{c t}{2}",
+            "label": "To'siqqacha masofa"
+          },
+          {
+            "latex": "c = 331{,}3 \\sqrt{1 + \\frac{T}{273{,}15}}",
+            "label": "Havoda tovush tezligi (T — °C da)"
+          },
+          {
+            "latex": "d_{min} = \\frac{c \\cdot 0{,}1\\ \\text{s}}{2} \\approx 17\\ \\text{m}",
+            "label": "Alohida eshitish chegarasi"
+          }
+        ],
+        "sim": {
+          "demoType": "wave",
+          "accent": "#10B981",
+          "formula": "t = \\frac{2d}{c}",
+          "paramA": {
+            "key": "d",
+            "label": "To'siqqacha masofa d",
+            "unit": "m",
+            "min": 5,
+            "max": 500,
+            "step": 5,
+            "value": 170
+          },
+          "paramB": {
+            "key": "T",
+            "label": "Havo temperaturasi",
+            "unit": "°C",
+            "min": -30,
+            "max": 50,
+            "step": 1,
+            "value": 20
+          }
+        }
+      },
+      {
+        "code": "6.16",
+        "slug": "tovush-balandligi-va-tembri",
+        "order": 16,
+        "titleUz": "Tovush balandligi va tembri",
+        "titleEn": "Pitch and timbre",
+        "difficulty": "ORTA",
+        "summary": "Chastota tovush balandligini, obertonlar tarkibi esa tembrni belgilaydi.",
+        "keywords": [
+          "tovush balandligi",
+          "tembr",
+          "oberton",
+          "garmonika",
+          "timbre"
+        ],
+        "theory": "Musiqiy tovushning uchta asosiy belgisi bor. **Balandligi** asosiy chastotaga bog'liq: chastota katta bo'lsa, tovush ingichka. **Qattiqligi** tebranish amplitudasi bilan belgilanadi. **Tembri** esa ovozning «rangi» — skripka va nayni bir xil notada ham ajratib turadigan xususiyat.\n\nHaqiqiy tor yoki havo ustuni faqat bitta chastotada tebranmaydi. Asosiy ton bilan birga undan 2, 3, 4 va hokazo marta katta chastotali **obertonlar** ham hosil bo'ladi. Ularning nisbiy kuchi har bir asbobda har xil.\n\nObertonlar qo'shilganda to'lqin shakli o'zgaradi, ammo davri o'zgarmaydi. Shuning uchun quloq bir xil balandlikni, lekin boshqa tembrni eshitadi. Obertonsiz toza sinus tovush kamertondagidek «quruq» eshitiladi.\n\n### Hayotiy misol\nOrkestr sozlanishda «lya» notasi — 440 Hz dan foydalanadi. Hamma asbob bir xil balandlikda chalsa ham, ularni ko'zni yumib farqlash mumkin. Sintezator esa obertonlarni qo'shib, istalgan asbob ovozini yasaydi.",
+        "formulas": [
+          {
+            "latex": "T = \\frac{1}{\\nu}",
+            "label": "Tebranish davri"
+          },
+          {
+            "latex": "\\lambda = \\frac{c}{\\nu}",
+            "label": "To'lqin uzunligi"
+          },
+          {
+            "latex": "\\nu_n = n \\nu_1",
+            "label": "Obertonlar chastotasi"
+          },
+          {
+            "latex": "y = \\sum A_n \\sin(2\\pi n \\nu_1 t)",
+            "label": "Murakkab tovush"
+          }
+        ],
+        "sim": {
+          "demoType": "wave",
+          "accent": "#10B981",
+          "formula": "y = \\sum A_n \\sin(2\\pi n \\nu_1 t)",
+          "paramA": {
+            "key": "f",
+            "label": "Asosiy chastota ν",
+            "unit": "Hz",
+            "min": 100,
+            "max": 2000,
+            "step": 10,
+            "value": 440
+          },
+          "paramB": {
+            "key": "a2",
+            "label": "Ikkinchi garmonika ulushi",
+            "unit": "",
+            "min": 0,
+            "max": 1,
+            "step": 0.05,
+            "value": 0.5
+          }
+        }
+      },
+      {
+        "code": "6.17",
+        "slug": "dopler-effekti",
+        "order": 17,
+        "titleUz": "Dopler effekti",
+        "titleEn": "Doppler effect",
+        "difficulty": "ORTA",
+        "summary": "Manba yaqinlashganda tovush ingichkalashadi, uzoqlashganda yo'g'onlashadi.",
+        "keywords": [
+          "Dopler",
+          "chastota siljishi",
+          "harakatlanuvchi manba",
+          "tovush",
+          "Doppler"
+        ],
+        "theory": "Tez yordam mashinasi yaqinlashayotganda sirenasi ingichkaroq, uzoqlashayotganda yo'g'onroq eshitiladi. Bu Dopler effekti: manba yoki kuzatuvchi harakatlanganda qabul qilinadigan chastota o'zgaradi.\n\nHarakatlanayotgan manba har bir keyingi to'lqin frontini oldinroq nuqtadan chiqaradi. Uning oldida frontlar **zichlashadi** — to'lqin uzunligi qisqaradi va chastota ortadi. Orqasida esa frontlar siyraklashadi va chastota kamayadi.\n\nTovushning havodagi tezligi manba harakatidan o'zgarmaydi, o'zgaradigan narsa faqat to'lqin uzunligi. Manba tezligi tovush tezligiga yaqinlashganda oldingi frontlar bir joyga to'planib qoladi va formula o'z kuchini yo'qotadi.\n\n### Hayotiy misol\nYo'l radari avtomobildan qaytgan to'lqin chastotasidan tezlikni aniqlaydi, shifokor esa ultratovushli Dopler bilan qon oqimini o'lchaydi. Astronomlar uzoq galaktikalar yorug'ligining qizilga siljishidan koinot kengayayotganini bilishgan.",
+        "formulas": [
+          {
+            "latex": "\\nu = \\nu_0 \\frac{c}{c - v}",
+            "label": "Manba yaqinlashganda"
+          },
+          {
+            "latex": "\\nu = \\nu_0 \\frac{c}{c + v}",
+            "label": "Manba uzoqlashganda"
+          },
+          {
+            "latex": "\\lambda = \\frac{c - v}{\\nu_0}",
+            "label": "Manba oldidagi to'lqin uzunligi"
+          }
+        ],
+        "sim": {
+          "demoType": "wave",
+          "accent": "#10B981",
+          "formula": "\\nu = \\nu_0 \\frac{c}{c - v}",
+          "paramA": {
+            "key": "v",
+            "label": "Manba tezligi v",
+            "unit": "m/s",
+            "min": 0,
+            "max": 300,
+            "step": 1,
+            "value": 100
+          },
+          "paramB": {
+            "key": "f0",
+            "label": "Manba chastotasi ν0",
+            "unit": "Hz",
+            "min": 100,
+            "max": 2000,
+            "step": 10,
+            "value": 440
+          }
+        }
+      },
+      {
+        "code": "6.18",
+        "slug": "zarba-tolqini",
+        "order": 18,
+        "titleUz": "Zarba to'lqini",
+        "titleEn": "Shock wave",
+        "difficulty": "QIYIN",
+        "summary": "Tovushdan tez uchgan jism orqasida konus shaklidagi zarba to'lqini hosil bo'ladi.",
+        "keywords": [
+          "zarba to'lqini",
+          "Max soni",
+          "Max konusi",
+          "tovushdan tez",
+          "sonic boom"
+        ],
+        "theory": "Manba tovushdan tez harakatlansa, u o'zi chiqargan to'lqin frontlarini ortda qoldiradi. Barcha frontlarga urinma bo'lgan umumiy sirt — **Max konusi** hosil bo'ladi. Unda bosim, zichlik va temperatura keskin sakraydi: bu zarba to'lqini.\n\nJism tezligining tovush tezligiga nisbati **Max soni** deyiladi. Max soni 1 dan kichik bo'lsa konus yo'q, 1 dan katta bo'lsa konus paydo bo'ladi va tezlik ortgan sari torayadi.\n\nKonus samolyot bilan birga harakatlanadi. Shuning uchun gumburlash samolyot tovush to'sig'ini kesib o'tgan bitta paytda emas, balki konus yetib borgan har bir joyda eshitiladi. Samolyot ustingizdan o'tib ketgandan keyingina tovush keladi.\n\n### Hayotiy misol\nQamchi uchi tovushdan tez harakatlangani uchun qarsillaydi — bu kichik zarba to'lqini. Tez kema suvda qoldiradigan uchburchak iz ham shunga o'xshash tarzda hosil bo'ladi. Momaqaldiroq esa chaqmoq keskin qizdirgan havoning zarba to'lqinidir.",
+        "formulas": [
+          {
+            "latex": "M = \\frac{v}{c}",
+            "label": "Max soni"
+          },
+          {
+            "latex": "\\sin\\alpha = \\frac{c}{v} = \\frac{1}{M}",
+            "label": "Max konusining yarim burchagi"
+          },
+          {
+            "latex": "c = 331{,}3 \\sqrt{1 + \\frac{T}{273{,}15}}",
+            "label": "Havoda tovush tezligi (T — °C da)"
+          }
+        ],
+        "sim": {
+          "demoType": "wave",
+          "accent": "#10B981",
+          "formula": "\\sin\\alpha = \\frac{c}{v} = \\frac{1}{M}",
+          "paramA": {
+            "key": "v",
+            "label": "Samolyot tezligi v",
+            "unit": "m/s",
+            "min": 100,
+            "max": 1200,
+            "step": 10,
+            "value": 500
+          },
+          "paramB": {
+            "key": "T",
+            "label": "Havo temperaturasi",
+            "unit": "°C",
+            "min": -60,
+            "max": 40,
+            "step": 1,
+            "value": -50
+          }
+        }
       }
     ]
   },
@@ -3361,6 +4559,235 @@
             "max": 20,
             "step": 0.1,
             "value": 6.37
+          }
+        }
+      },
+      {
+        "code": "7.11",
+        "slug": "quyosh-sistemasi",
+        "order": 11,
+        "titleUz": "Quyosh sistemasi",
+        "titleEn": "Solar System",
+        "difficulty": "OSON",
+        "summary": "Sakkiz sayyoraning harakati: Quyoshdan uzoqlashgan sari yil uzayadi, tezlik kamayadi.",
+        "keywords": [
+          "Quyosh sistemasi",
+          "sayyoralar",
+          "astronomik birlik",
+          "orbita davri",
+          "planets"
+        ],
+        "theory": "Quyosh sistemasida sakkizta sayyora bor: Merkuriy, Venera, Yer, Mars, Yupiter, Saturn, Uran va Neptun. Ularning hammasi Quyosh atrofida bir tomonga, deyarli bir tekislikda aylanadi.\n\nQuyosh butun sistema massasining 99,8 foizini tashkil qiladi, shuning uchun harakatni asosan uning tortishishi belgilaydi. Uzoqdagi sayyorani Quyosh kuchsizroq tortadi, u sekinroq harakatlanadi va yo'li ham uzunroq. Natijada davr masofadan tezroq o'sadi: Merkuriy yili 88 sutka, Neptunniki esa 165 yil.\n\nMasofalar **astronomik birlik**da o'lchanadi: 1 a.b. — Yerdan Quyoshgacha o'rtacha masofa, taxminan 150 million kilometr.\n\nIchki to'rt sayyora kichik va toshli, tashqi to'rttasi ulkan bo'lib, asosan gaz va muzdan iborat.\n\n### Hayotiy misol\nQuyosh nuri Yerga 8 minut 20 sekundda, Neptunga esa 4 soatdan ko'proq vaqtda yetib boradi. Voyajer-2 apparati Neptungacha 12 yil uchgan.",
+        "formulas": [
+          {
+            "latex": "T^2 = a^3",
+            "label": "Davr (yil) va masofa (a.b.)"
+          },
+          {
+            "latex": "v = \\frac{2\\pi a}{T}",
+            "label": "Orbita bo'ylab tezlik"
+          },
+          {
+            "latex": "v \\approx \\frac{29{,}8}{\\sqrt{a}}\\ \\text{km/s}",
+            "label": "Tezlik masofa orqali"
+          },
+          {
+            "latex": "1\\ \\text{a.b.} = 1{,}496 \\cdot 10^{11}\\ \\text{m}",
+            "label": "Astronomik birlik"
+          }
+        ],
+        "sim": {
+          "demoType": "orbit",
+          "accent": "#6366F1",
+          "formula": "T^2 = a^3",
+          "paramA": {
+            "key": "n",
+            "label": "Sayyora tartib raqami n",
+            "unit": "",
+            "min": 1,
+            "max": 8,
+            "step": 1,
+            "value": 3
+          },
+          "paramB": {
+            "key": "years",
+            "label": "Kuzatish muddati",
+            "unit": "yil",
+            "min": 0.5,
+            "max": 165,
+            "step": 0.5,
+            "value": 3
+          }
+        }
+      },
+      {
+        "code": "7.12",
+        "slug": "quyosh-va-oy-tutilishi",
+        "order": 12,
+        "titleUz": "Quyosh va Oy tutilishi",
+        "titleEn": "Solar and lunar eclipses",
+        "difficulty": "ORTA",
+        "summary": "Oy soyasi Yerga tushsa Quyosh tutiladi, Yer soyasi Oyga tushsa Oy tutiladi.",
+        "keywords": [
+          "tutilish",
+          "soya",
+          "yarim soya",
+          "yangi oy",
+          "to'lin oy",
+          "eclipse"
+        ],
+        "theory": "Yer, Oy va Quyosh bir chiziqda joylashganda tutilish yuz beradi. **Quyosh tutilishi** faqat yangi oyda bo'ladi: Oy o'rtada turib, Yerga soya tashlaydi. **Oy tutilishi** faqat to'lin oyda bo'ladi: Oy Yer soyasiga kiradi.\n\nUnda nega tutilish har oy takrorlanmaydi? Chunki Oy orbitasi Yer orbitasi tekisligiga nisbatan 5° ga og'gan. Ko'pincha Oy soyaning ustidan yoki ostidan o'tib ketadi. Tutilish uchun Oy shu vaqtda ikki tekislik kesishgan joyga yaqin bo'lishi kerak.\n\nOy goh yaqinroq, goh uzoqroq bo'ladi. Yaqin bo'lsa, to'liq Quyosh tutilishi kuzatiladi. Uzoq bo'lsa, uning diski Quyoshni to'liq yopa olmaydi va atrofida yorqin halqa qoladi — **halqasimon tutilish**.\n\n### Hayotiy misol\nOy tutilishini Yerning tungi tomonidagi hamma ko'radi va bu ko'z uchun xavfsiz. To'liq Quyosh tutilishi esa eni 100–200 km li tor yo'lakda, bir necha minutgina ko'rinadi. Quyoshga maxsus filtrsiz qarash mumkin emas.",
+        "formulas": [
+          {
+            "latex": "d = r \\sin\\beta",
+            "label": "Oyning soya o'qidan uzoqligi"
+          },
+          {
+            "latex": "R_s = R_Y - r \\frac{R_Q - R_Y}{D}",
+            "label": "Oy masofasidagi Yer soyasining radiusi"
+          },
+          {
+            "latex": "k = \\frac{1 - \\cos\\varphi}{2}",
+            "label": "Oy diskining yoritilgan ulushi"
+          },
+          {
+            "latex": "\\delta = 2 \\arctan\\frac{R_{Oy}}{r}",
+            "label": "Oyning burchak diametri"
+          }
+        ],
+        "sim": {
+          "demoType": "orbit",
+          "accent": "#6366F1",
+          "formula": "d = r \\sin\\beta",
+          "paramA": {
+            "key": "beta",
+            "label": "Oyning soya o'qidan og'ishi β",
+            "unit": "°",
+            "min": 0,
+            "max": 5,
+            "step": 0.05,
+            "value": 0.2
+          },
+          "paramB": {
+            "key": "r",
+            "label": "Oygacha masofa r",
+            "unit": "×10³ km",
+            "min": 356,
+            "max": 407,
+            "step": 1,
+            "value": 370
+          }
+        }
+      },
+      {
+        "code": "7.13",
+        "slug": "orbitalararo-uchish",
+        "order": 13,
+        "titleUz": "Orbitalararo uchish",
+        "titleEn": "Hohmann transfer",
+        "difficulty": "QIYIN",
+        "summary": "Eng tejamli yo'l — ikki orbitaga urinma bo'lgan yarim ellips.",
+        "keywords": [
+          "Goman trayektoriyasi",
+          "kosmik apparat",
+          "tezlik orttirmasi",
+          "Marsga parvoz",
+          "Hohmann transfer"
+        ],
+        "theory": "Bir orbitadan boshqasiga o'tish uchun apparat nishonga qarab to'g'ri uchmaydi. Eng kam yoqilg'i talab qiladigan yo'l — ikkala doiraviy orbitaga urinib o'tuvchi **yarim ellips**. Uni 1925-yilda Valter Goman hisoblagan.\n\nParvozda dvigatel faqat ikki marta ishlaydi. Birinchi turtki apparatni ellipsga o'tkazadi, ikkinchisi esa manzilda uning tezligini yangi orbita tezligiga tenglashtiradi. Oradagi bir necha oyda dvigatel o'chiq bo'ladi va apparat Quyosh tortishishi ta'sirida o'zi uchadi.\n\nNishon sayyora ham harakatlanadi, shuning uchun u kelishuv nuqtasiga apparat bilan bir vaqtda yetib borishi kerak. Mos joylashuv ma'lum davrda bir marta takrorlanadi: Mars uchun **uchirish oynasi** taxminan har 26 oyda ochiladi.\n\n### Hayotiy misol\nMarsga ketgan apparatlar odatda 7–9 oy yo'lda bo'ladi. Goman yo'li uchun hisob taxminan 259 sutka beradi. Yer atrofida yo'ldoshni past orbitadan geostatsionar orbitaga ham shu usulda ko'tarishadi.",
+        "formulas": [
+          {
+            "latex": "a = \\frac{r_1 + r_2}{2}",
+            "label": "O'tish ellipsining katta yarim o'qi"
+          },
+          {
+            "latex": "t = \\pi \\sqrt{\\frac{a^3}{G M}}",
+            "label": "Uchish vaqti"
+          },
+          {
+            "latex": "\\Delta v_1 = \\sqrt{\\frac{GM}{r_1}} \\left( \\sqrt{\\frac{2 r_2}{r_1 + r_2}} - 1 \\right)",
+            "label": "Birinchi turtki"
+          },
+          {
+            "latex": "\\Delta v_2 = \\sqrt{\\frac{GM}{r_2}} \\left( 1 - \\sqrt{\\frac{2 r_1}{r_1 + r_2}} \\right)",
+            "label": "Ikkinchi turtki"
+          }
+        ],
+        "sim": {
+          "demoType": "orbit",
+          "accent": "#6366F1",
+          "formula": "t = \\pi \\sqrt{\\frac{a^3}{G M}}",
+          "paramA": {
+            "key": "r2",
+            "label": "Manzil orbitasi r2",
+            "unit": "a.b.",
+            "min": 0.3,
+            "max": 6,
+            "step": 0.01,
+            "value": 1.52
+          },
+          "paramB": {
+            "key": "r1",
+            "label": "Boshlang'ich orbita r1",
+            "unit": "a.b.",
+            "min": 0.3,
+            "max": 2,
+            "step": 0.01,
+            "value": 1
+          }
+        }
+      },
+      {
+        "code": "7.14",
+        "slug": "uch-jism-masalasi",
+        "order": 14,
+        "titleUz": "Uch jism masalasi",
+        "titleEn": "Three-body problem",
+        "difficulty": "QIYIN",
+        "summary": "Uch jism bir-birini tortadi: umumiy formula yo'q, kichik o'zgarish hammasini buzadi.",
+        "keywords": [
+          "uch jism masalasi",
+          "xaos",
+          "sonli yechim",
+          "sakkizlik orbita",
+          "three-body"
+        ],
+        "theory": "Ikki jismning gravitatsion harakatini Nyuton to'liq yechgan: ular konus kesimlari bo'ylab harakatlanadi. Uchinchi jism qo'shilsa, vaziyat tubdan o'zgaradi. Anri Puankare XIX asr oxirida bunday sistema umuman olganda **xaotik** bo'lishini ko'rsatgan.\n\nIstalgan paytdagi holatni beradigan sodda formula yo'q. Kompyuter harakatni juda kichik qadamlar bilan hisoblaydi: kuchlarni topadi, tezlikni yangilaydi, jismlarni suradi va yana takrorlaydi.\n\nShunga qaramay, maxsus tartibli yechimlar bor. Sahnada boshlang'ich holatda uchta teng massa bitta **sakkizlik** bo'ylab ketma-ket yuradi. Bu chiroyli orbita 1993-yilda topilgan. Massani yoki tezlikni ozgina o'zgartirsangiz, raqs buziladi va jismlardan biri uchib ketishi ham mumkin.\n\n### Hayotiy misol\nQuyosh, Yer va Oy ham uch jismli sistema, lekin Quyosh juda og'ir bo'lgani uchun u barqaror. Jeyms Uebb teleskopi Quyosh va Yer tortishishi muvozanatlashadigan L2 nuqtasi atrofida uchadi.",
+        "formulas": [
+          {
+            "latex": "m_i \\vec{a}_i = \\sum G \\frac{m_i m_j}{r_{ij}^3} \\vec{r}_{ij}",
+            "label": "Har bir jismga ta'sir qiluvchi kuch"
+          },
+          {
+            "latex": "E = \\sum \\frac{m_i v_i^2}{2} - \\sum \\frac{G m_i m_j}{r_{ij}}",
+            "label": "Saqlanadigan to'liq energiya"
+          },
+          {
+            "latex": "\\sum m_i \\vec{v}_i = \\text{const}",
+            "label": "Impuls saqlanishi"
+          }
+        ],
+        "sim": {
+          "demoType": "orbit",
+          "accent": "#6366F1",
+          "formula": "E = \\sum \\frac{m_i v_i^2}{2} - \\sum \\frac{G m_i m_j}{r_{ij}}",
+          "paramA": {
+            "key": "m3",
+            "label": "Uchinchi jism massasi m3",
+            "unit": "m",
+            "min": 0.5,
+            "max": 2,
+            "step": 0.01,
+            "value": 1
+          },
+          "paramB": {
+            "key": "s",
+            "label": "Boshlang'ich tezlik koeffitsiyenti",
+            "unit": "×",
+            "min": 0.8,
+            "max": 1.2,
+            "step": 0.01,
+            "value": 1
           }
         }
       }
@@ -4669,6 +6096,234 @@
             "value": 0.05
           }
         }
+      },
+      {
+        "code": "9.13",
+        "slug": "sirt-taranglik",
+        "order": 13,
+        "titleUz": "Sirt taranglik",
+        "titleEn": "Surface tension",
+        "difficulty": "ORTA",
+        "summary": "Suyuqlik sirti tarang parda kabi qisqarishga intiladi.",
+        "keywords": [
+          "sirt taranglik",
+          "sovun pardasi",
+          "molekulyar kuchlar",
+          "tomchi",
+          "surface tension"
+        ],
+        "theory": "Suyuqlik ichidagi molekulani qo'shnilari har tomondan teng tortadi. Sirtdagi molekulaning esa tepasida deyarli qo'shni yo'q, shuning uchun u ichkariga tortiladi. Natijada suyuqlik sirtini mumkin qadar kichraytirishga intiladi va tarang parda kabi harakat qiladi.\n\nSirt chegarasining uzunlik birligiga to'g'ri kelgan kuch **sirt taranglik koeffitsiyenti** deyiladi. Suv uchun u 20 °C da 0,073 N/m, sovunli suvda esa taxminan uch marta kichik.\n\nSimli ramkadagi sovun pardasining ikkita sirti bor, shuning uchun qo'zg'aluvchan simga ta'sir qiluvchi kuch ikki baravar bo'ladi. Muhimi, bu kuch parda cho'zilganda ham **o'zgarmaydi**. Sirt tarangligi prujinadan shu bilan farq qiladi: sirt kattalashganda unga ichkaridan yangi molekulalar chiqadi.\n\n### Hayotiy misol\nSuv o'lchagich hasharotlar suv ustida bemalol yuradi, chunki oyoqlari sirtni yirtmasdan faqat egadi. Tomchining sharsimon bo'lishi ham shundan: bir xil hajmda sharning sirti eng kichik.",
+        "formulas": [
+          {
+            "latex": "F = 2 \\sigma l",
+            "label": "Ikki sirtli pardaning kuchi"
+          },
+          {
+            "latex": "\\sigma = \\frac{F}{l}",
+            "label": "Sirt taranglik koeffitsiyenti"
+          },
+          {
+            "latex": "A = \\sigma \\Delta S",
+            "label": "Sirtni kattalashtirish ishi"
+          },
+          {
+            "latex": "\\Delta p = \\frac{4\\sigma}{r}",
+            "label": "Sovun pufagi ichidagi ortiqcha bosim"
+          }
+        ],
+        "sim": {
+          "demoType": "fluid",
+          "accent": "#0EA5E9",
+          "formula": "F = 2 \\sigma l",
+          "paramA": {
+            "key": "sigma",
+            "label": "Sirt taranglik σ",
+            "unit": "mN/m",
+            "min": 10,
+            "max": 500,
+            "step": 1,
+            "value": 25
+          },
+          "paramB": {
+            "key": "L",
+            "label": "Sim uzunligi l",
+            "unit": "cm",
+            "min": 1,
+            "max": 10,
+            "step": 0.1,
+            "value": 5
+          }
+        }
+      },
+      {
+        "code": "9.14",
+        "slug": "kapillyarlik",
+        "order": 14,
+        "titleUz": "Kapillyarlik",
+        "titleEn": "Capillarity",
+        "difficulty": "ORTA",
+        "summary": "Ingichka naychada suyuqlik ho'llashiga qarab ko'tariladi yoki pasayadi.",
+        "keywords": [
+          "kapillyar",
+          "ho'llash",
+          "menisk",
+          "Jyuren formulasi",
+          "capillary"
+        ],
+        "theory": "Ingichka naychani suvga botirsangiz, suv naychada atrofdagi sathdan yuqoriga ko'tariladi. Simobda esa aksincha, sath pasayadi. Bunga sirt taranglik va suyuqlikning devorga yopishishi sabab.\n\nSuyuqlik molekulalari shishaga bir-biridan ko'ra kuchliroq tortilsa, u devorni **ho'llaydi**: chegara burchagi 90° dan kichik, menisk botiq bo'ladi va sirt taranglik ustunni yuqoriga tortadi. Ho'llamasa, menisk qavariq va ustun pasayadi.\n\nKo'tarilish ustun og'irligi sirt taranglik kuchiga tenglashguncha davom etadi. Kuch naycha perimetriga, og'irlik esa kesim yuzasiga proporsional. Shu sababli balandlik radiusga **teskari** bog'liq: naycha ikki marta ingichka bo'lsa, suyuqlik ikki marta balandroq chiqadi.\n\n### Hayotiy misol\nSochiq, qog'oz salfetka va sham piligi suyuqlikni kapillyarlar orqali shimadi. O'simlik ildizidan suv ko'tarilishida, tuproqdagi namlikning yer yuziga chiqishida ham shu hodisa ishtirok etadi. Yerni yumshatish kapillyarlarni buzib, namlikni saqlaydi.",
+        "formulas": [
+          {
+            "latex": "h = \\frac{2 \\sigma \\cos\\theta}{\\rho g r}",
+            "label": "Ko'tarilish balandligi (Jyuren)"
+          },
+          {
+            "latex": "F = 2\\pi r \\sigma \\cos\\theta",
+            "label": "Ko'taruvchi kuch"
+          },
+          {
+            "latex": "\\Delta p = \\frac{2 \\sigma \\cos\\theta}{r}",
+            "label": "Menisk ostidagi bosim farqi"
+          }
+        ],
+        "sim": {
+          "demoType": "fluid",
+          "accent": "#0EA5E9",
+          "formula": "h = \\frac{2 \\sigma \\cos\\theta}{\\rho g r}",
+          "paramA": {
+            "key": "r",
+            "label": "Naycha radiusi r",
+            "unit": "mm",
+            "min": 0.05,
+            "max": 2,
+            "step": 0.05,
+            "value": 0.5
+          },
+          "paramB": {
+            "key": "theta",
+            "label": "Chegara burchagi θ",
+            "unit": "°",
+            "min": 0,
+            "max": 180,
+            "step": 1,
+            "value": 0
+          }
+        }
+      },
+      {
+        "code": "9.15",
+        "slug": "stoks-qonuni",
+        "order": 15,
+        "titleUz": "Stoks qonuni",
+        "titleEn": "Stokes' law",
+        "difficulty": "QIYIN",
+        "summary": "Yopishqoq suyuqlikda sharning cho'kish tezligi radius kvadratiga proporsional.",
+        "keywords": [
+          "Stoks qonuni",
+          "cho'kish tezligi",
+          "qovushqoqlik",
+          "viskozimetr",
+          "Stokes law"
+        ],
+        "theory": "Yopishqoq suyuqlikda sekin harakatlanayotgan sharga tezlikka **to'g'ri proporsional** qarshilik kuchi ta'sir qiladi. Bu Stoks qonuni. U oqim shar atrofida silliq, girdobsiz bo'lgandagina, ya'ni Reynolds soni 1 dan kichik bo'lganda to'g'ri.\n\nCho'kayotgan sharga uch kuch ta'sir qiladi: og'irlik pastga, Arximed va qarshilik kuchlari yuqoriga. Ular juda tez muvozanatlashadi va shar o'zgarmas tezlikda cho'kadi.\n\nOg'irlik radius kubiga, qarshilik esa radiusga proporsional. Shuning uchun barqaror tezlik **radius kvadratiga** proporsional chiqadi. Sahnada yonma-yon cho'kayotgan ikki shardan ikki marta kattasi to'rt marta tez tushadi.\n\n### Hayotiy misol\nTuman tomchilari shu qadar mayda-ki, sekundiga bir santimetrcha tushadi va havoda muallaq turgandek ko'rinadi. Tibbiyotda eritrotsitlarning cho'kish tezligi (ECHT), texnikada moy qovushqoqligi shu tamoyil asosida o'lchanadi. Robert Milliken elektron zaryadini topishda ham Stoks qonunidan foydalangan.",
+        "formulas": [
+          {
+            "latex": "F = 6 \\pi \\eta r v",
+            "label": "Stoks kuchi"
+          },
+          {
+            "latex": "v = \\frac{2 r^2 g (\\rho_j - \\rho_s)}{9 \\eta}",
+            "label": "Barqaror cho'kish tezligi"
+          },
+          {
+            "latex": "\\eta = \\frac{2 r^2 g (\\rho_j - \\rho_s)}{9 v}",
+            "label": "Qovushqoqlikni o'lchash"
+          },
+          {
+            "latex": "Re = \\frac{2 \\rho_s v r}{\\eta} < 1",
+            "label": "Qo'llanish sharti"
+          }
+        ],
+        "sim": {
+          "demoType": "fluid",
+          "accent": "#0EA5E9",
+          "formula": "F = 6 \\pi \\eta r v",
+          "paramA": {
+            "key": "r",
+            "label": "Kichik shar radiusi r",
+            "unit": "mm",
+            "min": 0.2,
+            "max": 3,
+            "step": 0.05,
+            "value": 1
+          },
+          "paramB": {
+            "key": "eta",
+            "label": "Qovushqoqlik η",
+            "unit": "Pa·s",
+            "min": 0.2,
+            "max": 10,
+            "step": 0.1,
+            "value": 1.5
+          }
+        }
+      },
+      {
+        "code": "9.16",
+        "slug": "qanotning-kotarish-kuchi",
+        "order": 16,
+        "titleUz": "Qanotning ko'tarish kuchi",
+        "titleEn": "Lift of a wing",
+        "difficulty": "QIYIN",
+        "summary": "Qanot havoni pastga buradi, havo esa qanotni yuqoriga itaradi.",
+        "keywords": [
+          "ko'tarish kuchi",
+          "hujum burchagi",
+          "qanot",
+          "oqim uzilishi",
+          "aerodynamic lift"
+        ],
+        "theory": "Qanot o'z shakli va qiyaligi bilan havo oqimini pastga buradi. Nyutonning uchinchi qonuniga ko'ra havo qanotni yuqoriga itaradi. Bernulli tili bilan aytganda, qanot ustida havo tezroq oqadi va bosim kamayadi, ostida esa bosim kattaroq. Bu ikki tushuntirish bitta hodisaning ikki tomoni.\n\nKeng tarqalgan xato: «ustki yo'l uzunroq, shuning uchun havo pastdagisi bilan bir vaqtda yetib kelishga shoshiladi». Aslida ustki havo **oldinroq** yetib keladi.\n\nKo'tarish kuchi tezlik kvadratiga va qanot yuzasiga proporsional. **Hujum burchagi** kattalashganda u avval ortadi, lekin taxminan 15° dan keyin oqim qanot ustidan uzilib ketadi va kuch keskin kamayadi. Bu holat samolyot uchun xavfli.\n\n### Hayotiy misol\nTik uchgan samolyot ham, teskari uchgan sport samolyoti ham hujum burchagi hisobiga havoda turadi. Qo'nishda zakrilkalar chiqarilib, past tezlikda ham yetarli ko'tarish kuchi olinadi.",
+        "formulas": [
+          {
+            "latex": "F_y = C_y \\frac{\\rho v^2}{2} S",
+            "label": "Ko'tarish kuchi"
+          },
+          {
+            "latex": "C_y \\approx 0{,}1 (\\alpha + 2^\\circ)",
+            "label": "Kichik burchakdagi koeffitsiyent (model)"
+          },
+          {
+            "latex": "p + \\frac{\\rho v^2}{2} = \\text{const}",
+            "label": "Bernulli tenglamasi"
+          },
+          {
+            "latex": "F_y = m g",
+            "label": "Gorizontal uchish sharti"
+          }
+        ],
+        "sim": {
+          "demoType": "fluid",
+          "accent": "#0EA5E9",
+          "formula": "F_y = C_y \\frac{\\rho v^2}{2} S",
+          "paramA": {
+            "key": "v",
+            "label": "Uchish tezligi v",
+            "unit": "m/s",
+            "min": 10,
+            "max": 250,
+            "step": 1,
+            "value": 70
+          },
+          "paramB": {
+            "key": "alpha",
+            "label": "Hujum burchagi α",
+            "unit": "°",
+            "min": -5,
+            "max": 25,
+            "step": 0.5,
+            "value": 5
+          }
+        }
       }
     ]
   },
@@ -5378,6 +7033,346 @@
             "value": 50
           }
         }
+      },
+      {
+        "code": "10.13",
+        "slug": "broun-harakati",
+        "order": 13,
+        "titleUz": "Broun harakati",
+        "titleEn": "Brownian motion",
+        "difficulty": "ORTA",
+        "summary": "Ko'rinmas molekulalar zarbasi mayda zarrachani tartibsiz siltaydi.",
+        "keywords": [
+          "Broun harakati",
+          "Eynshteyn",
+          "molekulalar",
+          "diffuziya koeffitsiyenti",
+          "Brownian motion"
+        ],
+        "theory": "1827-yilda botanik Robert Broun mikroskopda suvdagi gul changi zarrachalari tinimsiz va tartibsiz harakatlanishini ko'rgan. Zarrachalar tirik emas: ularni suv molekulalari har tomondan to'xtovsiz urib turadi.\n\nKatta jismda zarbalar bir-birini qoplaydi. Mikrondan kichik zarrachada esa har lahzada bir tomondagi zarbalar sal ko'proq bo'ladi va zarracha o'sha tomonga siljiydi. Yo'nalish tasodifiy o'zgaradi.\n\nEynshteyn 1905-yilda bu harakatning qonunini topgan: zarrachaning o'rtacha siljishi vaqtga emas, vaqtning **kvadrat ildiziga** proporsional. To'rt marta uzoqroq kuzatsangiz, zarracha faqat ikki marta uzoqqa ketadi. Jan Perren shu qonunni tajribada tekshirib, atomlar haqiqatan borligini isbotlagan va Avogadro sonini aniqlagan.\n\n### Hayotiy misol\nQuyosh nuri tushgan xonada changlarning o'ynashi asosan havo oqimidan bo'ladi. Haqiqiy Broun harakatini ko'rish uchun mikroskopda suyultirilgan sut tomchisiga qarang: yog' zarrachalari titrab turadi.",
+        "formulas": [
+          {
+            "latex": "D = \\frac{k T}{6 \\pi \\eta r}",
+            "label": "Diffuziya koeffitsiyenti (Eynshteyn–Stoks)"
+          },
+          {
+            "latex": "r_{kv} = \\sqrt{6 D t}",
+            "label": "O'rtacha kvadratik siljish (fazoda)"
+          },
+          {
+            "latex": "E = \\frac{3}{2} k T",
+            "label": "Zarrachaning o'rtacha kinetik energiyasi"
+          }
+        ],
+        "sim": {
+          "demoType": "particles",
+          "accent": "#F97316",
+          "formula": "E = \\frac{3}{2} k T",
+          "paramA": {
+            "key": "T",
+            "label": "Temperatura T",
+            "unit": "K",
+            "min": 275,
+            "max": 370,
+            "step": 1,
+            "value": 300
+          },
+          "paramB": {
+            "key": "r",
+            "label": "Zarracha radiusi r",
+            "unit": "μm",
+            "min": 0.05,
+            "max": 2,
+            "step": 0.05,
+            "value": 0.5
+          }
+        }
+      },
+      {
+        "code": "10.14",
+        "slug": "diffuziya",
+        "order": 14,
+        "titleUz": "Diffuziya",
+        "titleEn": "Diffusion",
+        "difficulty": "ORTA",
+        "summary": "Zarrachalar konsentratsiyasi katta joydan kichik joyga o'z-o'zidan tarqaladi.",
+        "keywords": [
+          "diffuziya",
+          "konsentratsiya",
+          "Fik qonuni",
+          "aralashish",
+          "diffusion"
+        ],
+        "theory": "Idish to'siq bilan ikkiga bo'lingan, chapda bir gaz, o'ngda boshqasi. To'siq olinsa, hech kim aralashtirmasa ham, gazlar bir-biriga kirib boradi va oxirida tekis aralashadi. Bu diffuziya.\n\nHech bir molekula «kam joyga» intilmaydi. Har biri tasodifiy harakatlanadi. Ammo ko'p joydan chiqib ketuvchilar kam joydan kelayotganlardan ko'p, shuning uchun umumiy oqim konsentratsiya kamayadigan tomonga yo'naladi.\n\nDiffuziya vaqti masofaning **kvadratiga** proporsional. Shuning uchun u hujayra ichida millisekundlarda, xona bo'ylab esa soatlab davom etadi. Gazlarda diffuziya tez, suyuqliklarda taxminan o'n ming marta sekin, qattiq jismlarda deyarli sezilmaydi. Temperatura ortsa, u tezlashadi.\n\n### Hayotiy misol\nAtir hidi xonaga avval havo oqimi, keyin diffuziya bilan tarqaladi. O'pka pufakchalarida kislorod qonga, karbonat angidrid esa havoga diffuziya yo'li bilan o'tadi. Po'lat sirtini uglerodga to'yintirib mustahkamlash ham shunga asoslangan.",
+        "formulas": [
+          {
+            "latex": "J = -D \\frac{\\Delta n}{\\Delta x}",
+            "label": "Fik qonuni"
+          },
+          {
+            "latex": "\\tau = \\frac{L^2}{\\pi^2 D}",
+            "label": "Aralashish vaqti"
+          },
+          {
+            "latex": "\\overline{x^2} = 2 D t",
+            "label": "Bir o'q bo'yicha siljish"
+          }
+        ],
+        "sim": {
+          "demoType": "particles",
+          "accent": "#F97316",
+          "formula": "\\tau = \\frac{L^2}{\\pi^2 D}",
+          "paramA": {
+            "key": "D",
+            "label": "Diffuziya koeffitsiyenti D",
+            "unit": "cm²/s",
+            "min": 0.05,
+            "max": 1,
+            "step": 0.01,
+            "value": 0.2
+          },
+          "paramB": {
+            "key": "L",
+            "label": "Idish uzunligi L",
+            "unit": "cm",
+            "min": 10,
+            "max": 100,
+            "step": 1,
+            "value": 40
+          }
+        }
+      },
+      {
+        "code": "10.15",
+        "slug": "maksvell-taqsimoti",
+        "order": 15,
+        "titleUz": "Maksvell taqsimoti",
+        "titleEn": "Maxwell distribution",
+        "difficulty": "QIYIN",
+        "summary": "Bir xil temperaturada ham molekulalarning tezligi har xil: ularning taqsimlanishi.",
+        "keywords": [
+          "Maksvell taqsimoti",
+          "ehtimoliy tezlik",
+          "molekulalar tezligi",
+          "o'rtacha tezlik",
+          "Maxwell distribution"
+        ],
+        "theory": "Gazdagi molekulalar bir-biri bilan sekundiga milliardlab marta to'qnashadi va tezliklari doim o'zgarib turadi. Bitta molekula tezligini aytib bo'lmaydi, lekin ularning qancha ulushi qaysi tezlikda ekanini aniq aytish mumkin. Buni Jeyms Maksvell 1860-yilda topgan.\n\nTaqsimot egri chizig'i nosimmetrik: juda sekin molekulalar kam, eng ko'pi o'rtacha tezliklar atrofida, juda tezlarining «dumi» esa uzoqqa cho'ziladi.\n\nUchta xarakterli tezlik bor: eng ehtimoliy, o'rtacha va o'rtacha kvadratik. Ular bir-biriga yaqin, lekin teng emas.\n\nTemperatura ortsa, egri chiziq o'ngga suriladi va yassilashadi, ostidagi yuza esa o'zgarmaydi — u barcha molekulalarni bildiradi. Yengil gaz molekulalari bir xil temperaturada og'irlaridan tezroq.\n\n### Hayotiy misol\nSuv 100 °C dan pastda ham bug'lanadi, chunki eng tez molekulalar sirtdan uzilib chiqa oladi. Vodorod va geliy tez bo'lgani uchun Yer atmosferasidan asta-sekin kosmosga uchib ketgan, azot va kislorod esa qolgan.",
+        "formulas": [
+          {
+            "latex": "f(v) = 4\\pi \\left(\\frac{M}{2\\pi R T}\\right)^{3/2} v^2 e^{-\\frac{M v^2}{2RT}}",
+            "label": "Taqsimot funksiyasi"
+          },
+          {
+            "latex": "v_e = \\sqrt{\\frac{2RT}{M}}",
+            "label": "Eng ehtimoliy tezlik"
+          },
+          {
+            "latex": "\\overline{v} = \\sqrt{\\frac{8RT}{\\pi M}}",
+            "label": "O'rtacha tezlik"
+          },
+          {
+            "latex": "v_{kv} = \\sqrt{\\frac{3RT}{M}}",
+            "label": "O'rtacha kvadratik tezlik"
+          }
+        ],
+        "sim": {
+          "demoType": "particles",
+          "accent": "#F97316",
+          "formula": "v_e = \\sqrt{\\frac{2RT}{M}}",
+          "paramA": {
+            "key": "T",
+            "label": "Temperatura T",
+            "unit": "K",
+            "min": 100,
+            "max": 2000,
+            "step": 10,
+            "value": 300
+          },
+          "paramB": {
+            "key": "M",
+            "label": "Molyar massa M",
+            "unit": "g/mol",
+            "min": 2,
+            "max": 132,
+            "step": 1,
+            "value": 28
+          }
+        }
+      },
+      {
+        "code": "10.16",
+        "slug": "adiabatik-jarayon",
+        "order": 16,
+        "titleUz": "Adiabatik jarayon",
+        "titleEn": "Adiabatic process",
+        "difficulty": "ORTA",
+        "summary": "Issiqlik almashmasdan siqilgan gaz qiziydi, kengaygan gaz soviydi.",
+        "keywords": [
+          "adiabata",
+          "Puasson tenglamasi",
+          "siqish",
+          "dizel",
+          "adiabatic"
+        ],
+        "theory": "Adiabatik jarayonda gaz atrof bilan issiqlik almashmaydi. Bunga yaxshi izolyatsiya yoki jarayonning juda tez borishi bilan erishiladi: issiqlik chiqib ulgurmaydi.\n\nTermodinamikaning birinchi qonuniga ko'ra bu holda ish faqat **ichki energiya** hisobiga bajariladi. Gaz kengaysa, o'zi ish bajaradi va soviydi. Siqilsa, tashqi kuch ish bajaradi va gaz qiziydi — hech qanday isitgich bo'lmasa ham.\n\nHajm kichrayganda bosim ikki sababdan ortadi: molekulalar zichlashadi va tezlashadi. Shuning uchun adiabata grafigi izotermadan **tikroq** bo'ladi. Qanchalik tik bo'lishini adiabata ko'rsatkichi belgilaydi: bir atomli gazda 1,67, havoda 1,4.\n\n### Hayotiy misol\nDizel dvigatelida havo taxminan 15–20 marta siqilib, 500 °C dan oshadi va purkalgan yoqilg'i uchqunsiz alanganadi. Velosiped nasosi qizishi ham shundan. Ko'tarilayotgan havo esa kengayib soviydi va bulut hosil qiladi.",
+        "formulas": [
+          {
+            "latex": "p V^\\gamma = \\text{const}",
+            "label": "Puasson tenglamasi"
+          },
+          {
+            "latex": "T_2 = T_1 \\left(\\frac{V_1}{V_2}\\right)^{\\gamma - 1}",
+            "label": "Oxirgi temperatura"
+          },
+          {
+            "latex": "A = \\nu C_v (T_1 - T_2)",
+            "label": "Gaz bajargan ish"
+          },
+          {
+            "latex": "\\gamma = \\frac{C_p}{C_v}",
+            "label": "Adiabata ko'rsatkichi"
+          }
+        ],
+        "sim": {
+          "demoType": "particles",
+          "accent": "#F97316",
+          "formula": "T_2 = T_1 \\left(\\frac{V_1}{V_2}\\right)^{\\gamma - 1}",
+          "paramA": {
+            "key": "x",
+            "label": "Hajmlar nisbati V2/V1",
+            "unit": "",
+            "min": 0.05,
+            "max": 4,
+            "step": 0.05,
+            "value": 0.2
+          },
+          "paramB": {
+            "key": "gamma",
+            "label": "Adiabata ko'rsatkichi γ",
+            "unit": "",
+            "min": 1.1,
+            "max": 1.67,
+            "step": 0.01,
+            "value": 1.4
+          }
+        }
+      },
+      {
+        "code": "10.17",
+        "slug": "real-gaz",
+        "order": 17,
+        "titleUz": "Real gaz",
+        "titleEn": "Real gas",
+        "difficulty": "QIYIN",
+        "summary": "Van-der-Vaals tenglamasi: molekulalar hajmi va tortishishi hisobga olinadi.",
+        "keywords": [
+          "real gaz",
+          "Van-der-Vaals",
+          "kritik temperatura",
+          "suyuqlanish",
+          "real gas"
+        ],
+        "theory": "Ideal gaz modelida molekulalar nuqta deb olinadi va bir-birini tortmaydi. Siyrak gazda bu yaxshi ishlaydi, siqilgan yoki sovitilgan gazda esa yo'q.\n\nYoxannes Van-der-Vaals ikkita tuzatma kiritgan. Molekulalar joy egallaydi, shuning uchun harakatga qolgan hajm kichikroq. Molekulalar bir-birini tortadi, shuning uchun idish devoriga bosim ideal gaznikidan kichikroq bo'ladi. Juda zich gazda esa birinchi ta'sir g'olib chiqadi va bosim, aksincha, kattalashadi.\n\nModel gazning suyuqlikka aylanishini ham bashorat qiladi. **Kritik temperatura**dan yuqorida gazni hech qanday bosim bilan suyuqlantirib bo'lmaydi. Undan pastda izotermada to'lqinsimon qism paydo bo'ladi: bu yerda bir jinsli gaz beqaror va u suyuqlik bilan bug'ga ajraladi.\n\n### Hayotiy misol\nKarbonat angidridning kritik temperaturasi 31 °C, shuning uchun u o't o'chirgich ballonida suyuq holda saqlanadi. Azotniki −147 °C, uni suyuqlantirish uchun avval qattiq sovitish kerak.",
+        "formulas": [
+          {
+            "latex": "\\left(p + \\frac{a}{V^2}\\right)(V - b) = RT",
+            "label": "Van-der-Vaals tenglamasi (1 mol)"
+          },
+          {
+            "latex": "p = \\frac{RT}{V - b} - \\frac{a}{V^2}",
+            "label": "Bosim"
+          },
+          {
+            "latex": "T_k = \\frac{8a}{27Rb}",
+            "label": "Kritik temperatura"
+          },
+          {
+            "latex": "Z = \\frac{pV}{RT}",
+            "label": "Siqiluvchanlik koeffitsiyenti"
+          }
+        ],
+        "sim": {
+          "demoType": "particles",
+          "accent": "#F97316",
+          "formula": "p = \\frac{RT}{V - b} - \\frac{a}{V^2}",
+          "paramA": {
+            "key": "T",
+            "label": "Temperatura T",
+            "unit": "K",
+            "min": 250,
+            "max": 500,
+            "step": 1,
+            "value": 320
+          },
+          "paramB": {
+            "key": "V",
+            "label": "Molyar hajm V",
+            "unit": "l/mol",
+            "min": 0.07,
+            "max": 1,
+            "step": 0.01,
+            "value": 0.3
+          }
+        }
+      },
+      {
+        "code": "10.18",
+        "slug": "issiqlikdan-kengayish",
+        "order": 18,
+        "titleUz": "Issiqlikdan kengayish",
+        "titleEn": "Thermal expansion",
+        "difficulty": "OSON",
+        "summary": "Qizigan jism uzayadi: relslar, ko'priklar va bimetall plastina.",
+        "keywords": [
+          "issiqlikdan kengayish",
+          "chiziqli kengayish",
+          "bimetall",
+          "rels",
+          "thermal expansion"
+        ],
+        "theory": "Qattiq jism qiziganda atomlari kuchliroq tebranadi va ular orasidagi o'rtacha masofa ortadi. Natijada jism hamma yo'nalishda kengayadi.\n\nUzayish boshlang'ich uzunlikka va temperatura o'zgarishiga proporsional. Proporsionallik koeffitsiyenti moddaga bog'liq: po'lat uchun 12·10⁻⁶, alyuminiy uchun 23·10⁻⁶ K⁻¹. Son juda kichik ko'rinadi, lekin yuzlab metrli inshootda bu santimetrlarga aylanadi.\n\nAgar jismga kengayishga yo'l qo'yilmasa, ichida juda katta **mexanik kuchlanish** paydo bo'ladi. Mahkam qisilgan po'lat 100 °C ga qizisa, kuchlanish 240 MPa ga yetadi — bu ko'plab po'lat navlarini egib yuborishga yetarli.\n\nIkki xil metalldan yopishtirilgan **bimetall** plastina qiziganda egiladi, chunki qatlamlardan biri ko'proq uzayadi.\n\n### Hayotiy misol\nKo'priklarda kengayish choklari qoldiriladi, elektr simlari yozda osilib, qishda tortilib turadi. Dazmol va choynak termostatida bimetall plastina egilib, tokni uzadi.",
+        "formulas": [
+          {
+            "latex": "\\Delta l = \\alpha l_0 \\Delta T",
+            "label": "Uzayish"
+          },
+          {
+            "latex": "l = l_0 (1 + \\alpha \\Delta T)",
+            "label": "Yangi uzunlik"
+          },
+          {
+            "latex": "\\sigma = E \\alpha \\Delta T",
+            "label": "Qisilgan jismdagi kuchlanish"
+          },
+          {
+            "latex": "\\Delta V = 3 \\alpha V_0 \\Delta T",
+            "label": "Hajmiy kengayish"
+          }
+        ],
+        "sim": {
+          "demoType": "motion",
+          "accent": "#F97316",
+          "formula": "\\Delta l = \\alpha l_0 \\Delta T",
+          "paramA": {
+            "key": "dT",
+            "label": "Temperatura o'zgarishi ΔT",
+            "unit": "°C",
+            "min": -60,
+            "max": 300,
+            "step": 5,
+            "value": 60
+          },
+          "paramB": {
+            "key": "alpha",
+            "label": "Kengayish koeffitsiyenti α",
+            "unit": "10⁻⁶ K⁻¹",
+            "min": 1,
+            "max": 30,
+            "step": 0.5,
+            "value": 12
+          }
+        }
       }
     ]
   },
@@ -6082,6 +8077,582 @@
             "value": 2
           }
         }
+      },
+      {
+        "code": "11.13",
+        "slug": "elektrostatik-induksiya",
+        "order": 13,
+        "titleUz": "Elektrostatik induksiya",
+        "titleEn": "Electrostatic induction",
+        "difficulty": "ORTA",
+        "summary": "Zaryadlangan tayoqcha tegmasdan metall shardagi elektronlarni bir tomonga siljitadi.",
+        "keywords": [
+          "elektrostatik induksiya",
+          "o'tkazgich",
+          "zaryad ajralishi",
+          "yerga ulash",
+          "electrostatic induction"
+        ],
+        "theory": "Metallda erkin elektronlar ko'p. Unga zaryadlangan jismni **tegizmasdan** yaqinlashtirsangiz, elektronlar siljiydi: musbat zaryadga tomon yig'iladi yoki manfiydan qochadi. Shar umuman neytral qoladi, lekin uning bir tomoni manfiy, ikkinchi tomoni musbat bo'lib qoladi.\n\nSiljish o'tkazgich ichidagi elektr maydoni nolga aylanguncha davom etadi. Bu juda tez, sekundning milliarddan bir ulushidan ham kam vaqtda sodir bo'ladi.\n\nQarama-qarshi ishorali zaryadlar tashqi zaryadga yaqinroq, shuning uchun ularning tortilishi uzoqdagilarning itarilishidan kuchliroq. Natijada neytral jism zaryadlangan jismga **har doim tortiladi**, zaryad ishorasi qanday bo'lishidan qat'i nazar.\n\nShu holatda shar bir lahzaga yerga ulansa, bir xil ishorali zaryad ketadi va shar zaryadlanib qoladi.\n\n### Hayotiy misol\nSochga ishqalangan taroq mayda qog'oz bo'laklarini tortadi, garchi ular zaryadlanmagan bo'lsa ham. Zaryadlangan bulut ostida yer sirtida qarama-qarshi zaryad to'planadi va chaqmoq uradi.",
+        "formulas": [
+          {
+            "latex": "E_{ichki} = 0",
+            "label": "O'tkazgich ichidagi maydon"
+          },
+          {
+            "latex": "q_+ + q_- = 0",
+            "label": "Shar neytral qoladi"
+          },
+          {
+            "latex": "F = k Q^2 a \\left( \\frac{D}{(D^2 - a^2)^2} - \\frac{1}{D^3} \\right)",
+            "label": "Neytral sharning tortilishi"
+          },
+          {
+            "latex": "\\varphi = \\frac{k Q}{D}",
+            "label": "Shar potensiali"
+          }
+        ],
+        "sim": {
+          "demoType": "field",
+          "accent": "#DB2777",
+          "formula": "F = k Q^2 a \\left( \\frac{D}{(D^2 - a^2)^2} - \\frac{1}{D^3} \\right)",
+          "paramA": {
+            "key": "Q",
+            "label": "Tayoqcha zaryadi Q",
+            "unit": "nC",
+            "min": -100,
+            "max": 100,
+            "step": 1,
+            "value": 40
+          },
+          "paramB": {
+            "key": "d",
+            "label": "Sirtgacha masofa d",
+            "unit": "cm",
+            "min": 2,
+            "max": 30,
+            "step": 0.5,
+            "value": 5
+          }
+        }
+      },
+      {
+        "code": "11.14",
+        "slug": "kirxgof-qoidalari",
+        "order": 14,
+        "titleUz": "Kirxgof qoidalari",
+        "titleEn": "Kirchhoff's rules",
+        "difficulty": "QIYIN",
+        "summary": "Tarmoqlangan zanjirda toklar va kuchlanishlarni hisoblash qoidalari.",
+        "keywords": [
+          "Kirxgof",
+          "tugun",
+          "kontur",
+          "tarmoqlangan zanjir",
+          "Kirchhoff"
+        ],
+        "theory": "Zanjirda bir nechta manba va tarmoq bo'lsa, uni oddiy ketma-ket yoki parallel ulanishga keltirib bo'lmaydi. Bunday zanjirlar uchun Gustav Kirxgof 1845-yilda ikkita qoida bergan.\n\n**Birinchi qoida** — tugunga kirgan toklar yig'indisi undan chiqqan toklar yig'indisiga teng. Bu zaryad saqlanish qonunidir: zaryad tugunda to'planib qolmaydi.\n\n**Ikkinchi qoida** — yopiq konturda EYuKlar yig'indisi kuchlanish tushishlari yig'indisiga teng. Bu energiya saqlanish qonuni: zaryad konturni to'liq aylanib, boshlang'ich potensialga qaytadi.\n\nTok yo'nalishi oldindan ixtiyoriy tanlanadi. Hisobda tok manfiy chiqsa, u aslida teskari oqayotgan bo'ladi. Masalan, kuchliroq batareya kuchsizini **zaryadlashi** mumkin.\n\n### Hayotiy misol\nAvtomobil yurganda generator bir vaqtda chiroqlarni ta'minlaydi va akkumulyatorni zaryadlaydi. Dvigatel o'chganda tok teskari yo'naladi: endi chiroqlarni akkumulyator ta'minlaydi.",
+        "formulas": [
+          {
+            "latex": "I_1 + I_2 = I_3",
+            "label": "Birinchi qoida (tugun)"
+          },
+          {
+            "latex": "\\sum \\varepsilon = \\sum I R",
+            "label": "Ikkinchi qoida (kontur)"
+          },
+          {
+            "latex": "U = \\frac{\\varepsilon_1 / R_1 + \\varepsilon_2 / R_2}{1/R_1 + 1/R_2 + 1/R_3}",
+            "label": "Tugunlar orasidagi kuchlanish"
+          },
+          {
+            "latex": "I_1 = \\frac{\\varepsilon_1 - U}{R_1}",
+            "label": "Tarmoqdagi tok"
+          }
+        ],
+        "sim": {
+          "demoType": "field",
+          "accent": "#DB2777",
+          "formula": "I_1 + I_2 = I_3",
+          "paramA": {
+            "key": "e1",
+            "label": "Birinchi EYuK ε1",
+            "unit": "V",
+            "min": 0,
+            "max": 24,
+            "step": 0.5,
+            "value": 12
+          },
+          "paramB": {
+            "key": "e2",
+            "label": "Ikkinchi EYuK ε2",
+            "unit": "V",
+            "min": 0,
+            "max": 24,
+            "step": 0.5,
+            "value": 6
+          }
+        }
+      },
+      {
+        "code": "11.15",
+        "slug": "rc-zanjir",
+        "order": 15,
+        "titleUz": "RC zanjir",
+        "titleEn": "RC circuit",
+        "difficulty": "ORTA",
+        "summary": "Kondensator rezistor orqali eksponensial zaryadlanadi va razryadlanadi.",
+        "keywords": [
+          "RC zanjir",
+          "vaqt doimiysi",
+          "zaryadlanish",
+          "razryad",
+          "RC circuit"
+        ],
+        "theory": "Kondensator batareyaga rezistor orqali ulansa, u bir zumda zaryadlanmaydi. Dastlab u bo'sh, tok eng katta. Zaryad to'plangan sari kondensator kuchlanishi ortib, tokka qarshilik ko'rsatadi va tok kamayadi. Shuning uchun kuchlanish avval tez, keyin tobora sekin o'sadi.\n\nJarayon tezligini **vaqt doimiysi** belgilaydi: u qarshilik va sig'im ko'paytmasiga teng. Bir vaqt doimiysida kondensator 63 foizga, uchtasida 95 foizga, beshtasida 99 foizdan ko'proqqa zaryadlanadi.\n\nRazryadlanish ham shu qonun bilan boradi: har bir vaqt doimiysida kuchlanish 2,72 marta kamayadi.\n\nBatareya bergan energiyaning yarmi kondensatorda saqlanadi, yarmi rezistorda issiqlikka aylanadi. Ajablanarlisi, bu nisbat qarshilik qiymatiga **bog'liq emas**.\n\n### Hayotiy misol\nFotoapparat chaqnog'i kondensatorni bir necha sekund zaryadlaydi va energiyani sekundning mingdan bir ulushida chiqaradi. Defibrillyator va avtomobil oyna tozalagichining pauzasi ham RC zanjirga asoslangan.",
+        "formulas": [
+          {
+            "latex": "\\tau = R C",
+            "label": "Vaqt doimiysi"
+          },
+          {
+            "latex": "U = U_0 (1 - e^{-t/\\tau})",
+            "label": "Zaryadlanish"
+          },
+          {
+            "latex": "U = U_0 e^{-t/\\tau}",
+            "label": "Razryadlanish"
+          },
+          {
+            "latex": "I = \\frac{U_0}{R} e^{-t/\\tau}",
+            "label": "Zaryadlash toki"
+          }
+        ],
+        "sim": {
+          "demoType": "field",
+          "accent": "#DB2777",
+          "formula": "\\tau = R C",
+          "paramA": {
+            "key": "R",
+            "label": "Qarshilik R",
+            "unit": "kΩ",
+            "min": 1,
+            "max": 100,
+            "step": 1,
+            "value": 10
+          },
+          "paramB": {
+            "key": "C",
+            "label": "Sig'im C",
+            "unit": "μF",
+            "min": 10,
+            "max": 1000,
+            "step": 10,
+            "value": 100
+          }
+        }
+      },
+      {
+        "code": "11.16",
+        "slug": "ozgaruvchan-tok",
+        "order": 16,
+        "titleUz": "O'zgaruvchan tok",
+        "titleEn": "Alternating current",
+        "difficulty": "ORTA",
+        "summary": "Kuchlanish sinus qonuni bilan o'zgaradi: amplituda va ta'sir etuvchi qiymat.",
+        "keywords": [
+          "o'zgaruvchan tok",
+          "ta'sir etuvchi qiymat",
+          "chastota",
+          "faza",
+          "alternating current"
+        ],
+        "theory": "O'zgaruvchan tokda kuchlanish ham, tok ham vaqt o'tishi bilan garmonik qonun bo'yicha o'zgaradi va yo'nalishini almashtirib turadi. O'zbekiston elektr tarmog'ida chastota 50 Hz: tok sekundiga 100 marta yo'nalishini o'zgartiradi.\n\nKuchlanish doim o'zgarib tursa, «220 volt» nimani bildiradi? Bu **ta'sir etuvchi qiymat**: rezistorda xuddi shunday quvvat ajratadigan o'zgarmas kuchlanish. Sinusoidal kuchlanishning amplitudasi undan 1,41 marta katta, ya'ni taxminan 311 V.\n\nRezistorda ajraladigan quvvat ham tebranadi, lekin hech qachon manfiy bo'lmaydi. Uning chastotasi tok chastotasidan ikki marta katta. Shuning uchun lampa sekundiga 100 marta miltillaydi, ko'z esa buni sezmaydi.\n\nSinusni aylanayotgan vektorning soyasi deb tasavvur qilish qulay.\n\n### Hayotiy misol\nUydagi rozetka, muzlatgich va kir yuvish mashinasi o'zgaruvchan tokda ishlaydi. Telefon zaryadlagichi esa uni o'zgarmas tokka aylantiradi.",
+        "formulas": [
+          {
+            "latex": "u = U_m \\sin(2\\pi \\nu t)",
+            "label": "Oniy kuchlanish"
+          },
+          {
+            "latex": "U = \\frac{U_m}{\\sqrt{2}}",
+            "label": "Ta'sir etuvchi kuchlanish"
+          },
+          {
+            "latex": "T = \\frac{1}{\\nu}",
+            "label": "Davr"
+          },
+          {
+            "latex": "P = \\frac{U^2}{R}",
+            "label": "O'rtacha quvvat"
+          }
+        ],
+        "sim": {
+          "demoType": "wave",
+          "accent": "#DB2777",
+          "formula": "u = U_m \\sin(2\\pi \\nu t)",
+          "paramA": {
+            "key": "Um",
+            "label": "Kuchlanish amplitudasi Um",
+            "unit": "V",
+            "min": 1,
+            "max": 400,
+            "step": 1,
+            "value": 311
+          },
+          "paramB": {
+            "key": "f",
+            "label": "Chastota ν",
+            "unit": "Hz",
+            "min": 1,
+            "max": 100,
+            "step": 1,
+            "value": 50
+          }
+        }
+      },
+      {
+        "code": "11.17",
+        "slug": "rlc-rezonansi",
+        "order": 17,
+        "titleUz": "RLC rezonansi",
+        "titleEn": "RLC resonance",
+        "difficulty": "QIYIN",
+        "summary": "Chastota xususiy chastotaga teng bo'lganda zanjirdagi tok maksimal bo'ladi.",
+        "keywords": [
+          "rezonans",
+          "induktiv qarshilik",
+          "sig'im qarshiligi",
+          "impedans",
+          "RLC resonance"
+        ],
+        "theory": "Ketma-ket ulangan rezistor, g'altak va kondensatorga o'zgaruvchan kuchlanish berilgan. G'altakning qarshiligi chastota bilan ortadi, kondensatorniki esa kamayadi. Ustiga-ustak ulardagi kuchlanishlar qarama-qarshi fazada bo'lib, bir-birini susaytiradi.\n\nBir chastotada bu ikki qarshilik tenglashadi va butunlay qoplanadi. Zanjir xuddi faqat rezistordan iboratdek bo'lib qoladi, tok esa eng katta qiymatga chiqadi. Bu **rezonans**.\n\nRezonansda g'altak va kondensatordagi kuchlanish manba kuchlanishidan bir necha marta katta bo'lishi mumkin. Shuning uchun rezonans foydali ham, xavfli ham.\n\nRezistor qarshiligi kichik bo'lsa, rezonans cho'qqisi baland va tor bo'ladi: zanjir faqat bitta chastotani tanlaydi. Katta qarshilikda cho'qqi past va keng.\n\n### Hayotiy misol\nRadioni sozlaganingizda siz kondensator sig'imini o'zgartirib, zanjirning xususiy chastotasini kerakli stansiya chastotasiga tenglaysiz. Metall detektor va simsiz zaryadlagich ham rezonansdan foydalanadi.",
+        "formulas": [
+          {
+            "latex": "Z = \\sqrt{R^2 + \\left(\\omega L - \\frac{1}{\\omega C}\\right)^2}",
+            "label": "To'liq qarshilik"
+          },
+          {
+            "latex": "I = \\frac{U}{Z}",
+            "label": "Tok kuchi"
+          },
+          {
+            "latex": "\\nu_0 = \\frac{1}{2\\pi \\sqrt{L C}}",
+            "label": "Rezonans chastotasi (Tomson)"
+          },
+          {
+            "latex": "\\tan\\varphi = \\frac{\\omega L - \\frac{1}{\\omega C}}{R}",
+            "label": "Fazalar siljishi"
+          }
+        ],
+        "sim": {
+          "demoType": "wave",
+          "accent": "#DB2777",
+          "formula": "I = \\frac{U}{Z}",
+          "paramA": {
+            "key": "f",
+            "label": "Chastota ν",
+            "unit": "Hz",
+            "min": 20,
+            "max": 500,
+            "step": 1,
+            "value": 120
+          },
+          "paramB": {
+            "key": "R",
+            "label": "Qarshilik R",
+            "unit": "Ω",
+            "min": 5,
+            "max": 200,
+            "step": 1,
+            "value": 30
+          }
+        }
+      },
+      {
+        "code": "11.18",
+        "slug": "transformator",
+        "order": 18,
+        "titleUz": "Transformator",
+        "titleEn": "Transformer",
+        "difficulty": "ORTA",
+        "summary": "O'zgaruvchan kuchlanishni o'ramlar soni nisbatida oshiradi yoki kamaytiradi.",
+        "keywords": [
+          "transformator",
+          "o'ramlar soni",
+          "magnit oqimi",
+          "kuchlanish",
+          "transformer"
+        ],
+        "theory": "Transformator umumiy temir o'zakka o'ralgan ikki g'altakdan iborat. Birlamchi g'altakdagi o'zgaruvchan tok o'zakda o'zgaruvchan magnit oqimi hosil qiladi. Shu oqim ikkilamchi g'altakni ham kesib o'tib, unda EYuK induksiyalaydi. G'altaklar bir-biriga elektr jihatdan **ulanmagan**, energiya magnit maydon orqali uzatiladi.\n\nHar bir o'ramda bir xil EYuK hosil bo'ladi, shuning uchun kuchlanishlar nisbati o'ramlar soni nisbatiga teng. Kuchlanish necha marta ortsa, tok deyarli shuncha marta kamayadi: energiya yo'qdan paydo bo'lmaydi.\n\nTransformator o'zgarmas tokda ishlamaydi, chunki oqim o'zgarmasa, induksiya ham bo'lmaydi.\n\nKatta transformatorlarning foydali ish koeffitsiyenti 98–99 foizga yetadi.\n\n### Hayotiy misol\nElektr stansiyasidan chiqqan kuchlanish yuzlab kilovoltgacha oshiriladi: tok kamayadi va simlardagi isrof yuzlab marta kichrayadi. Shahar yonida u bosqichma-bosqich 220 voltgacha tushiriladi.",
+        "formulas": [
+          {
+            "latex": "\\frac{U_1}{U_2} = \\frac{N_1}{N_2}",
+            "label": "Transformatsiya koeffitsiyenti"
+          },
+          {
+            "latex": "U_1 I_1 = U_2 I_2",
+            "label": "Ideal transformator quvvati"
+          },
+          {
+            "latex": "\\varepsilon = -N \\frac{\\Delta\\Phi}{\\Delta t}",
+            "label": "Induksiya EYuK"
+          },
+          {
+            "latex": "P_{isrof} = I^2 R",
+            "label": "Simlardagi isrof"
+          }
+        ],
+        "sim": {
+          "demoType": "field",
+          "accent": "#DB2777",
+          "formula": "\\frac{U_1}{U_2} = \\frac{N_1}{N_2}",
+          "paramA": {
+            "key": "n2",
+            "label": "Ikkilamchi o'ramlar N2",
+            "unit": "",
+            "min": 10,
+            "max": 2000,
+            "step": 10,
+            "value": 250
+          },
+          "paramB": {
+            "key": "U1",
+            "label": "Birlamchi kuchlanish U1",
+            "unit": "V",
+            "min": 10,
+            "max": 400,
+            "step": 5,
+            "value": 220
+          }
+        }
+      },
+      {
+        "code": "11.19",
+        "slug": "generator-va-elektr-dvigatel",
+        "order": 19,
+        "titleUz": "Generator va elektr dvigatel",
+        "titleEn": "Generator and electric motor",
+        "difficulty": "ORTA",
+        "summary": "Bitta qurilma, ikki vazifa: aylanishdan tok va tokdan aylanish.",
+        "keywords": [
+          "generator",
+          "elektr dvigatel",
+          "induksiya",
+          "ramka",
+          "electric motor"
+        ],
+        "theory": "Magnit maydonda aylanayotgan ramka ichidan o'tuvchi magnit oqimi doim o'zgarib turadi. Faradey qonuniga ko'ra ramkada o'zgaruvchan EYuK hosil bo'ladi: bu **generator**, u mexanik energiyani elektr energiyasiga aylantiradi.\n\nEndi teskarisini qiling: ramkadan tok o'tkazing. Amper kuchi uning ikki tomonini qarama-qarshi yo'nalishda itaradi va ramka aylanadi. Bu **elektr dvigatel**. Kollektor har yarim aylanishda tok yo'nalishini almashtiradi, aks holda ramka tebranib to'xtab qolardi.\n\nTuzilishi bir xil bo'lgani uchun bitta mashina ham generator, ham dvigatel bo'la oladi. EYuK amplitudasi o'ramlar soniga, maydonga, ramka yuzasiga va aylanish tezligiga proporsional.\n\n### Hayotiy misol\nElektromobil tezlanganda motor dvigatel bo'lib ishlaydi, tormozlanganda esa generatorga aylanib, batareyani zaryadlaydi. GES, IES va shamol elektr stansiyalarining hammasida generatorni turbina aylantiradi.",
+        "formulas": [
+          {
+            "latex": "\\varepsilon = N B S \\omega \\sin\\omega t",
+            "label": "Generator EYuK"
+          },
+          {
+            "latex": "\\varepsilon_m = 2\\pi \\nu N B S",
+            "label": "EYuK amplitudasi"
+          },
+          {
+            "latex": "M = N B I S \\sin\\alpha",
+            "label": "Dvigatel momenti"
+          },
+          {
+            "latex": "\\Phi = B S \\cos\\omega t",
+            "label": "Ramkadan o'tuvchi oqim"
+          }
+        ],
+        "sim": {
+          "demoType": "field",
+          "accent": "#DB2777",
+          "formula": "\\varepsilon = N B S \\omega \\sin\\omega t",
+          "paramA": {
+            "key": "B",
+            "label": "Magnit induksiya B",
+            "unit": "T",
+            "min": 0.01,
+            "max": 1,
+            "step": 0.01,
+            "value": 0.2
+          },
+          "paramB": {
+            "key": "f",
+            "label": "Aylanish chastotasi ν",
+            "unit": "Hz",
+            "min": 0.5,
+            "max": 50,
+            "step": 0.5,
+            "value": 10
+          }
+        }
+      },
+      {
+        "code": "11.20",
+        "slug": "elektromagnit-tolqinlar",
+        "order": 20,
+        "titleUz": "Elektromagnit to'lqinlar",
+        "titleEn": "Electromagnetic waves",
+        "difficulty": "ORTA",
+        "summary": "Elektr va magnit maydonlari bir-birini hosil qilib, yorug'lik tezligida tarqaladi.",
+        "keywords": [
+          "elektromagnit to'lqin",
+          "Maksvell",
+          "Gers",
+          "radioto'lqin",
+          "electromagnetic wave"
+        ],
+        "theory": "O'zgaruvchan magnit maydon elektr maydonni, o'zgaruvchan elektr maydon esa magnit maydonni hosil qiladi. Jeyms Maksvell 1865-yilda bu zanjir bo'shliqda ham davom etishini va to'lqin bo'lib tarqalishini ko'rsatgan. Hisoblangan tezlik yorug'lik tezligiga teng chiqqan: demak, yorug'lik ham elektromagnit to'lqin.\n\nElektr maydon, magnit maydon va tarqalish yo'nalishi o'zaro **perpendikulyar**. Ikkala maydon bir vaqtda maksimumga chiqadi va bir vaqtda nolga aylanadi. To'lqin ko'ndalang bo'lib, unga hech qanday muhit kerak emas.\n\nRadioto'lqin, mikroto'lqin, infraqizil nur, ko'rinadigan yorug'lik, ultrabinafsha, rentgen va gamma-nurlar bir-biridan faqat chastotasi bilan farq qiladi. Bo'shliqda ularning tezligi bir xil.\n\n### Hayotiy misol\nGenrix Gers 1888-yilda bu to'lqinlarni birinchi marta laboratoriyada hosil qilgan. Bugun FM radio 100 MHz, Wi-Fi 2,4 yoki 5 GHz, mikroto'lqinli pech 2,45 GHz chastotada ishlaydi.",
+        "formulas": [
+          {
+            "latex": "c = \\lambda \\nu",
+            "label": "To'lqin tezligi"
+          },
+          {
+            "latex": "c = \\frac{1}{\\sqrt{\\varepsilon_0 \\mu_0}}",
+            "label": "Bo'shliqdagi tezlik"
+          },
+          {
+            "latex": "B = \\frac{E}{c}",
+            "label": "Maydonlar nisbati"
+          },
+          {
+            "latex": "I = \\frac{c \\varepsilon_0 E_0^2}{2}",
+            "label": "O'rtacha intensivlik"
+          }
+        ],
+        "sim": {
+          "demoType": "wave",
+          "accent": "#DB2777",
+          "formula": "c = \\lambda \\nu",
+          "paramA": {
+            "key": "f",
+            "label": "Chastota ν",
+            "unit": "MHz",
+            "min": 1,
+            "max": 3000,
+            "step": 1,
+            "value": 100
+          },
+          "paramB": {
+            "key": "E0",
+            "label": "Elektr maydon amplitudasi E0",
+            "unit": "V/m",
+            "min": 1,
+            "max": 1000,
+            "step": 1,
+            "value": 100
+          }
+        }
+      },
+      {
+        "code": "11.21",
+        "slug": "diod-va-tranzistor",
+        "order": 21,
+        "titleUz": "Diod va tranzistor",
+        "titleEn": "Diode and transistor",
+        "difficulty": "QIYIN",
+        "summary": "p-n o'tish tokni bir tomonga o'tkazadi, tranzistor esa kichik tok bilan kattasini boshqaradi.",
+        "keywords": [
+          "yarimo'tkazgich",
+          "p-n o'tish",
+          "diod",
+          "tranzistor",
+          "semiconductor"
+        ],
+        "theory": "Kremniyga ozgina aralashma qo'shib, unda erkin elektronlari ko'p (n-tur) yoki kovaklari ko'p (p-tur) soha hosil qilinadi. Ular tutashgan joyda **p-n o'tish** paydo bo'ladi: chegarada elektron va kovaklar qo'shilib, zaryad tashuvchisiz to'siq qatlam qoladi.\n\nTo'g'ri ulanganda kuchlanish bu qatlamni yupqalashtiradi va taxminan 0,6–0,7 V da tok keskin o'sadi. Teskari ulanganda qatlam kengayadi va tok deyarli o'tmaydi. Bu **diod** — tok uchun bir tomonlama eshik.\n\n**Tranzistor** uch qatlamdan iborat: emitter, baza va kollektor. Bazaga berilgan kichik tok emitterdan kollektorga o'tayotgan ancha katta tokni boshqaradi. Kuchaytirish koeffitsiyenti odatda 50–300. Tranzistor kuchaytirgich ham, tez ochilib-yopiladigan kalit ham bo'la oladi.\n\n### Hayotiy misol\nZaryadlagichdagi diodlar o'zgaruvchan tokni to'g'rilaydi, svetodiod esa tokni yorug'likka aylantiradi. Smartfon protsessorida o'n milliarddan ortiq tranzistor bor.",
+        "formulas": [
+          {
+            "latex": "I = I_s \\left(e^{\\frac{e U}{k T}} - 1\\right)",
+            "label": "Diodning volt-amper xarakteristikasi"
+          },
+          {
+            "latex": "I_K = \\beta I_B",
+            "label": "Kollektor toki"
+          },
+          {
+            "latex": "I_E = I_B + I_K",
+            "label": "Emitter toki"
+          }
+        ],
+        "sim": {
+          "demoType": "field",
+          "accent": "#DB2777",
+          "formula": "I = I_s \\left(e^{\\frac{e U}{k T}} - 1\\right)",
+          "paramA": {
+            "key": "U",
+            "label": "Dioddagi kuchlanish U",
+            "unit": "V",
+            "min": -2,
+            "max": 0.75,
+            "step": 0.01,
+            "value": 0.65
+          },
+          "paramB": {
+            "key": "Ib",
+            "label": "Baza toki Ib",
+            "unit": "μA",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "value": 40
+          }
+        }
+      },
+      {
+        "code": "11.22",
+        "slug": "elektroliz",
+        "order": 22,
+        "titleUz": "Elektroliz",
+        "titleEn": "Electrolysis",
+        "difficulty": "ORTA",
+        "summary": "Eritmadan o'tgan zaryad qancha ko'p bo'lsa, elektrodda shuncha ko'p modda ajraladi.",
+        "keywords": [
+          "elektroliz",
+          "Faradey qonuni",
+          "ionlar",
+          "katod",
+          "electrolysis"
+        ],
+        "theory": "Mis kuporosi eritmasida mis ionlari musbat, sulfat ionlari manfiy zaryadlangan. Eritmaga ikki elektrod tushirib, kuchlanish berilsa, ionlar harakatga keladi: musbatlari katodga, manfiylari anodga boradi. Metalldan farqli ravishda bu yerda tokni elektronlar emas, **ionlar** tashiydi.\n\nKatodga yetgan mis ioni ikki elektron olib, neytral atomga aylanadi va elektrodga o'tirib qoladi. Anod misdan bo'lsa, u asta-sekin erib, eritmani ionlar bilan to'ldirib turadi.\n\nMaykl Faradey 1833-yilda ajralgan massa faqat o'tgan **zaryadga** bog'liq ekanini topgan: tok ikki marta katta bo'lsa yoki vaqt ikki marta uzoq bo'lsa, massa ham ikki marta ortadi. Bu elektr zaryadi alohida ulushlardan iborat ekaniga birinchi ishoralardan edi.\n\n### Hayotiy misol\nBuyumlarni xrom, nikel yoki oltin bilan qoplash, toza mis va alyuminiy olish elektrolizga asoslangan. Suvni elektroliz qilib, «yashil» vodorod yoqilg'isi olinadi.",
+        "formulas": [
+          {
+            "latex": "m = k I t",
+            "label": "Faradeyning birinchi qonuni"
+          },
+          {
+            "latex": "k = \\frac{M}{F n}",
+            "label": "Elektrokimyoviy ekvivalent"
+          },
+          {
+            "latex": "F = e N_A = 96485\\ \\text{C/mol}",
+            "label": "Faradey doimiysi"
+          },
+          {
+            "latex": "q = I t",
+            "label": "O'tgan zaryad"
+          }
+        ],
+        "sim": {
+          "demoType": "field",
+          "accent": "#DB2777",
+          "formula": "m = k I t",
+          "paramA": {
+            "key": "I",
+            "label": "Tok kuchi I",
+            "unit": "A",
+            "min": 0.1,
+            "max": 10,
+            "step": 0.1,
+            "value": 2
+          },
+          "paramB": {
+            "key": "t",
+            "label": "Elektroliz vaqti",
+            "unit": "min",
+            "min": 1,
+            "max": 120,
+            "step": 1,
+            "value": 30
+          }
+        }
       }
     ]
   },
@@ -6675,6 +9246,297 @@
             "value": 50
           }
         }
+      },
+      {
+        "code": "12.11",
+        "slug": "kozgular",
+        "order": 11,
+        "titleUz": "Sferik ko'zgular",
+        "titleEn": "Spherical mirrors",
+        "difficulty": "ORTA",
+        "summary": "Botiq va qavariq ko'zguda tasvirning joyi, kattaligi va turi.",
+        "keywords": [
+          "botiq ko'zgu",
+          "qavariq ko'zgu",
+          "fokus",
+          "tasvir",
+          "spherical mirror"
+        ],
+        "theory": "Sferik ko'zgu — shar sirtining nur qaytaruvchi bo'lagi. **Botiq** ko'zgu parallel nurlarni oldidagi fokus nuqtasida yig'adi. **Qavariq** ko'zgu esa ularni sochadi, lekin qaytgan nurlarning davomi ko'zgu orqasidagi fokusda kesishadi. Fokus masofasi egrilik radiusining yarmiga teng.\n\nBotiq ko'zguda tasvir buyumning joyiga bog'liq. Buyum fokusdan uzoqda bo'lsa, tasvir haqiqiy va to'nkarilgan, uni ekranga tushirish mumkin. Fokusdan yaqinda bo'lsa, tasvir mavhum, to'g'ri va kattalashgan bo'ladi. Aynan fokusda nurlar parallel qaytadi va tasvir hosil bo'lmaydi.\n\nQavariq ko'zgu har doim mavhum, to'g'ri va **kichraygan** tasvir beradi. Evaziga uning ko'rish maydoni keng.\n\n### Hayotiy misol\nPardoz va tish shifokori ko'zgusi botiq — u yaqindagi narsani kattalashtiradi. Avtomobil yon oynasi va chorrahadagi ko'zgu qavariq: ko'proq joyni ko'rsatadi, lekin mashinalar uzoqroqdek tuyuladi.",
+        "formulas": [
+          {
+            "latex": "\\frac{1}{F} = \\frac{1}{d} + \\frac{1}{f}",
+            "label": "Ko'zgu formulasi"
+          },
+          {
+            "latex": "F = \\frac{R}{2}",
+            "label": "Fokus masofasi"
+          },
+          {
+            "latex": "\\Gamma = -\\frac{f}{d}",
+            "label": "Kattalashtirish"
+          },
+          {
+            "latex": "F = -\\frac{R}{2}",
+            "label": "Qavariq ko'zgu uchun"
+          }
+        ],
+        "sim": {
+          "demoType": "ray",
+          "accent": "#14B8A6",
+          "formula": "\\frac{1}{F} = \\frac{1}{d} + \\frac{1}{f}",
+          "paramA": {
+            "key": "d",
+            "label": "Buyumgacha masofa d",
+            "unit": "cm",
+            "min": 2,
+            "max": 100,
+            "step": 1,
+            "value": 30
+          },
+          "paramB": {
+            "key": "R",
+            "label": "Egrilik radiusi R",
+            "unit": "cm",
+            "min": 10,
+            "max": 100,
+            "step": 1,
+            "value": 20
+          }
+        }
+      },
+      {
+        "code": "12.12",
+        "slug": "koz-va-kozoynak",
+        "order": 12,
+        "titleUz": "Ko'z va ko'zoynak",
+        "titleEn": "The eye and glasses",
+        "difficulty": "ORTA",
+        "summary": "Yaqindan va uzoqdan ko'rishda tasvir to'r pardaga tushmaydi, linza buni tuzatadi.",
+        "keywords": [
+          "ko'z",
+          "miopiya",
+          "gipermetropiya",
+          "dioptriya",
+          "eyeglasses"
+        ],
+        "theory": "Ko'z — kichik fotoapparat: shox parda va gavhar nurlarni sindirib, tasvirni to'r pardaga tushiradi. Uning umumiy optik kuchi taxminan 59 dioptriya. Mushaklar gavhar qavariqligini o'zgartirib, yaqin va uzoqdagi buyumga moslashadi — bu **akkomodatsiya**.\n\n**Yaqindan ko'rishda** (miopiya) ko'z soqqasi cho'zilgan yoki optik kuch ortiqcha bo'ladi. Uzoqdagi buyumning tasviri to'r pardaning oldida hosil bo'ladi va xira ko'rinadi. Bunga sochuvchi, ya'ni manfiy linza kerak.\n\n**Uzoqdan ko'rishda** (gipermetropiya) tasvir to'r parda orqasiga tushadi. Bunga yig'uvchi, musbat linza yordam beradi.\n\nKo'zoynak kuchi dioptriyada o'lchanadi: u fokus masofasiga (metrda) teskari son. −2 dioptriyali linza fokusi −0,5 m.\n\n### Hayotiy misol\n−3 dioptriya kerak bo'lgan odam ko'zoynaksiz faqat 33 santimetrgacha aniq ko'radi. Kontakt linza va lazer jarrohligi ham xuddi shu tuzatishni boshqa usulda bajaradi. Retseptni faqat shifokor yozadi.",
+        "formulas": [
+          {
+            "latex": "D = \\frac{1}{F}",
+            "label": "Optik kuch (dioptriya)"
+          },
+          {
+            "latex": "D = \\frac{1}{d} + \\frac{1}{f}",
+            "label": "Linza formulasi"
+          },
+          {
+            "latex": "D_{um} = D_{koz} + D_{linza}",
+            "label": "Ko'z va ko'zoynakning umumiy kuchi"
+          },
+          {
+            "latex": "d_{uzoq} = \\frac{1}{|D|}",
+            "label": "Yaqindan ko'rishda eng uzoq aniq nuqta"
+          }
+        ],
+        "sim": {
+          "demoType": "ray",
+          "accent": "#14B8A6",
+          "formula": "D_{um} = D_{koz} + D_{linza}",
+          "paramA": {
+            "key": "E",
+            "label": "Kerakli tuzatish (retsept)",
+            "unit": "dptr",
+            "min": -8,
+            "max": 8,
+            "step": 0.25,
+            "value": -3
+          },
+          "paramB": {
+            "key": "P",
+            "label": "Taqilgan ko'zoynak kuchi",
+            "unit": "dptr",
+            "min": -8,
+            "max": 8,
+            "step": 0.25,
+            "value": 0
+          }
+        }
+      },
+      {
+        "code": "12.13",
+        "slug": "mikroskop-va-teleskop",
+        "order": 13,
+        "titleUz": "Mikroskop va teleskop",
+        "titleEn": "Microscope and telescope",
+        "difficulty": "ORTA",
+        "summary": "Ikki linzali asboblar: biri mayda narsani, ikkinchisi uzoqdagini kattalashtiradi.",
+        "keywords": [
+          "mikroskop",
+          "teleskop",
+          "obyektiv",
+          "okulyar",
+          "kattalashtirish",
+          "telescope"
+        ],
+        "theory": "Mikroskop ham, teleskop ham ikki yig'uvchi linzadan iborat: **obyektiv** oraliq tasvir hosil qiladi, **okulyar** esa shu tasvirni lupa kabi kattalashtiradi. Farq obyektivda.\n\nTeleskopda buyum juda uzoqda, undan parallel nurlar keladi. Obyektiv ularni o'z fokusida yig'adi, shuning uchun fokus masofasi **katta** bo'lishi kerak. Kattalashtirish ikki fokus masofasining nisbatiga teng.\n\nMikroskopda buyum obyektiv fokusidan sal nariga qo'yiladi. Obyektiv fokusi juda **kichik** bo'lib, u buyumning o'nlab marta kattalashgan tasvirini beradi.\n\nKattalashtirishni cheksiz oshirib bo'lmaydi: yorug'likning to'lqin tabiati, ya'ni difraksiya mayda tafsilotlarni qo'shib yuboradi. Yorug'lik mikroskopi 0,2 mikrometrdan kichik narsani ajrata olmaydi.\n\n### Hayotiy misol\nGaliley 1610-yilda o'zi yasagan, taxminan 20 marta kattalashtiradigan teleskopda Yupiterning to'rt yo'ldoshini ko'rgan. Levenguk esa mikroskopda birinchi bo'lib bakteriyalarni kuzatgan.",
+        "formulas": [
+          {
+            "latex": "\\Gamma_T = \\frac{F_{ob}}{F_{ok}}",
+            "label": "Teleskop kattalashtirishi"
+          },
+          {
+            "latex": "\\Gamma_M = \\frac{\\Delta \\cdot d_0}{F_{ob} F_{ok}}",
+            "label": "Mikroskop kattalashtirishi"
+          },
+          {
+            "latex": "L = F_{ob} + F_{ok}",
+            "label": "Teleskop uzunligi"
+          },
+          {
+            "latex": "d_0 = 25\\ \\text{cm}",
+            "label": "Eng yaxshi ko'rish masofasi"
+          }
+        ],
+        "sim": {
+          "demoType": "ray",
+          "accent": "#14B8A6",
+          "formula": "\\Gamma_T = \\frac{F_{ob}}{F_{ok}}",
+          "paramA": {
+            "key": "Fob",
+            "label": "Teleskop obyektivi fokusi",
+            "unit": "cm",
+            "min": 20,
+            "max": 200,
+            "step": 1,
+            "value": 100
+          },
+          "paramB": {
+            "key": "Fok",
+            "label": "Okulyar fokusi (ikkalasida)",
+            "unit": "cm",
+            "min": 1,
+            "max": 10,
+            "step": 0.1,
+            "value": 2.5
+          }
+        }
+      },
+      {
+        "code": "12.14",
+        "slug": "difraksion-panjara",
+        "order": 14,
+        "titleUz": "Difraksion panjara",
+        "titleEn": "Diffraction grating",
+        "difficulty": "ORTA",
+        "summary": "Minglab tirqishli panjara oq yorug'likni ranglarga aniq ajratadi.",
+        "keywords": [
+          "difraksion panjara",
+          "spektr",
+          "panjara doimiysi",
+          "spektroskop",
+          "diffraction grating"
+        ],
+        "theory": "Difraksion panjara — bir-biriga juda yaqin joylashgan minglab bir xil tirqishlar. Har bir tirqishdan chiqqan to'lqinlar qo'shiladi. Qo'shni tirqishlar orasidagi yo'l farqi to'lqin uzunligiga karrali bo'lgan burchaklarda hammasi bir-birini kuchaytiradi, boshqa hamma joyda esa deyarli to'liq so'ndiradi.\n\nMaksimum burchagi to'lqin uzunligiga bog'liq. Shu sababli oq yorug'lik tushsa, har bir tartibda **spektr** hosil bo'ladi: binafsha markazga yaqin, qizil uzoqroq. Prizmada tartib teskari: u binafshani ko'proq og'diradi. Markaziy, nolinchi maksimum oq bo'lib qoladi.\n\nBir millimetrdagi chiziqlar qancha ko'p bo'lsa, spektr shuncha keng yoyiladi, lekin ko'rinadigan tartiblar soni kamayadi. Yuqori tartiblarda qo'shni spektrlar bir-birining ustiga tushadi.\n\n### Hayotiy misol\nKompakt-disk sirtidagi yo'lakchalar orasi 1,6 mikrometr, shuning uchun u kamalakdek tovlanadi. Astronomlar yulduz tarkibini, kimyogarlar esa modda tarkibini panjarali spektrometrda aniqlaydi.",
+        "formulas": [
+          {
+            "latex": "d \\sin\\varphi = m \\lambda",
+            "label": "Bosh maksimumlar sharti"
+          },
+          {
+            "latex": "d = \\frac{1}{N}",
+            "label": "Panjara doimiysi"
+          },
+          {
+            "latex": "m_{max} = \\frac{d}{\\lambda}",
+            "label": "Eng katta tartib (butun qismi)"
+          },
+          {
+            "latex": "\\frac{\\lambda}{\\Delta\\lambda} = m N_{um}",
+            "label": "Ajrata olish qobiliyati"
+          }
+        ],
+        "sim": {
+          "demoType": "ray",
+          "accent": "#14B8A6",
+          "formula": "d \\sin\\varphi = m \\lambda",
+          "paramA": {
+            "key": "N",
+            "label": "Chiziqlar soni N",
+            "unit": "1/mm",
+            "min": 50,
+            "max": 1200,
+            "step": 10,
+            "value": 300
+          },
+          "paramB": {
+            "key": "lambda",
+            "label": "To'lqin uzunligi λ",
+            "unit": "nm",
+            "min": 380,
+            "max": 780,
+            "step": 1,
+            "value": 550
+          }
+        }
+      },
+      {
+        "code": "12.15",
+        "slug": "nyuton-halqalari",
+        "order": 15,
+        "titleUz": "Nyuton halqalari",
+        "titleEn": "Newton's rings",
+        "difficulty": "QIYIN",
+        "summary": "Linza va shisha orasidagi yupqa havo qatlamida interferensiya halqalari.",
+        "keywords": [
+          "Nyuton halqalari",
+          "yupqa parda",
+          "interferensiya",
+          "egrilik radiusi",
+          "Newton's rings"
+        ],
+        "theory": "Yassi-qavariq linza qavariq tomoni bilan tekis shishaga qo'yilsa, ular orasida markazdan chetga qarab qalinlashib boruvchi havo qatlami qoladi. Yuqoridan yorug'lik tushganda ikki nur qaytadi: biri qatlamning ustki, ikkinchisi pastki chegarasidan. Ular qo'shilib, yorug' va qorong'i **halqalar** hosil qiladi.\n\nHalqalar chetga borgan sari zichlashadi: radius halqa raqamining kvadrat ildiziga proporsional, chunki qatlam chetda tezroq qalinlashadi.\n\nMarkazda qalinlik nolga teng, demak yo'l farqi yo'q, lekin u yer **qorong'i**. Sababi — zichroq muhitdan, ya'ni shishadan qaytgan to'lqin fazasi yarim to'lqinga siljiydi va ikkinchi nurni so'ndiradi.\n\nHalqalar radiusini o'lchab, linzaning egriligini yoki yorug'likning to'lqin uzunligini topish mumkin.\n\n### Hayotiy misol\nOptik zavodlarda linza sirti namuna shishaga qo'yib tekshiriladi: halqalar qiyshaysa, sirtda mikrometrning o'ndan biricha nuqson bor. Suvdagi benzin dog'ining kamalak ranglari ham yupqa parda interferensiyasidir.",
+        "formulas": [
+          {
+            "latex": "r_m = \\sqrt{m \\lambda R}",
+            "label": "Qorong'i halqalar radiusi"
+          },
+          {
+            "latex": "r_m = \\sqrt{(m - \\tfrac{1}{2}) \\lambda R}",
+            "label": "Yorug' halqalar radiusi"
+          },
+          {
+            "latex": "h = \\frac{r^2}{2R}",
+            "label": "Havo qatlami qalinligi"
+          },
+          {
+            "latex": "R = \\frac{r_m^2 - r_n^2}{(m - n)\\lambda}",
+            "label": "Linza egriligini o'lchash"
+          }
+        ],
+        "sim": {
+          "demoType": "ray",
+          "accent": "#14B8A6",
+          "formula": "r_m = \\sqrt{m \\lambda R}",
+          "paramA": {
+            "key": "R",
+            "label": "Linza egrilik radiusi R",
+            "unit": "m",
+            "min": 0.5,
+            "max": 20,
+            "step": 0.1,
+            "value": 5
+          },
+          "paramB": {
+            "key": "lambda",
+            "label": "To'lqin uzunligi λ",
+            "unit": "nm",
+            "min": 380,
+            "max": 780,
+            "step": 1,
+            "value": 589
+          }
+        }
       }
     ]
   },
@@ -7264,6 +10126,873 @@
             "max": 50,
             "step": 1,
             "value": 10
+          }
+        }
+      },
+      {
+        "code": "13.11",
+        "slug": "qora-jism-nurlanishi",
+        "order": 11,
+        "titleUz": "Qora jism nurlanishi",
+        "titleEn": "Black-body radiation",
+        "difficulty": "QIYIN",
+        "summary": "Qizigan jismning rangi va nurlanish quvvati faqat temperaturaga bog'liq.",
+        "keywords": [
+          "qora jism",
+          "Plank",
+          "Vin qonuni",
+          "Stefan-Bolsman",
+          "black body"
+        ],
+        "theory": "Har qanday jism temperaturasiga qarab elektromagnit to'lqin chiqaradi. **Absolyut qora jism** o'ziga tushgan nurni to'liq yutadi, uning nurlanishi esa materialga emas, faqat temperaturaga bog'liq. Kichik teshikli yopiq bo'shliq bunga yaxshi o'xshaydi.\n\nTemperatura ortganda ikki narsa o'zgaradi. Nurlanish quvvati temperaturaning **to'rtinchi darajasiga** proporsional o'sadi: ikki marta qizigan jism o'n olti marta ko'p energiya sochadi. Spektr maksimumi esa qisqa to'lqinlar tomon siljiydi: jism avval qizil, keyin sariq, so'ng oq-ko'kish bo'lib yorishadi.\n\nKlassik fizika qisqa to'lqinlarda cheksiz energiya bashorat qilardi. Maks Plank 1900-yilda energiya faqat ulushlar — **kvantlar** bilan chiqariladi deb olib, spektrni aniq tushuntirdi. Kvant fizikasi shundan boshlangan.\n\n### Hayotiy misol\nQuyosh sirti 5800 K, shuning uchun uning maksimumi ko'rinadigan sohada. Odam tanasi 310 K da infraqizil nur sochadi — teplovizor va masofaviy termometr aynan shuni o'lchaydi.",
+        "formulas": [
+          {
+            "latex": "\\lambda_{max} = \\frac{b}{T}",
+            "label": "Vin siljish qonuni"
+          },
+          {
+            "latex": "M = \\sigma T^4",
+            "label": "Stefan–Bolsman qonuni"
+          },
+          {
+            "latex": "E = h \\nu",
+            "label": "Kvant energiyasi"
+          },
+          {
+            "latex": "B_\\lambda = \\frac{2hc^2}{\\lambda^5} \\cdot \\frac{1}{e^{\\frac{hc}{\\lambda k T}} - 1}",
+            "label": "Plank formulasi"
+          }
+        ],
+        "sim": {
+          "demoType": "wave",
+          "accent": "#65A30D",
+          "formula": "E = h \\nu",
+          "paramA": {
+            "key": "T",
+            "label": "Temperatura T",
+            "unit": "K",
+            "min": 1000,
+            "max": 12000,
+            "step": 50,
+            "value": 5800
+          },
+          "paramB": {
+            "key": "S",
+            "label": "Nurlanuvchi yuza S",
+            "unit": "cm²",
+            "min": 0.1,
+            "max": 10,
+            "step": 0.1,
+            "value": 1
+          }
+        }
+      },
+      {
+        "code": "13.12",
+        "slug": "kompton-effekti",
+        "order": 12,
+        "titleUz": "Kompton effekti",
+        "titleEn": "Compton effect",
+        "difficulty": "QIYIN",
+        "summary": "Rentgen fotoni elektronga urilib, energiyasining bir qismini beradi va to'lqin uzunligi ortadi.",
+        "keywords": [
+          "Kompton",
+          "foton impulsi",
+          "sochilish",
+          "rentgen",
+          "Compton scattering"
+        ],
+        "theory": "1923-yilda Artur Kompton rentgen nurlari grafitda sochilganda ularning bir qismi uzunroq to'lqinli bo'lib qolishini topdi. To'lqin nazariyasi buni tushuntira olmaydi: to'lqin elektronni o'z chastotasida tebratishi va shu chastotada qayta chiqarishi kerak edi.\n\nHammasi fotonni **zarra** deb qarasak joyiga tushadi. Foton elektronga bilyard shari kabi uriladi, unga energiya va impulsining bir qismini beradi. Energiyasi kamaygan fotonning chastotasi kichik, to'lqin uzunligi katta bo'ladi.\n\nTo'lqin uzunligining o'zgarishi faqat **sochilish burchagiga** bog'liq, boshlang'ich to'lqin uzunligiga ham, moddaga ham bog'liq emas. U eng ko'pi bilan 4,85 pikometr, shuning uchun ko'rinadigan yorug'likda sezilmaydi, rentgen va gamma-nurlarda esa muhim.\n\n### Hayotiy misol\nNur terapiyasida gamma-kvantlar to'qimaga energiyani asosan Kompton sochilishi orqali beradi. Aeroport va bojxona skanerlari ham orqaga sochilgan rentgen nuridan foydalanadi.",
+        "formulas": [
+          {
+            "latex": "\\Delta\\lambda = \\frac{h}{m_e c}(1 - \\cos\\theta)",
+            "label": "To'lqin uzunligi o'zgarishi"
+          },
+          {
+            "latex": "\\lambda_C = \\frac{h}{m_e c} = 2{,}43\\ \\text{pm}",
+            "label": "Kompton to'lqin uzunligi"
+          },
+          {
+            "latex": "p = \\frac{h}{\\lambda}",
+            "label": "Foton impulsi"
+          },
+          {
+            "latex": "E_e = \\frac{hc}{\\lambda} - \\frac{hc}{\\lambda'}",
+            "label": "Elektron olgan energiya"
+          }
+        ],
+        "sim": {
+          "demoType": "ray",
+          "accent": "#65A30D",
+          "formula": "\\Delta\\lambda = \\frac{h}{m_e c}(1 - \\cos\\theta)",
+          "paramA": {
+            "key": "lambda",
+            "label": "Boshlang'ich to'lqin uzunligi λ",
+            "unit": "pm",
+            "min": 1,
+            "max": 100,
+            "step": 0.5,
+            "value": 10
+          },
+          "paramB": {
+            "key": "theta",
+            "label": "Sochilish burchagi θ",
+            "unit": "°",
+            "min": 0,
+            "max": 180,
+            "step": 1,
+            "value": 90
+          }
+        }
+      },
+      {
+        "code": "13.13",
+        "slug": "tunnel-effekti",
+        "order": 13,
+        "titleUz": "Tunnel effekti",
+        "titleEn": "Quantum tunnelling",
+        "difficulty": "QIYIN",
+        "summary": "Zarra energiyasi yetmasa ham, yupqa to'siqdan o'tib keta oladi.",
+        "keywords": [
+          "tunnel effekti",
+          "potensial to'siq",
+          "to'lqin funksiyasi",
+          "ehtimollik",
+          "tunnelling"
+        ],
+        "theory": "Klassik shar tepalikdan oshish uchun yetarli energiyaga ega bo'lmasa, albatta orqaga qaytadi. Kvant zarrada boshqacha: uning to'lqin funksiyasi to'siq ichida birdan uzilmaydi, balki **eksponensial so'nadi**. To'siq yupqa bo'lsa, narigi tomonda funksiyaning bir qismi qoladi, demak zarrani u yerda topish ehtimoli noldan farqli.\n\nZarra to'siqdan o'tganda energiya yo'qotmaydi: to'siqning ikki tomonida to'lqin uzunligi bir xil, faqat amplituda kichrayadi.\n\nO'tish ehtimoli to'siq kengligiga nihoyatda sezgir. Kenglik atigi 0,1 nanometrga ortsa, ehtimol taxminan o'n marta kamayadi. Energiya to'siqdan baland bo'lsa ham, zarraning bir qismi **qaytishi** mumkin — klassik fizikada bunday hodisa yo'q.\n\n### Hayotiy misol\nTunnel mikroskopi shu sezgirlik tufayli alohida atomlarni ko'radi. Quyoshdagi termoyadro reaksiyasi va alfa-yemirilish ham tunnel effektisiz bo'lmasdi. Fleshka xotirasiga ma'lumot elektronlarni tunnellash orqali yoziladi.",
+        "formulas": [
+          {
+            "latex": "T \\approx e^{-2 \\kappa a}",
+            "label": "O'tish ehtimoli (qalin to'siq)"
+          },
+          {
+            "latex": "\\kappa = \\frac{\\sqrt{2m(U - E)}}{\\hbar}",
+            "label": "So'nish koeffitsiyenti"
+          },
+          {
+            "latex": "T = \\left(1 + \\frac{U^2 \\text{sh}^2 \\kappa a}{4E(U - E)}\\right)^{-1}",
+            "label": "Aniq formula (E < U)"
+          },
+          {
+            "latex": "R + T = 1",
+            "label": "Qaytish va o'tish yig'indisi"
+          }
+        ],
+        "sim": {
+          "demoType": "wave",
+          "accent": "#65A30D",
+          "formula": "T \\approx e^{-2 \\kappa a}",
+          "paramA": {
+            "key": "E",
+            "label": "Zarra energiyasi E",
+            "unit": "eV",
+            "min": 0.2,
+            "max": 10,
+            "step": 0.1,
+            "value": 3
+          },
+          "paramB": {
+            "key": "U",
+            "label": "To'siq balandligi U",
+            "unit": "eV",
+            "min": 0.5,
+            "max": 10,
+            "step": 0.1,
+            "value": 5
+          }
+        }
+      },
+      {
+        "code": "13.14",
+        "slug": "noaniqlik-prinsipi",
+        "order": 14,
+        "titleUz": "Noaniqlik prinsipi",
+        "titleEn": "Uncertainty principle",
+        "difficulty": "QIYIN",
+        "summary": "Zarraning o'rni qancha aniq bo'lsa, impulsi shuncha noaniq.",
+        "keywords": [
+          "Geyzenberg",
+          "noaniqlik",
+          "to'lqin paketi",
+          "impuls",
+          "uncertainty"
+        ],
+        "theory": "Verner Geyzenberg 1927-yilda zarraning koordinatasi va impulsini bir vaqtda istalgancha aniq bilib bo'lmasligini ko'rsatdi. Bu asboblarning kamchiligi emas, tabiatning o'z xossasi.\n\nSabab zarraning to'lqin xossasida. Aniq impuls bitta to'lqin uzunligini bildiradi, bunday to'lqin esa butun fazoga yoyilgan — zarra qayerda ekani noma'lum. Zarrani kichik sohaga «qamash» uchun ko'p xil uzunlikdagi to'lqinlarni qo'shib, qisqa **to'lqin paketi** yasash kerak, unda esa impuls keng tarqoq bo'ladi.\n\nNoaniqliklar ko'paytmasi Plank doimiysining kichik ulushidan kam bo'la olmaydi. Plank doimiysi juda kichik, shuning uchun kundalik jismlarda bu chegara sezilmaydi, elektronda esa hal qiluvchi.\n\n### Hayotiy misol\nElektron yadroga «yiqilib» tushmaydi: uni yadro o'lchamiga siqish impulsni va kinetik energiyani keskin oshirgan bo'lardi. Atomlarning o'lchami va moddaning siqilmasligi ham shu prinsip bilan bog'liq.",
+        "formulas": [
+          {
+            "latex": "\\Delta x \\cdot \\Delta p \\ge \\frac{\\hbar}{2}",
+            "label": "Geyzenberg munosabati"
+          },
+          {
+            "latex": "\\Delta p_{min} = \\frac{\\hbar}{2 \\Delta x}",
+            "label": "Impulsning eng kichik noaniqligi"
+          },
+          {
+            "latex": "\\Delta E \\cdot \\Delta t \\ge \\frac{\\hbar}{2}",
+            "label": "Energiya va vaqt uchun"
+          },
+          {
+            "latex": "\\hbar = \\frac{h}{2\\pi}",
+            "label": "Keltirilgan Plank doimiysi"
+          }
+        ],
+        "sim": {
+          "demoType": "wave",
+          "accent": "#65A30D",
+          "formula": "\\Delta p_{min} = \\frac{\\hbar}{2 \\Delta x}",
+          "paramA": {
+            "key": "dx",
+            "label": "Koordinata noaniqligi Δx",
+            "unit": "nm",
+            "min": 0.05,
+            "max": 5,
+            "step": 0.05,
+            "value": 0.5
+          },
+          "paramB": {
+            "key": "m",
+            "label": "Zarra massasi (elektronnikiga nisbatan)",
+            "unit": "mₑ",
+            "min": 1,
+            "max": 2000,
+            "step": 1,
+            "value": 1
+          }
+        }
+      },
+      {
+        "code": "13.15",
+        "slug": "rezerford-tajribasi",
+        "order": 15,
+        "titleUz": "Rezerford tajribasi",
+        "titleEn": "Rutherford scattering",
+        "difficulty": "QIYIN",
+        "summary": "Alfa-zarralarning sochilishi atomda mitti va og'ir yadro borligini ko'rsatdi.",
+        "keywords": [
+          "Rezerford",
+          "alfa-zarra",
+          "yadro",
+          "sochilish",
+          "oltin folga"
+        ],
+        "theory": "1909–1911-yillarda Ernest Rezerford rahbarligida Geyger va Marsden yupqa oltin folgaga alfa-zarralar yo'naltirdi. O'sha paytda atom musbat «bo'tqa» ichida elektronlar suzib yuradigan shar deb hisoblanardi, demak zarralar deyarli og'masdan o'tishi kerak edi.\n\nKo'pchiligi haqiqatan to'g'ri o'tdi. Ammo taxminan sakkiz mingdan bittasi keskin burilib, hatto **orqaga** qaytdi. Rezerford buni papiros qog'ozga otilgan snaryad qaytib kelganiga o'xshatgan.\n\nXulosa bitta: atomning musbat zaryadi va deyarli butun massasi juda kichik **yadroda** to'plangan, qolgan hajm deyarli bo'sh. Yadro yaqinidan o'tgan zarra kuchli itariladi va giperbola bo'ylab buriladi. Zarra yadroga qancha yaqin yo'nalsa, shuncha katta burchakka og'adi.\n\n### Hayotiy misol\nAgar atom stadion kattaligida bo'lsa, yadro uning markazidagi no'xatdek bo'lardi. Bugun ham ionlarning orqaga sochilishi yupqa qatlamlar tarkibini tekshirishda qo'llanadi.",
+        "formulas": [
+          {
+            "latex": "\\tan\\frac{\\theta}{2} = \\frac{k Z_1 Z_2 e^2}{2 E b}",
+            "label": "Sochilish burchagi"
+          },
+          {
+            "latex": "d = \\frac{k Z_1 Z_2 e^2}{E}",
+            "label": "Eng yaqin masofa (markaziy zarba)"
+          },
+          {
+            "latex": "\\frac{\\Delta N}{N} \\propto \\frac{1}{\\sin^4 (\\theta / 2)}",
+            "label": "Rezerford formulasi"
+          }
+        ],
+        "sim": {
+          "demoType": "field",
+          "accent": "#65A30D",
+          "formula": "\\tan\\frac{\\theta}{2} = \\frac{k Z_1 Z_2 e^2}{2 E b}",
+          "paramA": {
+            "key": "E",
+            "label": "Alfa-zarra energiyasi E",
+            "unit": "MeV",
+            "min": 1,
+            "max": 10,
+            "step": 0.1,
+            "value": 5
+          },
+          "paramB": {
+            "key": "Z",
+            "label": "Nishon yadro zaryadi Z",
+            "unit": "",
+            "min": 13,
+            "max": 92,
+            "step": 1,
+            "value": 79
+          }
+        }
+      },
+      {
+        "code": "13.16",
+        "slug": "lazer",
+        "order": 16,
+        "titleUz": "Lazer",
+        "titleEn": "Laser",
+        "difficulty": "ORTA",
+        "summary": "Majburiy nurlanish fotonlarni nusxalaydi: bir xil rangli va bir yo'nalishli nur.",
+        "keywords": [
+          "lazer",
+          "majburiy nurlanish",
+          "inversiya",
+          "rezonator",
+          "laser"
+        ],
+        "theory": "Uyg'ongan atom fotonni o'zicha, tasodifiy paytda va yo'nalishda chiqarishi mumkin. Lekin uning yonidan mos energiyali foton o'tsa, atom **majburiy** nurlanadi: xuddi shu chastotali, fazali va yo'nalishli ikkinchi foton chiqaradi. Bittadan ikkita, ikkitadan to'rtta foton hosil bo'ladi. Buni Eynshteyn 1916-yilda bashorat qilgan.\n\nOddiy moddada uyg'onmagan atomlar ko'p va ular fotonlarni yutib yuboradi. Kuchaytirish uchun uyg'ongan atomlar ko'proq bo'lishi kerak — bu **inversiya**. Uni tashqi manba, ya'ni damlash hosil qiladi.\n\nModda ikki ko'zgu orasiga joylanadi. Fotonlar ular orasida qayta-qayta yurib ko'payadi, bir qismi esa yarim shaffof ko'zgudan nur bo'lib chiqadi. Damlash chegaradan past bo'lsa, isrof kuchaytirishdan ustun keladi va lazer yonmaydi.\n\n### Hayotiy misol\nLazer shtrix-kodni o'qiydi, optik tolada internet uzatadi, metallni kesadi va ko'z jarrohligida qo'llanadi. Kuchsiz lazer ko'rsatkichni ham ko'zga yo'naltirish mumkin emas.",
+        "formulas": [
+          {
+            "latex": "h\\nu = E_2 - E_1",
+            "label": "Foton energiyasi"
+          },
+          {
+            "latex": "N_2 > N_1",
+            "label": "Inversiya sharti"
+          },
+          {
+            "latex": "P = \\eta (P_d - P_{ch})",
+            "label": "Chiqish quvvati (chegaradan yuqorida)"
+          },
+          {
+            "latex": "N = \\frac{P \\lambda}{h c}",
+            "label": "Bir sekunddagi fotonlar soni"
+          }
+        ],
+        "sim": {
+          "demoType": "ray",
+          "accent": "#65A30D",
+          "formula": "P = \\eta (P_d - P_{ch})",
+          "paramA": {
+            "key": "pump",
+            "label": "Damlash quvvati",
+            "unit": "W",
+            "min": 0,
+            "max": 20,
+            "step": 0.5,
+            "value": 8
+          },
+          "paramB": {
+            "key": "lambda",
+            "label": "To'lqin uzunligi λ",
+            "unit": "nm",
+            "min": 400,
+            "max": 1100,
+            "step": 1,
+            "value": 633
+          }
+        }
+      },
+      {
+        "code": "13.17",
+        "slug": "rentgen-nurlari",
+        "order": 17,
+        "titleUz": "Rentgen nurlari",
+        "titleEn": "X-rays",
+        "difficulty": "ORTA",
+        "summary": "Tez elektronlar metall anodga urilganda qisqa to'lqinli nurlanish hosil bo'ladi.",
+        "keywords": [
+          "rentgen",
+          "tormozlanish nurlanishi",
+          "xarakteristik nurlanish",
+          "anod",
+          "X-rays"
+        ],
+        "theory": "Rentgen naychasida qizigan katoddan chiqqan elektronlar o'nlab kilovolt kuchlanishda tezlashib, metall anodga uriladi. Ular keskin sekinlashganda **tormozlanish nurlanishi** chiqadi. Uning spektri uzluksiz, lekin qisqa to'lqin tomonda aniq chegarasi bor: bitta foton elektronning butun energiyasidan ortiq energiya ola olmaydi.\n\nBundan tashqari elektron anod atomining ichki qobig'idan elektronni urib chiqarishi mumkin. Bo'sh joyga yuqori qobiqdan elektron tushadi va energiyasi aniq belgilangan foton chiqadi. Bu **xarakteristik nurlanish**: spektrdagi o'tkir cho'qqilar anod moddasining «barmoq izi»dir.\n\nElektronlar energiyasining 1 foizga yaqini nurga, qolgani issiqlikka aylanadi. Shuning uchun anod sovitiladi yoki aylantiriladi.\n\n### Hayotiy misol\nSuyak tarkibidagi kalsiy rentgen nurini yumshoq to'qimadan kuchliroq yutadi, shuning uchun suratda oq ko'rinadi. Vilgelm Rentgen 1895-yilda birinchi bo'lib rafiqasining qo'lini suratga olgan. Ortiqcha nurlanish zararli, shuning uchun tekshiruv faqat zarur bo'lganda qilinadi.",
+        "formulas": [
+          {
+            "latex": "\\lambda_{min} = \\frac{h c}{e U}",
+            "label": "Qisqa to'lqinli chegara"
+          },
+          {
+            "latex": "E_{K\\alpha} \\approx 10{,}2 (Z - 1)^2\\ \\text{eV}",
+            "label": "Mozli qonuni"
+          },
+          {
+            "latex": "E_e = e U",
+            "label": "Elektron energiyasi"
+          },
+          {
+            "latex": "I = I_0 e^{-\\mu x}",
+            "label": "Moddada yutilish"
+          }
+        ],
+        "sim": {
+          "demoType": "ray",
+          "accent": "#65A30D",
+          "formula": "\\lambda_{min} = \\frac{h c}{e U}",
+          "paramA": {
+            "key": "U",
+            "label": "Anod kuchlanishi U",
+            "unit": "kV",
+            "min": 10,
+            "max": 150,
+            "step": 1,
+            "value": 80
+          },
+          "paramB": {
+            "key": "Z",
+            "label": "Anod moddasi Z",
+            "unit": "",
+            "min": 24,
+            "max": 79,
+            "step": 1,
+            "value": 74
+          }
+        }
+      },
+      {
+        "code": "13.18",
+        "slug": "zanjir-reaksiya-va-reaktor",
+        "order": 18,
+        "titleUz": "Zanjir reaksiya va reaktor",
+        "titleEn": "Chain reaction and reactor",
+        "difficulty": "QIYIN",
+        "summary": "Boshqaruv sterjenlari neytronlarni yutib, reaktor quvvatini ushlab turadi.",
+        "keywords": [
+          "yadro reaktori",
+          "kritik holat",
+          "boshqaruv sterjeni",
+          "sekinlatkich",
+          "nuclear reactor"
+        ],
+        "theory": "Uran-235 yadrosi neytron yutib bo'linganda o'rtacha 2–3 ta yangi neytron chiqadi. Ulardan kamida bittasi keyingi yadroni bo'lsa, reaksiya o'z-o'zini davom ettiradi. **Ko'payish koeffitsiyenti** bir avloddagi neytronlar soni oldingisidan necha marta ko'pligini bildiradi.\n\nKoeffitsiyent 1 dan kichik bo'lsa, reaksiya so'nadi. Aynan 1 ga teng bo'lsa, quvvat o'zgarmaydi: bu **kritik** holat, reaktor shunday ishlaydi. 1 dan katta bo'lsa, quvvat o'sadi.\n\nReaktorda uch narsa muhim. Sekinlatkich (odatda suv) neytronlarni sekinlatadi, chunki sekin neytron uranni oson bo'ladi. Boshqaruv sterjenlari ortiqcha neytronlarni yutadi. Kechikkan neytronlar esa jarayonni sekinlashtirib, uni boshqarishga imkon beradi.\n\n### Hayotiy misol\nBir kilogramm uran-235 to'liq bo'linganda taxminan 2,5–3 ming tonna ko'mircha energiya beradi. Atom elektr stansiyasida bu issiqlik suvni bug'ga aylantiradi, bug' esa turbinani aylantiradi.",
+        "formulas": [
+          {
+            "latex": "k = \\frac{N_{i+1}}{N_i}",
+            "label": "Ko'payish koeffitsiyenti"
+          },
+          {
+            "latex": "N = N_0 e^{\\frac{k - 1}{\\tau} t}",
+            "label": "Neytronlar soni"
+          },
+          {
+            "latex": "T_2 = \\frac{\\tau \\ln 2}{k - 1}",
+            "label": "Ikkilanish vaqti"
+          },
+          {
+            "latex": "^{235}_{92}U + n \\to ^{141}_{56}Ba + ^{92}_{36}Kr + 3n",
+            "label": "Bo'linishga misol"
+          }
+        ],
+        "sim": {
+          "demoType": "particles",
+          "accent": "#65A30D",
+          "formula": "k = \\frac{N_{i+1}}{N_i}",
+          "paramA": {
+            "key": "x",
+            "label": "Sterjenlar kiritilgan ulushi",
+            "unit": "%",
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "value": 50
+          },
+          "paramB": {
+            "key": "e",
+            "label": "Yoqilg'i boyitilishi",
+            "unit": "%",
+            "min": 2,
+            "max": 5,
+            "step": 0.1,
+            "value": 3
+          }
+        }
+      },
+      {
+        "code": "13.19",
+        "slug": "termoyadro-sintezi",
+        "order": 19,
+        "titleUz": "Termoyadro sintezi",
+        "titleEn": "Nuclear fusion",
+        "difficulty": "QIYIN",
+        "summary": "Yengil yadrolar birlashganda ulkan energiya ajraladi: Quyosh va tokamak.",
+        "keywords": [
+          "termoyadro",
+          "deyteriy",
+          "tritiy",
+          "plazma",
+          "tokamak",
+          "fusion"
+        ],
+        "theory": "Yengil yadrolar birlashib og'irroq yadro hosil qilganda massaning bir qismi energiyaga aylanadi. Eng oson boradigan reaksiya — vodorodning og'ir izotoplari **deyteriy va tritiy** sintezi. Unda geliy yadrosi, neytron va 17,6 MeV energiya hosil bo'ladi.\n\nYadrolar musbat zaryadlangan va bir-birini itaradi. Ular yaqinlashishi uchun modda yuz million darajadan yuqori qizdiriladi. Bunday temperaturada atomlar elektronlaridan ajralib, **plazma** hosil qiladi. Hech bir idish bunga chidamaydi, shuning uchun plazmani tokamakda magnit maydon ushlab turadi.\n\nSintez foyda berishi uchun uch narsa ko'paytmasi — zichlik, temperatura va energiyani saqlash vaqti — yetarlicha katta bo'lishi kerak. Bu **Louson sharti**.\n\n### Hayotiy misol\nQuyosh markazida har sekundda 600 million tonnacha vodorod geliyga aylanadi. Fransiyada qurilayotgan ITER tokamagi sarflangan issiqlikdan o'n marta ko'p energiya olishni maqsad qilgan.",
+        "formulas": [
+          {
+            "latex": "^2_1H + ^3_1H \\to ^4_2He + n + 17{,}6\\ \\text{MeV}",
+            "label": "D–T reaksiyasi"
+          },
+          {
+            "latex": "n T \\tau \\ge 3 \\cdot 10^{21}\\ \\text{keV·s/m}^3",
+            "label": "Louson sharti"
+          },
+          {
+            "latex": "P = \\frac{n^2}{4} \\overline{\\sigma v} E",
+            "label": "Sintez quvvati (1 m³)"
+          },
+          {
+            "latex": "E = \\Delta m c^2",
+            "label": "Ajralgan energiya"
+          }
+        ],
+        "sim": {
+          "demoType": "particles",
+          "accent": "#65A30D",
+          "formula": "^2_1H + ^3_1H \\to ^4_2He + n + 17{,}6\\ \\text{MeV}",
+          "paramA": {
+            "key": "T",
+            "label": "Plazma temperaturasi T",
+            "unit": "mln K",
+            "min": 10,
+            "max": 500,
+            "step": 5,
+            "value": 150
+          },
+          "paramB": {
+            "key": "n",
+            "label": "Plazma zichligi n",
+            "unit": "10²⁰ m⁻³",
+            "min": 0.1,
+            "max": 5,
+            "step": 0.1,
+            "value": 1
+          }
+        }
+      },
+      {
+        "code": "13.20",
+        "slug": "siklotron",
+        "order": 20,
+        "titleUz": "Siklotron",
+        "titleEn": "Cyclotron",
+        "difficulty": "ORTA",
+        "summary": "Magnit maydon zarrani aylantiradi, elektr maydon esa har yarim aylanishda tezlatadi.",
+        "keywords": [
+          "siklotron",
+          "tezlatkich",
+          "duant",
+          "magnit maydon",
+          "cyclotron"
+        ],
+        "theory": "Siklotron — zaryadli zarralarni tezlatuvchi ixcham qurilma. Uni 1930-yillar boshida Ernest Lourens yaratgan. U magnit qutblari orasiga joylangan ikki yarim doira shaklidagi ichi bo'sh elektroddan — **duantlardan** iborat.\n\nDuant ichida elektr maydon yo'q, zarra magnit maydonda yarim aylana chizadi. Duantlar orasidagi tirqishda esa u kuchlanish ta'sirida tezlashadi. Tezlik ortgani uchun keyingi yarim aylana kattaroq bo'ladi va yo'l **spiral**ga aylanadi.\n\nEng muhimi — aylanish davri tezlikka ham, radiusga ham bog'liq emas: tez zarra uzunroq yo'lni xuddi shu vaqtda bosadi. Shuning uchun kuchlanish qutbini o'zgarmas chastota bilan almashtirish kifoya.\n\nTezlik yorug'likka yaqinlashganda bu qoida buziladi, davr ortadi va oddiy siklotron ishlamay qoladi.\n\n### Hayotiy misol\nKasalxonalardagi siklotronlar pozitron-emission tomografiya (PET) uchun qisqa yashovchi radioaktiv izotoplar tayyorlaydi. Protonli nur terapiyasida o'smaga yo'naltiriladigan protonlar ham siklotronda tezlatiladi.",
+        "formulas": [
+          {
+            "latex": "\\nu = \\frac{q B}{2\\pi m}",
+            "label": "Siklotron chastotasi"
+          },
+          {
+            "latex": "r = \\frac{m v}{q B}",
+            "label": "Orbita radiusi"
+          },
+          {
+            "latex": "E_{max} = \\frac{(q B R)^2}{2 m}",
+            "label": "Eng katta energiya"
+          },
+          {
+            "latex": "n = \\frac{E_{max}}{2 q U}",
+            "label": "To'liq aylanishlar soni"
+          }
+        ],
+        "sim": {
+          "demoType": "orbit",
+          "accent": "#65A30D",
+          "formula": "E_{max} = \\frac{(q B R)^2}{2 m}",
+          "paramA": {
+            "key": "B",
+            "label": "Magnit induksiya B",
+            "unit": "T",
+            "min": 0.1,
+            "max": 2,
+            "step": 0.05,
+            "value": 1
+          },
+          "paramB": {
+            "key": "U",
+            "label": "Duantlar kuchlanishi U",
+            "unit": "kV",
+            "min": 10,
+            "max": 200,
+            "step": 5,
+            "value": 100
+          }
+        }
+      }
+    ]
+  },
+  {
+    "code": "14",
+    "slug": "nisbiylik-va-kosmologiya",
+    "order": 14,
+    "titleUz": "Nisbiylik va kosmologiya",
+    "titleEn": "Relativity and cosmology",
+    "description": "Vaqt sekinlashishi, uzunlik qisqarishi, massa va energiya, qora tuynuklar, koinot kengayishi.",
+    "icon": "rocket",
+    "color": "#C026D3",
+    "topics": [
+      {
+        "code": "14.1",
+        "slug": "vaqt-sekinlashishi",
+        "order": 1,
+        "titleUz": "Vaqt sekinlashishi",
+        "titleEn": "Time dilation",
+        "difficulty": "QIYIN",
+        "summary": "Harakatlanayotgan soat sekinroq yuradi: yorug'lik soati bilan tushuntirish.",
+        "keywords": [
+          "maxsus nisbiylik",
+          "Lorens koeffitsiyenti",
+          "yorug'lik soati",
+          "egizaklar",
+          "time dilation"
+        ],
+        "theory": "Maxsus nisbiylik nazariyasi bitta hayratli faktga tayanadi: yorug'lik tezligi barcha inersial kuzatuvchilar uchun bir xil. Bundan vaqt hamma uchun bir xil o'tmasligi kelib chiqadi.\n\nIkki ko'zgu orasida foton yuradigan **yorug'lik soatini** tasavvur qiling. Soat bilan birga harakatlanayotgan odam fotonning tik yuqoriga va pastga yurishini ko'radi. Chetdan qaragan kuzatuvchi uchun esa foton qiya, ya'ni **uzunroq** yo'l bosadi. Yorug'lik tezligi bir xil bo'lgani uchun u bir «chiq» ga ko'proq vaqt sarflaydi. Demak, harakatdagi soat sekin yuradi.\n\nBu soatning buzilishi emas: undagi barcha jarayonlar, jumladan yurak urishi ham bir xil sekinlashadi. Effekt o'zaro: ikkinchi kuzatuvchi ham birinchisining soatini sekin deb topadi.\n\n### Hayotiy misol\nGPS yo'ldoshlarining soatlari tezlik tufayli sutkasiga 7 mikrosekund ortda qoladi, kuchsizroq gravitatsiya tufayli esa 45 mikrosekund oldinga ketadi. Tuzatma kiritilmasa, xato bir sutkada 10 kilometrdan oshardi.",
+        "formulas": [
+          {
+            "latex": "t = \\frac{t_0}{\\sqrt{1 - v^2/c^2}}",
+            "label": "Vaqt sekinlashishi"
+          },
+          {
+            "latex": "\\gamma = \\frac{1}{\\sqrt{1 - v^2/c^2}}",
+            "label": "Lorens koeffitsiyenti"
+          },
+          {
+            "latex": "(ct)^2 = (ct_0)^2 + (vt)^2",
+            "label": "Yorug'lik soatidagi uchburchak"
+          }
+        ],
+        "sim": {
+          "demoType": "motion",
+          "accent": "#C026D3",
+          "formula": "t = \\frac{t_0}{\\sqrt{1 - v^2/c^2}}",
+          "paramA": {
+            "key": "b",
+            "label": "Tezlik v/c",
+            "unit": "c",
+            "min": 0,
+            "max": 0.99,
+            "step": 0.01,
+            "value": 0.8
+          },
+          "paramB": {
+            "key": "t0",
+            "label": "Kemadagi vaqt t0",
+            "unit": "yil",
+            "min": 1,
+            "max": 20,
+            "step": 0.5,
+            "value": 5
+          }
+        }
+      },
+      {
+        "code": "14.2",
+        "slug": "uzunlik-qisqarishi",
+        "order": 2,
+        "titleUz": "Uzunlik qisqarishi",
+        "titleEn": "Length contraction",
+        "difficulty": "QIYIN",
+        "summary": "Harakatlanayotgan jismning uzunligi harakat yo'nalishida qisqaradi.",
+        "keywords": [
+          "uzunlik qisqarishi",
+          "Lorens",
+          "xususiy uzunlik",
+          "relyativistik",
+          "length contraction"
+        ],
+        "theory": "Yorug'lik tezligiga yaqin uchayotgan raketaning uzunligini yerdagi kuzatuvchi o'lchasa, u tinch turgandagidan kaltaroq chiqadi. Jism o'zi bilan birga harakatlanayotgan sistemada o'lchangan eng katta uzunlik **xususiy uzunlik** deyiladi.\n\nQisqarish faqat **harakat yo'nalishida** bo'ladi. Raketaning balandligi va eni o'zgarmaydi.\n\nRaketadagi odam hech qanday siqilishni sezmaydi: uning uchun raketa tinch turibdi, aksincha, tashqi dunyo qisqargan. Ziddiyat yo'q, chunki uzunlikni o'lchash uchun ikki uchning o'rnini **bir vaqtda** belgilash kerak, bir vaqtlilik esa turli kuzatuvchilar uchun har xil.\n\nKundalik tezliklarda effekt juda kichik: reaktiv samolyot atom o'lchamidan ham kamroq qisqaradi.\n\n### Hayotiy misol\nKosmik nurlar havoning yuqori qatlamida hosil qilgan myuonlar 2 mikrosekundcha yashaydi va oddiy hisobda atigi 600–700 metr uchishi kerak. Ammo ularning ko'pi yergacha yetib keladi: myuon uchun atmosfera qalinligi o'nlab marta qisqargan.",
+        "formulas": [
+          {
+            "latex": "l = l_0 \\sqrt{1 - \\frac{v^2}{c^2}}",
+            "label": "Uzunlik qisqarishi"
+          },
+          {
+            "latex": "l = \\frac{l_0}{\\gamma}",
+            "label": "Lorens koeffitsiyenti orqali"
+          },
+          {
+            "latex": "h = h_0",
+            "label": "Ko'ndalang o'lcham o'zgarmaydi"
+          }
+        ],
+        "sim": {
+          "demoType": "motion",
+          "accent": "#C026D3",
+          "formula": "l = l_0 \\sqrt{1 - \\frac{v^2}{c^2}}",
+          "paramA": {
+            "key": "b",
+            "label": "Tezlik v/c",
+            "unit": "c",
+            "min": 0,
+            "max": 0.99,
+            "step": 0.01,
+            "value": 0.8
+          },
+          "paramB": {
+            "key": "L0",
+            "label": "Xususiy uzunlik l0",
+            "unit": "m",
+            "min": 1,
+            "max": 200,
+            "step": 1,
+            "value": 100
+          }
+        }
+      },
+      {
+        "code": "14.3",
+        "slug": "massa-va-energiya-boglanishi",
+        "order": 3,
+        "titleUz": "Massa va energiya bog'lanishi",
+        "titleEn": "Mass–energy equivalence",
+        "difficulty": "ORTA",
+        "summary": "E = mc²: tinch turgan jismda ham ulkan energiya bor.",
+        "keywords": [
+          "tinchlikdagi energiya",
+          "Eynshteyn",
+          "E=mc2",
+          "massa defekti",
+          "mass-energy"
+        ],
+        "theory": "Eynshteyn 1905-yilda massa va energiya bir narsaning ikki ko'rinishi ekanini ko'rsatdi. Tinch turgan jismning ham energiyasi bor — bu **tinchlikdagi energiya**. Yorug'lik tezligining kvadrati juda katta son bo'lgani uchun bir gramm moddaga 90 trillion joul to'g'ri keladi.\n\nJism harakatlanganda uning to'liq energiyasi ortadi, farq esa kinetik energiyadir. Kichik tezliklarda u maktabdagi formulaga aynan mos keladi. Tezlik yorug'likka yaqinlashganda esa energiya **cheksiz** o'sadi. Shuning uchun massaga ega jismni yorug'lik tezligigacha tezlatib bo'lmaydi: bunga cheksiz energiya kerak.\n\nAmalda moddaning butun massasini energiyaga aylantirish juda qiyin. Yadro bo'linishida massaning 0,1 foizi, sintezda 0,4–0,7 foizi, faqat antimodda bilan uchrashganda 100 foizi energiyaga aylanadi.\n\n### Hayotiy misol\nQuyosh har sekundda 4 million tonna massasini nurga aylantiradi. Atom elektr stansiyasi yil davomida ishlatadigan energiya atigi bir kilogrammcha massaga to'g'ri keladi.",
+        "formulas": [
+          {
+            "latex": "E_0 = m c^2",
+            "label": "Tinchlikdagi energiya"
+          },
+          {
+            "latex": "E = \\frac{m c^2}{\\sqrt{1 - v^2/c^2}}",
+            "label": "To'liq energiya"
+          },
+          {
+            "latex": "E_k = (\\gamma - 1) m c^2",
+            "label": "Kinetik energiya"
+          },
+          {
+            "latex": "E^2 = (pc)^2 + (mc^2)^2",
+            "label": "Energiya va impuls bog'lanishi"
+          }
+        ],
+        "sim": {
+          "demoType": "particles",
+          "accent": "#C026D3",
+          "formula": "E_0 = m c^2",
+          "paramA": {
+            "key": "m",
+            "label": "Massa m",
+            "unit": "g",
+            "min": 0.1,
+            "max": 10,
+            "step": 0.1,
+            "value": 1
+          },
+          "paramB": {
+            "key": "b",
+            "label": "Tezlik v/c",
+            "unit": "c",
+            "min": 0,
+            "max": 0.99,
+            "step": 0.01,
+            "value": 0.6
+          }
+        }
+      },
+      {
+        "code": "14.4",
+        "slug": "qora-tuynuk",
+        "order": 4,
+        "titleUz": "Qora tuynuk",
+        "titleEn": "Black hole",
+        "difficulty": "QIYIN",
+        "summary": "Tortishishi shunchalik kuchliki, hodisalar gorizontidan yorug'lik ham chiqa olmaydi.",
+        "keywords": [
+          "qora tuynuk",
+          "Shvarsshild radiusi",
+          "hodisalar gorizonti",
+          "akkretsiya diski",
+          "black hole"
+        ],
+        "theory": "Jism yetarlicha kichik hajmga siqilsa, undan chiqib ketish uchun kerakli tezlik yorug'lik tezligidan oshib ketadi. Bunday jism **qora tuynuk** deyiladi. Uning chegarasi — hodisalar gorizonti. Uning radiusini Karl Shvarsshild 1916-yilda hisoblagan. Radius massaga to'g'ri proporsional: Quyosh uchun 3 km, Yer uchun atigi 9 millimetr.\n\nGorizontga yaqin joyda **vaqt sekinlashadi**. Uzoqdan qaragan kuzatuvchi tushayotgan soatning tobora sekin yurishini, nuri qizarib xiralashishini ko'radi.\n\nQora tuynukning o'zi ko'rinmaydi, lekin atrofidagi gaz aylanib, millionlab darajagacha qiziydi va porlaydi: bu akkretsiya diski. Kuchli tortishish yorug'likni egadi, shuning uchun diskning orqa qismi ham tuynuk ustida yoy bo'lib ko'rinadi.\n\n### Hayotiy misol\nGalaktikamiz markazida massasi 4 million Quyoshga teng qora tuynuk bor. 2019-yilda M87 galaktikasidagi qora tuynuk soyasining birinchi surati e'lon qilingan.",
+        "formulas": [
+          {
+            "latex": "r_s = \\frac{2 G M}{c^2}",
+            "label": "Shvarsshild radiusi"
+          },
+          {
+            "latex": "\\frac{\\Delta\\tau}{\\Delta t} = \\sqrt{1 - \\frac{r_s}{r}}",
+            "label": "Vaqtning gravitatsion sekinlashishi"
+          },
+          {
+            "latex": "r_{min} = 3 r_s",
+            "label": "Eng yaqin barqaror doiraviy orbita"
+          },
+          {
+            "latex": "r_f = 1{,}5 r_s",
+            "label": "Foton sferasi"
+          }
+        ],
+        "sim": {
+          "demoType": "orbit",
+          "accent": "#C026D3",
+          "formula": "r_s = \\frac{2 G M}{c^2}",
+          "paramA": {
+            "key": "M",
+            "label": "Massa M",
+            "unit": "M☉",
+            "min": 1,
+            "max": 100,
+            "step": 1,
+            "value": 10
+          },
+          "paramB": {
+            "key": "x",
+            "label": "Soatgacha masofa r/rs",
+            "unit": "",
+            "min": 1.05,
+            "max": 20,
+            "step": 0.05,
+            "value": 4
+          }
+        }
+      },
+      {
+        "code": "14.5",
+        "slug": "koinot-kengayishi",
+        "order": 5,
+        "titleUz": "Koinot kengayishi",
+        "titleEn": "Expansion of the universe",
+        "difficulty": "ORTA",
+        "summary": "Galaktika qancha uzoq bo'lsa, shuncha tez uzoqlashadi: Habbl qonuni.",
+        "keywords": [
+          "Habbl qonuni",
+          "qizilga siljish",
+          "Katta portlash",
+          "galaktika",
+          "Hubble"
+        ],
+        "theory": "Edvin Habbl 1929-yilda uzoq galaktikalarning nuri qizil tomonga siljiganini va siljish masofaga proporsional ekanini topdi. Ikki marta uzoqdagi galaktika ikki marta tez uzoqlashadi.\n\nBu biz koinot markazida turganimizni bildirmaydi. Galaktikalar bo'shliqda har tomonga uchayotgani yo'q, balki ular orasidagi **fazoning o'zi** kengaymoqda. Xamir ko'tarilganda undagi mayizlar bir-biridan uzoqlashgani kabi, istalgan galaktikadan qaralsa ham manzara bir xil bo'ladi.\n\nKengayishni orqaga qaytarsak, taxminan 13,8 milliard yil oldin hamma narsa nihoyatda zich va issiq bo'lgan: bu **Katta portlash**. Habbl doimiysiga teskari son koinot yoshini taxminan baholaydi.\n\nTortishish bog'lab turgan narsalar — atomlar, Quyosh sistemasi, galaktikalar kengaymaydi.\n\n### Hayotiy misol\nEski analog televizordagi shovqinning bir foizcha qismi Katta portlashdan qolgan relikt nurlanishdir. U 1965-yilda kashf etilgan va hozirgi temperaturasi 2,7 K.",
+        "formulas": [
+          {
+            "latex": "v = H_0 d",
+            "label": "Habbl qonuni"
+          },
+          {
+            "latex": "t \\approx \\frac{1}{H_0}",
+            "label": "Koinot yoshini baholash"
+          },
+          {
+            "latex": "z = \\frac{\\Delta\\lambda}{\\lambda} \\approx \\frac{v}{c}",
+            "label": "Qizilga siljish (kichik v uchun)"
+          }
+        ],
+        "sim": {
+          "demoType": "motion",
+          "accent": "#C026D3",
+          "formula": "v = H_0 d",
+          "paramA": {
+            "key": "d",
+            "label": "Galaktikagacha masofa d",
+            "unit": "Mpk",
+            "min": 1,
+            "max": 1000,
+            "step": 1,
+            "value": 100
+          },
+          "paramB": {
+            "key": "H",
+            "label": "Habbl doimiysi H0",
+            "unit": "km/s/Mpk",
+            "min": 50,
+            "max": 100,
+            "step": 1,
+            "value": 70
           }
         }
       }

@@ -319,5 +319,68 @@ Aylanayotgan pirildoq (volchok) tik holatda qoladi va o'qi sekin doira chizadi. 
         },
       },
     },
+    {
+      code: '5.8',
+      slug: 'qiyalikdan-dumalash',
+      order: 8,
+      titleUz: 'Qiyalikdan dumalash',
+      titleEn: 'Rolling down an incline',
+      difficulty: 'ORTA',
+      summary:
+        'Dumalovchi jism sirpanuvchidan sekinroq tushadi: energiyaning bir qismi aylanishga ketadi.',
+      keywords: ['dumalash', 'inersiya momenti', 'aylanish energiyasi', 'qiyalik', 'rolling'],
+      theory: `Jism qiyalikdan sirpanmasdan dumalaganda uning potensial energiyasi ikki xil harakatga taqsimlanadi: ilgarilanma va aylanma. Aylanishga ketgan ulush qancha katta bo'lsa, jism shuncha sekin tushadi.
+
+Ulush massaga ham, radiusga ham bog'liq emas, faqat **shaklga** bog'liq. Uni shakl koeffitsiyenti ifodalaydi: shar uchun 0,4, disk uchun 0,5, halqa uchun 1. Shuning uchun poygada shar diskni, disk esa halqani doim ortda qoldiradi. Ishqalanishsiz sirpanuvchi jism hammasidan tez.
+
+Dumalashni ishqalanish kuchi ta'minlaydi, ammo sirpanish bo'lmagani uchun u energiyani issiqlikka aylantirmaydi. Qiyalik juda tik bo'lib, ishqalanish yetmasa, jism dumalash o'rniga qisman sirpana boshlaydi.
+
+### Hayotiy misol
+Bir xil ikki bankadan biriga suyuq sho'rva, ikkinchisiga quyuq pyure solib qiyalikdan dumalating. Suyuqlik banka bilan birga aylanmaydi, shuning uchun sho'rvali banka oldinroq yetib keladi.`,
+      formulas: [
+        { latex: 'a = \\frac{g \\sin\\theta}{1 + \\beta}', label: 'Dumalashdagi tezlanish' },
+        { latex: 'I = \\beta m r^2', label: 'Inersiya momenti' },
+        { latex: 'm g h = \\frac{m v^2}{2} + \\frac{I \\omega^2}{2}', label: 'Energiya saqlanishi' },
+        { latex: '\\mu \\ge \\frac{\\beta}{1 + \\beta} \\tan\\theta', label: 'Sirpanmaslik sharti' },
+      ],
+      sim: {
+        demoType: 'motion',
+        accent: ACCENT,
+        formula: 'a = \\frac{g \\sin\\theta}{1 + \\beta}',
+        paramA: { key: 'theta', label: 'Qiyalik burchagi θ', unit: '°', min: 2, max: 45, step: 1, value: 20 },
+        paramB: { key: 'beta', label: 'Shakl koeffitsiyenti β', unit: '', min: 0, max: 1, step: 0.05, value: 0.5 },
+      },
+    },
+    {
+      code: '5.9',
+      slug: 'maksvell-mayatnigi',
+      order: 9,
+      titleUz: 'Maksvell mayatnigi',
+      titleEn: "Maxwell's wheel",
+      difficulty: 'QIYIN',
+      summary: "Ipga o'ralgan disk juda sekin tushib, yana ko'tariladi: energiya aylanishga o'tadi.",
+      keywords: ['Maksvell mayatnigi', 'yo-yo', 'aylanma energiya', 'ip tarangligi', 'Maxwell wheel'],
+      theory: `Maksvell mayatnigi — ingichka o'qqa kiydirilgan og'ir disk. O'qqa ip o'raladi va disk qo'yib yuboriladi: u ipdan yozilib tushadi, pastga yetgach esa inersiya bilan ipni qayta o'rab, yuqoriga ko'tariladi.
+
+Disk erkin tushgan jismga qaraganda o'nlab marta sekin harakatlanadi. Sababi shuki, o'q ingichka bo'lgani uchun kichik ilgarilanma tezlikka juda katta burchak tezlik mos keladi va potensial energiyaning deyarli hammasi **aylanma harakatga** o'tadi.
+
+Tezlanish disk radiusining o'q radiusiga nisbatiga bog'liq. Nisbat qancha katta bo'lsa, tushish shuncha sekin. Ip tarangligi og'irlik kuchidan ozgina kichik va tushishda ham, ko'tarilishda ham bir xil: ikkala holda tezlanish pastga yo'nalgan.
+
+### Hayotiy misol
+Yo-yo o'yinchog'i aynan Maksvell mayatnigidir. O'yinchi har safar ipni ozgina tortib, havo qarshiligi va ishqalanishga ketgan energiyani qaytaradi, shuning uchun u to'xtamaydi.`,
+      formulas: [
+        { latex: 'a = \\frac{g}{1 + \\frac{I}{m r^2}}', label: 'Tushish tezlanishi' },
+        { latex: 'I = \\frac{m R^2}{2}', label: 'Disk inersiya momenti' },
+        { latex: 'T = m (g - a)', label: 'Ip tarangligi' },
+        { latex: 'm g h = \\frac{m v^2}{2} + \\frac{I \\omega^2}{2}', label: 'Energiya saqlanishi' },
+      ],
+      sim: {
+        demoType: 'motion',
+        accent: ACCENT,
+        formula: 'a = \\frac{g}{1 + \\frac{I}{m r^2}}',
+        paramA: { key: 'r', label: "O'q radiusi r", unit: 'mm', min: 2, max: 20, step: 0.5, value: 5 },
+        paramB: { key: 'R', label: 'Disk radiusi R', unit: 'cm', min: 3, max: 15, step: 0.5, value: 6 },
+      },
+    },
   ],
 };

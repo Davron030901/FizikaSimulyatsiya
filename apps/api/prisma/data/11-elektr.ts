@@ -411,5 +411,327 @@ Barcha elektr stansiyalarida generator shu prinsipda ishlaydi: magnit maydonida 
         paramB: { key: 'v', label: 'Tezlik v', unit: 'm/s', min: 0.1, max: 20, step: 0.1, value: 2 },
       },
     },
+    {
+      code: '11.13',
+      slug: 'elektrostatik-induksiya',
+      order: 13,
+      titleUz: 'Elektrostatik induksiya',
+      titleEn: 'Electrostatic induction',
+      difficulty: 'ORTA',
+      summary: 'Zaryadlangan tayoqcha tegmasdan metall shardagi elektronlarni bir tomonga siljitadi.',
+      keywords: ['elektrostatik induksiya', "o'tkazgich", 'zaryad ajralishi', 'yerga ulash', 'electrostatic induction'],
+      theory: `Metallda erkin elektronlar ko'p. Unga zaryadlangan jismni **tegizmasdan** yaqinlashtirsangiz, elektronlar siljiydi: musbat zaryadga tomon yig'iladi yoki manfiydan qochadi. Shar umuman neytral qoladi, lekin uning bir tomoni manfiy, ikkinchi tomoni musbat bo'lib qoladi.
+
+Siljish o'tkazgich ichidagi elektr maydoni nolga aylanguncha davom etadi. Bu juda tez, sekundning milliarddan bir ulushidan ham kam vaqtda sodir bo'ladi.
+
+Qarama-qarshi ishorali zaryadlar tashqi zaryadga yaqinroq, shuning uchun ularning tortilishi uzoqdagilarning itarilishidan kuchliroq. Natijada neytral jism zaryadlangan jismga **har doim tortiladi**, zaryad ishorasi qanday bo'lishidan qat'i nazar.
+
+Shu holatda shar bir lahzaga yerga ulansa, bir xil ishorali zaryad ketadi va shar zaryadlanib qoladi.
+
+### Hayotiy misol
+Sochga ishqalangan taroq mayda qog'oz bo'laklarini tortadi, garchi ular zaryadlanmagan bo'lsa ham. Zaryadlangan bulut ostida yer sirtida qarama-qarshi zaryad to'planadi va chaqmoq uradi.`,
+      formulas: [
+        { latex: 'E_{ichki} = 0', label: "O'tkazgich ichidagi maydon" },
+        { latex: 'q_+ + q_- = 0', label: 'Shar neytral qoladi' },
+        { latex: 'F = k Q^2 a \\left( \\frac{D}{(D^2 - a^2)^2} - \\frac{1}{D^3} \\right)', label: 'Neytral sharning tortilishi' },
+        { latex: '\\varphi = \\frac{k Q}{D}', label: 'Shar potensiali' },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: 'F = k Q^2 a \\left( \\frac{D}{(D^2 - a^2)^2} - \\frac{1}{D^3} \\right)',
+        paramA: { key: 'Q', label: 'Tayoqcha zaryadi Q', unit: 'nC', min: -100, max: 100, step: 1, value: 40 },
+        paramB: { key: 'd', label: 'Sirtgacha masofa d', unit: 'cm', min: 2, max: 30, step: 0.5, value: 5 },
+      },
+    },
+    {
+      code: '11.14',
+      slug: 'kirxgof-qoidalari',
+      order: 14,
+      titleUz: 'Kirxgof qoidalari',
+      titleEn: "Kirchhoff's rules",
+      difficulty: 'QIYIN',
+      summary: 'Tarmoqlangan zanjirda toklar va kuchlanishlarni hisoblash qoidalari.',
+      keywords: ['Kirxgof', 'tugun', 'kontur', 'tarmoqlangan zanjir', 'Kirchhoff'],
+      theory: `Zanjirda bir nechta manba va tarmoq bo'lsa, uni oddiy ketma-ket yoki parallel ulanishga keltirib bo'lmaydi. Bunday zanjirlar uchun Gustav Kirxgof 1845-yilda ikkita qoida bergan.
+
+**Birinchi qoida** — tugunga kirgan toklar yig'indisi undan chiqqan toklar yig'indisiga teng. Bu zaryad saqlanish qonunidir: zaryad tugunda to'planib qolmaydi.
+
+**Ikkinchi qoida** — yopiq konturda EYuKlar yig'indisi kuchlanish tushishlari yig'indisiga teng. Bu energiya saqlanish qonuni: zaryad konturni to'liq aylanib, boshlang'ich potensialga qaytadi.
+
+Tok yo'nalishi oldindan ixtiyoriy tanlanadi. Hisobda tok manfiy chiqsa, u aslida teskari oqayotgan bo'ladi. Masalan, kuchliroq batareya kuchsizini **zaryadlashi** mumkin.
+
+### Hayotiy misol
+Avtomobil yurganda generator bir vaqtda chiroqlarni ta'minlaydi va akkumulyatorni zaryadlaydi. Dvigatel o'chganda tok teskari yo'naladi: endi chiroqlarni akkumulyator ta'minlaydi.`,
+      formulas: [
+        { latex: 'I_1 + I_2 = I_3', label: 'Birinchi qoida (tugun)' },
+        { latex: '\\sum \\varepsilon = \\sum I R', label: 'Ikkinchi qoida (kontur)' },
+        { latex: 'U = \\frac{\\varepsilon_1 / R_1 + \\varepsilon_2 / R_2}{1/R_1 + 1/R_2 + 1/R_3}', label: 'Tugunlar orasidagi kuchlanish' },
+        { latex: 'I_1 = \\frac{\\varepsilon_1 - U}{R_1}', label: 'Tarmoqdagi tok' },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: 'I_1 + I_2 = I_3',
+        paramA: { key: 'e1', label: 'Birinchi EYuK ε1', unit: 'V', min: 0, max: 24, step: 0.5, value: 12 },
+        paramB: { key: 'e2', label: 'Ikkinchi EYuK ε2', unit: 'V', min: 0, max: 24, step: 0.5, value: 6 },
+      },
+    },
+    {
+      code: '11.15',
+      slug: 'rc-zanjir',
+      order: 15,
+      titleUz: 'RC zanjir',
+      titleEn: 'RC circuit',
+      difficulty: 'ORTA',
+      summary: 'Kondensator rezistor orqali eksponensial zaryadlanadi va razryadlanadi.',
+      keywords: ['RC zanjir', 'vaqt doimiysi', 'zaryadlanish', 'razryad', 'RC circuit'],
+      theory: `Kondensator batareyaga rezistor orqali ulansa, u bir zumda zaryadlanmaydi. Dastlab u bo'sh, tok eng katta. Zaryad to'plangan sari kondensator kuchlanishi ortib, tokka qarshilik ko'rsatadi va tok kamayadi. Shuning uchun kuchlanish avval tez, keyin tobora sekin o'sadi.
+
+Jarayon tezligini **vaqt doimiysi** belgilaydi: u qarshilik va sig'im ko'paytmasiga teng. Bir vaqt doimiysida kondensator 63 foizga, uchtasida 95 foizga, beshtasida 99 foizdan ko'proqqa zaryadlanadi.
+
+Razryadlanish ham shu qonun bilan boradi: har bir vaqt doimiysida kuchlanish 2,72 marta kamayadi.
+
+Batareya bergan energiyaning yarmi kondensatorda saqlanadi, yarmi rezistorda issiqlikka aylanadi. Ajablanarlisi, bu nisbat qarshilik qiymatiga **bog'liq emas**.
+
+### Hayotiy misol
+Fotoapparat chaqnog'i kondensatorni bir necha sekund zaryadlaydi va energiyani sekundning mingdan bir ulushida chiqaradi. Defibrillyator va avtomobil oyna tozalagichining pauzasi ham RC zanjirga asoslangan.`,
+      formulas: [
+        { latex: '\\tau = R C', label: 'Vaqt doimiysi' },
+        { latex: 'U = U_0 (1 - e^{-t/\\tau})', label: 'Zaryadlanish' },
+        { latex: 'U = U_0 e^{-t/\\tau}', label: 'Razryadlanish' },
+        { latex: 'I = \\frac{U_0}{R} e^{-t/\\tau}', label: 'Zaryadlash toki' },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: '\\tau = R C',
+        paramA: { key: 'R', label: 'Qarshilik R', unit: 'kΩ', min: 1, max: 100, step: 1, value: 10 },
+        paramB: { key: 'C', label: "Sig'im C", unit: 'μF', min: 10, max: 1000, step: 10, value: 100 },
+      },
+    },
+    {
+      code: '11.16',
+      slug: 'ozgaruvchan-tok',
+      order: 16,
+      titleUz: "O'zgaruvchan tok",
+      titleEn: 'Alternating current',
+      difficulty: 'ORTA',
+      summary: "Kuchlanish sinus qonuni bilan o'zgaradi: amplituda va ta'sir etuvchi qiymat.",
+      keywords: ["o'zgaruvchan tok", "ta'sir etuvchi qiymat", 'chastota', 'faza', 'alternating current'],
+      theory: `O'zgaruvchan tokda kuchlanish ham, tok ham vaqt o'tishi bilan garmonik qonun bo'yicha o'zgaradi va yo'nalishini almashtirib turadi. O'zbekiston elektr tarmog'ida chastota 50 Hz: tok sekundiga 100 marta yo'nalishini o'zgartiradi.
+
+Kuchlanish doim o'zgarib tursa, «220 volt» nimani bildiradi? Bu **ta'sir etuvchi qiymat**: rezistorda xuddi shunday quvvat ajratadigan o'zgarmas kuchlanish. Sinusoidal kuchlanishning amplitudasi undan 1,41 marta katta, ya'ni taxminan 311 V.
+
+Rezistorda ajraladigan quvvat ham tebranadi, lekin hech qachon manfiy bo'lmaydi. Uning chastotasi tok chastotasidan ikki marta katta. Shuning uchun lampa sekundiga 100 marta miltillaydi, ko'z esa buni sezmaydi.
+
+Sinusni aylanayotgan vektorning soyasi deb tasavvur qilish qulay.
+
+### Hayotiy misol
+Uydagi rozetka, muzlatgich va kir yuvish mashinasi o'zgaruvchan tokda ishlaydi. Telefon zaryadlagichi esa uni o'zgarmas tokka aylantiradi.`,
+      formulas: [
+        { latex: 'u = U_m \\sin(2\\pi \\nu t)', label: 'Oniy kuchlanish' },
+        { latex: 'U = \\frac{U_m}{\\sqrt{2}}', label: "Ta'sir etuvchi kuchlanish" },
+        { latex: 'T = \\frac{1}{\\nu}', label: 'Davr' },
+        { latex: 'P = \\frac{U^2}{R}', label: "O'rtacha quvvat" },
+      ],
+      sim: {
+        demoType: 'wave',
+        accent: ACCENT,
+        formula: 'u = U_m \\sin(2\\pi \\nu t)',
+        paramA: { key: 'Um', label: 'Kuchlanish amplitudasi Um', unit: 'V', min: 1, max: 400, step: 1, value: 311 },
+        paramB: { key: 'f', label: 'Chastota ν', unit: 'Hz', min: 1, max: 100, step: 1, value: 50 },
+      },
+    },
+    {
+      code: '11.17',
+      slug: 'rlc-rezonansi',
+      order: 17,
+      titleUz: 'RLC rezonansi',
+      titleEn: 'RLC resonance',
+      difficulty: 'QIYIN',
+      summary: "Chastota xususiy chastotaga teng bo'lganda zanjirdagi tok maksimal bo'ladi.",
+      keywords: ['rezonans', 'induktiv qarshilik', "sig'im qarshiligi", 'impedans', 'RLC resonance'],
+      theory: `Ketma-ket ulangan rezistor, g'altak va kondensatorga o'zgaruvchan kuchlanish berilgan. G'altakning qarshiligi chastota bilan ortadi, kondensatorniki esa kamayadi. Ustiga-ustak ulardagi kuchlanishlar qarama-qarshi fazada bo'lib, bir-birini susaytiradi.
+
+Bir chastotada bu ikki qarshilik tenglashadi va butunlay qoplanadi. Zanjir xuddi faqat rezistordan iboratdek bo'lib qoladi, tok esa eng katta qiymatga chiqadi. Bu **rezonans**.
+
+Rezonansda g'altak va kondensatordagi kuchlanish manba kuchlanishidan bir necha marta katta bo'lishi mumkin. Shuning uchun rezonans foydali ham, xavfli ham.
+
+Rezistor qarshiligi kichik bo'lsa, rezonans cho'qqisi baland va tor bo'ladi: zanjir faqat bitta chastotani tanlaydi. Katta qarshilikda cho'qqi past va keng.
+
+### Hayotiy misol
+Radioni sozlaganingizda siz kondensator sig'imini o'zgartirib, zanjirning xususiy chastotasini kerakli stansiya chastotasiga tenglaysiz. Metall detektor va simsiz zaryadlagich ham rezonansdan foydalanadi.`,
+      formulas: [
+        { latex: 'Z = \\sqrt{R^2 + \\left(\\omega L - \\frac{1}{\\omega C}\\right)^2}', label: "To'liq qarshilik" },
+        { latex: 'I = \\frac{U}{Z}', label: 'Tok kuchi' },
+        { latex: '\\nu_0 = \\frac{1}{2\\pi \\sqrt{L C}}', label: 'Rezonans chastotasi (Tomson)' },
+        { latex: '\\tan\\varphi = \\frac{\\omega L - \\frac{1}{\\omega C}}{R}', label: 'Fazalar siljishi' },
+      ],
+      sim: {
+        demoType: 'wave',
+        accent: ACCENT,
+        formula: 'I = \\frac{U}{Z}',
+        paramA: { key: 'f', label: 'Chastota ν', unit: 'Hz', min: 20, max: 500, step: 1, value: 120 },
+        paramB: { key: 'R', label: 'Qarshilik R', unit: 'Ω', min: 5, max: 200, step: 1, value: 30 },
+      },
+    },
+    {
+      code: '11.18',
+      slug: 'transformator',
+      order: 18,
+      titleUz: 'Transformator',
+      titleEn: 'Transformer',
+      difficulty: 'ORTA',
+      summary: "O'zgaruvchan kuchlanishni o'ramlar soni nisbatida oshiradi yoki kamaytiradi.",
+      keywords: ['transformator', "o'ramlar soni", 'magnit oqimi', 'kuchlanish', 'transformer'],
+      theory: `Transformator umumiy temir o'zakka o'ralgan ikki g'altakdan iborat. Birlamchi g'altakdagi o'zgaruvchan tok o'zakda o'zgaruvchan magnit oqimi hosil qiladi. Shu oqim ikkilamchi g'altakni ham kesib o'tib, unda EYuK induksiyalaydi. G'altaklar bir-biriga elektr jihatdan **ulanmagan**, energiya magnit maydon orqali uzatiladi.
+
+Har bir o'ramda bir xil EYuK hosil bo'ladi, shuning uchun kuchlanishlar nisbati o'ramlar soni nisbatiga teng. Kuchlanish necha marta ortsa, tok deyarli shuncha marta kamayadi: energiya yo'qdan paydo bo'lmaydi.
+
+Transformator o'zgarmas tokda ishlamaydi, chunki oqim o'zgarmasa, induksiya ham bo'lmaydi.
+
+Katta transformatorlarning foydali ish koeffitsiyenti 98–99 foizga yetadi.
+
+### Hayotiy misol
+Elektr stansiyasidan chiqqan kuchlanish yuzlab kilovoltgacha oshiriladi: tok kamayadi va simlardagi isrof yuzlab marta kichrayadi. Shahar yonida u bosqichma-bosqich 220 voltgacha tushiriladi.`,
+      formulas: [
+        { latex: '\\frac{U_1}{U_2} = \\frac{N_1}{N_2}', label: 'Transformatsiya koeffitsiyenti' },
+        { latex: 'U_1 I_1 = U_2 I_2', label: 'Ideal transformator quvvati' },
+        { latex: '\\varepsilon = -N \\frac{\\Delta\\Phi}{\\Delta t}', label: 'Induksiya EYuK' },
+        { latex: 'P_{isrof} = I^2 R', label: 'Simlardagi isrof' },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: '\\frac{U_1}{U_2} = \\frac{N_1}{N_2}',
+        paramA: { key: 'n2', label: "Ikkilamchi o'ramlar N2", unit: '', min: 10, max: 2000, step: 10, value: 250 },
+        paramB: { key: 'U1', label: 'Birlamchi kuchlanish U1', unit: 'V', min: 10, max: 400, step: 5, value: 220 },
+      },
+    },
+    {
+      code: '11.19',
+      slug: 'generator-va-elektr-dvigatel',
+      order: 19,
+      titleUz: 'Generator va elektr dvigatel',
+      titleEn: 'Generator and electric motor',
+      difficulty: 'ORTA',
+      summary: 'Bitta qurilma, ikki vazifa: aylanishdan tok va tokdan aylanish.',
+      keywords: ['generator', 'elektr dvigatel', 'induksiya', 'ramka', 'electric motor'],
+      theory: `Magnit maydonda aylanayotgan ramka ichidan o'tuvchi magnit oqimi doim o'zgarib turadi. Faradey qonuniga ko'ra ramkada o'zgaruvchan EYuK hosil bo'ladi: bu **generator**, u mexanik energiyani elektr energiyasiga aylantiradi.
+
+Endi teskarisini qiling: ramkadan tok o'tkazing. Amper kuchi uning ikki tomonini qarama-qarshi yo'nalishda itaradi va ramka aylanadi. Bu **elektr dvigatel**. Kollektor har yarim aylanishda tok yo'nalishini almashtiradi, aks holda ramka tebranib to'xtab qolardi.
+
+Tuzilishi bir xil bo'lgani uchun bitta mashina ham generator, ham dvigatel bo'la oladi. EYuK amplitudasi o'ramlar soniga, maydonga, ramka yuzasiga va aylanish tezligiga proporsional.
+
+### Hayotiy misol
+Elektromobil tezlanganda motor dvigatel bo'lib ishlaydi, tormozlanganda esa generatorga aylanib, batareyani zaryadlaydi. GES, IES va shamol elektr stansiyalarining hammasida generatorni turbina aylantiradi.`,
+      formulas: [
+        { latex: '\\varepsilon = N B S \\omega \\sin\\omega t', label: 'Generator EYuK' },
+        { latex: '\\varepsilon_m = 2\\pi \\nu N B S', label: 'EYuK amplitudasi' },
+        { latex: 'M = N B I S \\sin\\alpha', label: 'Dvigatel momenti' },
+        { latex: '\\Phi = B S \\cos\\omega t', label: "Ramkadan o'tuvchi oqim" },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: '\\varepsilon = N B S \\omega \\sin\\omega t',
+        paramA: { key: 'B', label: 'Magnit induksiya B', unit: 'T', min: 0.01, max: 1, step: 0.01, value: 0.2 },
+        paramB: { key: 'f', label: 'Aylanish chastotasi ν', unit: 'Hz', min: 0.5, max: 50, step: 0.5, value: 10 },
+      },
+    },
+    {
+      code: '11.20',
+      slug: 'elektromagnit-tolqinlar',
+      order: 20,
+      titleUz: "Elektromagnit to'lqinlar",
+      titleEn: 'Electromagnetic waves',
+      difficulty: 'ORTA',
+      summary: "Elektr va magnit maydonlari bir-birini hosil qilib, yorug'lik tezligida tarqaladi.",
+      keywords: ["elektromagnit to'lqin", 'Maksvell', 'Gers', "radioto'lqin", 'electromagnetic wave'],
+      theory: `O'zgaruvchan magnit maydon elektr maydonni, o'zgaruvchan elektr maydon esa magnit maydonni hosil qiladi. Jeyms Maksvell 1865-yilda bu zanjir bo'shliqda ham davom etishini va to'lqin bo'lib tarqalishini ko'rsatgan. Hisoblangan tezlik yorug'lik tezligiga teng chiqqan: demak, yorug'lik ham elektromagnit to'lqin.
+
+Elektr maydon, magnit maydon va tarqalish yo'nalishi o'zaro **perpendikulyar**. Ikkala maydon bir vaqtda maksimumga chiqadi va bir vaqtda nolga aylanadi. To'lqin ko'ndalang bo'lib, unga hech qanday muhit kerak emas.
+
+Radioto'lqin, mikroto'lqin, infraqizil nur, ko'rinadigan yorug'lik, ultrabinafsha, rentgen va gamma-nurlar bir-biridan faqat chastotasi bilan farq qiladi. Bo'shliqda ularning tezligi bir xil.
+
+### Hayotiy misol
+Genrix Gers 1888-yilda bu to'lqinlarni birinchi marta laboratoriyada hosil qilgan. Bugun FM radio 100 MHz, Wi-Fi 2,4 yoki 5 GHz, mikroto'lqinli pech 2,45 GHz chastotada ishlaydi.`,
+      formulas: [
+        { latex: 'c = \\lambda \\nu', label: "To'lqin tezligi" },
+        { latex: 'c = \\frac{1}{\\sqrt{\\varepsilon_0 \\mu_0}}', label: "Bo'shliqdagi tezlik" },
+        { latex: 'B = \\frac{E}{c}', label: 'Maydonlar nisbati' },
+        { latex: 'I = \\frac{c \\varepsilon_0 E_0^2}{2}', label: "O'rtacha intensivlik" },
+      ],
+      sim: {
+        demoType: 'wave',
+        accent: ACCENT,
+        formula: 'c = \\lambda \\nu',
+        paramA: { key: 'f', label: 'Chastota ν', unit: 'MHz', min: 1, max: 3000, step: 1, value: 100 },
+        paramB: { key: 'E0', label: 'Elektr maydon amplitudasi E0', unit: 'V/m', min: 1, max: 1000, step: 1, value: 100 },
+      },
+    },
+    {
+      code: '11.21',
+      slug: 'diod-va-tranzistor',
+      order: 21,
+      titleUz: 'Diod va tranzistor',
+      titleEn: 'Diode and transistor',
+      difficulty: 'QIYIN',
+      summary:
+        "p-n o'tish tokni bir tomonga o'tkazadi, tranzistor esa kichik tok bilan kattasini boshqaradi.",
+      keywords: ["yarimo'tkazgich", "p-n o'tish", 'diod', 'tranzistor', 'semiconductor'],
+      theory: `Kremniyga ozgina aralashma qo'shib, unda erkin elektronlari ko'p (n-tur) yoki kovaklari ko'p (p-tur) soha hosil qilinadi. Ular tutashgan joyda **p-n o'tish** paydo bo'ladi: chegarada elektron va kovaklar qo'shilib, zaryad tashuvchisiz to'siq qatlam qoladi.
+
+To'g'ri ulanganda kuchlanish bu qatlamni yupqalashtiradi va taxminan 0,6–0,7 V da tok keskin o'sadi. Teskari ulanganda qatlam kengayadi va tok deyarli o'tmaydi. Bu **diod** — tok uchun bir tomonlama eshik.
+
+**Tranzistor** uch qatlamdan iborat: emitter, baza va kollektor. Bazaga berilgan kichik tok emitterdan kollektorga o'tayotgan ancha katta tokni boshqaradi. Kuchaytirish koeffitsiyenti odatda 50–300. Tranzistor kuchaytirgich ham, tez ochilib-yopiladigan kalit ham bo'la oladi.
+
+### Hayotiy misol
+Zaryadlagichdagi diodlar o'zgaruvchan tokni to'g'rilaydi, svetodiod esa tokni yorug'likka aylantiradi. Smartfon protsessorida o'n milliarddan ortiq tranzistor bor.`,
+      formulas: [
+        { latex: 'I = I_s \\left(e^{\\frac{e U}{k T}} - 1\\right)', label: 'Diodning volt-amper xarakteristikasi' },
+        { latex: 'I_K = \\beta I_B', label: 'Kollektor toki' },
+        { latex: 'I_E = I_B + I_K', label: 'Emitter toki' },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: 'I = I_s \\left(e^{\\frac{e U}{k T}} - 1\\right)',
+        paramA: { key: 'U', label: 'Dioddagi kuchlanish U', unit: 'V', min: -2, max: 0.75, step: 0.01, value: 0.65 },
+        paramB: { key: 'Ib', label: 'Baza toki Ib', unit: 'μA', min: 0, max: 100, step: 1, value: 40 },
+      },
+    },
+    {
+      code: '11.22',
+      slug: 'elektroliz',
+      order: 22,
+      titleUz: 'Elektroliz',
+      titleEn: 'Electrolysis',
+      difficulty: 'ORTA',
+      summary: "Eritmadan o'tgan zaryad qancha ko'p bo'lsa, elektrodda shuncha ko'p modda ajraladi.",
+      keywords: ['elektroliz', 'Faradey qonuni', 'ionlar', 'katod', 'electrolysis'],
+      theory: `Mis kuporosi eritmasida mis ionlari musbat, sulfat ionlari manfiy zaryadlangan. Eritmaga ikki elektrod tushirib, kuchlanish berilsa, ionlar harakatga keladi: musbatlari katodga, manfiylari anodga boradi. Metalldan farqli ravishda bu yerda tokni elektronlar emas, **ionlar** tashiydi.
+
+Katodga yetgan mis ioni ikki elektron olib, neytral atomga aylanadi va elektrodga o'tirib qoladi. Anod misdan bo'lsa, u asta-sekin erib, eritmani ionlar bilan to'ldirib turadi.
+
+Maykl Faradey 1833-yilda ajralgan massa faqat o'tgan **zaryadga** bog'liq ekanini topgan: tok ikki marta katta bo'lsa yoki vaqt ikki marta uzoq bo'lsa, massa ham ikki marta ortadi. Bu elektr zaryadi alohida ulushlardan iborat ekaniga birinchi ishoralardan edi.
+
+### Hayotiy misol
+Buyumlarni xrom, nikel yoki oltin bilan qoplash, toza mis va alyuminiy olish elektrolizga asoslangan. Suvni elektroliz qilib, «yashil» vodorod yoqilg'isi olinadi.`,
+      formulas: [
+        { latex: 'm = k I t', label: 'Faradeyning birinchi qonuni' },
+        { latex: 'k = \\frac{M}{F n}', label: 'Elektrokimyoviy ekvivalent' },
+        { latex: 'F = e N_A = 96485\\ \\text{C/mol}', label: 'Faradey doimiysi' },
+        { latex: 'q = I t', label: "O'tgan zaryad" },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: 'm = k I t',
+        paramA: { key: 'I', label: 'Tok kuchi I', unit: 'A', min: 0.1, max: 10, step: 0.1, value: 2 },
+        paramB: { key: 't', label: 'Elektroliz vaqti', unit: 'min', min: 1, max: 120, step: 1, value: 30 },
+      },
+    },
   ],
 };

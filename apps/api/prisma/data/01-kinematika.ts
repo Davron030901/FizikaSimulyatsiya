@@ -367,5 +367,170 @@ Poyga avtomobili burilishga kirganda gazni bossa, u bir vaqtning o'zida ham tezl
         },
       },
     },
+    {
+      code: '1.9',
+      slug: 'erkin-tushish',
+      order: 9,
+      titleUz: 'Erkin tushish',
+      titleEn: 'Free fall',
+      difficulty: 'OSON',
+      summary: "Faqat og'irlik kuchi ta'sirida tushish: tezlik va yo'l massaga bog'liq emas.",
+      keywords: ['erkin tushish', "og'irlik kuchi tezlanishi", 'Galiley', 'vakuum', 'free fall'],
+      theory: `Erkin tushish — jismning faqat og'irlik kuchi ta'siridagi harakati. Havo qarshiligi bo'lmasa, barcha jismlar bir joyda bir xil tezlanish bilan tushadi: og'ir temir shar ham, yengil pat ham yerga bir vaqtda yetadi.
+
+Sababi oddiy. Massasi katta jismni Yer kuchliroq tortadi, lekin uni tezlatish ham shuncha marta qiyinroq. Bu ikki ta'sir bir-birini aniq qoplaydi va massa formuladan qisqarib ketadi.
+
+Tinch holatdan tushgan jism teng vaqt oraliqlarida 1 : 3 : 5 : 7 nisbatdagi masofalarni bosadi. Tushish vaqti balandlikning kvadrat ildiziga proporsional: balandlik to'rt marta ortsa, vaqt faqat ikki marta ortadi.
+
+Erkin tushish tezlanishi sayyoraga bog'liq: Yerda 9,8, Oyda 1,6, Yupiterda taxminan 25 m/s².
+
+### Hayotiy misol
+1971-yilda Oyda astronavt Devid Skott bolg'a va patni bir vaqtda qo'yib yubordi. Havo yo'q joyda ikkisi ham Oy sirtiga bir paytda tushdi.`,
+      formulas: [
+        { latex: 'h = \\frac{g t^2}{2}', label: "Bosib o'tilgan balandlik" },
+        { latex: 't = \\sqrt{\\frac{2h}{g}}', label: 'Tushish vaqti' },
+        { latex: 'v = \\sqrt{2gh}', label: 'Yerga urilish tezligi' },
+        { latex: 'v = g t', label: 'Oniy tezlik' },
+      ],
+      sim: {
+        demoType: 'motion',
+        accent: ACCENT,
+        formula: 'h = \\frac{g t^2}{2}',
+        paramA: { key: 'h', label: 'Balandlik h', unit: 'm', min: 1, max: 100, step: 1, value: 45 },
+        paramB: { key: 'g', label: 'Erkin tushish tezlanishi g', unit: 'm/s²', min: 1.6, max: 25, step: 0.1, value: 9.8 },
+      },
+    },
+    {
+      code: '1.10',
+      slug: 'yuqoriga-tik-otilgan-jism',
+      order: 10,
+      titleUz: 'Yuqoriga tik otilgan jism',
+      titleEn: 'Vertical throw',
+      difficulty: 'OSON',
+      summary: "Jism yuqoriga sekinlanib ko'tariladi, to'xtaydi va tezlanib qaytib tushadi.",
+      keywords: ['tik otish', 'maksimal balandlik', "ko'tarilish vaqti", 'simmetriya', 'vertical motion'],
+      theory: `Yuqoriga tik otilgan jismga uchish davomida faqat og'irlik kuchi ta'sir qiladi. Shuning uchun uning tezlanishi ko'tarilishda ham, eng yuqori nuqtada ham, tushishda ham bir xil: pastga yo'nalgan g.
+
+Ko'tarilishda tezlik har sekundda 9,8 m/s ga kamayadi va eng yuqori nuqtada nolga teng bo'ladi. Shu nuqtada tezlik nol, ammo **tezlanish nol emas** — aks holda jism havoda osilib qolardi.
+
+Harakat simmetrik. Otilgan sathga qaytganda tezlik moduli boshlang'ich tezlikka teng, ko'tarilish va shu sathgacha tushish vaqtlari ham teng. Maksimal balandlik boshlang'ich tezlikning kvadratiga proporsional: ikki marta tez otilgan jism to'rt marta balandroqqa chiqadi.
+
+### Hayotiy misol
+Koptokni 10 m/s tezlik bilan tepaga otsangiz, u qo'lingizdan taxminan 5 metr yuqoriga ko'tariladi va 2 sekunddan keyin qaytib keladi. Favvora suvi ham xuddi shu qonun bilan ko'tarilib tushadi.`,
+      formulas: [
+        { latex: 'v = v_0 - g t', label: 'Oniy tezlik' },
+        { latex: 'y = h_0 + v_0 t - \\frac{g t^2}{2}', label: 'Balandlik' },
+        { latex: 'H = h_0 + \\frac{v_0^2}{2g}', label: 'Maksimal balandlik' },
+        { latex: 't_k = \\frac{v_0}{g}', label: "Ko'tarilish vaqti" },
+      ],
+      sim: {
+        demoType: 'motion',
+        accent: ACCENT,
+        formula: 'H = h_0 + \\frac{v_0^2}{2g}',
+        paramA: { key: 'v0', label: "Boshlang'ich tezlik v0", unit: 'm/s', min: 1, max: 40, step: 0.5, value: 15 },
+        paramB: { key: 'h0', label: 'Otish balandligi h0', unit: 'm', min: 0, max: 20, step: 0.5, value: 2 },
+      },
+    },
+    {
+      code: '1.11',
+      slug: 'aylana-boylab-tekis-harakat',
+      order: 11,
+      titleUz: "Aylana bo'ylab tekis harakat",
+      titleEn: 'Uniform circular motion',
+      difficulty: 'OSON',
+      summary:
+        "Tezlik moduli o'zgarmaydi, yo'nalishi esa uzluksiz o'zgaradi: davr, chastota va chiziqli tezlik.",
+      keywords: ['aylanish davri', 'chastota', 'chiziqli tezlik', 'charxpalak', 'circular motion'],
+      theory: `Aylana bo'ylab tekis harakatda jism teng vaqtlarda teng yoylarni bosadi. Uning tezligi kattaligi bo'yicha o'zgarmaydi, lekin yo'nalishi har lahzada burilib turadi: tezlik vektori doim aylanaga urinma bo'ladi.
+
+To'liq bir aylanishga ketgan vaqt **davr**, bir sekunddagi aylanishlar soni **chastota** deyiladi. Ular bir-biriga teskari kattaliklar.
+
+Tezlik yo'nalishi o'zgargani uchun harakat tezlanishga ega. Bu tezlanish markazga yo'nalgan bo'lib, normal yoki markazga intilma tezlanish deb ataladi. Demak, «tekis» so'zi bu yerda tezlanish yo'qligini anglatmaydi.
+
+Bir jismning markazdan uzoqroq nuqtalari bir xil davrda uzunroq yo'l bosadi, ya'ni ularning chiziqli tezligi katta, burchak tezligi esa bir xil bo'ladi.
+
+### Hayotiy misol
+Charxpalakdagi barcha kabinalar bir xil davr bilan aylanadi. Radiusi 20 m, davri 60 s bo'lgan charxpalakda kabina taxminan 2 m/s tezlik bilan, ya'ni tez yurgan odamdek harakatlanadi.`,
+      formulas: [
+        { latex: 'v = \\frac{2\\pi r}{T}', label: 'Chiziqli tezlik' },
+        { latex: '\\nu = \\frac{1}{T}', label: 'Aylanish chastotasi' },
+        { latex: '\\omega = \\frac{2\\pi}{T}', label: 'Burchak tezlik' },
+        { latex: 'a_n = \\frac{v^2}{r} = \\frac{4\\pi^2 r}{T^2}', label: 'Normal tezlanish' },
+      ],
+      sim: {
+        demoType: 'orbit',
+        accent: ACCENT,
+        formula: 'v = \\frac{2\\pi r}{T}',
+        paramA: { key: 'r', label: 'Radius r', unit: 'm', min: 1, max: 60, step: 1, value: 20 },
+        paramB: { key: 'T', label: 'Aylanish davri T', unit: 's', min: 2, max: 120, step: 1, value: 20 },
+      },
+    },
+    {
+      code: '1.12',
+      slug: 'harakat-grafiklari',
+      order: 12,
+      titleUz: 'Harakat grafiklari',
+      titleEn: 'Motion graphs',
+      difficulty: 'ORTA',
+      summary:
+        "Koordinata, tezlik va tezlanishning vaqtga bog'lanishi: bitta harakatning uchta grafigi.",
+      keywords: ['grafik', 'koordinata', 'qiyalik', 'grafik ostidagi yuza', 'motion graph'],
+      theory: `Bitta harakatni uchta grafik bilan tasvirlash mumkin: koordinata x(t), tezlik v(t) va tezlanish a(t). Ular mustaqil emas — har biri keyingisini aniqlaydi.
+
+Koordinata grafigining **qiyaligi** tezlikni beradi: grafik tik ko'tarilsa, jism tez harakatlanadi, gorizontal bo'lsa, tinch turadi. Tezlik grafigining qiyaligi esa tezlanishga teng.
+
+Teskari yo'nalishda **yuza** ishlaydi. Tezlik grafigi ostidagi yuza ko'chishga, tezlanish grafigi ostidagi yuza tezlik o'zgarishiga teng. Vaqt o'qidan pastdagi yuza manfiy hisoblanadi.
+
+O'zgarmas tezlanishda a(t) gorizontal chiziq, v(t) og'ma to'g'ri chiziq, x(t) esa parabola bo'ladi. Parabolaning uchi jism to'xtab, orqaga qaytgan paytga to'g'ri keladi: aynan shu paytda v(t) grafigi nolni kesib o'tadi.
+
+### Hayotiy misol
+Avtomobil taxografi tezlik grafigini yozib boradi. Grafik ostidagi yuzadan bosib o'tilgan yo'l, keskin tushgan joylaridan esa qattiq tormozlash bilinadi.`,
+      formulas: [
+        { latex: 'x = v_0 t + \\frac{a t^2}{2}', label: 'Koordinata grafigi — parabola' },
+        { latex: 'v = v_0 + a t', label: "Tezlik grafigi — to'g'ri chiziq" },
+        { latex: 'v = \\frac{\\Delta x}{\\Delta t}', label: 'x(t) grafigining qiyaligi' },
+        { latex: 't_0 = -\\frac{v_0}{a}', label: "To'xtash payti" },
+      ],
+      sim: {
+        demoType: 'motion',
+        accent: ACCENT,
+        formula: 'x = v_0 t + \\frac{a t^2}{2}',
+        paramA: { key: 'v0', label: "Boshlang'ich tezlik v0", unit: 'm/s', min: -10, max: 10, step: 0.5, value: 5 },
+        paramB: { key: 'a', label: 'Tezlanish a', unit: 'm/s²', min: -4, max: 4, step: 0.1, value: -1.5 },
+      },
+    },
+    {
+      code: '1.13',
+      slug: 'koriolis-effekti',
+      order: 13,
+      titleUz: 'Koriolis effekti',
+      titleEn: 'Coriolis effect',
+      difficulty: 'QIYIN',
+      summary: "Aylanayotgan platformada to'g'ri uchayotgan jism yo'lidan burilgandek ko'rinadi.",
+      keywords: ['Koriolis', 'aylanuvchi sanoq sistemasi', 'inersiya kuchi', 'siklon', 'Coriolis'],
+      theory: `Aylanayotgan platformada turgan kuzatuvchi uchun erkin uchayotgan shar to'g'ri yo'ldan chetga buriladi. Tashqaridan qaragan odam esa sharning to'g'ri chiziq bo'ylab ketayotganini, platforma uning ostida burilayotganini ko'radi.
+
+Aylanuvchi sanoq sistemasida shu burilishni tushuntirish uchun **Koriolis kuchi** kiritiladi. U inersiya kuchi: uni boshqa jism hosil qilmaydi, u faqat sanoq sistemasi aylangani uchun paydo bo'ladi.
+
+Koriolis tezlanishi burchak tezlikka va jismning platformaga nisbatan tezligiga proporsional hamda tezlikka perpendikulyar. Shu sababli u tezlik modulini o'zgartirmaydi, faqat yo'nalishni buradi. Platforma soat miliga teskari aylansa, jism o'ngga og'adi.
+
+Yer sekin aylangani uchun effekt kundalik masofalarda sezilmaydi, lekin yuzlab kilometrlarda hal qiluvchi bo'ladi.
+
+### Hayotiy misol
+Shimoliy yarimsharda shamollar o'ngga og'adi, shuning uchun siklonlar soat miliga teskari aylanadi. Janubiy yarimsharda esa hammasi aksincha. Vannadagi suv girdobi bunga aloqador emas: unda effekt juda kichik.`,
+      formulas: [
+        { latex: 'a_K = 2 \\omega v', label: "Koriolis tezlanishi (v aylanish o'qiga tik)" },
+        { latex: '\\vec{F}_K = -2m\\, \\vec{\\omega} \\times \\vec{v}', label: 'Koriolis kuchi' },
+        { latex: 's = \\omega R \\cdot \\frac{R}{v}', label: "Platforma chetidagi og'ish yoyi" },
+        { latex: 't = \\frac{R}{v}', label: 'Chetga yetish vaqti' },
+      ],
+      sim: {
+        demoType: 'orbit',
+        accent: ACCENT,
+        formula: 'a_K = 2 \\omega v',
+        paramA: { key: 'omega', label: 'Burchak tezlik ω', unit: 'rad/s', min: 0, max: 3, step: 0.05, value: 1 },
+        paramB: { key: 'v', label: 'Shar tezligi v', unit: 'm/s', min: 0.5, max: 10, step: 0.1, value: 2 },
+      },
+    },
   ],
 };

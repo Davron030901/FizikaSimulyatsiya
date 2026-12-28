@@ -7,7 +7,7 @@ import {fileURLToPath} from 'node:url';
 import vm from 'node:vm';
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'../apps/web/public/lab3d');
 const require=createRequire(import.meta.url);
-for(const file of ['engine','mechanics','fields-fluids','thermal-electric','optics-quantum','scene-kit','scenes-mechanics','scenes-fields','scenes-modern'])require(resolve(root,file+'.js'));
+for(const file of ['engine','mechanics','fields-fluids','thermal-electric','optics-quantum','mechanics-2','modern-2','scene-kit','scenes-mechanics','scenes-fields','scenes-modern','scenes-mechanics-2','scenes-fields-2','scenes-electric-2','scenes-modern-2'])require(resolve(root,file+'.js'));
 const {models,collision,damped,kepler}=globalThis.PhysicsEngine;
 const catalog=JSON.parse(readFileSync(resolve(root,'catalog.json'),'utf8'));
 const topics=catalog.flatMap(s=>s.topics);
@@ -19,8 +19,8 @@ function finiteTree(value,path){if(typeof value==='number')assert.ok(Number.isFi
 vm.runInThisContext(readFileSync(resolve(root,'vendor/three.min.js'),'utf8'));
 // 3D sahnadagi har bir obyekt o'rni, o'lchami va geometriyasi chekli son bo'lishi shart (WebGL'siz tekshiriladi).
 function finiteScene(root,where){root.updateMatrixWorld(true);root.traverse(o=>{for(const x of o.matrixWorld.elements)assert.ok(Number.isFinite(x),where+' matrix '+o.type);if(!o.visible)return;const list=[o.geometry&&o.geometry.attributes.position,o.isInstancedMesh&&o.instanceMatrix].filter(Boolean);for(const a of list){const r=a.usage===35048||o.isInstancedMesh?a.array:[];const n=a===o.instanceMatrix?o.count*16:Math.min(r.length,(Number.isFinite(o.geometry.drawRange.count)?o.geometry.drawRange.count:Infinity)*3);for(let i=0;i<n;i++)assert.ok(Number.isFinite(r[i]),where+' vertex '+o.type);}});}
-test('13 sections, 123 unique topics, exact model and scene coverage',()=>{
- assert.equal(catalog.length,13);assert.equal(topics.length,123);assert.equal(new Set(topics.map(t=>t.slug)).size,123);
+test('14 sections, 188 unique topics, exact model and scene coverage',()=>{
+ assert.equal(catalog.length,14);assert.equal(topics.length,188);assert.equal(new Set(topics.map(t=>t.slug)).size,188);
  assert.deepEqual(Object.keys(models).sort(),topics.map(t=>t.code).sort());
  for(const t of topics){assert.ok(PhysicsScenes.kinds.has(models[t.code].kind),t.code);assert.ok(existsSync(resolve(root,t.slug+'.html')),t.slug);assert.match(readFileSync(resolve(root,t.slug+'.html'),'utf8'),new RegExp('data-topic="'+t.slug+'"'));}
 });
@@ -31,7 +31,7 @@ for(const section of catalog)test(section.code+' '+section.titleUz+': all parame
   scene.dispose();}
 });
 test('Every parameter sweep used by graphs is defined; no NaN/Infinity',()=>{
- for(const topic of topics){const model=models[topic.code],base=defaults(topic.code);for(const p of parameters(topic))for(let i=0;i<=40;i++){let value=p.min+(p.max-p.min)*i/40;if(['n','Z','N','A','m'].includes(p.key)&&['6.11','8.8','13.3','13.4','13.6','13.7'].includes(topic.code))value=Math.round(value);const input={...base,[p.key]:value};const result=model.evaluate(input,model.duration(input)/2);finiteTree(result,topic.code+' '+p.key);}}
+ for(const topic of topics){const model=models[topic.code],base=defaults(topic.code);for(const p of parameters(topic))for(let i=0;i<=40;i++){let value=p.min+(p.max-p.min)*i/40;if(model.integer.includes(p.key))value=Math.round(value);const input={...base,[p.key]:value};const result=model.evaluate(input,model.duration(input)/2);finiteTree(result,topic.code+' '+p.key);}}
 });
 test('Opening values lie inside each formula’s range: no topic starts with a warning',()=>{
  for(const topic of topics){const model=models[topic.code],p=defaults(topic.code),end=model.duration(p);for(const time of [0,end/2,end])assert.equal(model.evaluate(p,time).warning||'','',topic.code);}
@@ -81,6 +81,35 @@ test('Invalid physical combinations are identified',()=>{
  assert.ok(calc('10.10',{T1:300,T2:600}).warning);
  assert.ok(calc('6.2',{I:.05,d:2,mass:50}).warning);
  assert.ok(calc('9.11',{eta:.001,r:20}).warning);
+});
+test('New mechanics and wave models match reference values',()=>{
+ near(calc('1.9',{h:4.9,g:9.8}).metrics[0].value,1);near(calc('1.10',{v0:9.8,h0:0}).metrics[0].value,4.9);
+ near(calc('2.11',{m1:2,m2:3}).metrics[0].value,1.96);near(calc('2.11',{m1:2,m2:3}).metrics[1].value,23.52);
+ near(calc('4.8',{u:3000,k:Math.E},60).metrics[1].value,3000);assert.ok(Math.abs(calc('2.9',{m:80,S:.5},30).metrics[1].value-51.12)<.1);
+ near(calc('5.8',{theta:30,beta:.5}).metrics[0].value,9.8/3);assert.ok(Math.abs(calc('6.15',{T:20}).metrics[1].value-343.2)<.2);
+ near(calc('6.17',{v:34.3,f0:900}).metrics[0].value,1000);near(calc('6.18',{v:1000,T:0}).metrics[1].value,Math.asin(331.3/1000)*180/Math.PI);
+ // Yer → Mars uchishi ≈ 259 kun, Δv ≈ 5.6 km/s.
+ const h=calc('7.13',{r1:1,r2:1.524}).metrics;assert.ok(Math.abs(h[0].value-259)<1&&Math.abs(h[3].value-5.59)<.05);
+ // «Sakkizlik» orbita 6.3259 davrdan keyin boshlang'ich holatga qaytadi.
+ const a=calc('7.14',{},0).scene.pos,b=calc('7.14',{},6.3259).scene.pos;a.forEach((p,i)=>p.forEach((x,j)=>assert.ok(Math.abs(x-b[i][j])<.01)));
+});
+test('Heat and circuit models match reference values',()=>{
+ near(calc('10.14',{D:.2,L:40},0).scene.part,0);assert.ok(calc('10.14',{D:.2,L:40},1e6).scene.part>.499);
+ assert.ok(Math.abs(calc('10.15',{T:300,M:28}).metrics[0].value-422.1)<.2);near(calc('10.16',{x:.5,gamma:1.4},4).metrics[0].value,300*2**.4);
+ const k=calc('11.14',{e1:12,e2:6,R3:10}).metrics;near(k[0].value+k[1].value,k[2].value);near(12,k[0].value*2+k[2].value*10);
+ near(calc('11.15',{R:10,C:100},1).metrics[1].value,10*(1-1/Math.E));near(calc('11.16',{Um:400}).metrics[0].value,400/Math.SQRT2);
+ const f0=calc('11.17',{}).metrics[3].value;near(calc('11.17',{f:f0,R:50}).metrics[1].value,50);near(calc('11.18',{U1:220,n1:1000,n2:250}).metrics[0].value,55);
+ assert.ok(Math.abs(calc('11.22',{I:2,t:30},30).metrics[0].value-1.1855)<1e-3);
+});
+test('Optics, quantum and relativity models match reference values',()=>{
+ near(calc('12.11',{d:30,R:20,type:1}).metrics[0].value,15);assert.equal(calc('12.11',{d:10,R:20,type:1}).metrics[0].value,null);assert.ok(calc('12.11',{d:30,R:20,type:-1}).metrics[0].value<0);
+ near(calc('12.12',{E:-3,P:-3}).metrics[0].value,0);near(calc('12.15',{R:5,lambda:500}).metrics[0].value,Math.sqrt(2.5e-6)*1000);
+ assert.ok(Math.abs(calc('13.11',{T:5800}).metrics[0].value-499.6)<.1);near(calc('13.12',{lambda:10,theta:180}).metrics[1].value,4.85262);
+ // Tunnel: aniq formula T = 1/(1 + U²sh²(κa)/(4E(U − E))), to'lqin funksiyasi to'siq chegaralarida uzluksiz.
+ const q=26.24684,ka=Math.sqrt(q*2)*.2,t=calc('13.13',{E:3,U:5,a:.2});near(t.scene.T,1/(1+25*Math.sinh(ka)**2/(4*3*2)),1e-7);
+ for(const [E,U] of [[3,5],[5,5],[8,5]]){const s=calc('13.13',{E,U,a:.2}).scene;for(const x of [0,.2]){const l=s.psi(x-1e-9),r=s.psi(x+1e-9);near(l[0],r[0],1e-6);near(l[1],r[1],1e-6);}}
+ near(calc('13.15',{E:5,Z:79,b:0}).metrics[1].value,180);near(calc('14.1',{b:.6,t0:4}).metrics[0].value,5);near(calc('14.2',{b:.8,L0:100}).metrics[0].value,60);
+ assert.ok(Math.abs(calc('14.4',{M:1,x:4}).metrics[0].value-2.953)<.001);near(calc('14.4',{x:4}).metrics[1].value,Math.sqrt(.75));near(calc('14.5',{d:100,H:70}).metrics[0].value,7000);
 });
 test('Every local script and stylesheet reference resolves',()=>{
  const html=readFileSync(resolve(root,'index.html'),'utf8');for(const match of html.matchAll(/(?:src|href)="([^"#?]+\.(?:js|css))"/g))assert.ok(existsSync(resolve(root,match[1])),match[1]);

@@ -347,5 +347,133 @@ Ikki ustunga tortilgan simda osilgan chiroq, ko'prik trosslari va arqon tortish 
         },
       },
     },
+    {
+      code: '2.9',
+      slug: 'havo-qarshiligi-va-chegaraviy-tezlik',
+      order: 9,
+      titleUz: 'Havo qarshiligi va chegaraviy tezlik',
+      titleEn: 'Air drag and terminal velocity',
+      difficulty: 'ORTA',
+      summary:
+        "Tezlik ortgan sari havo qarshiligi ham ortadi va og'irlik kuchiga tenglashganda tushish tekis bo'ladi.",
+      keywords: ['havo qarshiligi', 'chegaraviy tezlik', 'parashyut', 'qarshilik koeffitsiyenti', 'terminal velocity'],
+      theory: `Havoda tushayotgan jismga pastga og'irlik kuchi, yuqoriga havo qarshiligi ta'sir qiladi. Katta tezliklarda qarshilik kuchi tezlikning **kvadratiga** proporsional.
+
+Tushishning boshida tezlik kichik, qarshilik ham kichik va jism deyarli erkin tushadi. Tezlik ortgan sari qarshilik kuchayadi, tezlanish esa kamayadi. Qarshilik og'irlik kuchiga tenglashganda tezlanish nolga aylanadi va jism o'zgarmas tezlik bilan tushadi. Bu tezlik **chegaraviy tezlik** deyiladi.
+
+Chegaraviy tezlik massaning kvadrat ildiziga to'g'ri, ko'ndalang yuzaning kvadrat ildiziga teskari proporsional. Shuning uchun havoda og'ir va ixcham jism yengil va yoyiq jismdan tezroq tushadi.
+
+### Hayotiy misol
+Parashyutchi ochilmagan parashyut bilan taxminan 50–60 m/s tezlikda tushadi. Yuzasi 40–50 m² li gumbaz ochilgach, chegaraviy tezlik 5–6 m/s gacha kamayadi — bu bir yarim metrdan sakragandek qo'nish degani.`,
+      formulas: [
+        { latex: 'F_q = \\frac{C \\rho S v^2}{2}', label: 'Havo qarshiligi kuchi' },
+        { latex: 'v_{ch} = \\sqrt{\\frac{2 m g}{C \\rho S}}', label: 'Chegaraviy tezlik' },
+        { latex: 'm a = m g - F_q', label: 'Harakat tenglamasi' },
+      ],
+      sim: {
+        demoType: 'motion',
+        accent: ACCENT,
+        formula: 'v_{ch} = \\sqrt{\\frac{2 m g}{C \\rho S}}',
+        paramA: { key: 'm', label: 'Massa m', unit: 'kg', min: 40, max: 150, step: 1, value: 80 },
+        paramB: { key: 'S', label: "Ko'ndalang yuza S", unit: 'm²', min: 0.5, max: 60, step: 0.5, value: 0.5 },
+      },
+    },
+    {
+      code: '2.10',
+      slug: 'liftdagi-vazn-va-vaznsizlik',
+      order: 10,
+      titleUz: 'Liftdagi vazn va vaznsizlik',
+      titleEn: 'Weight in an elevator and weightlessness',
+      difficulty: 'ORTA',
+      summary: "Lift tezlansa vazn ortadi, tormozlansa kamayadi, erkin tushsa yo'qoladi.",
+      keywords: ['vazn', 'vaznsizlik', 'yuklanish', 'lift', 'weightlessness'],
+      theory: `Vazn — jismning tayanchga yoki osmaga ta'sir kuchi. U og'irlik kuchidan farq qiladi: og'irlik kuchi har doim mg, vazn esa tayanch qanday harakatlanayotganiga bog'liq.
+
+Lift yuqoriga qo'zg'alayotganda tezlanish yuqoriga yo'nalgan va vazn mg dan katta bo'ladi. O'zgarmas tezlikda, u qanchalik katta bo'lmasin, vazn mg ga teng. Yuqoridagi qavat oldida tormozlanganda tezlanish pastga yo'naladi va vazn kamayadi.
+
+Tezlanish pastga yo'nalib, g ga tenglashsa, tayanch jismga umuman ta'sir qilmaydi: **vaznsizlik** boshlanadi. Bunda og'irlik kuchi yo'qolmaydi, u jism va tayanchni birgalikda, bir xil tezlanish bilan harakatlantiradi.
+
+### Hayotiy misol
+Orbitadagi kosmonavtlar vaznsiz, garchi u yerda og'irlik kuchi Yerdagining 90 foizicha bo'lsa ham. Stansiya va uning ichidagilar Yer atrofida birga «tushib» yuradi, shuning uchun hech narsa polga bosmaydi.`,
+      formulas: [
+        { latex: 'P = m(g + a)', label: 'Tezlanish yuqoriga' },
+        { latex: 'P = m(g - a)', label: 'Tezlanish pastga' },
+        { latex: 'a = g \\Rightarrow P = 0', label: 'Vaznsizlik sharti' },
+        { latex: 'n = \\frac{P}{mg}', label: 'Yuklanish' },
+      ],
+      sim: {
+        demoType: 'vector',
+        accent: ACCENT,
+        formula: 'P = m(g + a)',
+        paramA: { key: 'm', label: 'Yuk massasi m', unit: 'kg', min: 1, max: 100, step: 1, value: 60 },
+        paramB: { key: 'a', label: 'Tezlanish moduli a', unit: 'm/s²', min: 0.2, max: 9.8, step: 0.1, value: 2 },
+      },
+    },
+    {
+      code: '2.11',
+      slug: 'atvud-mashinasi',
+      order: 11,
+      titleUz: 'Atvud mashinasi',
+      titleEn: 'Atwood machine',
+      difficulty: 'ORTA',
+      summary: "Blok orqali o'tgan ipga osilgan ikki yuk: tezlanish massalar farqiga bog'liq.",
+      keywords: ['Atvud mashinasi', 'ip tarangligi', 'blok', 'ikki yuk', 'Atwood'],
+      theory: `Atvud mashinasi — qo'zg'almas blokdan o'tkazilgan ip va uning uchlariga osilgan ikki yukdan iborat qurilma. Uni 1784-yilda ingliz fizigi Jorj Atvud Nyutonning ikkinchi qonunini tekshirish uchun yaratgan.
+
+Ip cho'zilmasa, ikkala yuk bir xil modulli tezlanish bilan harakatlanadi: og'iri pastga, yengili yuqoriga. Harakatni massalar **farqi**ga ta'sir qiluvchi og'irlik kuchi yuzaga keltiradi, inersiyani esa ikkala massa **yig'indisi** belgilaydi.
+
+Massalar teng bo'lsa, tezlanish nolga teng va sistema tinch turadi yoki tekis harakatlanadi. Farq kichik bo'lsa, tezlanish ham kichik bo'ladi — erkin tushishni «sekinlashtirib» o'lchash mumkin.
+
+Ip tarangligi har doim ikki yukning og'irliklari orasida bo'ladi: yengil yuknikidan katta, og'ir yuknikidan kichik.
+
+### Hayotiy misol
+Lift kabinasi og'ir posangi bilan muvozanatlanadi. Dvigatel butun kabinani emas, faqat kabina va posangi orasidagi farqni ko'taradi, shuning uchun energiya ancha tejaladi.`,
+      formulas: [
+        { latex: 'a = g \\frac{m_2 - m_1}{m_1 + m_2}', label: 'Yuklar tezlanishi' },
+        { latex: 'T = \\frac{2 m_1 m_2 g}{m_1 + m_2}', label: 'Ip tarangligi' },
+        { latex: 'm_2 g - T = m_2 a', label: 'Pastga tushuvchi yuk uchun' },
+        { latex: 'T - m_1 g = m_1 a', label: "Ko'tariluvchi yuk uchun" },
+      ],
+      sim: {
+        demoType: 'motion',
+        accent: ACCENT,
+        formula: 'a = g \\frac{m_2 - m_1}{m_1 + m_2}',
+        paramA: { key: 'm2', label: 'Ikkinchi yuk m2', unit: 'kg', min: 0.5, max: 10, step: 0.1, value: 3 },
+        paramB: { key: 'm1', label: 'Birinchi yuk m1', unit: 'kg', min: 0.5, max: 10, step: 0.1, value: 2 },
+      },
+    },
+    {
+      code: '2.12',
+      slug: 'avtomobilning-burilishdagi-harakati',
+      order: 12,
+      titleUz: 'Avtomobilning burilishdagi harakati',
+      titleEn: 'Car on a curve',
+      difficulty: 'ORTA',
+      summary: "Burilishda markazga intiluvchi kuchni ishqalanish va yo'l qiyaligi beradi.",
+      keywords: ['burilish', 'ishqalanish', "yo'l qiyaligi", 'xavfsiz tezlik', 'banked curve'],
+      theory: `Avtomobil burilishda aylana yoyi bo'ylab harakatlanadi, demak unga markazga yo'nalgan kuch kerak. Gorizontal yo'lda bu kuchni faqat shinalarning yo'l bilan ishqalanishi beradi.
+
+Kerakli kuch tezlik **kvadratiga** proporsional: tezlik ikki marta ortsa, kuch to'rt marta ortadi. Ishqalanish esa cheklangan. Tezlik chegaradan oshsa, ishqalanish yetmay qoladi va avtomobil burilishning tashqi tomoniga sirpanib chiqadi. Mashhur «markazdan qochuvchi kuch» avtomobilni itarmaydi — u shunchaki to'g'ri ketishda davom etadi.
+
+Yo'l qiyaroq qilib qurilsa, tayanch reaksiyasining gorizontal qismi ham markazga tortadi va xavfsiz tezlik ortadi. Maxsus bitta tezlikda ishqalanish umuman kerak bo'lmaydi.
+
+Chegaraviy tezlik avtomobil massasiga bog'liq emas.
+
+### Hayotiy misol
+Quruq asfaltda ishqalanish koeffitsiyenti 0,7–0,8, muzda esa 0,1 atrofida. Shuning uchun muzlagan burilishda xavfsiz tezlik quruq yo'ldagidan qariyb uch marta kichik.`,
+      formulas: [
+        { latex: 'F_m = \\frac{m v^2}{r}', label: 'Markazga intiluvchi kuch' },
+        { latex: 'v_{max} = \\sqrt{\\mu g r}', label: "Gorizontal yo'ldagi chegaraviy tezlik" },
+        { latex: 'v_{max} = \\sqrt{g r \\frac{\\mu + \\tan\\theta}{1 - \\mu \\tan\\theta}}', label: "Qiya yo'ldagi chegaraviy tezlik" },
+        { latex: '\\tan\\theta_0 = \\frac{v^2}{g r}', label: "Ishqalanish kerak bo'lmaydigan qiyalik" },
+      ],
+      sim: {
+        demoType: 'orbit',
+        accent: ACCENT,
+        formula: 'v_{max} = \\sqrt{\\mu g r}',
+        paramA: { key: 'v', label: 'Tezlik v', unit: 'm/s', min: 1, max: 50, step: 0.5, value: 15 },
+        paramB: { key: 'r', label: 'Burilish radiusi r', unit: 'm', min: 10, max: 200, step: 1, value: 50 },
+      },
+    },
   ],
 };
