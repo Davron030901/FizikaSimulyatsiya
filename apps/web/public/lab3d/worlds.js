@@ -35,7 +35,7 @@ const places={
 /* ---------- Fizika xonasi: namoyish stoli, doska, derazalar. dark — chiroq o'chirilgan (optika). 1 birlik ≈ 10 sm ---------- */
 lab({T,W,F,add,tex,std,flat,picture,batch,o}){
  const dark=!!o.dark,L=dark?.2:.78,tone=c=>{const q=new T.Color(c);q.multiplyScalar(L);if(dark){q.r*=.75;q.b*=1.25;}return q;},Y=F-9,H=30;
- W.bg=dark?0x05080c:0x18211f;W.sun=dark?{pos:[-4,12,7],color:0xcfe0ff,power:1}:{pos:[-5,11,7],color:0xfff0da,power:2.35};W.hemi=dark?{sky:0x9fb8e0,ground:0x14161c,power:.42}:{sky:0xe6f0fa,ground:0x5a4632,power:.62};W.env=dark?.34:.95;
+ W.bg=dark?0x05080c:0x18211f;W.sun=dark?{pos:[-4,12,7],color:0xcfe0ff,power:1}:{pos:[-5,11,7],color:0xfff0da,power:2.35};W.hemi=dark?{sky:0x9fb8e0,ground:0x14161c,power:.42}:{sky:0xe6f0fa,ground:0x5a4632,power:.62};W.env=dark?.34:.95;if(o.light){W.sun.power*=o.light;W.hemi.power*=o.light;W.env*=o.light;}
  // Devorlar: pasti moyli bo'yoq, tepasi oq; chiroq va deraza yorug'i naqshning o'ziga singdirilgan.
  const wall=(w,seed,door)=>picture(1024,480,(x,cw,ch)=>{x.fillStyle='#c9c7bb';x.fillRect(0,0,cw,ch);x.fillStyle='#5d8584';x.fillRect(0,ch*.6,cw,ch*.4);x.fillStyle='#46696a';x.fillRect(0,ch*.592,cw,5);x.fillStyle='#4b3a2b';x.fillRect(0,ch-14,cw,14);
   for(let i=0;i<4;i++){const q=x.createRadialGradient(cw*(i+.5)/4,-30,10,cw*(i+.5)/4,-30,ch*.75);q.addColorStop(0,'rgba(255,246,220,.5)');q.addColorStop(1,'rgba(255,246,220,0)');x.fillStyle=q;x.fillRect(0,0,cw,ch);}
