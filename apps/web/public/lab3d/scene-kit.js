@@ -2,6 +2,8 @@
 (function(){'use strict';
 const COL={force:0xff6b5e,velocity:0x7ef29a,accel:0xffc94d,weight:0x6cb6ff,normal:0xc79bff,friction:0xff9d4d,momentum:0xff8ad8,field:0x62d6ff,lime:0xb7f76b,steel:0xaebdc6,dark:0x2b3a42,wood:0xb98552,red:0xf0524f,blue:0x4d8dff,gold:0xf2c14e,water:0x2f9fe8,white:0xf4f7f5,glass:0xbfe6ff};
 const css=c=>'#'+(c>>>0).toString(16).padStart(6,'0');
+// Harfli indekslar ko'p telefon shriftlarida yo'q: label() ularni oddiy harfdan kichik qilib chizadi.
+const LOW={'ᵢ':'i','ₑ':'e','ₓ':'x','ₖ':'k','ₙ':'n','ₚ':'p','ₛ':'s','ₜ':'t'};
 const sup=n=>String(n).replace(/[-0-9]/g,ch=>({'-':'⁻',0:'⁰',1:'¹',2:'²',3:'³',4:'⁴',5:'⁵',6:'⁶',7:'⁷',8:'⁸',9:'⁹'}[ch]));
 function fmt(x){if(x===null||x===undefined||!Number.isFinite(x))return '—';const a=Math.abs(x);if(a!==0&&(a>=1e5||a<1e-2)){const e=Math.floor(Math.log10(a));return (x/10**e).toFixed(2)+'·10'+sup(e);}return String(+x.toFixed(a>=100?0:a>=10?1:2));}
 /** To'lqin uzunligi (nm) → taxminiy rang; ko'rinmas sohada shartli rang. */
@@ -44,9 +46,11 @@ function createKit(accent){
   label(text,c=COL.white,size=.36,o={}){
    let canvas=null,tex=null,last=null;const sm=new T.SpriteMaterial({transparent:true,depthTest:false,depthWrite:false,toneMapped:false,fog:false}),s=new T.Sprite(sm);s.renderOrder=20;s.userData.label=true;s.userData.size=size;add(s,o.in);
    const api={sprite:s,at(p){s.position.set(p[0],p[1],p[2]);return api;},text(str){str=String(str);if(str===last)return api;if(!str||last==='')s.visible=!!str;last=str;s.userData.txt=str;if(!str||!hasDom)return api;
-     if(!canvas){canvas=document.createElement('canvas');}const x=canvas.getContext('2d'),font='600 44px "Segoe UI",system-ui,Arial,sans-serif';x.font=font;const w=Math.ceil(x.measureText(str).width)+36,W=Math.max(64,w);
+     if(!canvas){canvas=document.createElement('canvas');}const x=canvas.getContext('2d'),font=q=>'600 '+(q?31:44)+'px "Segoe UI",system-ui,Arial,sans-serif';
+     // "v_y" ko'rinishidagi yozuvda pastki chiziqdan keyingi qism indeks bo'lib, kichikroq va pastroqda chiziladi.
+     const part=str.replace(/[ᵢₑₓₖₙₚₛₜ]/g,q=>'_'+LOW[q]).split(/_([A-Za-z0-9]+)/).map((t,i)=>{x.font=font(i%2);return {t,q:i%2,w:x.measureText(t).width};}),sum=part.reduce((n,q)=>n+q.w,0),W=Math.max(64,Math.ceil(sum)+36);
      if(!tex||canvas.width<W||canvas.width>W*1.6){canvas.width=W;canvas.height=68;if(tex)tex.dispose();tex=new T.CanvasTexture(canvas);tex.colorSpace=T.SRGBColorSpace;sm.map=tex;sm.needsUpdate=true;}
-     x.clearRect(0,0,canvas.width,68);x.font=font;x.textBaseline='middle';x.textAlign='center';x.fillStyle='rgba(9,20,16,.72)';const l=(canvas.width-W)/2;x.beginPath();if(x.roundRect)x.roundRect(l,4,W,60,16);else x.rect(l,4,W,60);x.fill();x.fillStyle=css(c);x.fillText(str,canvas.width/2,35);tex.needsUpdate=true;s.scale.set(size*canvas.width/68,size,1);s.userData.fill=W/canvas.width;return api;}};
+     x.clearRect(0,0,canvas.width,68);x.textBaseline='middle';x.fillStyle='rgba(9,20,16,.72)';const l=(canvas.width-W)/2;x.beginPath();if(x.roundRect)x.roundRect(l,4,W,60,16);else x.rect(l,4,W,60);x.fill();x.fillStyle=css(c);let at=(canvas.width-sum)/2;for(const q of part){x.font=font(q.q);x.fillText(q.t,at,q.q?45:35);at+=q.w;}tex.needsUpdate=true;s.scale.set(size*canvas.width/68,size,1);s.userData.fill=W/canvas.width;return api;}};
    if(o.at)api.at(o.at);api.text(text);return api;},
   /** Gorizontal aylana: radius o'zgarganda ham chiziq qalinligi saqlanadi. */
   circle(c,w=.014,o={}){const p=k.path(120,w,c,o);let R=-1,Y0=0;return {set(r,y=0){if(r===R&&y===Y0)return;R=r;Y0=y;p.fn(u=>[r*Math.cos(u*2*Math.PI),y,r*Math.sin(u*2*Math.PI)]);}};},
