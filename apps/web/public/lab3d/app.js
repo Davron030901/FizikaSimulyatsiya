@@ -140,15 +140,40 @@ function detail(topic){
   if(playing){vt+=dt;if(model.dynamic){if(model.once&&t>=duration){hold+=dt;if(hold>1.6){t=0;hold=0;}}else{t+=dt*rate();if(t>=duration)t=model.once?duration:t%duration;}frame();}else draw();}
   viewer.render();if(playing&&!idle)viewer.pace(ms);idle=false;};requestAnimationFrame(tick);
 }
-/** Seed'dagi sodda LaTeX → o'qiladigan matn (tarmoqqa bog'liq bo'lmasligi uchun MathJax'siz). */
+/** Seed'dagi LaTeX → HTML. Tarmoqqa bog'liq bo'lmasligi uchun MathJax'siz. Notanish buyruq <mark> ichida chiqadi: test shuni ushlaydi. */
 function tex(src){
- let s=esc(src);const G={alpha:'α',beta:'β',gamma:'γ',delta:'δ',Delta:'Δ',theta:'θ',Theta:'Θ',omega:'ω',Omega:'Ω',lambda:'λ',mu:'μ',nu:'ν',pi:'π',rho:'ρ',sigma:'σ',Sigma:'Σ',tau:'τ',phi:'φ',varphi:'φ',Phi:'Φ',varepsilon:'ε',epsilon:'ε',eta:'η',cdot:'·',times:'×',approx:'≈',leq:'≤',le:'≤',geq:'≥',ge:'≥',neq:'≠',ne:'≠',sum:'Σ',int:'∫',infty:'∞',to:'→',rightarrow:'→',Rightarrow:'⇒',pm:'±',mp:'∓',parallel:'∥',perp:'⊥',circ:'°',propto:'∝',ll:'≪',gg:'≫',hbar:'ħ',quad:' ',qquad:' ',ldots:'…',dots:'…',cdots:'⋯',sin:'sin',cos:'cos',tan:'tan',ln:'ln',log:'log',exp:'exp',arcsin:'arcsin',arctan:'arctan',max:'max',min:'min',psi:'ψ',Psi:'Ψ',chi:'χ',kappa:'κ',xi:'ξ',zeta:'ζ',ell:'ℓ',partial:'∂',angle:'∠',star:'★',oplus:'⊕',odot:'⊙'};
- s=s.replace(/\\left|\\right|\\!|\\displaystyle|\\limits/g,'').replace(/\\[,;: ]/g,' ').replace(/\{,\}/g,',').replace(/\\%/g,'%');
- const arg='\\{((?:[^{}]|\\{(?:[^{}]|\\{(?:[^{}]|\\{[^{}]*\\})*\\})*\\})*)\\}';let prev;
- const rule=[[new RegExp('\\\\[dt]?frac'+arg+arg),(m,a,b)=>`<span class="frac"><span>${a}</span><span>${b}</span></span>`],[/\\sqrt\[([^\]]+)\]/,(m,a)=>`<sup>${a}</sup>\\sqrt`],[new RegExp('\\\\sqrt'+arg),(m,a)=>`√<span class="root">${a}</span>`],[new RegExp('\\\\(?:text|mathrm|mathbf|operatorname|textbf)'+arg),(m,a)=>a],[new RegExp('\\\\vec'+arg),(m,a)=>`<span class="vec">${a}</span>`],[new RegExp('\\\\(?:overline|bar)'+arg),(m,a)=>`<span class="over">${a}</span>`],[new RegExp('\\\\boxed'+arg),(m,a)=>a],[new RegExp('_'+arg),(m,a)=>`<sub>${a}</sub>`],[new RegExp('\\^'+arg),(m,a)=>`<sup>${a}</sup>`]];
- for(let n=0;n<60;n++){prev=s;for(const [r,f] of rule)s=s.replace(r,f);if(prev===s)break;}
- s=s.replace(/\\([A-Za-z]+)/g,(m,a)=>a in G?G[a]:a);
- return s.replace(/_(\w|[^\s<\w])/g,'<sub>$1</sub>').replace(/\^(\w|[^\s<\w])/g,'<sup>$1</sup>').replace(/[{}]/g,'').replace(/\\/g,'');
+ const SIGN={alpha:'α',beta:'β',gamma:'γ',Gamma:'Γ',delta:'δ',Delta:'Δ',epsilon:'ε',varepsilon:'ε',zeta:'ζ',eta:'η',theta:'θ',Theta:'Θ',kappa:'κ',lambda:'λ',Lambda:'Λ',mu:'μ',nu:'ν',xi:'ξ',pi:'π',rho:'ρ',sigma:'σ',Sigma:'Σ',tau:'τ',phi:'φ',varphi:'φ',Phi:'Φ',chi:'χ',psi:'ψ',Psi:'Ψ',omega:'ω',Omega:'Ω',ell:'ℓ',hbar:'ħ',partial:'∂',infty:'∞',sum:'Σ',int:'∫',cdot:'·',times:'×',pm:'±',mp:'∓',approx:'≈',sim:'~',propto:'∝',le:'≤',leq:'≤',ge:'≥',geq:'≥',ne:'≠',neq:'≠',ll:'≪',gg:'≫',to:'→',rightarrow:'→',Rightarrow:'⇒',parallel:'∥',perp:'⊥',angle:'∠',circ:'°',ldots:'…',dots:'…',cdots:'⋯',odot:'⊙',oplus:'⊕',star:'★',quad:' ',qquad:' ',displaystyle:'',limits:''};
+ const WORD=['sin','cos','tan','arcsin','arccos','arctan','ln','log','exp','max','min'],TEXT=['text','mathrm','mathbf','textbf','operatorname'];
+ const T=String(src).match(/\\[A-Za-z]+|\\?[\s\S]/g)||[],box=(name,html)=>`<span class="${name}">${html}</span>`;let i=0;
+ const skip=()=>{while(T[i]===' ')i++;},times=html=>html.replace(/·/g,'<span class="times">·</span>');
+ const arg=()=>{skip();if(T[i]==='{'){i++;return run();}return i<T.length?atom(T[i++],''):'';};
+ const plain=()=>{skip();let s='';if(T[i]==='{')for(i++;i<T.length&&T[i]!=='}';i++)s+=T[i];i++;return times(esc(s));};
+ function run(){let html='';while(i<T.length){const t=T[i++];if(t==='}')break;html+=atom(t,html);}return html;}
+ function atom(t,before){
+  if(t==='{')return run();
+  if(t==='_')return `<sub>${arg()}</sub>`;
+  if(t==='^'){const up=arg();if(up==='°')return up;
+   // Yadro belgisi (^{A}_{Z}X): asosidan oldin turgan daraja va indeks ustma-ust yoziladi.
+   if(T[i]==='_'&&/(^|\s)$/.test(before)){i++;return box('nuclide',`<sup>${up}</sup><sub>${arg()}</sub>`);}return `<sup>${up}</sup>`;}
+  if(t[0]!=='\\'||t.length<2)return t==='-'?'−':t==="'"||t==='’'?'′':esc(t);
+  const c=t.slice(1);
+  if(c==='left'||c==='right'){if(T[i]==='.')i++;return '';}
+  if(/^[dt]?frac$/.test(c)){const top=arg();return box('frac',`<span>${top}</span><span>${arg()}</span>`);}
+  if(c==='sqrt'){let n='';if(T[i]==='['){for(i++;i<T.length&&T[i]!==']';i++)n+=T[i];i++;n=`<sup>${esc(n)}</sup>`;}return n+box('root','<svg viewBox="0 0 9 20" preserveAspectRatio="none" role="img" aria-label="ildiz ostida"><path d="M0 12.6 2.2 11.4 5 19.4 9 0"/></svg>'+arg());}
+  if(c==='vec')return box('vec','<svg viewBox="0 0 12 5" aria-hidden="true"><path d="M0 2.5H11.4M8.6.4 11.4 2.5 8.6 4.6"/></svg>'+arg());
+  if(c==='overline'||c==='bar')return box('over',arg());
+  if(c==='dot')return box('dotted',arg());
+  if(c==='boxed')return arg();
+  if(TEXT.includes(c))return box('upright',plain());
+  if(WORD.includes(c)){skip();return box('upright word',c);}
+  if(c in SIGN){
+   // «ΔT», «Σm» va «0, ±1» orasiz yoziladi; «Δ = mλ» dagi bo'sh joy esa qoladi.
+   if((c==='Delta'||c==='sum')&&T.slice(i).find(x=>x!==' ')!=='='||c==='pm'&&/(^|,)\s*$/.test(before))skip();
+   return times(SIGN[c]);}
+  if(c==='!')return '';
+  return /^[,;: ]$/.test(c)?' ':/^[A-Za-z]/.test(c)?`<mark>${esc(t)}</mark>`:esc(c);
+ }
+ let html='';while(i<T.length)html+=run();return html;
 }
 globalThis.PhysicsTex=tex;
 })();

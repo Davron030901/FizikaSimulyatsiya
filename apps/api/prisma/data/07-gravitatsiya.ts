@@ -269,7 +269,7 @@ Oyda qochish tezligi atigi 2,4 km/s — shuning uchun u atmosferasini ushlab qol
 
 Ellipsning cho'zinqiligini ekssentriklik ko'rsatadi. U nolga teng bo'lsa orbita aylana, birga yaqinlashgan sari ellips cho'ziladi.
 
-Quyoshga eng yaqin nuqta perigeliy, eng uzoq nuqta afeliy deb ataladi. Ular orasidagi masofalar yig'indisi katta o'qning ikki barobariga teng.
+Quyoshga eng yaqin nuqta perigeliy, eng uzoq nuqta afeliy deb ataladi. Quyoshdan shu ikki nuqtagacha bo'lgan masofalar yig'indisi katta yarim o'qning ikki barobariga teng.
 
 Yer orbitasining ekssentrikligi juda kichik — atigi 0,017. Shuning uchun uning orbitasi deyarli aylana va fasllar almashinuvi masofaga emas, balki Yer o'qining og'ishiga bog'liq.
 

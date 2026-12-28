@@ -50,7 +50,7 @@
         "slug": "tezlik-vektori",
         "title": "Tezlik vektori",
         "scene": "velocity3",
-        "formula": "v = (vx, vy, vz); |v| = √(vx²+vy²+vz²)"
+        "formula": "v = (v_x, v_y, v_z); |v| = √(v_x²+v_y²+v_z²)"
       },
       {
         "code": "1.8",
@@ -91,14 +91,14 @@
         "slug": "statik-ishqalanish",
         "title": "Statik ishqalanish kuchi",
         "scene": "slide",
-        "formula": "fs ≤ μsN; fs,max = μs mg"
+        "formula": "f_s ≤ μ_s·N; f_max = μ_s·mg"
       },
       {
         "code": "2.5",
         "slug": "kinetik-ishqalanish",
         "title": "Kinetik ishqalanish kuchi",
         "scene": "slide",
-        "formula": "d = v₀²/(2μk g)"
+        "formula": "d = v₀²/(2μ_k·g)"
       },
       {
         "code": "2.6",
@@ -325,7 +325,7 @@
         "slug": "majburiy-tebranish",
         "title": "Majburiy tebranish",
         "scene": "springV",
-        "formula": "A = ω₀²x₀/√((ω₀²−ωe²)²+4γ²ωe²)"
+        "formula": "A = ω₀²x₀/√((ω₀²−ω_e²)²+4γ²ω_e²)"
       },
       {
         "code": "6.7",
@@ -615,14 +615,14 @@
         "slug": "temperatura-va-issiqlik",
         "title": "Temperatura va issiqlik miqdori",
         "scene": "thermal",
-        "formula": "Q = nCv(T−T₀); Cv = 3R/2"
+        "formula": "Q = νC_v(T−T₀); C_v = 3R/2"
       },
       {
         "code": "10.2",
         "slug": "ideal-gaz-holat-tenglamasi",
         "title": "Ideal gaz holat tenglamasi",
         "scene": "gas",
-        "formula": "pV = nRT"
+        "formula": "pV = νRT"
       },
       {
         "code": "10.3",
@@ -636,14 +636,14 @@
         "slug": "molekulyar-kinetik-nazariya",
         "title": "Molekulyar-kinetik nazariya",
         "scene": "gas",
-        "formula": "p = nkBT; ⟨Ek⟩ = 3kBT/2"
+        "formula": "p = nkT; ⟨Eₖ⟩ = 3kT/2"
       },
       {
         "code": "10.5",
         "slug": "ichki-energiya",
         "title": "Ichki energiya",
         "scene": "thermal",
-        "formula": "U = 3nRT/2"
+        "formula": "U = 3νRT/2"
       },
       {
         "code": "10.6",
@@ -657,14 +657,14 @@
         "slug": "agregat-holat-ozgarishi",
         "title": "Agregat holat o'zgarishi",
         "scene": "phase",
-        "formula": "Q = mcΔT; Qerish = mλ; Qbug‘ = mL"
+        "formula": "Q = cmΔT; Q_erish = λm; Q_bug‘ = Lm"
       },
       {
         "code": "10.8",
         "slug": "issiqlik-uzatish-turlari",
         "title": "Issiqlik uzatish turlari",
         "scene": "heatTransfer",
-        "formula": "Pcond = kSΔT/L; Pconv = hSΔT; Prad = εσS(T⁴−T₀⁴)"
+        "formula": "P₁ = λSΔT/d; P₂ = hSΔT; P₃ = εσS(T⁴−T₀⁴)"
       },
       {
         "code": "10.9",
@@ -678,7 +678,7 @@
         "slug": "karno-sikli",
         "title": "Karno sikli",
         "scene": "carnot",
-        "formula": "ηmax = 1−Tc/Th; ThVh^(γ−1) = TcVc^(γ−1)"
+        "formula": "η_max = 1 − T₂/T₁; T₁V₂^(γ−1) = T₂V₃^(γ−1)"
       },
       {
         "code": "10.11",
@@ -692,7 +692,7 @@
         "slug": "namlik-va-buglanish",
         "title": "Havo namligi va bug'lanish",
         "scene": "humidity",
-        "formula": "φ = pv/psat; psat ≈ 610.94 exp(17.625T/(T+243.04))"
+        "formula": "φ = p/p₀; p₀ ≈ 610.94·exp(17.625T/(T+243.04))"
       }
     ]
   },
@@ -712,14 +712,14 @@
         "slug": "elektr-maydoni",
         "title": "Elektr maydoni",
         "scene": "dipole",
-        "formula": "E = Σ kqi ri/|ri|³"
+        "formula": "E = Σ kqᵢrᵢ/|rᵢ|³"
       },
       {
         "code": "11.3",
         "slug": "elektr-potensiali",
         "title": "Potensial va kuchlanish",
         "scene": "plates",
-        "formula": "E = U/d; W = qU"
+        "formula": "E = U/d; A = qU"
       },
       {
         "code": "11.4",
@@ -747,7 +747,7 @@
         "slug": "ketma-ket-va-parallel-ulanish",
         "title": "Ketma-ket va parallel ulanish",
         "scene": "network",
-        "formula": "Rs = R₁+R₂; Rp = R₁R₂/(R₁+R₂)"
+        "formula": "Ketma-ket: R = R₁+R₂; parallel: R = R₁R₂/(R₁+R₂)"
       },
       {
         "code": "11.8",

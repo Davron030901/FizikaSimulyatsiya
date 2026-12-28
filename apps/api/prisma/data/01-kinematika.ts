@@ -51,7 +51,7 @@ Kruiz-kontrol yoqilgan avtomobil tekis magistralda 90 km/soat tezlik bilan ketmo
       titleUz: "Tekis o'zgaruvchan harakat",
       titleEn: 'Uniformly accelerated motion',
       difficulty: 'OSON',
-      summary: "Tezlanishi o'zgarmas harakat: v = v0 + at va s = v0t + at kvadrat bo'linadi ikkiga.",
+      summary: "Tezlanishi o'zgarmas harakat: v = v₀ + at va s = v₀t + at²/2.",
       keywords: ['tezlanish', 'tezlanuvchan harakat', 'sekinlanish', 'parabola', 'acceleration'],
       theory: `Tekis o'zgaruvchan harakatda tezlanish o'zgarmas bo'ladi, ya'ni tezlik har sekundda bir xil miqdorga ortadi yoki kamayadi. Tezlanish musbat bo'lsa harakat tezlanuvchan, tezlik yo'nalishiga qarama-qarshi bo'lsa sekinlanuvchan deyiladi.
 

@@ -230,7 +230,7 @@ Proporsionallik koeffitsiyenti bikrlik koeffitsiyenti deb ataladi va N/m da o'lc
 Qonun faqat elastiklik chegarasigacha bajariladi. Deformatsiya juda katta bo'lsa, jism dastlabki shaklini tiklay olmaydi — plastik deformatsiya boshlanadi. Kuch-cho'zilish grafigi shu chegaragacha to'g'ri chiziq bo'ladi.
 
 ### Hayotiy misol
-Avtomobil amortizatorlari, mexanik tarozilar va ruchka ichidagi prujina — barchasi Guk qonuni asosida ishlaydi.`,
+Avtomobil podveskasidagi prujinalar, mexanik tarozilar va ruchka ichidagi prujina — barchasi Guk qonuni asosida ishlaydi.`,
       formulas: [
         { latex: 'F = -k x', label: 'Qaytaruvchi kuch' },
         { latex: 'k = \\frac{F}{x}', label: 'Bikrlik koeffitsiyenti' },

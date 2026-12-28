@@ -55,7 +55,7 @@ Futbol to'pini to'xtatish oson, lekin xuddi shu tezlikda kelayotgan bouling shar
       difficulty: 'ORTA',
       summary: "Kuch va ta'sir vaqti ko'paytmasi hamda impuls o'zgarishi bilan bog'lanishi.",
       keywords: ['kuch impulsi', 'impulse', "ta'sir vaqti", 'zarba', 'xavfsizlik yostiqchasi'],
-      theory: `Kuch impulsi kuchning ta'sir vaqti bilan ko'paytmasiga teng va u jism impulsining o'zgarishini beradi. Bu bog'lanish impuls-moment teoremasi deb ataladi.
+      theory: `Kuch impulsi kuchning ta'sir vaqti bilan ko'paytmasiga teng va u jism impulsining o'zgarishini beradi. Bu bog'lanish impuls o'zgarishi haqidagi teorema deb ataladi.
 
 Teoremaning amaliy ahamiyati juda katta. Impuls o'zgarishi qat'iy belgilangan bo'lsa, ta'sir vaqtini uzaytirish orqali kuchni kamaytirish mumkin. Aynan shu prinsip barcha zarbani yumshatuvchi qurilmalar asosida yotadi.
 
@@ -65,7 +65,7 @@ Kuch o'zgaruvchan bo'lganda kuch impulsi kuch-vaqt grafigi ostidagi yuza sifatid
 Avtomobil xavfsizlik yostiqchasi to'qnashuv vaqtini bir necha o'n barobar uzaytiradi va shu hisobga odamga ta'sir qiluvchi kuchni keskin kamaytiradi. Sportchi tushishda tizzasini bukishi ham xuddi shu maqsadga xizmat qiladi.`,
       formulas: [
         { latex: '\\vec{J} = \\vec{F} \\Delta t', label: 'Kuch impulsi' },
-        { latex: '\\vec{J} = \\Delta \\vec{p}', label: 'Impuls-moment teoremasi' },
+        { latex: '\\vec{J} = \\Delta \\vec{p}', label: "Impuls o'zgarishi teoremasi" },
         { latex: 'F \\Delta t = m v_2 - m v_1', label: 'Kengaytirilgan ko\u2018rinish' },
         { latex: 'F_{ort} = \\frac{\\Delta p}{\\Delta t}', label: "O'rtacha kuch" },
       ],
@@ -268,7 +268,7 @@ Koeffitsiyent birga teng bo'lsa to'qnashish elastik, nolga teng bo'lsa mutlaqo n
 
 Koeffitsiyentni o'lchashning eng oddiy usuli — to'pni ma'lum balandlikdan tashlab, sakrash balandligini o'lchash. Koeffitsiyent balandliklar nisbatining kvadrat ildiziga teng bo'ladi.
 
-Koeffitsiyent materialga bog'liq: po'lat va rezina uchun yuqori, yog'och va qum uchun juda past.
+Koeffitsiyent materialga bog'liq: po'lat va rezina uchun yuqori, plastilin va qum uchun juda past.
 
 ### Hayotiy misol
 Basketbol to'pi taxminan 0,75 koeffitsiyentga ega — shuning uchun har sakrashda balandlik sezilarli kamayadi.`,

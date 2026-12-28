@@ -240,7 +240,7 @@ Nyuton buni tajribada isbotladi: prizmadan chiqqan spektrni ikkinchi prizma orqa
 Har bir rangga o'z to'lqin uzunligi mos keladi: qizil taxminan 700 nanometr, binafsha esa 400 nanometr atrofida.
 
 ### Hayotiy misol
-Kamalak — havodagi suv tomchilarida sodir bo'ladigan dispersiya va to'liq ichki qaytishning birgalikdagi natijasi.`,
+Kamalak — havodagi suv tomchilarida sodir bo'ladigan dispersiya va ichki qaytishning birgalikdagi natijasi.`,
       formulas: [
         { latex: 'n = f(\\lambda)', label: 'Dispersiya' },
         { latex: 'n_{binafsha} > n_{qizil}', label: 'Burilish farqi' },

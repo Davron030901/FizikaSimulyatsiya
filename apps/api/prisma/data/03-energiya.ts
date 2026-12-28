@@ -24,7 +24,7 @@ export const energiya: SectionSeed = {
       keywords: ['ish', 'joul', 'kuch', "ko'chish", 'work', 'skalyar ko\u2018paytma'],
       theory: `Mexanik ish kuch jismni ko'chirganda bajariladi va kuch, ko'chish hamda ular orasidagi burchak kosinusining ko'paytmasiga teng. Ish skalyar kattalik bo'lib, joulda o'lchanadi.
 
-Burchakka qarab ish uch xil bo'ladi. Kuch ko'chish bilan bir yo'nalishda bo'lsa ish musbat: kuch jismga energiya beradi. Kuch qarama-qarshi yo'nalgan bo'lsa ish manfiy: ishqalanish kuchi doim manfiy ish bajaradi. Kuch ko'chishga perpendikulyar bo'lsa ish nolga teng.
+Burchakka qarab ish uch xil bo'ladi. Kuch ko'chish bilan bir yo'nalishda bo'lsa ish musbat: kuch jismga energiya beradi. Kuch qarama-qarshi yo'nalgan bo'lsa ish manfiy: ishqalanish kuchi odatda manfiy ish bajaradi. Kuch ko'chishga perpendikulyar bo'lsa ish nolga teng.
 
 Shu sababli og'ir sumkani gorizontal yo'lda ko'tarib borganda og'irlik kuchi hech qanday ish bajarmaydi, chunki u pastga, ko'chish esa yon tomonga yo'nalgan.
 
@@ -191,7 +191,7 @@ Amerika gorkasida vagon eng yuqori nuqtadan boshlaydi va keyingi tepaliklar unda
           label: 'Ikki nuqta uchun',
         },
         { latex: 'v = \\sqrt{2 g h}', label: 'Balandlikdan tushish tezligi' },
-        { latex: '\\Delta E = -W_{ishq}', label: 'Ishqalanish bilan' },
+        { latex: '\\Delta E = -F_{ishq} s', label: 'Ishqalanish bilan' },
       ],
       sim: {
         demoType: 'wave',
@@ -232,7 +232,7 @@ Real qurilmalarda foydali ish sarflangan ishdan doimo kichik. Ularning nisbati s
         { latex: 'P = \\frac{W}{t}', label: 'Quvvat' },
         { latex: 'P = F v', label: 'Kuch va tezlik orqali' },
         { latex: '\\eta = \\frac{P_{foydali}}{P_{sarflangan}}', label: 'Samaradorlik' },
-        { latex: '1\\ \\text{Vt} = 1\\ \\text{J/s}', label: 'Birlik' },
+        { latex: '1\\ \\text{W} = 1\\ \\text{J/s}', label: 'Birlik' },
       ],
       sim: {
         demoType: 'motion',

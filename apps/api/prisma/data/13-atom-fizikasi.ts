@@ -321,7 +321,7 @@ Radiouglerod usuli: tirik organizmda uglerod-14 nisbati doimiy, o'lgandan keyin 
         { latex: 'N = N_0 \\cdot 2^{-t/T}', label: 'Yemirilish qonuni' },
         { latex: 'N = N_0 e^{-\\lambda t}', label: 'Eksponensial ko\u2018rinish' },
         { latex: 'T = \\frac{\\ln 2}{\\lambda}', label: 'Yarim yemirilish davri' },
-        { latex: 'T_{C-14} = 5730\\ \\text{yil}', label: 'Uglerod-14 uchun' },
+        { latex: 'T_{\\text{C-14}} = 5730\\ \\text{yil}', label: 'Uglerod-14 uchun' },
       ],
       sim: {
         demoType: 'particles',

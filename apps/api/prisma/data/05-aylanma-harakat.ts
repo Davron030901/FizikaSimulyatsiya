@@ -288,7 +288,7 @@ Pretsessiya tezligi kuch momentiga to'g'ri, impuls momentiga esa teskari propors
 Giroskop tashqi orientirlarsiz yo'nalishni aniqlash imkonini bergani uchun navigatsiyada keng qo'llaniladi.
 
 ### Hayotiy misol
-Aylanayotgan zangi tik holatda qoladi va o'qi sekin doira chizadi. Xuddi shu prinsip samolyot avtopiloti va smartfondagi giroskop sensorida ishlatiladi.`,
+Aylanayotgan pirildoq (volchok) tik holatda qoladi va o'qi sekin doira chizadi. Xuddi shu prinsip samolyot avtopiloti va smartfondagi giroskop sensorida ishlatiladi.`,
       formulas: [
         { latex: '\\Omega = \\frac{M}{I \\omega}', label: 'Pretsessiya tezligi' },
         { latex: 'M = m g d', label: 'Kuch momenti' },

@@ -180,7 +180,7 @@ Arg'imchoqda og'ir odam tayanchga yaqinroq, yengil odam esa uzoqroq o'tirsa muvo
 
 Birinchi turda tayanch o'rtada joylashadi. Bunday richag kuchdan ham, tezlikdan ham yutish mumkin — bu tayanchning qayerda ekaniga bog'liq. Qaychi va lom shu turga kiradi.
 
-Ikkinchi turda yuk o'rtada bo'ladi. Bunday richag har doim kuchdan yutadi, chunki kuch qo'li yuk qo'lidan uzun. Tuguncha va yong'oq chaqqich misol bo'ladi.
+Ikkinchi turda yuk o'rtada bo'ladi. Bunday richag har doim kuchdan yutadi, chunki kuch qo'li yuk qo'lidan uzun. Bir g'ildirakli qo'l arava (zambilg'altak) va yong'oq chaqqich misol bo'ladi.
 
 Uchinchi turda kuch o'rtada qo'yiladi. Bunday richag kuchdan yutqazadi, lekin harakat tezligi va masofasidan yutadi. Inson bilagi va pinset shunday ishlaydi.
 

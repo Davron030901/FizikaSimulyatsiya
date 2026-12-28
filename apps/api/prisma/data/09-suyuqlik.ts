@@ -26,16 +26,17 @@ export const suyuqlik: SectionSeed = {
 
 Zichlik moddaning o'ziga xos xususiyati hisoblanadi va uni aniqlashda ishlatiladi. Suvning zichligi taxminan 1000, temirniki 7800, oltinniki esa 19 300 birlikni tashkil qiladi.
 
-Solishtirma og'irlik — moddaning zichligini suv zichligiga nisbati. U o'lchamsiz son bo'lgani uchun turli birliklar tizimida bir xil qiymatga ega bo'ladi.
+Solishtirma og'irlik — birlik hajmdagi moddaning og'irligi: u zichlik va erkin tushish tezlanishi ko'paytmasiga teng va nyuton bo'lingan kub metrda o'lchanadi. Moddaning zichligini suv zichligiga bo'lsak, nisbiy zichlik chiqadi. U o'lchamsiz son bo'lgani uchun turli birliklar tizimida bir xil qiymatga ega bo'ladi.
 
-Zichlik haroratga bog'liq: isitilganda moddalar kengayadi va zichligi kamayadi. Suvning noodatiy xossasi bor — u 4 daraja Selsiyda eng zich holatda bo'ladi. Aynan shuning uchun muz suv yuzasida qalqib yuradi.
+Zichlik haroratga bog'liq: isitilganda moddalar kengayadi va zichligi kamayadi. Suvning noodatiy xossasi bor — u 4 daraja Selsiyda eng zich holatda bo'ladi, muzlaganda esa kengayadi. Aynan shuning uchun muz suv yuzasida qalqib yuradi.
 
 ### Hayotiy misol
 1 kg paxta va 1 kg temir bir xil massaga ega, lekin paxta juda katta hajmni egallaydi.`,
       formulas: [
         { latex: '\\rho = \\frac{m}{V}', label: 'Zichlik' },
         { latex: 'm = \\rho V', label: 'Massa' },
-        { latex: 'SG = \\frac{\\rho}{\\rho_{suv}}', label: "Solishtirma og'irlik" },
+        { latex: '\\gamma = \\rho g', label: "Solishtirma og'irlik" },
+        { latex: 'd = \\frac{\\rho}{\\rho_{suv}}', label: 'Nisbiy zichlik' },
         {
           latex: '\\rho_{suv} = 1000\\ \\text{kg/m}^3',
           label: 'Suv zichligi',
@@ -551,7 +552,7 @@ Qaysi rejim yuzaga kelishini Reynolds soni belgilaydi. U inersiya kuchlarining y
 
 Quvurdagi oqim uchun Reynolds soni 2300 dan kichik bo'lsa oqim laminar, 4000 dan katta bo'lsa turbulent hisoblanadi. Oraliq qiymatlarda o'tish rejimi kuzatiladi.
 
-Turbulent oqimda energiya yo'qotishlari ancha katta bo'ladi, chunki girdoblar hosil qilish qo'shimcha energiya talab qiladi. Shuning uchun quvurlar odatda laminar rejimga hisoblanadi.
+Turbulent oqimda energiya yo'qotishlari ancha katta bo'ladi, chunki girdoblar hosil qilish qo'shimcha energiya talab qiladi. Shuning uchun energiyani tejash kerak bo'lgan joyda oqim imkon qadar laminar saqlanadi.
 
 ### Hayotiy misol
 Jo'mrakni sekin ochsangiz suv silliq va shaffof oqadi. Kuchli ochilganda oqim oqarib, tartibsiz shovqinli holatga o'tadi.`,

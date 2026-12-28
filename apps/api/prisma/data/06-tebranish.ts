@@ -72,7 +72,7 @@ Qiziq xususiyat: osilgan nuqtani surganda davr avval kamayadi, so'ng ortadi. Mas
 Har bir jism uchun davr minimal bo'ladigan optimal osish nuqtasi mavjud.
 
 ### Hayotiy misol
-Beysbol tayoqchasi yoki eshik ham fizik mayatnik hisoblanadi. Sportda tayoqchaning tebranish xususiyati zarba kuchiga bevosita ta'sir qiladi.`,
+Beysbol tayoqchasi yoki mixga osilgan chizg'ich ham fizik mayatnik hisoblanadi. Sportda tayoqchaning tebranish xususiyati zarba kuchiga bevosita ta'sir qiladi.`,
       formulas: [
         { latex: 'T = 2\\pi \\sqrt{\\frac{I}{m g d}}', label: 'Tebranish davri' },
         { latex: 'l_{kelt} = \\frac{I}{m d}', label: 'Keltirilgan uzunlik' },
@@ -251,7 +251,7 @@ Boshida o'tkinchi jarayon kuzatiladi: sistemaning xususiy tebranishlari tashqi k
 
 Turg'un rejimda sistema aniq tashqi kuch chastotasi bilan tebranadi — o'z xususiy chastotasi bilan emas. Lekin amplituda ikkala chastotaning nisbatiga bog'liq bo'ladi va ular bir-biriga yaqinlashganda keskin ortadi.
 
-Sistema tebranishlari tashqi kuchdan faza bo'yicha kechikadi. Bu kechikish chastotaga qarab nolgacha yoki 180 gradusgacha o'zgaradi.
+Sistema tebranishlari tashqi kuchdan faza bo'yicha kechikadi. Bu kechikish chastotaga qarab noldan 180 gradusgacha o'zgaradi.
 
 ### Hayotiy misol
 Radiopriyomnikni sozlash aynan shu hodisaga asoslangan: kontur chastotasi kerakli stansiya chastotasiga moslashtiriladi.`,
@@ -273,7 +273,7 @@ Radiopriyomnikni sozlash aynan shu hodisaga asoslangan: kontur chastotasi kerakl
         formula: '\\omega_e / \\omega_0',
         paramA: {
           key: 'omegaE',
-          label: 'Haydovchi chastota ωe',
+          label: 'Tashqi kuch chastotasi ωe',
           unit: 'rad/s',
           min: 0.1,
           max: 20,
@@ -325,7 +325,7 @@ Askarlar ko'prikdan o'tganda qadam tashlashni to'xtatadi, chunki bir maromdagi q
         formula: '\\omega_e \\approx \\omega_0',
         paramA: {
           key: 'omegaE',
-          label: 'Haydovchi chastota ωe',
+          label: 'Tashqi kuch chastotasi ωe',
           unit: 'rad/s',
           min: 0.1,
           max: 20,

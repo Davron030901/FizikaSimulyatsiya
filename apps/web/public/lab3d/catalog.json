@@ -74,7 +74,7 @@
         "titleUz": "Tekis o'zgaruvchan harakat",
         "titleEn": "Uniformly accelerated motion",
         "difficulty": "OSON",
-        "summary": "Tezlanishi o'zgarmas harakat: v = v0 + at va s = v0t + at kvadrat bo'linadi ikkiga.",
+        "summary": "Tezlanishi o'zgarmas harakat: v = v₀ + at va s = v₀t + at²/2.",
         "keywords": [
           "tezlanish",
           "tezlanuvchan harakat",
@@ -783,7 +783,7 @@
           "deformatsiya",
           "elastik kuch"
         ],
-        "theory": "Guk qonuniga ko'ra, elastik deformatsiyada paydo bo'ladigan qaytaruvchi kuch deformatsiya kattaligiga to'g'ri proporsional va unga qarama-qarshi yo'nalgan. Formuladagi minus ishorasi aynan shu qarama-qarshilikni bildiradi: prujina cho'zilsa qisqarishga, siqilsa cho'zilishga intiladi.\n\nProporsionallik koeffitsiyenti bikrlik koeffitsiyenti deb ataladi va N/m da o'lchanadi. Bikrlik qanchalik katta bo'lsa, prujinani bir xil miqdorga cho'zish uchun shuncha ko'p kuch kerak bo'ladi.\n\nQonun faqat elastiklik chegarasigacha bajariladi. Deformatsiya juda katta bo'lsa, jism dastlabki shaklini tiklay olmaydi — plastik deformatsiya boshlanadi. Kuch-cho'zilish grafigi shu chegaragacha to'g'ri chiziq bo'ladi.\n\n### Hayotiy misol\nAvtomobil amortizatorlari, mexanik tarozilar va ruchka ichidagi prujina — barchasi Guk qonuni asosida ishlaydi.",
+        "theory": "Guk qonuniga ko'ra, elastik deformatsiyada paydo bo'ladigan qaytaruvchi kuch deformatsiya kattaligiga to'g'ri proporsional va unga qarama-qarshi yo'nalgan. Formuladagi minus ishorasi aynan shu qarama-qarshilikni bildiradi: prujina cho'zilsa qisqarishga, siqilsa cho'zilishga intiladi.\n\nProporsionallik koeffitsiyenti bikrlik koeffitsiyenti deb ataladi va N/m da o'lchanadi. Bikrlik qanchalik katta bo'lsa, prujinani bir xil miqdorga cho'zish uchun shuncha ko'p kuch kerak bo'ladi.\n\nQonun faqat elastiklik chegarasigacha bajariladi. Deformatsiya juda katta bo'lsa, jism dastlabki shaklini tiklay olmaydi — plastik deformatsiya boshlanadi. Kuch-cho'zilish grafigi shu chegaragacha to'g'ri chiziq bo'ladi.\n\n### Hayotiy misol\nAvtomobil podveskasidagi prujinalar, mexanik tarozilar va ruchka ichidagi prujina — barchasi Guk qonuni asosida ishlaydi.",
         "formulas": [
           {
             "latex": "F = -k x",
@@ -970,7 +970,7 @@
           "work",
           "skalyar ko‘paytma"
         ],
-        "theory": "Mexanik ish kuch jismni ko'chirganda bajariladi va kuch, ko'chish hamda ular orasidagi burchak kosinusining ko'paytmasiga teng. Ish skalyar kattalik bo'lib, joulda o'lchanadi.\n\nBurchakka qarab ish uch xil bo'ladi. Kuch ko'chish bilan bir yo'nalishda bo'lsa ish musbat: kuch jismga energiya beradi. Kuch qarama-qarshi yo'nalgan bo'lsa ish manfiy: ishqalanish kuchi doim manfiy ish bajaradi. Kuch ko'chishga perpendikulyar bo'lsa ish nolga teng.\n\nShu sababli og'ir sumkani gorizontal yo'lda ko'tarib borganda og'irlik kuchi hech qanday ish bajarmaydi, chunki u pastga, ko'chish esa yon tomonga yo'nalgan.\n\nKuch o'zgaruvchan bo'lsa, ish kuch-ko'chish grafigi ostidagi yuza sifatida topiladi.\n\n### Hayotiy misol\nYukni ikkinchi qavatga ko'tarish uchun bajarilgan ish uni qaysi zina orqali ko'targaningizga bog'liq emas — faqat balandlik muhim.",
+        "theory": "Mexanik ish kuch jismni ko'chirganda bajariladi va kuch, ko'chish hamda ular orasidagi burchak kosinusining ko'paytmasiga teng. Ish skalyar kattalik bo'lib, joulda o'lchanadi.\n\nBurchakka qarab ish uch xil bo'ladi. Kuch ko'chish bilan bir yo'nalishda bo'lsa ish musbat: kuch jismga energiya beradi. Kuch qarama-qarshi yo'nalgan bo'lsa ish manfiy: ishqalanish kuchi odatda manfiy ish bajaradi. Kuch ko'chishga perpendikulyar bo'lsa ish nolga teng.\n\nShu sababli og'ir sumkani gorizontal yo'lda ko'tarib borganda og'irlik kuchi hech qanday ish bajarmaydi, chunki u pastga, ko'chish esa yon tomonga yo'nalgan.\n\nKuch o'zgaruvchan bo'lsa, ish kuch-ko'chish grafigi ostidagi yuza sifatida topiladi.\n\n### Hayotiy misol\nYukni ikkinchi qavatga ko'tarish uchun bajarilgan ish uni qaysi zina orqali ko'targaningizga bog'liq emas — faqat balandlik muhim.",
         "formulas": [
           {
             "latex": "W = F s \\cos\\theta",
@@ -1215,7 +1215,7 @@
             "label": "Balandlikdan tushish tezligi"
           },
           {
-            "latex": "\\Delta E = -W_{ishq}",
+            "latex": "\\Delta E = -F_{ishq} s",
             "label": "Ishqalanish bilan"
           }
         ],
@@ -1273,7 +1273,7 @@
             "label": "Samaradorlik"
           },
           {
-            "latex": "1\\ \\text{Vt} = 1\\ \\text{J/s}",
+            "latex": "1\\ \\text{W} = 1\\ \\text{J/s}",
             "label": "Birlik"
           }
         ],
@@ -1386,7 +1386,7 @@
           "zarba",
           "xavfsizlik yostiqchasi"
         ],
-        "theory": "Kuch impulsi kuchning ta'sir vaqti bilan ko'paytmasiga teng va u jism impulsining o'zgarishini beradi. Bu bog'lanish impuls-moment teoremasi deb ataladi.\n\nTeoremaning amaliy ahamiyati juda katta. Impuls o'zgarishi qat'iy belgilangan bo'lsa, ta'sir vaqtini uzaytirish orqali kuchni kamaytirish mumkin. Aynan shu prinsip barcha zarbani yumshatuvchi qurilmalar asosida yotadi.\n\nKuch o'zgaruvchan bo'lganda kuch impulsi kuch-vaqt grafigi ostidagi yuza sifatida topiladi. Real zarbalarda kuch juda qisqa vaqt ichida keskin ortib, so'ng kamayadi — grafik o'tkir cho'qqi shaklida bo'ladi.\n\n### Hayotiy misol\nAvtomobil xavfsizlik yostiqchasi to'qnashuv vaqtini bir necha o'n barobar uzaytiradi va shu hisobga odamga ta'sir qiluvchi kuchni keskin kamaytiradi. Sportchi tushishda tizzasini bukishi ham xuddi shu maqsadga xizmat qiladi.",
+        "theory": "Kuch impulsi kuchning ta'sir vaqti bilan ko'paytmasiga teng va u jism impulsining o'zgarishini beradi. Bu bog'lanish impuls o'zgarishi haqidagi teorema deb ataladi.\n\nTeoremaning amaliy ahamiyati juda katta. Impuls o'zgarishi qat'iy belgilangan bo'lsa, ta'sir vaqtini uzaytirish orqali kuchni kamaytirish mumkin. Aynan shu prinsip barcha zarbani yumshatuvchi qurilmalar asosida yotadi.\n\nKuch o'zgaruvchan bo'lganda kuch impulsi kuch-vaqt grafigi ostidagi yuza sifatida topiladi. Real zarbalarda kuch juda qisqa vaqt ichida keskin ortib, so'ng kamayadi — grafik o'tkir cho'qqi shaklida bo'ladi.\n\n### Hayotiy misol\nAvtomobil xavfsizlik yostiqchasi to'qnashuv vaqtini bir necha o'n barobar uzaytiradi va shu hisobga odamga ta'sir qiluvchi kuchni keskin kamaytiradi. Sportchi tushishda tizzasini bukishi ham xuddi shu maqsadga xizmat qiladi.",
         "formulas": [
           {
             "latex": "\\vec{J} = \\vec{F} \\Delta t",
@@ -1394,7 +1394,7 @@
           },
           {
             "latex": "\\vec{J} = \\Delta \\vec{p}",
-            "label": "Impuls-moment teoremasi"
+            "label": "Impuls o'zgarishi teoremasi"
           },
           {
             "latex": "F \\Delta t = m v_2 - m v_1",
@@ -1614,7 +1614,7 @@
           "sakrash balandligi",
           "real toqnashish"
         ],
-        "theory": "Real hayotdagi to'qnashishlarning aksariyati na to'liq elastik, na to'liq noelastik bo'ladi. Ularni tavsiflash uchun elastiklik (restitutsiya) koeffitsiyenti kiritiladi — u to'qnashishdan keyingi va oldingi nisbiy tezliklar nisbatiga teng.\n\nKoeffitsiyent birga teng bo'lsa to'qnashish elastik, nolga teng bo'lsa mutlaqo noelastik. Oraliq qiymatlar qanchalik ko'p energiya yo'qolganini ko'rsatadi: koeffitsiyent kichraygan sari yo'qotish ortadi.\n\nKoeffitsiyentni o'lchashning eng oddiy usuli — to'pni ma'lum balandlikdan tashlab, sakrash balandligini o'lchash. Koeffitsiyent balandliklar nisbatining kvadrat ildiziga teng bo'ladi.\n\nKoeffitsiyent materialga bog'liq: po'lat va rezina uchun yuqori, yog'och va qum uchun juda past.\n\n### Hayotiy misol\nBasketbol to'pi taxminan 0,75 koeffitsiyentga ega — shuning uchun har sakrashda balandlik sezilarli kamayadi.",
+        "theory": "Real hayotdagi to'qnashishlarning aksariyati na to'liq elastik, na to'liq noelastik bo'ladi. Ularni tavsiflash uchun elastiklik (restitutsiya) koeffitsiyenti kiritiladi — u to'qnashishdan keyingi va oldingi nisbiy tezliklar nisbatiga teng.\n\nKoeffitsiyent birga teng bo'lsa to'qnashish elastik, nolga teng bo'lsa mutlaqo noelastik. Oraliq qiymatlar qanchalik ko'p energiya yo'qolganini ko'rsatadi: koeffitsiyent kichraygan sari yo'qotish ortadi.\n\nKoeffitsiyentni o'lchashning eng oddiy usuli — to'pni ma'lum balandlikdan tashlab, sakrash balandligini o'lchash. Koeffitsiyent balandliklar nisbatining kvadrat ildiziga teng bo'ladi.\n\nKoeffitsiyent materialga bog'liq: po'lat va rezina uchun yuqori, plastilin va qum uchun juda past.\n\n### Hayotiy misol\nBasketbol to'pi taxminan 0,75 koeffitsiyentga ega — shuning uchun har sakrashda balandlik sezilarli kamayadi.",
         "formulas": [
           {
             "latex": "e = \\frac{u_2 - u_1}{v_1 - v_2}",
@@ -2085,7 +2085,7 @@
           "navigatsiya",
           "gyroscope"
         ],
-        "theory": "Tez aylanayotgan jism o'z aylanish o'qining yo'nalishini saqlashga intiladi. Bu xossa giroskop effekti deb ataladi va impuls momentining vektor tabiatidan kelib chiqadi.\n\nBunday jismga tashqi kuch momenti ta'sir qilsa, u kutilganidek yiqilmaydi. Buning o'rniga aylanish o'qi kuch momentiga perpendikulyar yo'nalishda asta-sekin buriladi. Bu harakat pretsessiya deb ataladi.\n\nPretsessiya tezligi kuch momentiga to'g'ri, impuls momentiga esa teskari proporsional. Ya'ni jism qanchalik tez aylansa, uning o'qi shunchalik sekin buriladi va barqarorlik shunchalik yuqori bo'ladi.\n\nGiroskop tashqi orientirlarsiz yo'nalishni aniqlash imkonini bergani uchun navigatsiyada keng qo'llaniladi.\n\n### Hayotiy misol\nAylanayotgan zangi tik holatda qoladi va o'qi sekin doira chizadi. Xuddi shu prinsip samolyot avtopiloti va smartfondagi giroskop sensorida ishlatiladi.",
+        "theory": "Tez aylanayotgan jism o'z aylanish o'qining yo'nalishini saqlashga intiladi. Bu xossa giroskop effekti deb ataladi va impuls momentining vektor tabiatidan kelib chiqadi.\n\nBunday jismga tashqi kuch momenti ta'sir qilsa, u kutilganidek yiqilmaydi. Buning o'rniga aylanish o'qi kuch momentiga perpendikulyar yo'nalishda asta-sekin buriladi. Bu harakat pretsessiya deb ataladi.\n\nPretsessiya tezligi kuch momentiga to'g'ri, impuls momentiga esa teskari proporsional. Ya'ni jism qanchalik tez aylansa, uning o'qi shunchalik sekin buriladi va barqarorlik shunchalik yuqori bo'ladi.\n\nGiroskop tashqi orientirlarsiz yo'nalishni aniqlash imkonini bergani uchun navigatsiyada keng qo'llaniladi.\n\n### Hayotiy misol\nAylanayotgan pirildoq (volchok) tik holatda qoladi va o'qi sekin doira chizadi. Xuddi shu prinsip samolyot avtopiloti va smartfondagi giroskop sensorida ishlatiladi.",
         "formulas": [
           {
             "latex": "\\Omega = \\frac{M}{I \\omega}",
@@ -2212,7 +2212,7 @@
           "keltirilgan uzunlik",
           "compound pendulum"
         ],
-        "theory": "Fizik mayatnik — massasi butun hajm bo'ylab taqsimlangan real jism bo'lib, u massa markazidan yuqoridagi nuqta atrofida tebranadi. Matematik mayatnikdan farqli o'laroq, bu yerda jismning inersiya momentini hisobga olish kerak.\n\nDavr inersiya momenti, massa va osilgan nuqtadan massa markazigacha bo'lgan masofaga bog'liq bo'ladi. Formulani matematik mayatnik ko'rinishiga keltirish uchun keltirilgan uzunlik tushunchasi kiritiladi — bu shu davr bilan tebranadigan matematik mayatnikning uzunligi.\n\nQiziq xususiyat: osilgan nuqtani surganda davr avval kamayadi, so'ng ortadi. Massa markazida osilgan jism umuman tebranmaydi, chunki qaytaruvchi moment nolga aylanadi.\n\nHar bir jism uchun davr minimal bo'ladigan optimal osish nuqtasi mavjud.\n\n### Hayotiy misol\nBeysbol tayoqchasi yoki eshik ham fizik mayatnik hisoblanadi. Sportda tayoqchaning tebranish xususiyati zarba kuchiga bevosita ta'sir qiladi.",
+        "theory": "Fizik mayatnik — massasi butun hajm bo'ylab taqsimlangan real jism bo'lib, u massa markazidan yuqoridagi nuqta atrofida tebranadi. Matematik mayatnikdan farqli o'laroq, bu yerda jismning inersiya momentini hisobga olish kerak.\n\nDavr inersiya momenti, massa va osilgan nuqtadan massa markazigacha bo'lgan masofaga bog'liq bo'ladi. Formulani matematik mayatnik ko'rinishiga keltirish uchun keltirilgan uzunlik tushunchasi kiritiladi — bu shu davr bilan tebranadigan matematik mayatnikning uzunligi.\n\nQiziq xususiyat: osilgan nuqtani surganda davr avval kamayadi, so'ng ortadi. Massa markazida osilgan jism umuman tebranmaydi, chunki qaytaruvchi moment nolga aylanadi.\n\nHar bir jism uchun davr minimal bo'ladigan optimal osish nuqtasi mavjud.\n\n### Hayotiy misol\nBeysbol tayoqchasi yoki mixga osilgan chizg'ich ham fizik mayatnik hisoblanadi. Sportda tayoqchaning tebranish xususiyati zarba kuchiga bevosita ta'sir qiladi.",
         "formulas": [
           {
             "latex": "T = 2\\pi \\sqrt{\\frac{I}{m g d}}",
@@ -2445,7 +2445,7 @@
           "steady state",
           "faza kechikishi"
         ],
-        "theory": "Tebranuvchi sistemaga tashqi davriy kuch ta'sir qilsa, majburiy tebranish vujudga keladi. Bunday tebranish ikki bosqichdan iborat bo'ladi.\n\nBoshida o'tkinchi jarayon kuzatiladi: sistemaning xususiy tebranishlari tashqi kuch tebranishlari bilan qo'shilib, murakkab manzara hosil qiladi. Xususiy tebranishlar so'nib bo'lgach, turg'un rejim o'rnatiladi.\n\nTurg'un rejimda sistema aniq tashqi kuch chastotasi bilan tebranadi — o'z xususiy chastotasi bilan emas. Lekin amplituda ikkala chastotaning nisbatiga bog'liq bo'ladi va ular bir-biriga yaqinlashganda keskin ortadi.\n\nSistema tebranishlari tashqi kuchdan faza bo'yicha kechikadi. Bu kechikish chastotaga qarab nolgacha yoki 180 gradusgacha o'zgaradi.\n\n### Hayotiy misol\nRadiopriyomnikni sozlash aynan shu hodisaga asoslangan: kontur chastotasi kerakli stansiya chastotasiga moslashtiriladi.",
+        "theory": "Tebranuvchi sistemaga tashqi davriy kuch ta'sir qilsa, majburiy tebranish vujudga keladi. Bunday tebranish ikki bosqichdan iborat bo'ladi.\n\nBoshida o'tkinchi jarayon kuzatiladi: sistemaning xususiy tebranishlari tashqi kuch tebranishlari bilan qo'shilib, murakkab manzara hosil qiladi. Xususiy tebranishlar so'nib bo'lgach, turg'un rejim o'rnatiladi.\n\nTurg'un rejimda sistema aniq tashqi kuch chastotasi bilan tebranadi — o'z xususiy chastotasi bilan emas. Lekin amplituda ikkala chastotaning nisbatiga bog'liq bo'ladi va ular bir-biriga yaqinlashganda keskin ortadi.\n\nSistema tebranishlari tashqi kuchdan faza bo'yicha kechikadi. Bu kechikish chastotaga qarab noldan 180 gradusgacha o'zgaradi.\n\n### Hayotiy misol\nRadiopriyomnikni sozlash aynan shu hodisaga asoslangan: kontur chastotasi kerakli stansiya chastotasiga moslashtiriladi.",
         "formulas": [
           {
             "latex": "F = F_0 \\cos(\\omega_e t)",
@@ -2470,7 +2470,7 @@
           "formula": "\\omega_e / \\omega_0",
           "paramA": {
             "key": "omegaE",
-            "label": "Haydovchi chastota ωe",
+            "label": "Tashqi kuch chastotasi ωe",
             "unit": "rad/s",
             "min": 0.1,
             "max": 20,
@@ -2527,7 +2527,7 @@
           "formula": "\\omega_e \\approx \\omega_0",
           "paramA": {
             "key": "omegaE",
-            "label": "Haydovchi chastota ωe",
+            "label": "Tashqi kuch chastotasi ωe",
             "unit": "rad/s",
             "min": 0.1,
             "max": 20,
@@ -3091,7 +3091,7 @@
           "perigeliy",
           "afeliy"
         ],
-        "theory": "Kepler birinchi qonuniga ko'ra, har bir sayyora Quyosh atrofida ellips bo'ylab harakatlanadi va Quyosh ellipsning fokuslaridan birida joylashadi. Ikkinchi fokusda esa hech narsa yo'q.\n\nEllipsning cho'zinqiligini ekssentriklik ko'rsatadi. U nolga teng bo'lsa orbita aylana, birga yaqinlashgan sari ellips cho'ziladi.\n\nQuyoshga eng yaqin nuqta perigeliy, eng uzoq nuqta afeliy deb ataladi. Ular orasidagi masofalar yig'indisi katta o'qning ikki barobariga teng.\n\nYer orbitasining ekssentrikligi juda kichik — atigi 0,017. Shuning uchun uning orbitasi deyarli aylana va fasllar almashinuvi masofaga emas, balki Yer o'qining og'ishiga bog'liq.\n\nKometalar esa juda cho'zinqi orbitalarga ega.\n\n### Hayotiy misol\nGalleya kometasining ekssentrikligi 0,97 ga yaqin — u Quyoshga yaqinlashib, so'ng Neptun orbitasidan ham uzoqlashib ketadi va 76 yilda bir marta qaytadi.",
+        "theory": "Kepler birinchi qonuniga ko'ra, har bir sayyora Quyosh atrofida ellips bo'ylab harakatlanadi va Quyosh ellipsning fokuslaridan birida joylashadi. Ikkinchi fokusda esa hech narsa yo'q.\n\nEllipsning cho'zinqiligini ekssentriklik ko'rsatadi. U nolga teng bo'lsa orbita aylana, birga yaqinlashgan sari ellips cho'ziladi.\n\nQuyoshga eng yaqin nuqta perigeliy, eng uzoq nuqta afeliy deb ataladi. Quyoshdan shu ikki nuqtagacha bo'lgan masofalar yig'indisi katta yarim o'qning ikki barobariga teng.\n\nYer orbitasining ekssentrikligi juda kichik — atigi 0,017. Shuning uchun uning orbitasi deyarli aylana va fasllar almashinuvi masofaga emas, balki Yer o'qining og'ishiga bog'liq.\n\nKometalar esa juda cho'zinqi orbitalarga ega.\n\n### Hayotiy misol\nGalleya kometasining ekssentrikligi 0,97 ga yaqin — u Quyoshga yaqinlashib, so'ng Neptun orbitasidan ham uzoqlashib ketadi va 76 yilda bir marta qaytadi.",
         "formulas": [
           {
             "latex": "e = \\frac{c}{a}",
@@ -3624,7 +3624,7 @@
           "lever",
           "oddiy mexanizm"
         ],
-        "theory": "Richag — tayanch nuqta atrofida aylanuvchi qattiq sterjen. Tayanch, yuk va kuchning o'zaro joylashuviga qarab uch turga bo'linadi.\n\nBirinchi turda tayanch o'rtada joylashadi. Bunday richag kuchdan ham, tezlikdan ham yutish mumkin — bu tayanchning qayerda ekaniga bog'liq. Qaychi va lom shu turga kiradi.\n\nIkkinchi turda yuk o'rtada bo'ladi. Bunday richag har doim kuchdan yutadi, chunki kuch qo'li yuk qo'lidan uzun. Tuguncha va yong'oq chaqqich misol bo'ladi.\n\nUchinchi turda kuch o'rtada qo'yiladi. Bunday richag kuchdan yutqazadi, lekin harakat tezligi va masofasidan yutadi. Inson bilagi va pinset shunday ishlaydi.\n\nOltin qoida: hech qanday mexanizm ishdan yuta olmaydi.\n\n### Hayotiy misol\nBilak mushagi tirsakka juda yaqin birikkan, shuning uchun 5 kg yukni ushlash uchun mushak taxminan 35 kg ga teng kuch hosil qilishi kerak.",
+        "theory": "Richag — tayanch nuqta atrofida aylanuvchi qattiq sterjen. Tayanch, yuk va kuchning o'zaro joylashuviga qarab uch turga bo'linadi.\n\nBirinchi turda tayanch o'rtada joylashadi. Bunday richag kuchdan ham, tezlikdan ham yutish mumkin — bu tayanchning qayerda ekaniga bog'liq. Qaychi va lom shu turga kiradi.\n\nIkkinchi turda yuk o'rtada bo'ladi. Bunday richag har doim kuchdan yutadi, chunki kuch qo'li yuk qo'lidan uzun. Bir g'ildirakli qo'l arava (zambilg'altak) va yong'oq chaqqich misol bo'ladi.\n\nUchinchi turda kuch o'rtada qo'yiladi. Bunday richag kuchdan yutqazadi, lekin harakat tezligi va masofasidan yutadi. Inson bilagi va pinset shunday ishlaydi.\n\nOltin qoida: hech qanday mexanizm ishdan yuta olmaydi.\n\n### Hayotiy misol\nBilak mushagi tirsakka juda yaqin birikkan, shuning uchun 5 kg yukni ushlash uchun mushak taxminan 35 kg ga teng kuch hosil qilishi kerak.",
         "formulas": [
           {
             "latex": "F_1 d_1 = F_2 d_2",
@@ -3991,7 +3991,7 @@
           "solishtirma ogirlik",
           "density"
         ],
-        "theory": "Zichlik moddaning massasi va hajmi nisbatiga teng bo'lib, birlik hajmdagi modda miqdorini ko'rsatadi. Xalqaro birliklar tizimida u kilogramm bo'lingan kub metrda o'lchanadi.\n\nZichlik moddaning o'ziga xos xususiyati hisoblanadi va uni aniqlashda ishlatiladi. Suvning zichligi taxminan 1000, temirniki 7800, oltinniki esa 19 300 birlikni tashkil qiladi.\n\nSolishtirma og'irlik — moddaning zichligini suv zichligiga nisbati. U o'lchamsiz son bo'lgani uchun turli birliklar tizimida bir xil qiymatga ega bo'ladi.\n\nZichlik haroratga bog'liq: isitilganda moddalar kengayadi va zichligi kamayadi. Suvning noodatiy xossasi bor — u 4 daraja Selsiyda eng zich holatda bo'ladi. Aynan shuning uchun muz suv yuzasida qalqib yuradi.\n\n### Hayotiy misol\n1 kg paxta va 1 kg temir bir xil massaga ega, lekin paxta juda katta hajmni egallaydi.",
+        "theory": "Zichlik moddaning massasi va hajmi nisbatiga teng bo'lib, birlik hajmdagi modda miqdorini ko'rsatadi. Xalqaro birliklar tizimida u kilogramm bo'lingan kub metrda o'lchanadi.\n\nZichlik moddaning o'ziga xos xususiyati hisoblanadi va uni aniqlashda ishlatiladi. Suvning zichligi taxminan 1000, temirniki 7800, oltinniki esa 19 300 birlikni tashkil qiladi.\n\nSolishtirma og'irlik — birlik hajmdagi moddaning og'irligi: u zichlik va erkin tushish tezlanishi ko'paytmasiga teng va nyuton bo'lingan kub metrda o'lchanadi. Moddaning zichligini suv zichligiga bo'lsak, nisbiy zichlik chiqadi. U o'lchamsiz son bo'lgani uchun turli birliklar tizimida bir xil qiymatga ega bo'ladi.\n\nZichlik haroratga bog'liq: isitilganda moddalar kengayadi va zichligi kamayadi. Suvning noodatiy xossasi bor — u 4 daraja Selsiyda eng zich holatda bo'ladi, muzlaganda esa kengayadi. Aynan shuning uchun muz suv yuzasida qalqib yuradi.\n\n### Hayotiy misol\n1 kg paxta va 1 kg temir bir xil massaga ega, lekin paxta juda katta hajmni egallaydi.",
         "formulas": [
           {
             "latex": "\\rho = \\frac{m}{V}",
@@ -4002,8 +4002,12 @@
             "label": "Massa"
           },
           {
-            "latex": "SG = \\frac{\\rho}{\\rho_{suv}}",
+            "latex": "\\gamma = \\rho g",
             "label": "Solishtirma og'irlik"
+          },
+          {
+            "latex": "d = \\frac{\\rho}{\\rho_{suv}}",
+            "label": "Nisbiy zichlik"
           },
           {
             "latex": "\\rho_{suv} = 1000\\ \\text{kg/m}^3",
@@ -4623,7 +4627,7 @@
           "oqim rejimi",
           "girdob"
         ],
-        "theory": "Suyuqlik oqimi ikki xil rejimda bo'lishi mumkin. Laminar oqimda qatlamlar bir-biriga aralashmasdan, tartibli ravishda parallel siljiydi. Turbulent oqimda esa girdoblar paydo bo'ladi va zarrachalar tartibsiz harakatlanadi.\n\nQaysi rejim yuzaga kelishini Reynolds soni belgilaydi. U inersiya kuchlarining yopishqoqlik kuchlariga nisbatini ko'rsatuvchi o'lchamsiz kattalik.\n\nQuvurdagi oqim uchun Reynolds soni 2300 dan kichik bo'lsa oqim laminar, 4000 dan katta bo'lsa turbulent hisoblanadi. Oraliq qiymatlarda o'tish rejimi kuzatiladi.\n\nTurbulent oqimda energiya yo'qotishlari ancha katta bo'ladi, chunki girdoblar hosil qilish qo'shimcha energiya talab qiladi. Shuning uchun quvurlar odatda laminar rejimga hisoblanadi.\n\n### Hayotiy misol\nJo'mrakni sekin ochsangiz suv silliq va shaffof oqadi. Kuchli ochilganda oqim oqarib, tartibsiz shovqinli holatga o'tadi.",
+        "theory": "Suyuqlik oqimi ikki xil rejimda bo'lishi mumkin. Laminar oqimda qatlamlar bir-biriga aralashmasdan, tartibli ravishda parallel siljiydi. Turbulent oqimda esa girdoblar paydo bo'ladi va zarrachalar tartibsiz harakatlanadi.\n\nQaysi rejim yuzaga kelishini Reynolds soni belgilaydi. U inersiya kuchlarining yopishqoqlik kuchlariga nisbatini ko'rsatuvchi o'lchamsiz kattalik.\n\nQuvurdagi oqim uchun Reynolds soni 2300 dan kichik bo'lsa oqim laminar, 4000 dan katta bo'lsa turbulent hisoblanadi. Oraliq qiymatlarda o'tish rejimi kuzatiladi.\n\nTurbulent oqimda energiya yo'qotishlari ancha katta bo'ladi, chunki girdoblar hosil qilish qo'shimcha energiya talab qiladi. Shuning uchun energiyani tejash kerak bo'lgan joyda oqim imkon qadar laminar saqlanadi.\n\n### Hayotiy misol\nJo'mrakni sekin ochsangiz suv silliq va shaffof oqadi. Kuchli ochilganda oqim oqarib, tartibsiz shovqinli holatga o'tadi.",
         "formulas": [
           {
             "latex": "Re = \\frac{\\rho v D}{\\eta}",
@@ -5409,7 +5413,7 @@
             "label": "Kulon qonuni"
           },
           {
-            "latex": "k = 9 \\times 10^9\\ \\text{N·m}^2/\\text{Cl}^2",
+            "latex": "k = 9 \\times 10^9\\ \\text{N·m}^2/\\text{C}^2",
             "label": "Kulon doimiysi"
           },
           {
@@ -5428,7 +5432,7 @@
           "paramA": {
             "key": "q",
             "label": "Zaryad q",
-            "unit": "nCl",
+            "unit": "nC",
             "min": 1,
             "max": 50,
             "step": 1,
@@ -5485,7 +5489,7 @@
           "paramA": {
             "key": "q",
             "label": "Zaryad q",
-            "unit": "nCl",
+            "unit": "nC",
             "min": 1,
             "max": 40,
             "step": 1,
@@ -5648,7 +5652,7 @@
             "label": "Mikroskopik ko‘rinish"
           },
           {
-            "latex": "1\\ \\text{A} = 1\\ \\text{Cl/s}",
+            "latex": "1\\ \\text{A} = 1\\ \\text{C/s}",
             "label": "Birlik"
           }
         ],
@@ -5659,7 +5663,7 @@
           "paramA": {
             "key": "q",
             "label": "Zaryad q",
-            "unit": "Cl",
+            "unit": "C",
             "min": 0.1,
             "max": 50,
             "step": 0.1,
@@ -5864,7 +5868,7 @@
           "burgichoq qoidasi",
           "solenoid"
         ],
-        "theory": "Magnit maydoni harakatlanuvchi zaryadlar, ya'ni tok atrofida hosil bo'ladi. Tinch turgan zaryad faqat elektr maydoni beradi, harakatlangani esa magnit maydonini ham.\n\nMaydonning kuch xarakteristikasi magnit induksiyasi bo'lib, teslada o'lchanadi. U vektor kattalik.\n\nMaydon yo'nalishini burg'ichoq qoidasi bilan aniqlash mumkin: o'ng qo'l bosh barmog'i tok yo'nalishini ko'rsatsa, qolgan barmoqlar maydon chiziqlari yo'nalishini beradi.\n\nMuhim farq: magnit maydon chiziqlari yopiq, ularning boshi ham, oxiri ham yo'q. Elektr maydonidan farqli o'laroq alohida magnit qutbi mavjud emas — magnitni bo'lsangiz, ikkita to'liq magnit hosil bo'ladi.\n\nSolenoid ichida maydon deyarli bir jinsli bo'ladi.\n\n### Hayotiy misol\nKompas strelkasi Yerning magnit maydoni bo'ylab yo'naladi. Yer aslida ulkan magnit.",
+        "theory": "Magnit maydoni harakatlanuvchi zaryadlar, ya'ni tok atrofida hosil bo'ladi. Tinch turgan zaryad faqat elektr maydoni beradi, harakatlangani esa magnit maydonini ham.\n\nMaydonning kuch xarakteristikasi magnit induksiyasi bo'lib, teslada o'lchanadi. U vektor kattalik.\n\nMaydon yo'nalishini parma yoki o'ng qo'l qoidasi bilan aniqlash mumkin: o'ng qo'l bosh barmog'i tok yo'nalishini ko'rsatsa, qolgan barmoqlar maydon chiziqlari yo'nalishini beradi.\n\nMuhim farq: magnit maydon chiziqlari yopiq, ularning boshi ham, oxiri ham yo'q. Elektr maydonidan farqli o'laroq alohida magnit qutbi mavjud emas — magnitni bo'lsangiz, ikkita to'liq magnit hosil bo'ladi.\n\nSolenoid ichida maydon deyarli bir jinsli bo'ladi.\n\n### Hayotiy misol\nKompas strelkasi Yerning magnit maydoni bo'ylab yo'naladi. Yer aslida ulkan magnit.",
         "formulas": [
           {
             "latex": "B = \\frac{\\mu_0 I}{2\\pi r}",
@@ -6456,7 +6460,7 @@
           "kamalak",
           "tolqin uzunligi"
         ],
-        "theory": "Sindirish ko'rsatkichi yorug'lik to'lqin uzunligiga bog'liq. Aynan shu bog'liqlik dispersiya deb ataladi.\n\nBinafsha yorug'lik uchun sindirish ko'rsatkichi qizilnikidan kattaroq, shuning uchun prizmada binafsha nur kuchliroq buriladi. Natijada oq yorug'lik yetti xil rangga ajraladi.\n\nNyuton buni tajribada isbotladi: prizmadan chiqqan spektrni ikkinchi prizma orqali o'tkazib, yana oq yorug'lik oldi. Demak, ranglar prizmada paydo bo'lmaydi — ular oq yorug'lik ichida allaqachon bor edi.\n\nHar bir rangga o'z to'lqin uzunligi mos keladi: qizil taxminan 700 nanometr, binafsha esa 400 nanometr atrofida.\n\n### Hayotiy misol\nKamalak — havodagi suv tomchilarida sodir bo'ladigan dispersiya va to'liq ichki qaytishning birgalikdagi natijasi.",
+        "theory": "Sindirish ko'rsatkichi yorug'lik to'lqin uzunligiga bog'liq. Aynan shu bog'liqlik dispersiya deb ataladi.\n\nBinafsha yorug'lik uchun sindirish ko'rsatkichi qizilnikidan kattaroq, shuning uchun prizmada binafsha nur kuchliroq buriladi. Natijada oq yorug'lik yetti xil rangga ajraladi.\n\nNyuton buni tajribada isbotladi: prizmadan chiqqan spektrni ikkinchi prizma orqali o'tkazib, yana oq yorug'lik oldi. Demak, ranglar prizmada paydo bo'lmaydi — ular oq yorug'lik ichida allaqachon bor edi.\n\nHar bir rangga o'z to'lqin uzunligi mos keladi: qizil taxminan 700 nanometr, binafsha esa 400 nanometr atrofida.\n\n### Hayotiy misol\nKamalak — havodagi suv tomchilarida sodir bo'ladigan dispersiya va ichki qaytishning birgalikdagi natijasi.",
         "formulas": [
           {
             "latex": "n = f(\\lambda)",
@@ -7177,7 +7181,7 @@
             "label": "Yarim yemirilish davri"
           },
           {
-            "latex": "T_{C-14} = 5730\\ \\text{yil}",
+            "latex": "T_{\\text{C-14}} = 5730\\ \\text{yil}",
             "label": "Uglerod-14 uchun"
           }
         ],

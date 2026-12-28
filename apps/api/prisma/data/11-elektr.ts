@@ -34,7 +34,7 @@ Zaryadlar dielektrik muhitda joylashsa, kuch muhitning dielektrik singdiruvchanl
 Sochni taroq bilan tarasangiz zaryadlanadi va tolalar bir-biridan qochadi — bir xil ishorali zaryadlar itariladi.`,
       formulas: [
         { latex: 'F = k \\frac{|q_1 q_2|}{r^2}', label: 'Kulon qonuni' },
-        { latex: 'k = 9 \\times 10^9\\ \\text{N·m}^2/\\text{Cl}^2', label: 'Kulon doimiysi' },
+        { latex: 'k = 9 \\times 10^9\\ \\text{N·m}^2/\\text{C}^2', label: 'Kulon doimiysi' },
         { latex: 'F = \\frac{|q_1 q_2|}{4\\pi\\varepsilon_0\\varepsilon r^2}', label: 'Muhitda' },
         { latex: 'q = n e', label: 'Zaryad diskretligi' },
       ],
@@ -42,7 +42,7 @@ Sochni taroq bilan tarasangiz zaryadlanadi va tolalar bir-biridan qochadi — bi
         demoType: 'field',
         accent: ACCENT,
         formula: 'F = k \\frac{|q_1 q_2|}{r^2}',
-        paramA: { key: 'q', label: 'Zaryad q', unit: 'nCl', min: 1, max: 50, step: 1, value: 10 },
+        paramA: { key: 'q', label: 'Zaryad q', unit: 'nC', min: 1, max: 50, step: 1, value: 10 },
         paramB: { key: 'r', label: 'Masofa r', unit: 'cm', min: 1, max: 50, step: 1, value: 10 },
       },
     },
@@ -75,7 +75,7 @@ Momaqaldiroq paytida bulut va yer orasida juda kuchli maydon paydo bo'ladi; havo
         demoType: 'field',
         accent: ACCENT,
         formula: 'E = k \\frac{|q|}{r^2}',
-        paramA: { key: 'q', label: 'Zaryad q', unit: 'nCl', min: 1, max: 40, step: 1, value: 12 },
+        paramA: { key: 'q', label: 'Zaryad q', unit: 'nC', min: 1, max: 40, step: 1, value: 12 },
         paramB: { key: 'd', label: 'Zaryadlar orasi', unit: 'cm', min: 2, max: 30, step: 1, value: 12 },
       },
     },
@@ -168,13 +168,13 @@ Suv quvuridagi oqimga o'xshatish qulay: tok kuchi — sekundiga o'tayotgan suv m
         { latex: 'I = \\frac{q}{t}', label: 'Tok kuchi' },
         { latex: 'q = I t', label: "O'tgan zaryad" },
         { latex: 'I = q n S v', label: 'Mikroskopik ko\u2018rinish' },
-        { latex: '1\\ \\text{A} = 1\\ \\text{Cl/s}', label: 'Birlik' },
+        { latex: '1\\ \\text{A} = 1\\ \\text{C/s}', label: 'Birlik' },
       ],
       sim: {
         demoType: 'field',
         accent: ACCENT,
         formula: 'I = \\frac{q}{t}',
-        paramA: { key: 'q', label: 'Zaryad q', unit: 'Cl', min: 0.1, max: 50, step: 0.1, value: 5 },
+        paramA: { key: 'q', label: 'Zaryad q', unit: 'C', min: 0.1, max: 50, step: 0.1, value: 5 },
         paramB: { key: 't', label: 'Vaqt t', unit: 's', min: 0.1, max: 60, step: 0.1, value: 5 },
       },
     },
@@ -290,7 +290,7 @@ Kommunal hisob-kitobda kilovatt-soat ishlatiladi — bu quvvat emas, energiya bi
 
 Maydonning kuch xarakteristikasi magnit induksiyasi bo'lib, teslada o'lchanadi. U vektor kattalik.
 
-Maydon yo'nalishini burg'ichoq qoidasi bilan aniqlash mumkin: o'ng qo'l bosh barmog'i tok yo'nalishini ko'rsatsa, qolgan barmoqlar maydon chiziqlari yo'nalishini beradi.
+Maydon yo'nalishini parma yoki o'ng qo'l qoidasi bilan aniqlash mumkin: o'ng qo'l bosh barmog'i tok yo'nalishini ko'rsatsa, qolgan barmoqlar maydon chiziqlari yo'nalishini beradi.
 
 Muhim farq: magnit maydon chiziqlari yopiq, ularning boshi ham, oxiri ham yo'q. Elektr maydonidan farqli o'laroq alohida magnit qutbi mavjud emas — magnitni bo'lsangiz, ikkita to'liq magnit hosil bo'ladi.
 
