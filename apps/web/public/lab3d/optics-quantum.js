@@ -1,9 +1,9 @@
 /* 12–13-bo'limlar: optika, atom va yadro fizikasi. */
 (function(E){'use strict';
-const {define:d,param:P,metric:M,result:R,rad,deg,clamp}=E,{c,h,e,me,u,Ry}=E.C,{PI,sqrt,sin,cos,tan,asin,abs,max,min}=Math;
+const {define:d,param:P,metric:M,result:R,rad,deg,clamp,tidy,cosd}=E,{c,h,e,me,u,Ry}=E.C,{PI,sqrt,sin,cos,tan,asin,abs,max,min}=Math;
 const hc=h*c/e*1e9; // eV·nm
 const snell=(a,n1,n2)=>{const s=n1*sin(a)/n2;return s>1?null:asin(s);};
-const fresnel=(a,b,n1,n2)=>{if(b===null)return 1;const rs=(n1*cos(a)-n2*cos(b))/(n1*cos(a)+n2*cos(b)),rp=(n1*cos(b)-n2*cos(a))/(n1*cos(b)+n2*cos(a));return (rs*rs+rp*rp)/2;};
+const fresnel=(a,b,n1,n2)=>{if(b===null)return 1;const rs=(n1*cos(a)-n2*cos(b))/(n1*cos(a)+n2*cos(b)),rp=(n1*cos(b)-n2*cos(a))/(n1*cos(b)+n2*cos(a));return tidy((rs*rs+rp*rp)/2);};
 
 /* ---------- 12. Optika ---------- */
 d('12.1','lightPaths','v = c/n','Yuqorida vakuum, pastda n ko‘rsatkichli bir jinsli muhit; ikki impuls bir vaqtda yuboriladi. α — nurlar yo‘nalishi.',(p,t)=>R({angle:rad(p.alpha),n:p.n,s0:t/10,s1:t/10/p.n},M('Muhitdagi tezlik',c/p.n/1e6,'×10⁶ m/s'),M('3 m yo‘l uchun vaqt',3*p.n/c*1e9,'ns'),M('Vakuumga nisbatan kechikish',3*(p.n-1)/c*1e9,'ns')),{dynamic:true,once:true,timeUnit:'ns',duration:()=>10});
@@ -17,7 +17,7 @@ const nL=(n,l)=>n+.0042*(1/(l/1000)**2-1/.589**2);
 d('12.7','prism','n(λ) = A + B/λ² (Koshi); δ = α₁+α₂−60°','Teng tomonli (60°) prizma; n — 589 nm uchun, B=0.0042 μm². Dispersiya tasvirda 4 marta kuchaytirilgan.',p=>{const A=rad(60),a=rad(p.alpha),run=n=>{const b=asin(sin(a)/n),q=n*sin(A-b);return abs(q)>1?null:a+asin(q)-A;};const o=R({a,n:p.n,rays:LAM.map(l=>({l,n:nL(p.n,l)}))},...[['Og‘ish (qizil 700 nm)',700],['Og‘ish (binafsha 400 nm)',400]].map(([k,l])=>{const v=run(nL(p.n,l));return M(k,v===null?null:deg(v),'°');}),M('n(400) − n(700)',nL(p.n,400)-nL(p.n,700),''));if(run(p.n)===null)o.warning='Ikkinchi yoqda to‘liq ichki qaytish: nur prizmadan bu tomondan chiqmaydi. Tushish burchagini oshiring.';return o;});
 d('12.8','doubleSlit','Δx = λL/d','Yung tajribasi: L=1 m, juda tor tirqishlar, monoxromatik kogerent nur. Ekrandagi yo‘laklar masshtabi moslashadi.',p=>R({lambda:p.lambda,d:p.d,dx:p.lambda*1e-9/(p.d*1e-6)*1000},M('Yo‘laklar oralig‘i',p.lambda*1e-9/(p.d*1e-6)*1000,'mm'),M('Birinchi maksimum burchagi',deg(asin(p.lambda/1000/p.d)),'°'),M('1 cm dagi yo‘laklar',10/(p.lambda/p.d),'')));
 d('12.9','grating','d·sinφ = mλ','Nur panjaraga tik tushadi; davr d = 1/N.',p=>{const D=1e6/p.N,mm=Math.floor(D/p.lambda),o=[];for(let m=-mm;m<=mm;m++)o.push({m,a:asin(m*p.lambda/D)});return R({lambda:p.lambda,orders:o},M('Panjara davri',D/1000,'μm'),M('1-tartib burchagi',mm>=1?deg(asin(p.lambda/D)):null,'°'),M('Eng yuqori tartib',mm,''));});
-d('12.10','polarizer','I = I₀cos²φ','Malyus qonuni: I₀ — birinchi polyarizatordan chiqqan chiziqli qutblangan nur, ideal analizator.',p=>{const k=cos(rad(p.phi))**2;return R({phi:rad(p.phi),I0:p.I0,k:k<1e-20?0:k},M('O‘tgan intensivlik',k<1e-20?0:p.I0*k,'W/m²'),M('O‘tgan ulush',k*100,'%'));});
+d('12.10','polarizer','I = I₀cos²φ','Malyus qonuni: I₀ — birinchi polyarizatordan chiqqan chiziqli qutblangan nur, ideal analizator.',p=>{const k=cosd(p.phi)**2;return R({phi:rad(p.phi),I0:p.I0,k},M('O‘tgan intensivlik',p.I0*k,'W/m²'),M('O‘tgan ulush',k*100,'%'));});
 
 /* ---------- 13. Atom va yadro fizikasi ---------- */
 d('13.1','photons','E = hc/λ; P = N·E','Monoxromatik manba, N — sekundiga chiqqan fotonlar.',p=>{const E1=hc/p.lambda;return R({lambda:p.lambda,N:p.N,E:E1},M('Foton energiyasi',E1,'eV'),M('Foton impulsi',h/(p.lambda*1e-9),'kg·m/s'),M('Nurlanish quvvati',E1*e*p.N*1e15,'W'));});

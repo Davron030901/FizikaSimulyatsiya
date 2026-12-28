@@ -4,6 +4,10 @@ const C={g:9.8,R:8.314462618,kB:1.380649e-23,k:8.9875517923e9,mu0:4e-7*Math.PI,e
  G:6.6743e-11,c:299792458,h:6.62607015e-34,AU:1.495978707e11,Msun:1.98847e30,year:3.15576e7,u:1.66053906660e-27,Ry:1.0973731568e7};
 const models={};
 const rad=x=>x*Math.PI/180,deg=x=>x*180/Math.PI,clamp=(x,a,b)=>Math.min(b,Math.max(a,x));
+/** Yaxlitlash qoldig'ini nolga keltiradi: ref ga nisbatan 10⁻¹² dan kichik son — aslida nol. */
+const tidy=(x,ref=1)=>Math.abs(x)<=1e-12*Math.abs(ref)?0:x;
+/** Gradusdagi burchak uchun: sin 180° va cos 90° aynan nol chiqadi. */
+const sind=x=>tidy(Math.sin(rad(x))),cosd=x=>tidy(Math.cos(rad(x)));
 const param=(key,label,unit,min,max,step,value)=>({key,label,unit,min,max,step,value});
 const metric=(label,value,unit='')=>({label,value,unit});
 const result=(scene,...metrics)=>({scene,metrics});
@@ -31,5 +35,5 @@ function kepler(a,e,M){
  for(let i=0;i<60;i++){const f=E-e*Math.sin(E)-M;if(f>0)hi=E;else lo=E;let n=E-f/(1-e*Math.cos(E));if(!(n>=lo&&n<=hi))n=(lo+hi)/2;if(Math.abs(n-E)<1e-14){E=n;break;}E=n;}
  return {E,x:a*(Math.cos(E)-e),y:a*Math.sqrt(1-e*e)*Math.sin(E),r:a*(1-e*Math.cos(E))};
 }
-globalThis.PhysicsEngine={C,models,define,param,metric,result,rad,deg,clamp,collision,damped,kepler};
+globalThis.PhysicsEngine={C,models,define,param,metric,result,rad,deg,clamp,tidy,sind,cosd,collision,damped,kepler};
 })();

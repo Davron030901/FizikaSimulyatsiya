@@ -43,7 +43,7 @@ function createKit(accent){
   /** Har doim kameraga qaragan matn. */
   label(text,c=COL.white,size=.36,o={}){
    let canvas=null,tex=null,last=null;const sm=new T.SpriteMaterial({transparent:true,depthTest:false,depthWrite:false,toneMapped:false,fog:false}),s=new T.Sprite(sm);s.renderOrder=20;s.userData.label=true;s.userData.size=size;add(s,o.in);
-   const api={sprite:s,at(p){s.position.set(p[0],p[1],p[2]);return api;},text(str){str=String(str);if(str===last)return api;last=str;s.userData.txt=str;if(!hasDom){s.visible=!!str;return api;}
+   const api={sprite:s,at(p){s.position.set(p[0],p[1],p[2]);return api;},text(str){str=String(str);if(str===last)return api;if(!str||last==='')s.visible=!!str;last=str;s.userData.txt=str;if(!str||!hasDom)return api;
      if(!canvas){canvas=document.createElement('canvas');}const x=canvas.getContext('2d'),font='600 44px "Segoe UI",system-ui,Arial,sans-serif';x.font=font;const w=Math.ceil(x.measureText(str).width)+36,W=Math.max(64,w);
      if(!tex||canvas.width<W||canvas.width>W*1.6){canvas.width=W;canvas.height=68;if(tex)tex.dispose();tex=new T.CanvasTexture(canvas);tex.colorSpace=T.SRGBColorSpace;sm.map=tex;sm.needsUpdate=true;}
      x.clearRect(0,0,canvas.width,68);x.font=font;x.textBaseline='middle';x.textAlign='center';x.fillStyle='rgba(9,20,16,.72)';const l=(canvas.width-W)/2;x.beginPath();if(x.roundRect)x.roundRect(l,4,W,60,16);else x.rect(l,4,W,60);x.fill();x.fillStyle=css(c);x.fillText(str,canvas.width/2,35);tex.needsUpdate=true;s.scale.set(size*canvas.width/68,size,1);s.userData.fill=W/canvas.width;return api;}};
@@ -67,6 +67,25 @@ function createKit(accent){
   /** Balandligi f(x,z) bilan berilgan sirt. */
   surface(w,d,nx,nz,c,o={}){const g=new T.PlaneGeometry(w,d,nx,nz);g.rotateX(-Math.PI/2);const P=g.attributes.position;P.setUsage(T.DynamicDrawUsage);const colors=o.colors?new T.BufferAttribute(new Float32Array(P.count*3),3):null,C=new T.Color();if(colors)g.setAttribute('color',colors);const m=mesh(g,colors?0xffffff:c,{double:true,rough:.3,...o});if(colors)m.material.vertexColors=true;m.frustumCulled=false;
    return {mesh:m,fn(f,cf){for(let i=0;i<P.count;i++){const x=P.array[i*3],z=P.array[i*3+2],y=f(x,z);P.array[i*3+1]=y;if(colors&&cf){C.setHex(cf(y,x,z));colors.array[i*3]=C.r;colors.array[i*3+1]=C.g;colors.array[i*3+2]=C.b;}}P.needsUpdate=true;if(colors)colors.needsUpdate=true;g.computeVertexNormals();}};},
+  /** Ikki nuqtaviy manbadan tarqaluvchi to'lqin sirti. Balandlik, rang va normal videokartada har bir piksel uchun hisoblanadi,
+      shuning uchun to'lqin uzunligi to'r katagidan kichik bo'lsa ham halqalar silliq chiqadi. */
+  waves(w,d,nx,nz,colors,o={}){
+   const g=new T.PlaneGeometry(w,d,nx,nz);g.rotateX(-Math.PI/2);
+   const U={uA:{value:new T.Vector2()},uB:{value:new T.Vector2()},uK:{value:1},uT:{value:0},uPhi:{value:0},uH:{value:.2},uFall:{value:0},uLow:{value:new T.Color()},uMid:{value:new T.Color()},uTop:{value:new T.Color()}},m=mesh(g,0xffffff,{double:true,rough:.3,...o});m.frustumCulled=false;
+   const head=`uniform vec2 uA,uB;uniform float uK,uT,uPhi,uH,uFall;varying vec2 vPlane;
+vec3 ripple(vec2 p,vec2 c,float phi){vec2 d=p-c;float r=max(length(d),1e-3),q=uK*r-uT-phi,a=.5/sqrt(1.+uFall*r);return vec3(a*sin(q),a*uK*cos(q)*d/r);}
+vec3 wave(vec2 p){return ripple(p,uA,0.)+ripple(p,uB,uPhi);}
+`;
+   m.material.onBeforeCompile=s=>{Object.assign(s.uniforms,U);
+    s.vertexShader=head+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nvPlane=position.xz;transformed.y+=2.*uH*wave(vPlane).x;');
+    s.fragmentShader='uniform vec3 uLow,uMid,uTop;\n'+head+s.fragmentShader
+     .replace('#include <color_fragment>',`#include <color_fragment>
+vec3 wv=wave(vPlane)*(1.-smoothstep(1.6,3.1,uK*length(fwidth(vPlane))));
+diffuseColor.rgb=wv.x<0.?mix(uMid,uLow,min(-wv.x,1.)):mix(uMid,uTop,min(wv.x,1.));`)
+     .replace('#include <normal_fragment_begin>',`#include <normal_fragment_begin>
+normal=faceDirection*normalize((viewMatrix*vec4(-2.*uH*wv.y,1.,-2.*uH*wv.z,0.)).xyz);`);};
+   m.material.customProgramCacheKey=()=>'waves';
+   const api={mesh:m,colors(c){[U.uLow,U.uMid,U.uTop].forEach((u,i)=>u.value.setHex(c[i]));},set(v){U.uA.value.set(v.from[0],v.from[1]);U.uB.value.set(v.from[2],v.from[3]);U.uK.value=v.K;U.uT.value=v.phase%(2*Math.PI);U.uPhi.value=v.phi;U.uH.value=v.height;U.uFall.value=v.fall||0;}};api.colors(colors);return api;},
   /** Vertikal ustun-indikator (energiya va h.k.). */
   bar(name,c,at,H=3){const g=k.group(null,at),f=mesh(new T.CylinderGeometry(.2,.2,1,28),c,{in:g,glow:.25});mesh(new T.CylinderGeometry(.27,.27,H,28,1,true),COL.glass,{in:g,opacity:.16,double:true,at:[0,H/2,0]});mesh(new T.CylinderGeometry(.34,.34,.08,28),COL.dark,{in:g,at:[0,-.04,0]});k.label(name,c,.36,{in:g,at:[0,H+.35,0]});return {group:g,set(u){u=clamp(u,0,1);f.visible=u>.002;f.scale.y=Math.max(u,.002)*H;f.position.y=u*H/2;}};},
   ground(o={}){const m=mesh(new T.CircleGeometry(o.r||14,72),o.c??0x20372f,{rough:.95,metal:0,rot:[-Math.PI/2,0,0],at:[0,o.y??-.01,0],bg:true});m.castShadow=false;view.floor=o.y??0;return m;},

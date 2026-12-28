@@ -78,6 +78,27 @@ physicslab/
 
 ---
 
+## 3D laboratoriya
+
+Saytdagi 123 ta mavzuning har biri `apps/web/public/lab3d/` papkasidagi 3D sahna bilan
+ochiladi. Three.js shu papkaning ichida, shuning uchun sahifalar internetsiz ham ishlaydi.
+Eski `/laboratoriya/...` havolalari shu mavzuning 3D sahifasiga yo'naltiriladi.
+
+| Fayl | Vazifasi |
+|------|----------|
+| `engine.js`, `mechanics.js`, `fields-fluids.js`, `thermal-electric.js`, `optics-quantum.js` | Fizik modellar: formulalar, birliklar, model chegaralari |
+| `scene-kit.js`, `scenes-mechanics.js`, `scenes-fields.js`, `scenes-modern.js` | 3D sahnalar |
+| `viewer.js`, `app.js`, `lab.css`, `shell.html` | Kamera, sahifa mantig'i va ko'rinishi |
+| `index.html`, `<mavzu>.html`, `catalog.*`, `coverage.json` | `build-labs.mjs` yaratadi, qo'lda tahrirlanmaydi |
+
+```bash
+node tools/build-labs.mjs     # mavzu ma'lumoti yoki shell.html o'zgarganda (Node 22.13+)
+node tools/serve-labs.mjs     # http://127.0.0.1:4173/lab3d/index.html
+node --test tools/test-labs.mjs tools/test-lab-ui.mjs
+```
+
+---
+
 ## Lokal ishga tushirish
 
 **Talab:** Node.js 20+ (`.nvmrc` bor, `nvm use` ishlatsangiz bo'ladi).

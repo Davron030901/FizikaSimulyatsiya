@@ -16,15 +16,18 @@ globalThis.PhysicsViewer=class{
   // Sahifani aylantirishga xalaqit bermaslik uchun g'ildirak faqat sahna bosilgandan keyin yaqinlashtiradi.
   canvas.style.touchAction='pan-y';canvas.addEventListener('pointerdown',()=>{c.enableZoom=true;});canvas.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'&&!document.fullscreenElement)c.enableZoom=false;});
   canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();this.lost=true;});canvas.addEventListener('webglcontextrestored',()=>{this.lost=false;this.dirty=true;});
-  this.labels=true;this.gridOn=true;this.dirty=true;this.resize();
+  this.labels=true;this.gridOn=true;this.dirty=true;this.level=0;this.frames=0;this.mean=0;this.resize();
   if(typeof ResizeObserver!=='undefined'){new ResizeObserver(()=>this.resize()).observe(canvas.parentElement);}
  }
  resize(){
   const r=this.canvas.getBoundingClientRect(),w=Math.max(1,Math.round(r.width)),h=Math.max(1,Math.round(r.height));
   if(w===this.w&&h===this.h)return;this.w=w;this.h=h;
-  this.renderer.setPixelRatio(Math.min(globalThis.devicePixelRatio||1,2));this.renderer.setSize(w,h,false);
+  this.sharpness();
   this.camera.aspect=w/h;this.camera.updateProjectionMatrix();if(this.current&&!this.zoomed)this.reframe(true);this.dirty=true;
  }
+ sharpness(){this.renderer.setPixelRatio(Math.min(globalThis.devicePixelRatio||1,[2,1,1,.7][this.level]));this.renderer.setSize(this.w,this.h,false);this.dirty=true;}
+ /** Kadrlar orasidagi vaqt, ms. Sekin qurilmada harakat silliq qolishi uchun sifat bosqichma-bosqich pasayadi: aniqlik, soya, yana aniqlik. */
+ pace(ms){this.mean+=(Math.min(ms,500)-this.mean)/Math.min(++this.frames,20);if(this.frames<45||this.mean<40||this.level>2)return;this.frames=0;this.level+=this.level===0&&(globalThis.devicePixelRatio||1)<=1?2:1;if(this.level>=2)this.sun.castShadow=false;this.sharpness();}
  /** probe(cb) sahnani vaqtning bir necha nuqtasida yangilaydi va har safar cb() ni chaqiradi: kamera butun harakatni sig'diradi. */
  load(model,accent,probe){
   if(this.current){this.scene.remove(this.current.root);this.current.dispose();}
@@ -48,9 +51,9 @@ globalThis.PhysicsViewer=class{
   else{const c=cam.position,cx=c.dot(r),cy=c.dot(u),cz=c.dot(f);if(pts.some(p=>{const w=p[2]-cz;return Math.abs(p[0]-cx)+p[3]*.6>w*th||Math.abs(p[1]-cy)+p[4]*.6>w*tv;}))this.goal=goal;}
   this.dirty=true;
  }
- /** Kadrga sig'ishi shart bo'lgan nuqtalar: jismlar va yozuvlar. Yer, yo'l kabi keng fon hisobga olinmaydi. */
+ /** Kadrga sig'ishi shart bo'lgan nuqtalar: jismlar, yozuvlar va sahna o'zi ko'rsatgan view.fit nuqtalari. Yer, yo'l kabi keng fon hisobga olinmaydi. */
  content(r,u,f,out){
-  const P=new T.Vector3(),Q=new T.Vector3(),M=new T.Matrix4(),box=new T.Box3(),S=new T.Vector3(),put=(p,ex,ey,label,dir)=>out.push([p.dot(r),p.dot(u),p.dot(f),ex,ey,label,dir]),root=this.current.root;root.updateMatrixWorld(true);
+  const P=new T.Vector3(),Q=new T.Vector3(),M=new T.Matrix4(),box=new T.Box3(),S=new T.Vector3(),put=(p,ex,ey,label,dir)=>out.push([p.dot(r),p.dot(u),p.dot(f),ex,ey,label,dir]),root=this.current.root;root.updateMatrixWorld(true);for(const p of this.current.view.fit||[])put(P.set(...p),0,0);
   root.traverseVisible(o=>{const d=o.userData;if(d.bg||o.isLine)return;
    if(d.label){if(!o.material.map&&!d.size)return;const w=d.dir;put(P.setFromMatrixPosition(o.matrixWorld),o.scale.x*(d.fill||1)/2,o.scale.y/2,Math.max(d.size/.34,.8),w&&[Q.set(...w).dot(r),Q.dot(u)]);return;}
    if(!o.geometry)return;const g=o.geometry;if(!g.boundingBox)g.computeBoundingBox();
