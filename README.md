@@ -23,8 +23,8 @@ physicslab/
 │   │   │   ├── seed.ts              # idempotent seed (upsert)
 │   │   │   └── data/
 │   │   │       ├── types.ts         # SectionSeed, TopicSeed, SimConfigSeed
-│   │   │       ├── 01-kinematika.ts ... 09-suyuqlik.ts
-│   │   │       ├── index.ts         # 9 bo'lim / 79 mavzu birlashtiriladi
+│   │   │       ├── 01-kinematika.ts ... 13-atom-fizikasi.ts
+│   │   │       ├── index.ts         # 13 bo'lim / 123 mavzu birlashtiriladi
 │   │   │       └── validate.ts      # bazasiz butunlik tekshiruvi
 │   │   ├── src/
 │   │   │   ├── config/env.ts        # zod bilan env validatsiya
@@ -181,7 +181,7 @@ bo'lishi shart.
 | Buyruq | Vazifasi |
 |--------|----------|
 | `npm run create:admin` | Admin hisobini yaratish/yangilash (interaktiv yoki env orqali) |
-| `npm run validate:data` | Seed ma'lumotlarini bazasiz tekshirish (79 mavzu, slug, formula) |
+| `npm run validate:data` | Seed ma'lumotlarini bazasiz tekshirish (123 mavzu, slug, formula) |
 | `npm run prisma:migrate` | Migratsiya yaratish va qo'llash (dev) |
 | `npm run prisma:deploy` | Mavjud migratsiyalarni qo'llash (prod) |
 | `npm run seed` | Bo'lim va mavzularni yuklash (idempotent) |
@@ -300,7 +300,7 @@ DIRECT_URL="postgresql://user:parol@ep-xxx.eu-central-1.aws.neon.tech/physicslab
 
 ```bash
 npm run prisma:deploy -w @physicslab/api   # jadvallar (migratsiya repoda tayyor)
-npm run seed -w @physicslab/api            # 13 bo'lim + 123 mavzu + 79 simulyatsiya
+npm run seed -w @physicslab/api            # 13 bo'lim + 123 mavzu + 123 simulyatsiya
 npm run db:check                           # hammasi joyidami?
 ```
 
@@ -365,7 +365,7 @@ Bu fayl ham idempotent (`ON CONFLICT`) va admin qo'ygan kodni saqlaydi.
 ## Ma'lumotlar modeli
 
 ```
-Section (9 ta)  ──1:N──>  Topic (79 ta)  ──1:1──>  Simulation
+Section (13 ta) ──1:N──>  Topic (123 ta) ──1:1──>  Simulation
    slug, code,              slug, code, order,        kind: DEFAULT | HTML | EXTERNAL
    titleUz, color,          titleUz, summary,         htmlContent | externalUrl
    icon, order              theory (Markdown),        config (demo parametrlari)
@@ -401,7 +401,7 @@ FAZA 3 dagi HTML generatori aynan shu konfiguratsiyani o'qiydi.
 |-------|------|--------|
 | `GET` | `/api` | API haqida ma'lumot va endpointlar ro'yxati |
 | `GET` | `/api/health` | `status`, `version`, `uptimeSeconds`, `database`, `content` |
-| `GET` | `/api/sections` | 9 ta bo'lim + har birida nechta mavzu borligi |
+| `GET` | `/api/sections` | 13 ta bo'lim + har birida nechta mavzu borligi |
 | `GET` | `/api/sections/:slug` | Bo'lim va uning mavzulari |
 | `GET` | `/api/topics` | `?section=&q=&difficulty=&page=&limit=` — sahifalangan ro'yxat |
 | `GET` | `/api/topics/:slug` | Nazariya, formulalar, oldingi/keyingi mavzu, bog'liq mavzular |
@@ -416,7 +416,7 @@ FAZA 3 dagi HTML generatori aynan shu konfiguratsiyani o'qiydi.
 |-------|------|--------|
 | `POST` | `/api/auth/login` | Email + parol → JWT token |
 | `GET` | `/api/auth/me` | Joriy admin ma'lumoti |
-| `GET` | `/api/admin/topics` | 79 ta mavzu + simulyatsiya holati |
+| `GET` | `/api/admin/topics` | 123 ta mavzu + simulyatsiya holati |
 | `GET` | `/api/admin/simulations/:topicSlug` | HTML kod bilan birga |
 | `PUT` | `/api/admin/simulations/:topicSlug` | Kod/manzil va holatni saqlash |
 | `POST` | `/api/admin/simulations/:topicSlug/reset` | Demo holatiga qaytarish |
@@ -515,7 +515,7 @@ git push -u origin main
    > qilingan. Seed esa faqat ma'lumot to'ldiradi.
 
 5. Tekshiring: `https://<servis>.onrender.com/api/health` → `"database": "connected"`,
-   `"content": { "topics": 79 }`
+   `"content": { "topics": 123 }`
 
 ### 3. Frontend → Vercel
 
@@ -631,10 +631,10 @@ npm run verify        # MANIFEST.sha256 bo'yicha barcha faylni solishtiradi
 Bazasiz ishlaydigan tekshiruvlar (istalgan joyda, CI'da ham):
 
 ```bash
-npm test              # sxema + seed ma'lumotlari + 79 demo sahifa
+npm test              # sxema + seed ma'lumotlari + 123 demo sahifa
 npm run test:schema   # schema.prisma strukturasi (engine talab qilmaydi)
-npm run test:data     # 79 mavzu, slug, formula, slider chegaralari
-npm run test:demos    # 79 ta demo HTML generatsiyasi va tuzilishi
+npm run test:data     # 123 mavzu, slug, formula, slider chegaralari
+npm run test:demos    # 123 ta demo HTML generatsiyasi va tuzilishi
 npm run typecheck     # ikkala app
 ```
 

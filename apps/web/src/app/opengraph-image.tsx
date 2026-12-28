@@ -1,3 +1,4 @@
+import { SECTION_COUNT, TOPIC_COUNT } from '@/lib/lab';
 import { ImageResponse } from 'next/og';
 
 export const alt = 'PhysicsLab UZ — Interaktiv fizika simulyatsiyalari';
@@ -43,7 +44,7 @@ export default function OgImage() {
         </div>
 
         <div style={{ marginTop: 32, fontSize: 30, color: '#94a3b8' }}>
-          Mexanika · 9 bo&apos;lim · 79 mavzu
+          {`3D laboratoriya · ${SECTION_COUNT} bo'lim · ${TOPIC_COUNT} mavzu`}
         </div>
       </div>
     ),

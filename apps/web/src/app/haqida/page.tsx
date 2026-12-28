@@ -1,6 +1,5 @@
 import { ApiStatus } from '@/components/system/ApiStatus';
-import { api } from '@/lib/api';
-import type { Stats } from '@/types';
+import { SECTION_COUNT, TOPIC_COUNT } from '@/lib/lab';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -9,21 +8,7 @@ export const metadata: Metadata = {
   description: "PhysicsLab UZ — o'zbek tilidagi interaktiv fizika simulyatsiyalari platformasi.",
 };
 
-/**
- * The API runs as a separate service that may be asleep during a Vercel build,
- * so this page is rendered per request instead of being prerendered with a
- * frozen error state. Responses are still cached by the fetch-level revalidate.
- */
-export const dynamic = 'force-dynamic';
-
-export default async function AboutPage() {
-  let stats: Stats | null = null;
-  try {
-    stats = await api.stats();
-  } catch {
-    stats = null;
-  }
-
+export default function AboutPage() {
   return (
     <div className="container-page py-10">
       <h1 className="text-2xl font-bold tracking-tight">Loyiha haqida</h1>
@@ -34,25 +19,21 @@ export default async function AboutPage() {
           Maqsad oddiy: formulani yodlash o&apos;rniga uning ortidagi hodisani ko&apos;rish.
         </p>
         <p>
-          Hozircha mexanika bo&apos;limi qamrab olingan: {stats?.sections ?? 9} ta katta bo&apos;lim
-          va {stats?.topics ?? 79} ta mavzu. Har bir mavzuda nazariya, formulalar va alohida
-          simulyatsiya bor.
+          Laboratoriyada {SECTION_COUNT} ta bo&apos;lim va {TOPIC_COUNT} ta mavzu bor:
+          kinematikadan atom va yadro fizikasigacha. Har bir mavzuda nazariya, formulalar va
+          interaktiv 3D simulyatsiya bor.
         </p>
         <p>
-          Simulyatsiyalarning bir qismi hozircha <strong className="text-foreground">demo rejimda</strong>{' '}
-          ishlaydi — animatsiya parametrlarga javob beradi, lekin to&apos;liq fizik model
-          tayyorlanmoqda. Ular bosqichma-bosqich haqiqiy simulyatsiyalar bilan almashtiriladi.
+          Simulyatsiyalar brauzerning o&apos;zida ishlaydi: kompyuterda, planshetda va telefonda.
+          Parametrni o&apos;zgartirsangiz, 3D model, natijalar va grafik shu zahoti yangilanadi.
         </p>
       </div>
 
-      {stats ? (
-        <dl className="mt-8 grid max-w-2xl grid-cols-2 gap-3 sm:grid-cols-4">
-          <Stat label="Bo'limlar" value={stats.sections} />
-          <Stat label="Mavzular" value={stats.topics} />
-          <Stat label="To'liq simulyatsiya" value={stats.realSimulations} />
-          <Stat label="Demo rejim" value={stats.demoSimulations} />
-        </dl>
-      ) : null}
+      <dl className="mt-8 grid max-w-2xl grid-cols-3 gap-3">
+        <Stat label="Bo'limlar" value={SECTION_COUNT} />
+        <Stat label="Mavzular" value={TOPIC_COUNT} />
+        <Stat label="3D simulyatsiyalar" value={TOPIC_COUNT} />
+      </dl>
 
       <div className="mt-10 max-w-2xl">
         <ApiStatus />
