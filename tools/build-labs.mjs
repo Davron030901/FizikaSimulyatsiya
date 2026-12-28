@@ -19,7 +19,9 @@ console.log(sections.map(s=>s.code+' '+s.titleUz+': '+s.topics.length).join('\n'
 console.log('TOTAL',sections.reduce((n,s)=>n+s.topics.length,0));
 if(process.argv.includes('--list'))for(const s of sections)for(const t of s.topics)console.log(t.code+' '+t.slug+' '+JSON.stringify([t.sim.paramA,t.sim.paramB]));
 const require=createRequire(import.meta.url);
-for(const file of ['engine','mechanics','fields-fluids','thermal-electric','optics-quantum','mechanics-2','modern-2','textures','worlds','scene-kit','scenes-mechanics','scenes-fields','scenes-modern','scenes-mechanics-2','scenes-fields-2','scenes-electric-2','scenes-modern-2','play','game'])require(resolve(out,file+'.js'));
+// Fayllar ro'yxati bitta joyda: shell.html. Brauzerga bog'liq qismlar Node'da kerak emas.
+const scripts=[...readFileSync(resolve(out,'shell.html'),'utf8').matchAll(/src="([\w-]+)\.js"/g)].map(m=>m[1]).filter(f=>!['catalog','sound','viewer','hands','app'].includes(f));
+for(const file of scripts)require(resolve(out,file+'.js'));
 const topics=sections.flatMap(s=>s.topics.map(t=>({...t,sectionSlug:s.slug,sectionTitle:s.titleUz})));
 const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const shell=readFileSync(resolve(out,'shell.html'),'utf8').replaceAll('{{sections}}',sections.length).replaceAll('{{topics}}',topics.length);

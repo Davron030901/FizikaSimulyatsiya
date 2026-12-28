@@ -43,7 +43,8 @@ globalThis.PhysicsHands=class{
  }
  /** Hozir ushlasa bo'ladimi: shart bajarilgan va jism ko'rinib turibdi. */
  live(g){return !(g.when&&!g.when(this.host.values()))&&(g.arrow?true:typeof g.at==='function'?g.objs.some(shown):shown(g.obj||g.objs[0]));}
- param(k){return this.host.params.find(p=>p.key===k);}
+ /** '@t' — vaqt: jismni harakat yo'li bo'ylab surish tajriba vaqtini o'zgartiradi. */
+ param(k){return k==='@t'?{key:k,min:0,max:this.host.time().T,step:1e-6}:this.host.params.find(p=>p.key===k);}
  anchor(g,out){
   if(typeof g.at==='function'){const p=g.at();out.set(p[0],p[1],p[2]);return this.v.current.root.localToWorld(out);}
   if(g.arrow){out.copy(g.arrow.tip);return g.arrow.in.localToWorld(out);}
@@ -68,8 +69,15 @@ globalThis.PhysicsHands=class{
  shine(it,on){const L=it.lit||(it.lit=[]);if(on){for(const o of it.g.objs)o.traverse(m=>{const q=m.material;if(q&&q.emissive&&!m.isInstancedMesh){L.push([q,q.emissive.getHex(),q.emissiveIntensity]);if(!q.emissiveIntensity){q.emissive.setHex(0xb7f76b);q.emissiveIntensity=.22;}else q.emissiveIntensity*=1.6;}});}else{for(const [q,c,i] of L){q.emissive.setHex(c);q.emissiveIntensity=i;}L.length=0;}}
  /** Parametr qiymatlari bo'ylab ushlangan nuqtaning ekrandagi yo'li. */
  path(g,key,at){
+  if(key==='@t')return this.track(g,at);
   const p=this.param(key),vals=this.host.values(),logs=g.log||p.min>0&&p.max/p.min>=60,whole=this.host.whole(key),n=whole?min(40,round(p.max-p.min)):40,out=[],w=new T.Vector3();
   for(let i=0;i<=n;i++){const u=i/n;let v=logs?p.min*Math.pow(p.max/p.min,u):p.min+(p.max-p.min)*u;if(whole)v=Math.round(v);this.host.pose({...vals,[key]:v});at(w);const s=this.screen(w);if(s.z<1&&Number.isFinite(s.x+s.y))out.push({v,u,x:s.x,y:s.y,w:w.clone()});}
+  this.host.pose(null);return out;
+ }
+ /** Vaqt bo'yicha yo'l: hozirgi paytning ikki tomonidan, davriy hodisada aylanib o'tadi. */
+ track(g,at){
+  const {t,T:D,loop}=this.host.time(),vals=this.host.values(),W=min(D,typeof g.span==='function'?g.span(vals):g.span||D),a=loop?t-W/2:max(0,t-W),b=loop?t+W/2:min(D,t+W),n=64,out=[],w=new T.Vector3();
+  for(let i=0;i<=n;i++){const v=a+(b-a)*i/n;this.host.pose(vals,loop?((v%D)+D)%D:v);at(w);const s=this.screen(w);if(s.z<1&&Number.isFinite(s.x+s.y))out.push({v,u:i/n,x:s.x,y:s.y,w:w.clone()});}
   this.host.pose(null);return out;
  }
  down(e){
@@ -79,12 +87,13 @@ globalThis.PhysicsHands=class{
   if(it.tap){this.drag={it,id:e.pointerId,tap:true,touch,q0:q};globalThis.PhysicsSound&&PhysicsSound.play('click');return;}
   this.v.canvas.style.cursor='grabbing';this.host.begin(g);let at;const tmp=new T.Vector3();
   if(!hit||g.arrow||typeof g.at==='function'||hit.object.isInstancedMesh)at=o=>this.anchor(g,o);else{const o=hit.object,l=o.worldToLocal(hit.point.clone());at=w=>{o.updateWorldMatrix(true,false);return o.localToWorld(w.copy(l));};}
-  const s0=this.screen(at(tmp)),d=this.drag={it,g,id:e.pointerId,touch,at,q0:q,off:{x:s0.x-q.x,y:s0.y-q.y},from:{...this.host.values()},cur:{...this.host.values()}};
+  const s0=this.screen(at(tmp)),d=this.drag={it,g,id:e.pointerId,touch,at,q0:q,off:{x:s0.x-q.x,y:s0.y-q.y},from:{...this.host.values()},old:{...this.host.values()},cur:{...this.host.values()}};
   if(g.whirl){const o=g.whirl.on||g.obj,c=o.getWorldPosition(new T.Vector3()),ax=new T.Vector3(...(g.whirl.axis||[0,1,0])).transformDirection(o.parent.matrixWorld),u=Math.abs(ax.y)<.9?new T.Vector3(0,1,0):new T.Vector3(1,0,0),b=u.clone().cross(ax).normalize();d.spin={c,ax,u:ax.clone().cross(b).normalize(),v:b,plane:new T.Plane().setFromNormalAndCoplanarPoint(ax,c),s:this.screen(c),rate:0,at:performance.now(),n:0};d.spin.a=this.around(d.spin,q);this.kit.twist={id:g.whirl.id||'a',v:0};}
   else if(g.turn){const c=g.obj.getWorldPosition(new T.Vector3());d.c=this.screen(c);d.a=null;d.u=this.unit(g.keys[0],this.host.values()[g.keys[0]],g.log);}
-  else if(g.keys.length===1||g.pick){d.paths=g.keys.map(k=>({key:k,pts:this.path(g,k,at)}));for(const a of d.paths){a.len=0;a.pts.forEach((p,i)=>{if(i)a.len+=hypot(p.x-a.pts[i-1].x,p.y-a.pts[i-1].y);p.l=a.len;});}d.line=d.paths[0];if(g.keys.length===1){if(g.gain||d.line.len<34)d.gain=true;this.showRail(d);}}
+  else if(g.keys.length===1||g.pick){d.paths=g.keys.map(k=>this.long({key:k,pts:this.path(g,k,at)}));d.line=d.paths[0];if(g.keys.length===1){if(g.gain||d.line.len<34)d.gain=true;this.showRail(d);}}
   globalThis.PhysicsSound&&PhysicsSound.play('grab');this.tell(q);this.v.dirty=true;
  }
+ long(a){a.len=0;a.pts.forEach((p,i)=>{if(i)a.len+=hypot(p.x-a.pts[i-1].x,p.y-a.pts[i-1].y);p.l=a.len;});return a;}
  unit(key,v,log){const p=this.param(key);return log||p.min>0&&p.max/p.min>=60?Math.log(v/p.min)/Math.log(p.max/p.min):(v-p.min)/((p.max-p.min)||1);}
  back(key,u,log){const p=this.param(key);u=clamp(u,0,1);return log||p.min>0&&p.max/p.min>=60?p.min*Math.pow(p.max/p.min,u):p.min+(p.max-p.min)*u;}
  showRail(d){const a=this.rail.geometry.attributes.position,P=d.line.pts;if(d.gain||P.length<2){this.rail.visible=false;return;}const n=min(60,P.length);for(let i=0;i<n;i++){const w=P[Math.round(i*(P.length-1)/max(1,n-1))].w;a.setXYZ(i,w.x,w.y,w.z);}this.rail.geometry.setDrawRange(0,n);a.needsUpdate=true;this.rail.visible=true;}
@@ -99,6 +108,7 @@ globalThis.PhysicsHands=class{
    if(g.pick&&!d.line.fixed){const mx=q.x-d.q0.x,my=q.y-d.q0.y;if(hypot(mx,my)<6)return;let best=-1;for(const a of d.paths){const i=this.near(a,{x:d.q0.x+d.off.x,y:d.q0.y+d.off.y}),P=a.pts,A=P[max(0,i-1)],B=P[min(P.length-1,i+1)];if(!A||!B)continue;const l=hypot(B.x-A.x,B.y-A.y);if(l<1)continue;const c=abs((B.x-A.x)*mx+(B.y-A.y)*my)/l;if(c>best){best=c;d.line=a;}}d.line.fixed=true;if(d.line.len<34)d.gain=true;this.showRail(d);}
    const key=d.line.key;if(d.gain){let ax=1,ay=-1;if(g.dir){const a=this.screen(d.at(new T.Vector3())),b=this.screen(d.at(new T.Vector3()).add(new T.Vector3(...g.dir))),l=hypot(b.x-a.x,b.y-a.y)||1;ax=(b.x-a.x)/l;ay=(b.y-a.y)/l;}const L=(g.gain>0&&g.gain!==true?g.gain:1)*(min(this.v.w,this.v.h)*.45+60),u=this.unit(key,d.from[key],g.log)+((q.x-d.q0.x)*ax+(q.y-d.q0.y)*ay)/L;put[key]=this.back(key,u,g.log);}
    else put[key]=this.nearest(d.line,{x:q.x+d.off.x,y:q.y+d.off.y},d);
+   if(key==='@t'&&d.line.pts.length>1){const P=d.line.pts,v=put[key],a=P[0].v,b=P[P.length-1].v,u=(v-a)/(b-a);if(u<.22||u>.78){this.host.change(put);const t=this.host.time().t;this.long(Object.assign(d.line,{pts:this.track(g,d.at)}));d.from={...d.from,'@t':t};d.i=undefined;this.showRail(d);d.cur={...this.host.values()};this.tell(q);this.v.dirty=true;return;}}
   }else Object.assign(put,this.solve(d,{x:q.x+d.off.x,y:q.y+d.off.y}));
   const before=JSON.stringify(g.keys.map(k=>this.host.values()[k]));this.host.change(put);d.cur={...this.host.values()};if(JSON.stringify(g.keys.map(k=>d.cur[k]))!==before&&globalThis.PhysicsSound)PhysicsSound.play('tick',{u:clamp(this.unit(g.keys[0],d.cur[g.keys[0]],g.log),0,1),gap:.03});
   this.tell(q);this.v.dirty=true;
@@ -116,19 +126,20 @@ globalThis.PhysicsHands=class{
   for(let n=0;n<5;n++){const s=at(u),ex=q.x-s.x,ey=q.y-s.y;if(hypot(ex,ey)<.6)break;const J=u.map((x,i)=>{const h=x>.5?-.012:.012,v=u.slice();v[i]+=h;const r=at(v);return [(r.x-s.x)/h,(r.y-s.y)/h];});let a=0,b=0,c=0,g1=0,g2=0;const j=J[0],l=J[1]||[0,0];a=j[0]*j[0]+j[1]*j[1];b=j[0]*l[0]+j[1]*l[1];c=l[0]*l[0]+l[1]*l[1];g1=j[0]*ex+j[1]*ey;g2=l[0]*ex+l[1]*ey;const m=40+.002*(a+c);a+=m;c+=m;const D=a*c-b*b;if(abs(D)<1e-9)break;const s1=clamp((g1*c-g2*b)/D,-.25,.25),s2=clamp((g2*a-g1*b)/D,-.25,.25);u=[clamp(u[0]+s1,0,1),clamp((u[1]??0)+s2,0,1)].slice(0,K.length);if(abs(s1)+abs(s2)<1e-4)break;}
   this.host.pose(null);return Object.fromEntries(K.map((k,i)=>[k,this.back(k,u[i],false)]));
  }
- tell(q){const d=this.drag;if(!d||!d.g)return;this.host.say(d.g.keys.map(k=>this.host.text(k)).join('   '),q.x,q.y,false,d.touch);}
+ tell(q){const d=this.drag;if(!d||!d.g)return;this.host.say((d.g.pick&&d.line?d.line.fixed?[d.line.key]:[]:d.g.keys).map(k=>this.host.text(k)).join('   ')||null,q.x,q.y,false,d.touch);}
  up(e,cancel){
   this.press&&(this.press.moved=this.press&&d2(this.press,this.place(e))>8);const d=this.drag;if(!d||e.pointerId!==d.id)return;this.drag=null;e.stopImmediatePropagation();this.rail.visible=false;this.v.canvas.style.cursor='';
   if(d.tap){const q=this.place(e);this.enter(null);if(!cancel&&d2(q,d.q0)<18)this.host.tap(d.it.g.act);return;}
   if(d.spin){const w=d.spin,still=performance.now()-w.at>110;this.kit.twist=null;if(!cancel&&w.n)this.host.change({[d.g.keys[0]]:this.spun(d.g,still?0:w.rate)});}
-  globalThis.PhysicsSound&&PhysicsSound.play('drop');this.host.end(d.g,cancel?d.from:null);this.host.say(null);if(d.touch)this.enter(null);else this.v.canvas.style.cursor='grab';this.stale=true;this.v.dirty=true;
+  if(d.g.tap&&!cancel&&d2(this.place(e),d.q0)<7){this.host.end(d.g,null);this.host.say(null);this.enter(null);globalThis.PhysicsSound&&PhysicsSound.play('click');this.host.tap(d.g.tap);this.stale=true;this.v.dirty=true;return;}
+  globalThis.PhysicsSound&&PhysicsSound.play('drop');this.host.end(d.g,cancel?d.old:null);this.host.say(null);if(d.touch)this.enter(null);else this.v.canvas.style.cursor='grab';this.stale=true;this.v.dirty=true;
  }
  /** Ikki marta bosish: kamera shu jismga yaqinlashadi. */
  double(e){const q=this.place(e);this.p.set(q.x/this.v.w*2-1,1-q.y/this.v.h*2);this.ray.setFromCamera(this.p,this.v.camera);for(const h of this.ray.intersectObject(this.v.current.root,true)){const o=h.object;if(!shown(o)||o.userData.label||o.isLine||o.isPoints||o.isLineSegments||o.material&&o.material.side===T.BackSide)continue;let r=.6;if(o.isInstancedMesh)r=.5;else{if(!o.geometry.boundingSphere)o.geometry.computeBoundingSphere();r=o.geometry.boundingSphere.radius*o.matrixWorld.getMaxScaleOnAxis();}this.v.focus(o.isInstancedMesh?this.v.current.root:o,h.point,min(r,2.4));globalThis.PhysicsSound&&PhysicsSound.play('whoosh',{g:.35});return;}}
  halt(){this.demoT=undefined;this.demoAt=Infinity;}
  /** Belgilar yo'nalishi: parametr ozgina o'zgarganda ushlash nuqtasi ekranda qayoqqa siljiydi. */
  aim(){
-  this.stale=false;const vals=this.host.values();for(const it of this.items){const g=it.g;if(it.tap||g.turn||g.whirl||it.g.keys.length>1&&!g.pick)continue;const k=g.keys[0],p=this.param(k);if(!p)continue;const u=this.unit(k,vals[k],g.log),h=u>.5?-.05:.05,w=new T.Vector3(),a=this.screen(this.anchor(g,w));this.host.pose({...vals,[k]:this.back(k,u+h,g.log)});const b=this.screen(this.anchor(g,w));this.host.pose(null);let dx=(b.x-a.x)*Math.sign(h),dy=(b.y-a.y)*Math.sign(h);if(g.dir){const c=this.screen(this.anchor(g,w).add(new T.Vector3(...g.dir).multiplyScalar(.2)));dx=c.x-a.x;dy=c.y-a.y;}else if(hypot(dx,dy)<1.2){dx=1;dy=0;}it.mark.material.rotation=-Math.atan2(dy,dx);it.vec=[dx,dy];}
+  this.stale=false;const vals=this.host.values();for(const it of this.items){const g=it.g;if(it.tap||g.turn||g.whirl||it.g.keys.length>1&&!g.pick)continue;const k=g.keys[0],p=this.param(k);if(!p)continue;const w=new T.Vector3(),a=this.screen(this.anchor(g,w));let dx=0,dy=0;if(k==='@t'){const {t,T:D,loop}=this.host.time(),W=min(D,typeof g.span==='function'?g.span(vals):g.span||D);for(const e of [.02,.08,.25]){const h=!loop&&t+W*e>D?-e:e;this.host.pose(vals,((t+h*W)%D+D)%D);const b=this.screen(this.anchor(g,w));dx=(b.x-a.x)*Math.sign(h);dy=(b.y-a.y)*Math.sign(h);if(hypot(dx,dy)>=1.2)break;}this.host.pose(null);it.mark.material.rotation=-Math.atan2(dy,dx);it.vec=[dx,dy];continue;}const u=this.unit(k,vals[k],g.log);for(const e of [.05,.18,.4]){const h=u>.5?-e:e;this.host.pose({...vals,[k]:this.back(k,u+h,g.log)});const b=this.screen(this.anchor(g,w));dx=(b.x-a.x)*Math.sign(h);dy=(b.y-a.y)*Math.sign(h);if(hypot(dx,dy)>=1.2)break;}this.host.pose(null);if(g.dir){const c=this.screen(this.anchor(g,w).add(new T.Vector3(...g.dir).multiplyScalar(.2)));dx=c.x-a.x;dy=c.y-a.y;}else if(hypot(dx,dy)<1.2){dx=1;dy=0;}it.mark.material.rotation=-Math.atan2(dy,dx);it.vec=[dx,dy];}
  }
  /** Har kadrda: belgilar, qo'lqop va namoyish. true — yana chizish kerak. */
  tick(dt){

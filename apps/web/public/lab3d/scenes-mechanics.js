@@ -358,6 +358,5 @@ Object.assign(S.parts,{protractor,recorder,waterBlock,duck,jar});
 
 const stand=(k,h=4.4)=>{k.box(3,.16,2,k.COL.dark,{at:[0,.08,-.6]});k.cyl(.07,.07,h,k.COL.steel,{at:[0,h/2,-1.2],metal:.7});k.box(.14,.14,1.5,k.COL.steel,{at:[0,h,-.55],metal:.7});};
 const road=(k,o={})=>{k.ground();k.box(13,.06,o.w||2.4,0x36454a,{at:[0,.0,0],rough:.9});for(let i=-6;i<=6;i++)k.box(.5,.01,.06,0xe9efe6,{at:[i,.04,0]});};
-
 Object.assign(S.parts,{road,stand});
 })(globalThis.PhysicsScenes);

@@ -66,7 +66,7 @@ function detail(topic){
  function setValue(p,raw,source){let v=read(raw);if(!Number.isFinite(v)||source==='number'&&(v<p.min||v>p.max))return;v=E.clamp(source==='range'?snap(p,v):v,p.min,p.max);if(integer(p))v=Math.round(v);values={...values,[p.key]:v};if(source!=='range')$('range-'+p.key).value=String(v);if(source!=='number')$('number-'+p.key).value=String(v);slide(p);rescale();refresh();refit();}
  function rescale(){const u=t/duration;duration=model.duration(values);t=model.dynamic?Math.min(1,u)*duration:0;hold=0;}
  /** Qiymatlarni birdaniga o'rnatadi (sahnadagi jism surilganda yoki tugma bosilganda). */
- function apply(put){for(const p of params)if(p.key in put&&Number.isFinite(put[p.key])){let v=E.clamp(p.min+Math.round((E.clamp(put[p.key],p.min,p.max)-p.min)/p.step)*p.step,p.min,p.max);if(p.max-put[p.key]<p.step/2)v=p.max;v=+v.toFixed(9);if(integer(p))v=Math.round(v);values={...values,[p.key]:v};}rescale();sync();frame();}
+ function apply(put,exact){for(const p of params)if(p.key in put&&Number.isFinite(put[p.key])){let v=E.clamp(put[p.key],p.min,p.max);if(!exact){v=p.max-v<p.step/2?p.max:E.clamp(p.min+Math.round((v-p.min)/p.step)*p.step,p.min,p.max);v=+v.toFixed(9);}if(integer(p))v=Math.round(v);values={...values,[p.key]:v};}rescale();sync();frame();}
  // Barmoq slayder ustidan sahifani surish uchun o'tsa, brauzer uni baribir siljitadi: surish boshlanganda (pointercancel) avvalgi qiymat qaytariladi.
  const steady=(el,get,put)=>{let old=null;el.addEventListener('pointerdown',()=>{old=get();});el.addEventListener('pointercancel',()=>{if(old!==null)put(old);old=null;});};
  for(const p of params){steady($('range-'+p.key),()=>values[p.key],v=>setValue(p,v));$('range-'+p.key).addEventListener('input',e=>setValue(p,e.target.value,'range'));$('number-'+p.key).addEventListener('input',e=>setValue(p,e.target.value,'number'));$('number-'+p.key).addEventListener('change',e=>{setValue(p,e.target.value);sync();});
@@ -161,14 +161,14 @@ function detail(topic){
 
  /* Qo'l bilan boshqarish: sahnadagi jismni surish parametrni o'zgartiradi. */
  const bubble=$('bubble'),unitOf=p=>p.unit?' '+p.unit:'',kit=()=>viewer.current.kit;
- const host={params,values:()=>values,whole:k=>model.integer.includes(k),get live(){return model.dynamic&&!model.once;},running:()=>playing,calm,
+ const host={params,values:()=>({...values,'@t':t}),time:()=>({t,T:duration,loop:!model.once}),whole:k=>model.integer.includes(k),get live(){return model.dynamic&&!model.once;},running:()=>playing,calm,
   /** Sahnani ko'rsatmasdan boshqa qiymatda ko'rib chiqadi; null — asl holatiga qaytaradi. */
-  pose(v){if(!v){draw();return;}const T=model.duration(v),x=model.dynamic?Math.min(1,t/duration)*T:0;viewer.current.update(v,model.evaluate(v,x),x,vt);},
-  begin(g){was=playing;if(g.zero??(model.once&&!g.turn)){t=0;hold=0;if(playing)setPlaying(false);else setPlaying(false);frame();}kit().held=g;kit().easing=false;fade();awake=60;},
-  change(put){apply(put);},
-  end(g,old){kit().held=null;kit().easing=true;easing=.9;if(old){values=old;rescale();sync();}else if(g.go){t=0;hold=0;setPlaying(true);}refresh();refit();awake=60;},
-  tap(act){awake=60;fade();if(act==='play')$('play').onclick();else if(act==='reset')$('reset').onclick();else{const r=typeof act==='function'?act({...values},{t,T:duration,playing}):act;if(r){apply(r);kit().easing=true;easing=.9;refresh();refit();}else draw();}},
-  text:k=>{const p=params.find(q=>q.key===k);return p?`${p.label} = ${fmt(values[k])}${unitOf(p)}`:'';},
+  pose(v,at){if(!v){draw();return;}v={...v};delete v['@t'];const T=model.duration(v),x=at!==undefined?at:model.dynamic?Math.min(1,t/duration)*T:0;viewer.current.update(v,model.evaluate(v,x),x,vt);},
+  begin(g){was=playing;if(g.zero??(model.once&&!g.turn&&!g.keys.includes('@t'))){t=0;hold=0;if(playing)setPlaying(false);else setPlaying(false);frame();}kit().held=g;kit().easing=false;fade();awake=60;},
+  change(put){if('@t' in put){t=model.once?E.clamp(put['@t'],0,duration):((put['@t']%duration)+duration)%duration;hold=0;frame();}else apply(put);},
+  end(g,old){kit().held=null;kit().easing=true;easing=.9;if(old){const {'@t':q,...v}=old;values=v;rescale();if(g.keys.includes('@t'))t=q;sync();}else if(g.go){t=0;hold=0;setPlaying(true);}refresh();refit();awake=60;},
+  tap(act){awake=60;fade();if(act==='play')$('play').onclick();else if(act==='reset')$('reset').onclick();else{const r=typeof act==='function'?act({...values},{t,T:duration,playing}):act;if(r){apply(r,true);kit().easing=true;easing=.9;refresh();refit();}else draw();}},
+  text:k=>{if(k==='@t')return `t = ${fmt(t)} ${model.timeUnit}`;const p=params.find(q=>q.key===k);return p?`${p.label} = ${fmt(values[k])}${unitOf(p)}`:'';},
   say(text,x,y,tip,touch){bubble.hidden=!text;if(!text)return;bubble.textContent=text;bubble.className=tip?'tip':'';const w=viewer.w,half=Math.min(w/2-6,bubble.offsetWidth/2+6);bubble.style.left=Math.min(w-half,Math.max(half,x))+'px';bubble.style.top=Math.max(34,y-(touch?74:tip?46:58))+'px';}};
  const hands=new PhysicsHands(viewer,host);hands.setup();viewer.reframe(true);
  const list=[...new Set([...kit().grabs.map(g=>g.say),...kit().taps.map(g=>g.say)].filter(Boolean))];if(list.length){$('task-title').textContent='Qo‘lingiz bilan';$('task').innerHTML=list.map(x=>`<span>${esc(x[0].toUpperCase()+x.slice(1))}</span>`).join('');}
