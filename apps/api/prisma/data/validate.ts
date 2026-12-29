@@ -6,8 +6,8 @@ import { allTopics, sections } from './index';
  * Bazasiz ishlaydi, shuning uchun CI da ham, seed'dan oldin ham chaqirish mumkin.
  */
 
-const EXPECTED_SECTIONS = 18;
-const EXPECTED_TOPICS = 360;
+const EXPECTED_SECTIONS = 19;
+const EXPECTED_TOPICS = 385;
 const SLUG_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 // Generator qabul qiladigan ro'yxatning o'zi — takrorlanmaydi.
 const VALID_DEMO_TYPES: readonly string[] = DEMO_TYPES;

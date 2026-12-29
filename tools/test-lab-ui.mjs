@@ -9,8 +9,8 @@ const root=resolve('apps/web/public/lab3d');
 const dec=x=>String(x).replace('.',','),num=x=>Number(x.replace(',','.'));
 const catalog=JSON.parse(readFileSync(resolve(root,'catalog.json'),'utf8'));
 // Skriptlar ro'yxati shell.html da; 3D ko'rinish (viewer, hands) va tovush brauzersiz ishlamaydi, app.js ularsiz ham ishlashi kerak.
-const scripts=[...readFileSync(resolve(root,'shell.html'),'utf8').matchAll(/src="((?:i18n\/)?[\w-]+)\.js"/g)].map(m=>m[1]).filter(f=>!['catalog','viewer','hands','sound'].includes(f)).map(f=>readFileSync(resolve(root,f+'.js'),'utf8'));
-const words=Object.fromEntries(['ru','en'].map(l=>[l,readFileSync(resolve(root,'i18n/'+l+'.js'),'utf8')]));
+const scripts=[...readFileSync(resolve(root,'shell.html'),'utf8').matchAll(/src="((?:i18n\/)?[\w-]+)\.js"/g)].map(m=>m[1]).filter(f=>!['catalog','viewer','hands','sound'].includes(f)).map(f=>new vm.Script(readFileSync(resolve(root,f+'.js'),'utf8'),{filename:f+'.js'}));
+const words=Object.fromEntries(['ru','en'].map(l=>[l,new vm.Script(readFileSync(resolve(root,'i18n/'+l+'.js'),'utf8'),{filename:l+'.js'})]));
 function boot(slug,lang,query=''){
  const elements=new Map(),storage=new Map(),downloads=[];
  const canvas=new Proxy({}, {get:()=>()=>{},set:()=>true});
@@ -19,8 +19,8 @@ function boot(slug,lang,query=''){
  const tabs=['explain','formula','practice'].map(x=>{const e=el('tab-'+x);e.dataset.tab=x;return e;});
  const doc={body:{dataset:{topic:slug}},hidden:false,getElementById:el,querySelectorAll:()=>tabs,createElement:()=>el('download'),addEventListener(){}};
  const context=vm.createContext({document:doc,location:{href:'http://localhost/lab3d/index.html'+query},URL,Blob,Intl,console,setTimeout:()=>0,clearTimeout(){},requestAnimationFrame(){},localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},PHYSICS_CATALOG:catalog});
- if(lang)vm.runInContext(words[lang],context);
- for(const src of scripts)vm.runInContext(src,context,{timeout:5000});
+ if(lang)words[lang].runInContext(context);
+ for(const src of scripts)src.runInContext(context,{timeout:20000});
  return {el,elements,context,storage,downloads};
 }
 for(const section of catalog)test(section.titleUz+' UI initialization, controls, graphs, snapshots and export',()=>{

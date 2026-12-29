@@ -16,6 +16,7 @@ import { algebraBoshlangich } from './15-algebra-boshlangich';
 import { algebraOrta } from './16-algebra-orta';
 import { algebraYuqori } from './17-algebra-yuqori';
 import { geometriyaBoshlangich } from './18-geometriya-boshlangich';
+import { geometriyaOrta } from './19-geometriya-orta';
 import type { SectionSeed, TopicSeed } from './types';
 
 export const sections: SectionSeed[] = [
@@ -37,6 +38,7 @@ export const sections: SectionSeed[] = [
   algebraOrta,
   algebraYuqori,
   geometriyaBoshlangich,
+  geometriyaOrta,
 ];
 
 /** Barcha mavzular bitta tekis ro'yxatda (bo'lim slug'i bilan birga). */

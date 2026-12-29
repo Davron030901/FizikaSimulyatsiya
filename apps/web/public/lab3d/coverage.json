@@ -2626,5 +2626,186 @@
         "formula": "old, yon va yuqori ko‘rinish — uchta tik proyeksiya"
       }
     ]
+  },
+  {
+    "section": "Geometriya: o‘rta",
+    "code": "19",
+    "topics": [
+      {
+        "code": "19.1",
+        "slug": "kesik-piramida-konus",
+        "title": "Kesik piramida va kesik konus",
+        "scene": "gFrustum",
+        "formula": "V = h·(S₁ + S₂ + √(S₁·S₂))/3"
+      },
+      {
+        "code": "19.2",
+        "slug": "qiya-prizma-silindr",
+        "title": "Qiya prizma va qiya silindr",
+        "scene": "gOblique",
+        "formula": "V = S_asos·h"
+      },
+      {
+        "code": "19.3",
+        "slug": "platon-jismlari",
+        "title": "Platon jismlari",
+        "scene": "gPlatonic",
+        "formula": "(n − 2)·180°/n · q < 360°"
+      },
+      {
+        "code": "19.4",
+        "slug": "eyler-teoremasi",
+        "title": "Eyler teoremasi: V − E + F = 2",
+        "scene": "gEuler",
+        "formula": "V − E + F = 2"
+      },
+      {
+        "code": "19.5",
+        "slug": "shar-bolaklari",
+        "title": "Shar segmenti, qatlami va sektori",
+        "scene": "gSegment",
+        "formula": "V_seg = πh²(3R − h)/3; V_sek = 2πR²h/3; S = 2πRh"
+      },
+      {
+        "code": "19.6",
+        "slug": "tor",
+        "title": "Tor",
+        "scene": "gTorus",
+        "formula": "V = 2π²Rr²; S = 4π²Rr"
+      },
+      {
+        "code": "19.7",
+        "slug": "konus-kesimlari",
+        "title": "Konus kesimlari",
+        "scene": "gConic",
+        "formula": "e = sin φ/cos α"
+      },
+      {
+        "code": "19.8",
+        "slug": "kopyoq-kesimlari",
+        "title": "Ko‘pyoqlarning tekislik bilan kesimlari",
+        "scene": "gSection",
+        "formula": "kesim tomonlari ≤ yoqlar soni"
+      },
+      {
+        "code": "19.9",
+        "slug": "chiziqlar-joylashuvi",
+        "title": "Ikki to‘g‘ri chiziq: kesishuvchi, parallel, ayqash",
+        "scene": "gLines",
+        "formula": "a ∩ b = M; a ∥ b; a ∸ b"
+      },
+      {
+        "code": "19.10",
+        "slug": "ikki-yoqli-burchak",
+        "title": "Ikki yoqli burchak",
+        "scene": "gDihedral",
+        "formula": "∠(α, β) = ∠AOB, OA ⊥ c, OB ⊥ c"
+      },
+      {
+        "code": "19.11",
+        "slug": "chiziq-tekislik-burchagi",
+        "title": "To‘g‘ri chiziq va tekislik orasidagi burchak",
+        "scene": "gSlope",
+        "formula": "sin φ = h/l; cos θ = cos φ·cos ψ"
+      },
+      {
+        "code": "19.12",
+        "slug": "nuqta-tekislik-masofasi",
+        "title": "Nuqtadan tekislikkacha masofa",
+        "scene": "gPlaneDist",
+        "formula": "ρ = |A·x₀ + B·y₀ + C·z₀ + D|/√(A² + B² + C²)"
+      },
+      {
+        "code": "19.13",
+        "slug": "ayqash-masofa",
+        "title": "Ayqash chiziqlar orasidagi eng qisqa masofa",
+        "scene": "gSkew",
+        "formula": "ρ = |(r₂ − r₁)·(a × b)|/|a × b|"
+      },
+      {
+        "code": "19.14",
+        "slug": "ichki-tashqi-shar",
+        "title": "Ko‘pyoqqa ichki va tashqi chizilgan shar",
+        "scene": "gInOut",
+        "formula": "V = S·r/3; r ≤ ρ ≤ R"
+      },
+      {
+        "code": "19.15",
+        "slug": "kavaleri-prinsipi",
+        "title": "Kavaleri prinsipi",
+        "scene": "gCavalieri",
+        "formula": "S₁(z) = S₂(z) ⟹ V₁ = V₂"
+      },
+      {
+        "code": "19.16",
+        "slug": "aylanma-jismlar",
+        "title": "Aylanma jismlar",
+        "scene": "gRevolve",
+        "formula": "V = π∫r²(z)dz; S = 2π∫r·√(1 + r′²)dz"
+      },
+      {
+        "code": "19.17",
+        "slug": "koordinata-sistemalari",
+        "title": "Dekart, silindrik va sferik koordinatalar",
+        "scene": "gCoords",
+        "formula": "x = r·sin θ·cos φ; y = r·sin θ·sin φ; z = r·cos θ"
+      },
+      {
+        "code": "19.18",
+        "slug": "parallel-kochirish",
+        "title": "Parallel ko‘chirish",
+        "scene": "gShift",
+        "formula": "A′ = A + a; |a| = √(a₁² + a₂² + a₃²)"
+      },
+      {
+        "code": "19.19",
+        "slug": "oq-atrofida-burish",
+        "title": "O‘q atrofida burish",
+        "scene": "gTurn",
+        "formula": "r′ = r·cos φ + (n × r)·sin φ + n·(n·r)(1 − cos φ)"
+      },
+      {
+        "code": "19.20",
+        "slug": "gomotetiya",
+        "title": "Gomotetiya va o‘xshashlik",
+        "scene": "gScale",
+        "formula": "OA′ = k·OA; S′ = k²·S; V′ = |k|³·V"
+      },
+      {
+        "code": "19.21",
+        "slug": "aksonometriya-perspektiva",
+        "title": "Aksonometrik va perspektiv proyeksiyalar",
+        "scene": "gProject",
+        "formula": "k_x² + k_y² + k_z² = 2 (parallel); m = d/(d − w)"
+      },
+      {
+        "code": "19.22",
+        "slug": "soyalar-geometriyasi",
+        "title": "Soyalar geometriyasi",
+        "scene": "gShadow",
+        "formula": "H : L = h₀ : l₀"
+      },
+      {
+        "code": "19.23",
+        "slug": "arximed-jismlari",
+        "title": "Arximed jismlari",
+        "scene": "gArch",
+        "formula": "har bir uchda bir xil tartibda muntazam ko‘pburchaklar"
+      },
+      {
+        "code": "19.24",
+        "slug": "katalan-dual",
+        "title": "Katalan jismlari va dual ko‘pyoqlar",
+        "scene": "gCatalan",
+        "formula": "F* = V; V* = F; E* = E"
+      },
+      {
+        "code": "19.25",
+        "slug": "kepler-puanso",
+        "title": "Kepler–Puanso jismlari",
+        "scene": "gStar",
+        "formula": "V − E + F = 2 yoki −6; zichlik 3 yoki 7"
+      }
+    ]
   }
 ]

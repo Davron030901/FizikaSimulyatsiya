@@ -1798,5 +1798,130 @@
     "slug": "uch-korinish",
     "title": "Old, yon va yuqori ko‘rinishlar",
     "section": "geometriya-boshlangich"
+  },
+  {
+    "slug": "kesik-piramida-konus",
+    "title": "Kesik piramida va kesik konus",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "qiya-prizma-silindr",
+    "title": "Qiya prizma va qiya silindr",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "platon-jismlari",
+    "title": "Platon jismlari",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "eyler-teoremasi",
+    "title": "Eyler teoremasi: V − E + F = 2",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "shar-bolaklari",
+    "title": "Shar segmenti, qatlami va sektori",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "tor",
+    "title": "Tor",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "konus-kesimlari",
+    "title": "Konus kesimlari",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "kopyoq-kesimlari",
+    "title": "Ko‘pyoqlarning tekislik bilan kesimlari",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "chiziqlar-joylashuvi",
+    "title": "Ikki to‘g‘ri chiziq: kesishuvchi, parallel, ayqash",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "ikki-yoqli-burchak",
+    "title": "Ikki yoqli burchak",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "chiziq-tekislik-burchagi",
+    "title": "To‘g‘ri chiziq va tekislik orasidagi burchak",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "nuqta-tekislik-masofasi",
+    "title": "Nuqtadan tekislikkacha masofa",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "ayqash-masofa",
+    "title": "Ayqash chiziqlar orasidagi eng qisqa masofa",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "ichki-tashqi-shar",
+    "title": "Ko‘pyoqqa ichki va tashqi chizilgan shar",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "kavaleri-prinsipi",
+    "title": "Kavaleri prinsipi",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "aylanma-jismlar",
+    "title": "Aylanma jismlar",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "koordinata-sistemalari",
+    "title": "Dekart, silindrik va sferik koordinatalar",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "parallel-kochirish",
+    "title": "Parallel ko‘chirish",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "oq-atrofida-burish",
+    "title": "O‘q atrofida burish",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "gomotetiya",
+    "title": "Gomotetiya va o‘xshashlik",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "aksonometriya-perspektiva",
+    "title": "Aksonometrik va perspektiv proyeksiyalar",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "soyalar-geometriyasi",
+    "title": "Soyalar geometriyasi",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "arximed-jismlari",
+    "title": "Arximed jismlari",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "katalan-dual",
+    "title": "Katalan jismlari va dual ko‘pyoqlar",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "kepler-puanso",
+    "title": "Kepler–Puanso jismlari",
+    "section": "geometriya-orta"
   }
 ]

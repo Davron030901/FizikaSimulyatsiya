@@ -58,3 +58,8 @@ sil¦цил¦cyl
 kon¦кон¦cone
 tash¦внеш¦out
 dod¦дод¦dod
+seg¦сег¦cap
+sek¦сек¦sec
+kesim¦сеч¦sec
+tetr¦тетр¦tetr
+pr¦пр¦pr

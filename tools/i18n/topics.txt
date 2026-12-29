@@ -3616,3 +3616,254 @@ Build columns of cubes: the screens behind, beside and below draw the three view
 orthogonal projection, front view, side view, top view, technical drawing
 Front view | Side view | Top view
 Front left column | Front right column
+@@19¦Геометрия: средний уровень¦Платоновы тела, сечения, углы и расстояния, тела вращения, преобразования, тени и звёздчатые многогранники.¦Platonic solids, sections, angles and distances, solids of revolution, transformations, shadows and star polyhedra.
+@19.1
+Усечённая пирамида и усечённый конус
+Срежьте верхушку конуса параллельно основанию. Меняйте нижний и верхний размер: отрезанная верхушка видна прозрачной.
+усечённый конус, усечённая пирамида, ведро, объём, подобие
+Объём усечённого тела | Объём усечённого конуса | Высота полного тела
+Размер нижнего основания a | Размер верхнего основания b
+Cut off the tip of a cone parallel to its base. Change the lower and upper size: the removed tip stays visible as a ghost.
+frustum, truncated cone, truncated pyramid, bucket, volume, similarity
+Volume of a frustum | Volume of a conical frustum | Height of the full solid
+Size of the lower base a | Size of the upper base b
+@19.2
+Наклонная призма и наклонный цилиндр
+Сдвигайте вбок стопку карт или монет. Форма наклоняется, но пока высота та же, объём не меняется.
+наклонная призма, наклонный цилиндр, высота, боковое ребро, стопка
+Объём: высоту меряют по перпендикуляру | Длина бокового ребра | Связь ребра и высоты
+Высота стопки h | Сдвиг верхнего основания x
+Push a stack of cards or coins sideways. The shape leans, but as long as the height stays the same, so does the volume.
+oblique prism, oblique cylinder, height, lateral edge, stack
+Volume: the height is measured at right angles | Length of the lateral edge | Link between edge and height
+Height of the stack h | Shift of the upper base x
+@19.3
+Платоновы тела
+Возьмите пять правильных многогранников, растяните ребро и раскройте грани, как цветок. Почему их ровно пять, скажут углы при вершине.
+платоновы тела, правильный многогранник, тетраэдр, куб, октаэдр, додекаэдр, икосаэдр
+В вершине сходятся q p-угольников | Подсчёт рёбер двумя способами | Объёмы куба и тетраэдра
+Номер тела | Длина ребра a
+Pick up the five regular polyhedra, stretch the edge and open the faces like a flower. The angles at a vertex tell why there are exactly five.
+Platonic solids, regular polyhedron, tetrahedron, cube, octahedron, dodecahedron, icosahedron
+q polygons with p sides meet at a vertex | Counting the edges in two ways | Volumes of a cube and a tetrahedron
+Number of the solid | Edge length a
+@19.4
+Теорема Эйлера: V − E + F = 2
+Срезайте углы тела ножом один за другим. Числа вершин, рёбер и граней меняются, а V − E + F стоит на месте.
+теорема Эйлера, эйлерова характеристика, многогранник, топология, отверстие, тор
+Для любого выпуклого многогранника | Когда срезают вершину с тремя рёбрами | Для тела с g отверстиями
+Выбранное тело | Число срезанных углов
+Slice off the corners of a solid one by one. The numbers of vertices, edges and faces change, but V − E + F does not move.
+Euler's formula, Euler characteristic, polyhedron, topology, hole, torus
+For any convex polyhedron | When a vertex with three edges is cut off | For a solid with g holes
+Chosen solid | Number of corners cut off
+@19.5
+Шаровой сегмент, слой и сектор
+Отрежьте кусок арбуза: шапочку, средний слой или конус с вершиной в центре. Объём и площадь корки считаются сразу.
+шаровой сегмент, шаровой слой, шаровой сектор, сферический пояс, арбуз
+Объём сегмента | Объём сектора | Площадь сферической части
+Высота части h | Радиус шара R
+Cut a piece of watermelon: a cap, a middle slice or a cone with its tip at the centre. The volume and the area of the rind are worked out at once.
+spherical cap, spherical segment, spherical sector, zone, watermelon
+Volume of a cap | Volume of a sector | Area of the spherical part
+Height of the piece h | Radius of the ball R
+@19.6
+Тор
+Меняйте толщину и кольцо пончика, а потом распрямите его в цилиндр: формула объёма получится сама собой.
+тор, пончик, кольцо, теорема Паппа-Гульдина, спасательный круг
+Объём: площадь сечения × путь центра | Поверхность: длина окружности × путь центра | Уравнение тора
+Радиус кольца R | Радиус трубки r
+Change the thickness and the ring of a doughnut, then straighten it into a cylinder: the volume formula comes out by itself.
+torus, doughnut, ring, Pappus theorem, lifebuoy
+Volume: section area × path of the centre | Surface: circumference × path of the centre | Equation of a torus
+Radius of the ring R | Radius of the tube r
+@19.7
+Конические сечения
+Рассеките двойной конус стеклянной плоскостью и плавно наклоняйте её. На доске окружность станет эллипсом, эллипс параболой, парабола гиперболой.
+конические сечения, окружность, эллипс, парабола, гипербола, эксцентриситет
+Эксцентриситет сечения | Эллипс, парабола, гипербола | Общее уравнение всех трёх линий
+Наклон плоскости φ | Расстояние до вершины конуса d
+Cut a double cone with a glass plane and tilt it slowly. On the board a circle turns into an ellipse, the ellipse into a parabola and the parabola into a hyperbola.
+conic sections, circle, ellipse, parabola, hyperbola, eccentricity
+Eccentricity of the section | Ellipse, parabola, hyperbola | Common equation of all three curves
+Tilt of the plane φ | Distance to the apex of the cone d
+@19.8
+Сечения многогранников плоскостью
+Разрежьте кусок сыра под любым углом. Из куба можно получить треугольник, четырёхугольник, пятиугольник и даже правильный шестиугольник.
+сечение, плоскость, куб, шестиугольник, метод следов, многогранник
+Сторон сечения не больше, чем граней | Уравнение секущей плоскости | Параллельные грани дают параллельные отрезки
+Наклон плоскости θ | Расстояние от центра d
+Cut a piece of cheese at any angle. From a cube you can get a triangle, a quadrilateral, a pentagon and even a regular hexagon.
+section, plane, cube, hexagon, trace method, polyhedron
+A section has no more sides than there are faces | Equation of the cutting plane | Parallel faces give parallel segments
+Tilt of the plane θ | Distance from the centre d
+@19.9
+Две прямые: пересекающиеся, параллельные, скрещивающиеся
+Проложите мост над дорогой. Поднимайте и поворачивайте его: увидите, когда дороги пересекаются, когда параллельны, а когда скрещиваются.
+пересекающиеся прямые, параллельные прямые, скрещивающиеся прямые, мост, путепровод
+Одна общая точка | В одной плоскости, общих точек нет | Условие скрещивания: смешанное произведение не равно нулю
+Угол между дорогами | Высота моста h
+Build a bridge over a road. Raise and turn it to see when the two roads intersect, when they are parallel and when they are skew.
+intersecting lines, parallel lines, skew lines, bridge, overpass
+One common point | In one plane with no common point | Skew condition: the triple product is not zero
+Angle between the roads | Height of the bridge h
+@19.10
+Двугранный угол
+Откройте ноутбук и измерьте его угол транспортиром. Если транспортир стоит не перпендикулярно ребру, он покажет неверный угол.
+двугранный угол, линейный угол, ребро, полуплоскость, ноутбук
+Линейный угол | Через нормали плоскостей | Площадь проекции
+Раскрытие ноутбука φ | Расстояние точки A от ребра a
+Open a laptop and measure its angle with a protractor. If the protractor is not perpendicular to the edge, it shows the wrong angle.
+dihedral angle, plane angle, edge, half-plane, laptop
+Plane angle of the dihedral angle | From the normals of the planes | Area of the projection
+Opening of the laptop φ | Distance of A from the edge a
+@19.11
+Угол между прямой и плоскостью
+Запустите воздушного змея. Угол между нитью и землёй — это угол между нитью и её тенью, а с другими линиями на земле угол больше.
+угол между прямой и плоскостью, проекция, теорема о трёх косинусах, воздушный змей
+Наклонная и высота | Теорема о трёх косинусах | Через направляющий вектор и нормаль
+Высота змея h | Расстояние по горизонтали c
+Fly a kite. The angle between the string and the ground is the angle between the string and its shadow, and with other lines on the ground it is larger.
+angle between line and plane, projection, three cosines, kite
+Oblique segment and height | Three cosines theorem | From the direction vector and the normal
+Height of the kite h | Horizontal distance c
+@19.12
+Расстояние от точки до плоскости
+Дрон летит над крышей и измеряет расстояние лазером. Кратчайший путь идёт не отвесно вниз, а перпендикулярно крыше.
+расстояние от точки до плоскости, перпендикуляр, наклонная, вектор нормали, дрон
+Формула расстояния | Через единичную нормаль | Связь с отвесным расстоянием v
+Наклон крыши φ | Высота дрона z
+A drone flies over a roof and measures the distance with a laser. The shortest way is not straight down but perpendicular to the roof.
+distance from a point to a plane, perpendicular, oblique, normal vector, drone
+Distance formula | From the unit normal | Link with the vertical distance v
+Slope of the roof φ | Height of the drone z
+@19.13
+Кратчайшее расстояние между скрещивающимися прямыми
+Поставьте телескопическую распорку между двумя трубами и двигайте её концы. Короче всего она, когда перпендикулярна обеим трубам.
+скрещивающиеся прямые, общий перпендикуляр, кратчайшее расстояние, смешанное произведение, труба
+Формула расстояния | Общий перпендикуляр | Любой другой отрезок длиннее
+Место конца на красной трубе | Место конца на синей трубе
+Put a telescopic strut between two pipes and slide its ends. It is shortest when it is perpendicular to both pipes.
+skew lines, common perpendicular, shortest distance, triple product, pipe
+Distance formula | Common perpendicular | Any other segment is longer
+Position of the end on the red pipe | Position of the end on the blue pipe
+@19.14
+Вписанный и описанный шар многогранника
+Надувайте шар внутри многогранника. Сначала он коснётся всех граней, потом пройдёт через все вершины: найдите эти два момента точно.
+вписанный шар, описанный шар, правильный многогранник, радиус, касание
+Объём, поверхность и радиус вписанного шара | Радиусы для куба | Радиусы для тетраэдра
+Радиус шара ρ | Ребро многогранника a
+Inflate a ball inside a polyhedron. First it touches all the faces, then it passes through all the vertices: find these two moments exactly.
+inscribed sphere, circumscribed sphere, regular polyhedron, radius, tangency
+Volume, surface and inradius | Radii for a cube | Radii for a tetrahedron
+Radius of the ball ρ | Edge of the polyhedron a
+@19.15
+Принцип Кавальери
+Одна горизонтальная плоскость режет сразу два тела. На любой высоте площади сечений равны, значит, равны и объёмы.
+принцип Кавальери, площадь сечения, полушар, объём шара, монеты
+Принцип Кавальери | Площади круга и кольца равны | Доказательство объёма шара
+Относительная высота сечения | Радиус и высота R
+One level plane cuts two solids at once. At every height the areas of the sections are equal, so the volumes are equal too.
+Cavalieri's principle, section area, hemisphere, volume of a ball, coins
+Cavalieri's principle | The disc and the ring have equal areas | Proof of the volume of a ball
+Relative height of the section | Radius and height R
+@19.16
+Тела вращения
+Сделайте кувшин на гончарном круге: тяните линию профиля, она вращается вокруг оси и становится сосудом. Объём считается сразу.
+тело вращения, гончарный круг, кувшин, профиль, интеграл, теорема Гульдина
+Объём тела вращения | Площадь боковой поверхности | Теорема Гульдина: площадь × путь центра тяжести
+Радиус дна | Радиус середины
+Make a jar on a potter's wheel: pull the profile line, and it spins round the axis into a vessel. The volume is worked out at once.
+solid of revolution, potter's wheel, jar, profile, integral, Guldin's theorem
+Volume of a solid of revolution | Lateral surface area | Guldin's theorem: area × path of the centroid
+Radius of the bottom | Radius of the middle
+@19.17
+Декартовы, цилиндрические и сферические координаты
+Запишите место одного дрона тремя способами. Меняя систему, увидите другие поверхности вокруг него: плоскости, цилиндр, сферу и конус.
+декартовы координаты, цилиндрические координаты, сферические координаты, азимут, полярный угол
+Из цилиндрической системы | Из сферической системы | Обратная связь
+Расстояние r | Азимут φ
+Write the place of one drone in three ways. Switch the system and the surfaces around it change: planes, a cylinder, a sphere and a cone.
+Cartesian coordinates, cylindrical coordinates, spherical coordinates, azimuth, polar angle
+From cylindrical coordinates | From spherical coordinates | The other way round
+Distance r | Azimuth φ
+@19.18
+Параллельный перенос
+Поставьте контейнер краном на грузовик. Все его точки сдвигаются на один и тот же вектор: ни поворота, ни растяжения.
+параллельный перенос, вектор, сдвиг, кран, контейнер
+Каждая точка сдвигается на один вектор | В координатах | Порядок переносов не важен
+a₁ — сдвиг вдоль x | a₂ — сдвиг вдоль y
+Put a container on a lorry with a crane. All its points move by the same vector: no turning and no stretching.
+translation, vector, shift, crane, container
+Every point moves by the same vector | In coordinates | The order of translations does not matter
+a₁, shift along x | a₂, shift along y
+@19.19
+Поворот вокруг оси
+Вращайте цветной кубик вокруг трёх разных осей. Найдите углы, при которых он совпадает со своим начальным положением.
+поворот, ось вращения, ось симметрии, формула Родрига, куб
+Формула Родрига | Ось симметрии порядка m | Куб можно положить 24 способами
+Угол поворота φ | Вид оси
+Turn a coloured cube about three different axes. Find the angles at which it falls exactly on its starting position.
+rotation, axis, symmetry axis, Rodrigues formula, cube
+Rodrigues' formula | Symmetry axis of order m | A cube can be placed in 24 ways
+Angle of rotation φ | Type of axis
+@19.20
+Гомотетия и подобие
+Увеличивайте, уменьшайте или переворачивайте домик вдоль лучей из центра. Длины меняются в k раз, площади в k², объёмы в k³.
+гомотетия, подобие, коэффициент, масштаб, макет, подобные тела
+Определение гомотетии | Отношение площадей и объёмов | Образ по другую сторону центра
+Коэффициент k | Расстояние тела от центра
+Enlarge, shrink or flip a little house along rays from a centre. Lengths change k times, areas k² times and volumes k³ times.
+homothety, similarity, ratio, scale, model, similar solids
+Definition of a homothety | Ratio of areas and volumes | The image is on the other side of the centre
+Ratio k | Distance of the solid from the centre
+@19.21
+Аксонометрическая и перспективная проекции
+Обведите камеру вокруг домика: чертёж на доске меняется сразу. Сравните параллельные лучи и вид глазами.
+аксонометрия, изометрия, перспектива, проекция, чертёж, точка схода
+Искажения в прямоугольной аксонометрии | Изометрия | В перспективе близкое крупнее
+Азимут глаза φ | Угол высоты глаза
+Move the camera around a little house: its drawing on the board changes at once. Compare parallel rays with what the eye sees.
+axonometry, isometric view, perspective, projection, drawing, vanishing point
+Foreshortening in orthographic axonometry | Isometric view | In perspective near things are larger
+Azimuth of the eye φ | Elevation angle of the eye
+@19.22
+Геометрия теней
+Узнайте высоту минарета, не поднимаясь на него: достаточно сравнить тени палки и минарета. А при фонаре тени растут иначе.
+тень, подобные треугольники, Фалес, минарет, высота солнца, фонарь
+Солнечные тени: подобные треугольники | При высоте солнца φ | Тень под фонарём
+Высота солнца φ | Высота минарета H
+Find the height of a minaret without climbing it: just compare its shadow with that of a stick. Under a street lamp shadows grow differently.
+shadow, similar triangles, Thales, minaret, sun elevation, lamp
+Sun shadows: similar triangles | For a sun elevation φ | Shadow under a lamp
+Elevation of the sun φ | Height of the minaret H
+@19.23
+Архимедовы тела
+Вращайте диск и переберите 13 полуправильных тел, раскрывая их грани, как цветок. Одно из них — футбольный мяч.
+архимедовы тела, полуправильный многогранник, футбольный мяч, кубооктаэдр, фуллерен
+Теорема Эйлера верна и здесь | Сумма углов при вершине | 90 рёбер футбольного мяча
+Архимедово тело | Раздвинуть грани
+Turn the dial through the 13 semiregular solids and open their faces like a flower. One of them is a football.
+Archimedean solids, semiregular polyhedron, football, cuboctahedron, fullerene
+Euler's formula holds here too | Sum of the angles at a vertex | The 90 edges of a football
+Archimedean solid | Pull the faces apart
+@19.24
+Каталановы тела и двойственные многогранники
+Поставьте вершину над каждой гранью архимедова тела: получится новое, двойственное тело. Подберите размер, чтобы рёбра пересеклись точно под прямым углом.
+каталановы тела, двойственный многогранник, ромбододекаэдр, гранат, пчелиные соты
+Грани и вершины меняются местами | Расстояния до грани и до двойственной вершины | Двойственное к двойственному — само тело
+Архимедово тело | Размер двойственного тела
+Put a vertex over every face of an Archimedean solid and you get a new solid, its dual. Match the size so that the edges cross exactly at right angles.
+Catalan solids, dual polyhedron, rhombic dodecahedron, garnet, honeycomb
+Faces and vertices swap places | Distances to a face and to the dual vertex | The dual of the dual is the solid itself
+Archimedean solid | Size of the dual solid
+@19.25
+Тела Кеплера — Пуансо
+Соберите звёздчатое тело грань за гранью. Пятиконечные звёзды пересекают друг друга, но тело всё равно выходит правильным.
+тела Кеплера-Пуансо, звёздчатый многогранник, пентаграмма, плотность, правильный
+Обозначения четырёх тел | У двух тел число Эйлера не равно 2 | Формула Кэли, D — плотность
+Звёздчатое тело | Число поставленных граней
+Build a star solid face by face. The five-pointed stars pass through each other, yet the solid comes out regular.
+Kepler-Poinsot polyhedra, star polyhedron, pentagram, density, regular
+Symbols of the four solids | For two of them the Euler number is not 2 | Cayley's formula, D is the density
+Star solid | Number of faces placed

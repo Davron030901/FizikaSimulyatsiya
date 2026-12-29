@@ -4047,3 +4047,336 @@ oldidan¦спереди¦front
 yonidan¦сбоку¦side
 yuqoridan¦сверху¦top
 Eni b¦Ширина b¦Width b
+Uchini kesish¦Срезать верхушку¦Cut off the tip
+Kesim asosga parallel. Piramidaning asosi — tomoni a va b bo‘lgan kvadrat, konusniki — diametri a va b bo‘lgan doira.¦Сечение параллельно основанию. У пирамиды основания — квадраты со сторонами a и b, у конуса — круги диаметром a и b.¦The cut is parallel to the base. The pyramid has square bases with sides a and b, the cone has round ones with diameters a and b.
+Pastki asos yuzi S₁¦Площадь нижнего основания S₁¦Lower base area S₁
+Ustki asos yuzi S₂¦Площадь верхнего основания S₂¦Upper base area S₂
+To‘liq jism balandligi¦Высота полного тела¦Height of the full solid
+Kesik jism balandligi h¦Высота усечённого тела h¦Height of the frustum h
+Jism (1 — piramida, 2 — konus)¦Тело (1 — пирамида, 2 — конус)¦Solid (1 — pyramid, 2 — cone)
+kesik piramida¦усечённая пирамида¦pyramid frustum
+qizil sharchani suring: pastki o‘lcham a¦двигайте красный шарик: нижний размер a¦move the red ball: lower size a
+yashil sharchani suring: ustki o‘lcham b¦двигайте зелёный шарик: верхний размер b¦move the green ball: upper size b
+Taxlamni surish¦Сдвинуть стопку¦Push the stack
+Taxlam yonga siljiydi, har bir qatlam gorizontal qoladi. Asosning yuzi 4 dm².¦Стопка сдвигается вбок, каждый слой остаётся горизонтальным. Площадь основания 4 дм².¦The stack is pushed sideways and every layer stays level. The base area is 4 dm².
+Yon qirra uzunligi¦Длина бокового ребра¦Length of the lateral edge
+Yon qirraning asosga og‘ishi¦Наклон бокового ребра к основанию¦Tilt of the lateral edge to the base
+Yon sirt yuzi (prizma)¦Боковая поверхность (призма)¦Lateral surface (prism)
+Jism (1 — prizma, 2 — silindr)¦Тело (1 — призма, 2 — цилиндр)¦Solid (1 — prism, 2 — cylinder)
+kartalar¦карты¦cards
+sariq sharchani yonga suring: taxlamni qiyshaytiring¦двигайте жёлтый шарик вбок: наклоните стопку¦move the yellow ball sideways: lean the stack
+Jismni tanlash¦Выбрать тело¦Choose a solid
+Har bir jismning barcha yoqlari bir xil muntazam ko‘pburchak, har bir uchda bir xil sondagi yoq uchrashadi.¦У каждого тела все грани — одинаковые правильные многоугольники, а в каждой вершине сходится одинаковое число граней.¦Every solid has identical regular faces, and the same number of them meets at each vertex.
+Bir uchdagi yassi burchaklar yig‘indisi¦Сумма плоских углов при вершине¦Sum of the plane angles at a vertex
+Yoqlarni ajratish¦Раздвинуть грани¦Pull the faces apart
+dodekaedr¦додекаэдр¦dodecahedron
+ikosaedr¦икосаэдр¦icosahedron
+F = {f}, E = {e}, V = {v}¦F = {f}, E = {e}, V = {v}¦F = {f}, E = {e}, V = {v}
+sariq uchini torting: qirra a¦тяните жёлтую вершину: ребро a¦pull the yellow vertex: edge a
+binafsha sharchani torting: yoqlarni ajrating¦тяните фиолетовый шарик: раздвиньте грани¦pull the violet ball: pull the faces apart
+Burchakni kesish¦Срезать угол¦Cut a corner
+Jism qavariq, faqat burchaklari kesiladi. «Rom»da teshik bor, shuning uchun u istisno.¦Тело выпуклое, срезаются только углы. В «раме» есть отверстие, поэтому она исключение.¦The solid is convex and only its corners are cut. The “frame” has a hole, so it is the exception.
+Eyler soni V − E + F¦Число Эйлера V − E + F¦Euler number V − E + F
+rom¦рама¦frame
+pichoqni bosing yoki torting: burchaklarni kesing¦нажимайте или тяните нож: срезайте углы¦press or pull the knife: cut the corners
+Tarvuzni kesish¦Разрезать арбуз¦Cut the watermelon
+Kesimlar bir-biriga parallel. Segment va sektor ustki qutbdan boshlab o‘lchanadi, qatlam esa markazdan d balandlikda boshlanadi.¦Сечения параллельны. Сегмент и сектор отмеряют от верхнего полюса, а слой начинается на высоте d над центром.¦The cuts are parallel. The cap and the sector are measured from the top pole, and the slice starts at a height d above the centre.
+V_seg = πh²(3R − h)/3; V_sek = 2πR²h/3; S = 2πRh¦V_сег = πh²(3R − h)/3; V_сек = 2πR²h/3; S = 2πRh¦V_cap = πh²(3R − h)/3; V_sec = 2πR²h/3; S = 2πRh
+Bo‘lak hajmi¦Объём части¦Volume of the piece
+Sferik qismining yuzi 2πRh¦Площадь сферической части 2πRh¦Area of the spherical part 2πRh
+Shar hajmining ulushi¦Доля объёма шара¦Share of the ball's volume
+Kesim radiusi¦Радиус сечения¦Radius of the section
+Bo‘lak (1 — segment, 2 — qatlam, 3 — sektor)¦Часть (1 — сегмент, 2 — слой, 3 — сектор)¦Piece (1 — cap, 2 — slice, 3 — sector)
+Qatlam ostining balandligi d¦Высота низа слоя d¦Height of the bottom of the slice d
+segment¦сегмент¦cap
+qatlam¦слой¦slice
+sektor¦сектор¦sector
+bo‘lak shardan chiqib ketdi¦часть выходит за пределы шара¦the piece goes beyond the ball
+ko‘k sharchani torting: bo‘lak balandligi h¦тяните синий шарик: высота части h¦pull the blue ball: height of the piece h
+qizil sharchani suring: shar radiusi R¦двигайте красный шарик: радиус шара R¦move the red ball: radius of the ball R
+yashil sharchani ko‘taring: qatlam osti d¦поднимите зелёный шарик: низ слоя d¦lift the green ball: bottom of the slice d
+Ponchik yasash¦Сделать пончик¦Make a doughnut
+Tor o‘zini kesmaydi: R ≥ r.¦Тор не пересекает сам себя: R ≥ r.¦The torus does not cross itself: R ≥ r.
+Naycha markazining yo‘li 2πR¦Путь центра трубки 2πR¦Path of the tube centre 2πR
+Ichki teshik diametri¦Диаметр отверстия¦Diameter of the hole
+Tashqi diametr¦Наружный диаметр¦Outer diameter
+To‘g‘rilash¦Распрямление¦Straightening
+R ≥ r bo‘lsin¦нужно R ≥ r¦R ≥ r is needed
+sariq sharchani suring: halqa radiusi R¦двигайте жёлтый шарик: радиус кольца R¦move the yellow ball: radius of the ring R
+qizil sharchani ko‘taring: naycha radiusi r¦поднимите красный шарик: радиус трубки r¦lift the red ball: radius of the tube r
+binafsha uchidan torting: halqani to‘g‘rilang¦тяните за фиолетовый конец: распрямите кольцо¦pull the violet end: straighten the ring
+Konusni kesish¦Рассечь конус¦Cut the cone
+Konus ikki tomonga cheksiz davom etadi. φ — tekislikning asosga og‘ishi, α — o‘q bilan yasovchi orasidagi burchak.¦Конус бесконечен в обе стороны. φ — наклон плоскости к основанию, α — угол между осью и образующей.¦The cone is infinite both ways. φ is the tilt of the plane to the base and α the angle between the axis and a generator.
+Ekssentrisitet e¦Эксцентриситет e¦Eccentricity e
+Chiziq turi (1 — aylana, 2 — ellips, 3 — parabola, 4 — giperbola)¦Вид линии (1 — окружность, 2 — эллипс, 3 — парабола, 4 — гипербола)¦Type of curve (1 — circle, 2 — ellipse, 3 — parabola, 4 — hyperbola)
+Uchigacha masofa d¦Расстояние до вершины d¦Distance to the apex d
+Katta yarim o‘q¦Большая полуось¦Semi-major axis
+Konusning yarim burchagi α¦Половина угла конуса α¦Half-angle of the cone α
+parabola¦парабола¦parabola
+qizil sharchani aylantiring: tekislikni qiyalating¦вращайте красный шарик: наклоните плоскость¦turn the red ball: tilt the plane
+ko‘k sharchani ko‘taring: tekislikni uchidan uzoqlashtiring¦поднимите синий шарик: отодвиньте плоскость от вершины¦lift the blue ball: move the plane away from the apex
+yashil sharchani suring: konus kengligi α¦двигайте зелёный шарик: ширина конуса α¦move the green ball: width of the cone α
+Pishloqni kesish¦Разрезать сыр¦Cut the cheese
+Jism radiusi 1 bo‘lgan sharga ichki chizilgan. d — tekislikning markazdan masofasi.¦Тело вписано в шар радиуса 1. d — расстояние плоскости от центра.¦The solid is inscribed in a ball of radius 1. d is the distance of the plane from the centre.
+kesim tomonlari ≤ yoqlar soni¦стороны сечения ≤ число граней¦sides of the section ≤ number of faces
+Kesim tomonlari soni¦Число сторон сечения¦Number of sides of the section
+Kesim perimetri¦Периметр сечения¦Perimeter of the section
+Pastki bo‘lak ulushi¦Доля нижней части¦Share of the lower part
+Eng uzun va eng qisqa tomon nisbati¦Отношение самой длинной стороны к самой короткой¦Ratio of the longest to the shortest side
+Tekislikning aylanishi¦Поворот плоскости¦Rotation of the plane
+Jism (1 — kub, 2 — tetraedr, 3 — oktaedr, 4 — piramida)¦Тело (1 — куб, 2 — тетраэдр, 3 — октаэдр, 4 — пирамида)¦Solid (1 — cube, 2 — tetrahedron, 3 — octahedron, 4 — pyramid)
+kesim: {} tomonli¦сторон в сечении: {}¦sides of the section: {}
+kesishmaydi¦не пересекает¦no crossing
+ko‘k sharchani ko‘taring: tekislikni suring¦поднимите синий шарик: сдвиньте плоскость¦lift the blue ball: move the plane
+sariq sharchani torting: tekislikni qiyalating¦тяните жёлтый шарик: наклоните плоскость¦pull the yellow ball: tilt the plane
+yashil sharchani suring: tekislikni aylantiring¦двигайте зелёный шарик: поверните плоскость¦move the green ball: turn the plane
+Ko‘prikni burish¦Повернуть мост¦Turn the bridge
+Ikkala yo‘l to‘g‘ri va gorizontal. Yo‘l qalinligi hisobga olinmagan.¦Обе дороги прямые и горизонтальные. Толщина дороги не учитывается.¦Both roads are straight and level. The thickness of the road is ignored.
+Joylashuvi (0 — ustma-ust, 1 — kesishadi, 2 — parallel, 3 — ayqash)¦Расположение (0 — совпадают, 1 — пересекаются, 2 — параллельны, 3 — скрещиваются)¦Position (0 — coincide, 1 — intersect, 2 — parallel, 3 — skew)
+Chiziqlar orasidagi burchak¦Угол между прямыми¦Angle between the lines
+Eng qisqa masofa¦Кратчайшее расстояние¦Shortest distance
+Umumiy tekislik bormi? (1 — ha, 0 — yo‘q)¦Есть общая плоскость? (1 — да, 0 — нет)¦Is there a common plane? (1 — yes, 0 — no)
+Ko‘prikning yonga siljishi¦Сдвиг моста вбок¦Sideways shift of the bridge
+ustma-ust¦совпадают¦coincide
+kesishadi¦пересекаются¦intersect
+parallel¦параллельны¦parallel
+ayqash¦скрещиваются¦skew
+sariq sharchani aylantiring: ko‘prik burchagi¦вращайте жёлтый шарик: угол моста¦turn the yellow ball: angle of the bridge
+ko‘k sharchani ko‘taring: ko‘prik balandligi¦поднимите синий шарик: высота моста¦lift the blue ball: height of the bridge
+yashil sharchani suring: ko‘prikni yonga suring¦двигайте зелёный шарик: сдвиньте мост вбок¦move the green ball: shift the bridge sideways
+Burchakni o‘lchash¦Измерить угол¦Measure the angle
+Noutbukning ikki qismi — ikkita yarim tekislik, oshiq-moshig‘i — umumiy qirra c.¦Две части ноутбука — две полуплоскости, петля — общее ребро c.¦The two parts of the laptop are two half-planes and the hinge is their common edge c.
+Ikki yoqli burchak φ¦Двугранный угол φ¦Dihedral angle φ
+Transportir ko‘rsatgan burchak¦Угол, показанный транспортиром¦Angle shown by the protractor
+A nuqtadan stolgacha masofa¦Расстояние от точки A до стола¦Distance from A to the table
+A nuqta proyeksiyasining qirradan masofasi¦Расстояние проекции точки A от ребра¦Distance of the projection of A from the edge
+O‘lchash xatosi¦Ошибка измерения¦Error of the measurement
+Transportirning qiyshayishi¦Перекос транспортира¦Slant of the protractor
+sariq burchakni torting: noutbukni oching¦тяните жёлтый угол: откройте ноутбук¦pull the yellow corner: open the laptop
+qizil A nuqtani suring: qirradan masofa¦двигайте красную точку A: расстояние от ребра¦move the red point A: distance from the edge
+yashil sharchani suring: transportirni qiyshaytiring¦двигайте зелёный шарик: перекосите транспортир¦move the green ball: slant the protractor
+Varrakni uchirish¦Запустить змея¦Fly the kite
+Ip tarang va to‘g‘ri. Quyosh tik tepada, shuning uchun soya — varrakning yerdagi proyeksiyasi.¦Нить натянута и прямая. Солнце точно над головой, поэтому тень — проекция змея на землю.¦The string is taut and straight. The sun is straight overhead, so the shadow is the projection of the kite on the ground.
+Ip va yer orasidagi burchak φ¦Угол между нитью и землёй φ¦Angle between the string and the ground φ
+Ip uzunligi l¦Длина нити l¦Length of the string l
+Proyeksiya uzunligi¦Длина проекции¦Length of the projection
+Ip va yo‘lak orasidagi burchak θ¦Угол между нитью и дорожкой θ¦Angle between the string and the path θ
+Yo‘lakning proyeksiyadan og‘ishi ψ¦Отклонение дорожки от проекции ψ¦Turn of the path from the projection ψ
+varrakni ko‘taring: balandlik h¦поднимите змея: высота h¦raise the kite: height h
+soyani suring: gorizontal masofa¦двигайте тень: расстояние по горизонтали¦move the shadow: horizontal distance
+yashil sharchani aylantiring: yo‘lak yo‘nalishi¦вращайте зелёный шарик: направление дорожки¦turn the green ball: direction of the path
+Dronni ko‘tarish¦Поднять дрон¦Raise the drone
+Tom qiyaligi — koordinatalar boshidan o‘tuvchi tekislik. Qiya nur tomning tepasidagi nuqtaga boradi.¦Скат крыши — плоскость через начало координат. Наклонный луч идёт к верхней точке крыши.¦The slope of the roof is a plane through the origin. The oblique ray goes to a point at the top of the roof.
+Tekislikkacha masofa ρ¦Расстояние до плоскости ρ¦Distance to the plane ρ
+Tik pastga masofa¦Расстояние отвесно вниз¦Distance straight down
+Tepa nuqtagacha qiya masofa¦Наклонное расстояние до верхней точки¦Oblique distance to the top point
+Perpendikulyar asosining balandligi¦Высота основания перпендикуляра¦Height of the foot of the perpendicular
+Dronning x koordinatasi¦Координата x дрона¦x coordinate of the drone
+dronni suring: x va balandlik¦двигайте дрон: x и высота¦move the drone: x and height
+tom chetini ko‘taring: qiyalik¦поднимите край крыши: наклон¦lift the edge of the roof: slope
+Tirgakni surish¦Двигать распорку¦Slide the strut
+Quvurlar to‘g‘ri va juda uzun. Tirgakning uchlari quvurlar bo‘ylab sirpanadi.¦Трубы прямые и очень длинные. Концы распорки скользят вдоль труб.¦The pipes are straight and very long. The ends of the strut slide along them.
+Tirgak uzunligi AB¦Длина распорки AB¦Length of the strut AB
+Eng qisqa masofa ρ¦Кратчайшее расстояние ρ¦Shortest distance ρ
+Ortiqcha uzunlik¦Лишняя длина¦Extra length
+Tirgak va a quvur orasidagi burchak¦Угол между распоркой и трубой a¦Angle between the strut and the pipe a
+Tirgak va b quvur orasidagi burchak¦Угол между распоркой и трубой b¦Angle between the strut and the pipe b
+Quvurlar orasidagi burchak¦Угол между трубами¦Angle between the pipes
+b quvurning balandligi¦Высота трубы b¦Height of the pipe b
+eng qisqa: {} m¦самое короткое: {} м¦shortest: {} m
+qizil quvur bo‘ylab tirgak uchini suring¦двигайте конец распорки вдоль красной трубы¦slide the end of the strut along the red pipe
+ko‘k quvur bo‘ylab tirgak uchini suring¦двигайте конец распорки вдоль синей трубы¦slide the end of the strut along the blue pipe
+ko‘k quvurni ko‘taring: balandlik¦поднимите синюю трубу: высота¦raise the blue pipe: height
+ko‘k quvurni aylantiring: burchak¦поверните синюю трубу: угол¦turn the blue pipe: angle
+a = 4 va b = 2 dan boshlab ko‘ring.¦Начните с a = 4 и b = 2.¦Start with a = 4 and b = 2.
+b a ning yarmi bo‘lsa, to‘liq balandlik h dan ikki marta katta.¦Если b — половина a, полная высота вдвое больше h.¦If b is half of a, the full height is twice h.
+Siljish balandlikka teng bo‘lsin.¦Сдвиг должен равняться высоте.¦The shift must equal the height.
+Hajm 8 bo‘lishi uchun h = 2 kerak, keyin Pifagorni qo‘llang.¦Для объёма 8 нужно h = 2, дальше примените теорему Пифагора.¦A volume of 8 needs h = 2, then use Pythagoras.
+Yigirma yoqli jismning qirrasini 2 dm qiling.¦Сделайте ребро двадцатигранника 2 дм.¦Make the edge of the twenty-faced solid 2 dm.
+324° = 3 · 108°, bu muntazam beshburchak burchagi.¦324° = 3 · 108°, это угол правильного пятиугольника.¦324° = 3 · 108°, the angle of a regular pentagon.
+Kubda 8 ta burchak bor.¦У куба 8 углов.¦A cube has 8 corners.
+Unda teshik bo‘lishi kerak.¦В нём должно быть отверстие.¦It must have a hole.
+Segment balandligi radiusga teng bo‘lsin.¦Высота сегмента должна равняться радиусу.¦The height of the cap must equal the radius.
+Sektor ulushi h/2R ga teng.¦Доля сектора равна h/2R.¦The share of a sector is h/2R.
+R va r ayirmasi 1.5 bo‘lsin.¦Разность R и r должна быть 1.5.¦The difference of R and r must be 1.5.
+Uzunlik 2πR ga teng.¦Длина равна 2πR.¦The length equals 2πR.
+Tekislik yasovchiga parallel bo‘lsin: φ = 90° − α.¦Плоскость должна быть параллельна образующей: φ = 90° − α.¦The plane must be parallel to a generator: φ = 90° − α.
+α = 45° bo‘lsa, aylana radiusi d ga teng.¦При α = 45° радиус окружности равен d.¦At α = 45° the radius of the circle equals d.
+Tekislikni markazga yaqinlashtiring va 55° atrofida qiyalating.¦Приблизьте плоскость к центру и наклоните примерно на 55°.¦Move the plane near the centre and tilt it by about 55°.
+Tekislik ikki ayqash qirraga parallel va markazdan o‘tsin: θ = 0°.¦Плоскость должна быть параллельна двум скрещивающимся рёбрам и пройти через центр: θ = 0°.¦The plane must be parallel to two skew edges and pass through the centre: θ = 0°.
+Balandlik nol, burchak esa noldan katta bo‘lsin.¦Высота ноль, а угол больше нуля.¦The height is zero and the angle more than zero.
+Balandlik 3 va siljish 4 yoki aksincha: 3, 4, 5 uchburchagi.¦Высота 3 и сдвиг 4 или наоборот: треугольник 3, 4, 5.¦Height 3 and shift 4 or the other way round: the 3, 4, 5 triangle.
+Transportir nurlarini qirraga tik qiling.¦Поставьте лучи транспортира перпендикулярно ребру.¦Set the rays of the protractor perpendicular to the edge.
+sin 150° = 0.5.¦sin 150° = 0.5.¦sin 150° = 0.5.
+Balandlik va gorizontal masofa teng bo‘lsin.¦Высота и горизонтальное расстояние должны быть равны.¦The height and the horizontal distance must be equal.
+15, 20, 25 — Pifagor uchligi.¦15, 20, 25 — пифагорова тройка.¦15, 20, 25 is a Pythagorean triple.
+Tekis tomda masofa balandlikka teng.¦Над плоской крышей расстояние равно высоте.¦Over a flat roof the distance equals the height.
+Dronni tomning pastki tomoniga suring va x, z ni birga tanlang.¦Сдвиньте дрон к нижнему краю крыши и подберите x и z вместе.¦Move the drone towards the lower side of the roof and choose x and z together.
+Ikkala burchak ham 90° ga yaqinlashsin.¦Оба угла должны приблизиться к 90°.¦Both angles must approach 90°.
+Uchlarni eng yaqin joydan 2 m dan uzoqlashtiring.¦Отодвиньте концы на 2 м от места сближения.¦Move the ends 2 m away from the closest place.
+V = S_asos·h¦V = S_осн·h¦V = S_base·h
+Sirt yuzi S¦Площадь поверхности S¦Surface area S
+Sharni puflash¦Надуть шар¦Inflate the ball
+Shar va ko‘pyoq markazi bitta. Ko‘pyoq muntazam.¦У шара и многогранника общий центр. Многогранник правильный.¦The ball and the polyhedron share a centre. The polyhedron is regular.
+Ichki chizilgan shar radiusi¦Радиус вписанного шара¦Radius of the inscribed ball
+Tashqi chizilgan shar radiusi¦Радиус описанного шара¦Radius of the circumscribed ball
+Qirralarga urinuvchi shar radiusi¦Радиус шара, касающегося рёбер¦Radius of the ball touching the edges
+Ko‘pyoq hajmi¦Объём многогранника¦Volume of the polyhedron
+Shar hajmi¦Объём шара¦Volume of the ball
+Ko‘pyoq (1–5)¦Многогранник (1–5)¦Polyhedron (1–5)
+shar ichkarida¦шар внутри¦the ball is inside
+ichki chizilgan!¦вписан!¦inscribed!
+shar yoqlarni teshib chiqdi¦шар вышел сквозь грани¦the ball has broken through the faces
+tashqi chizilgan!¦описан!¦circumscribed!
+shar tashqarida¦шар снаружи¦the ball is outside
+sariq sharchani torting: shar radiusi¦тяните жёлтый шарик: радиус шара¦pull the yellow ball: radius of the ball
+qizil uchini torting: ko‘pyoq qirrasi a¦тяните красную вершину: ребро многогранника a¦pull the red vertex: edge of the polyhedron a
+Kesimni surish¦Двигать сечение¦Move the section
+Ikkala jism bitta stolda turibdi va balandliklari teng.¦Оба тела стоят на одном столе, и высоты у них равны.¦Both solids stand on the same table and have equal heights.
+Chap jism kesimi yuzi S₁¦Площадь сечения левого тела S₁¦Section area of the left solid S₁
+O‘ng jism kesimi yuzi S₂¦Площадь сечения правого тела S₂¦Section area of the right solid S₂
+Kesim balandligi¦Высота сечения¦Height of the section
+Har bir jismning hajmi¦Объём каждого тела¦Volume of each solid
+Yarim sharning silindrga nisbati¦Отношение полушара к цилиндру¦Ratio of the hemisphere to the cylinder
+Juftlik (1 — yarim shar, 2 — tangalar)¦Пара (1 — полушар, 2 — монеты)¦Pair (1 — hemisphere, 2 — coins)
+yarim shar¦полушар¦hemisphere
+ko‘k sharchani ko‘taring: kesim balandligi¦поднимите синий шарик: высота сечения¦lift the blue ball: height of the section
+qizil sharchani suring: radius va balandlik¦двигайте красный шарик: радиус и высота¦move the red ball: radius and height
+Ko‘za yasash¦Сделать кувшин¦Make a jar
+Devor qalinligi hisobga olinmagan. Yon chiziq uchta radiusdan silliq o‘tadi, balandlik 4 dm.¦Толщина стенки не учитывается. Профиль плавно проходит через три радиуса, высота 4 дм.¦The thickness of the wall is ignored. The profile passes smoothly through three radii and the height is 4 dm.
+Eng katta radius¦Наибольший радиус¦Largest radius
+Og‘iz radiusi¦Радиус горла¦Radius of the mouth
+Burilish¦Поворот¦Turn
+qizil sharchani suring: tag radiusi¦двигайте красный шарик: радиус дна¦move the red ball: radius of the bottom
+yashil sharchani suring: qorin radiusi¦двигайте зелёный шарик: радиус середины¦move the green ball: radius of the middle
+ko‘k sharchani suring: og‘iz radiusi¦двигайте синий шарик: радиус горла¦move the blue ball: radius of the mouth
+binafsha sharchani aylantiring: burilish burchagi¦вращайте фиолетовый шарик: угол поворота¦turn the violet ball: angle of the turn
+Dronni topish¦Найти дрон¦Find the drone
+φ x o‘qidan, θ esa z o‘qidan hisoblanadi.¦φ отсчитывается от оси x, а θ — от оси z.¦φ is measured from the x axis and θ from the z axis.
+Silindrik radius ρ¦Цилиндрический радиус ρ¦Cylindrical radius ρ
+Qutb burchagi θ¦Полярный угол θ¦Polar angle θ
+Sistema (1 — dekart, 2 — silindrik, 3 — sferik)¦Система (1 — декартова, 2 — цилиндрическая, 3 — сферическая)¦System (1 — Cartesian, 2 — cylindrical, 3 — spherical)
+dekart¦декартова¦Cartesian
+sariq sharchani torting: r masofa¦тяните жёлтый шарик: расстояние r¦pull the yellow ball: distance r
+binafsha sharchani aylantiring: θ burchak¦вращайте фиолетовый шарик: угол θ¦turn the violet ball: angle θ
+Kranni yurgizish¦Включить кран¦Run the crane
+Yuk faqat siljiydi: burilmaydi va o‘lchami o‘zgarmaydi.¦Груз только сдвигается: не поворачивается и не меняет размер.¦The load only shifts: it does not turn or change its size.
+Ko‘chirish vektori uzunligi |a|¦Длина вектора переноса |a|¦Length of the translation vector |a|
+Yukning yangi x koordinatasi¦Новая координата x груза¦New x coordinate of the load
+Yukning yangi y koordinatasi¦Новая координата y груза¦New y coordinate of the load
+Yukning yangi balandligi¦Новая высота груза¦New height of the load
+Yuk hajmining o‘zgarishi¦Изменение объёма груза¦Change in the volume of the load
+a₃ — yuqoriga¦a₃ — вверх¦a₃, upwards
+yukni suring: a₁ va a₂¦двигайте груз: a₁ и a₂¦move the load: a₁ and a₂
+ko‘k sharchani ko‘taring: a₃¦поднимите синий шарик: a₃¦lift the blue ball: a₃
+Kubni burish¦Повернуть куб¦Turn the cube
+O‘q kub markazidan o‘tadi. Burilish o‘q uchidan qaraganda soat miliga teskari.¦Ось проходит через центр куба. Если смотреть с конца оси, поворот идёт против часовой стрелки.¦The axis passes through the centre of the cube. Seen from its tip, the turn is anticlockwise.
+O‘qning tartibi¦Порядок оси¦Order of the axis
+O‘qdan eng uzoq uchning yo‘li¦Путь вершины, самой далёкой от оси¦Path of the vertex farthest from the axis
+yoqlar o‘rtasi¦центры граней¦face centres
+diagonal¦диагональ¦diagonal
+qirralar o‘rtasi¦середины рёбер¦edge midpoints
+ustma-ust tushdi!¦совпало!¦it matches!
+sariq sharchani aylantiring: burilish burchagi φ¦вращайте жёлтый шарик: угол поворота φ¦turn the yellow ball: angle of rotation φ
+Uychani kattalashtirish¦Увеличить домик¦Enlarge the house
+O — gomotetiya markazi. k manfiy bo‘lsa, jism markazning narigi tomoniga ag‘darilib o‘tadi.¦O — центр гомотетии. При отрицательном k тело переходит на другую сторону центра и переворачивается.¦O is the centre of the homothety. For a negative k the solid goes to the other side of the centre and is flipped.
+O‘xshashlik koeffitsienti |k|¦Коэффициент подобия |k|¦Similarity ratio |k|
+Yuzlar nisbati k²¦Отношение площадей k²¦Ratio of areas k²
+Hajmlar nisbati |k|³¦Отношение объёмов |k|³¦Ratio of volumes |k|³
+Tasvirning markazdan masofasi¦Расстояние образа от центра¦Distance of the image from the centre
+sariq sharchani torting: koeffitsient k¦тяните жёлтый шарик: коэффициент k¦pull the yellow ball: ratio k
+ko‘k sharchani suring: jismning markazdan masofasi¦двигайте синий шарик: расстояние тела от центра¦move the blue ball: distance of the solid from the centre
+Kamerani yurgizish¦Двигать камеру¦Move the camera
+Parallel proyeksiyada nurlar ekranga tik, perspektivada esa bitta nuqtada — ko‘zda uchrashadi.¦В параллельной проекции лучи перпендикулярны экрану, а в перспективе сходятся в одной точке — в глазу.¦In parallel projection the rays are perpendicular to the screen, in perspective they meet at one point, the eye.
+k_x² + k_y² + k_z² = 2 (parallel); m = d/(d − w)¦k_x² + k_y² + k_z² = 2 (параллельная); m = d/(d − w)¦k_x² + k_y² + k_z² = 2 (parallel); m = d/(d − w)
+x o‘qi bo‘yicha qisqarish¦Искажение по оси x¦Foreshortening along x
+y o‘qi bo‘yicha qisqarish¦Искажение по оси y¦Foreshortening along y
+z o‘qi bo‘yicha qisqarish¦Искажение по оси z¦Foreshortening along z
+Yaqin va uzoq qirra nisbati¦Отношение ближнего ребра к дальнему¦Ratio of the near edge to the far one
+Proyeksiya (1 — parallel, 2 — perspektiva)¦Проекция (1 — параллельная, 2 — перспектива)¦Projection (1 — parallel, 2 — perspective)
+Ko‘zdan jismgacha masofa¦Расстояние от глаза до тела¦Distance from the eye to the solid
+perspektiva¦перспектива¦perspective
+yashil sharchani aylantiring: ko‘zning azimuti¦вращайте зелёный шарик: азимут глаза¦turn the green ball: azimuth of the eye
+binafsha sharchani ko‘taring: ko‘zning balandligi¦поднимите фиолетовый шарик: высота глаза¦lift the violet ball: elevation of the eye
+sariq sharchani suring: ko‘zgacha masofa¦двигайте жёлтый шарик: расстояние до глаза¦move the yellow ball: distance to the eye
+Soyani o‘lchash¦Измерить тень¦Measure the shadow
+Yer tekis. Quyosh nurlari parallel, fonar nurlari esa bitta nuqtadan tarqaladi. Tayoq uzunligi 1 m, fonar balandligi 6 m.¦Земля ровная. Лучи солнца параллельны, а лучи фонаря расходятся из одной точки. Длина палки 1 м, высота фонаря 6 м.¦The ground is flat. The rays of the sun are parallel, those of the lamp spread from one point. The stick is 1 m long and the lamp 6 m high.
+Minora soyasi L¦Тень минарета L¦Shadow of the minaret L
+Tayoq soyasi l₀¦Тень палки l₀¦Shadow of the stick l₀
+H/L nisbati¦Отношение H/L¦Ratio H/L
+h₀/l₀ nisbati¦Отношение h₀/l₀¦Ratio h₀/l₀
+Soyalar bo‘yicha topilgan balandlik¦Высота, найденная по теням¦Height found from the shadows
+Yorug‘lik (1 — quyosh, 2 — fonar)¦Свет (1 — солнце, 2 — фонарь)¦Light (1 — sun, 2 — lamp)
+Fonardan masofa¦Расстояние от фонаря¦Distance from the lamp
+quyosh¦солнце¦sun
+fonar¦фонарь¦lamp
+quyoshni suring: uning balandligi φ¦двигайте солнце: его высота φ¦move the sun: its elevation φ
+minorani ko‘taring: balandlik¦поднимите минарет: высота¦raise the minaret: height
+ko‘k sharchani suring: fonardan masofa¦двигайте синий шарик: расстояние от фонаря¦move the blue ball: distance from the lamp
+Diskni burash¦Повернуть диск¦Turn the dial
+Arximed jismi¦Архимедово тело¦Archimedean solid
+Barcha qirralar teng, uchlar esa bir xil. 13 ta jism, prizma va antiprizmalar hisobga olinmagan.¦Все рёбра равны, а все вершины одинаковы. 13 тел, призмы и антипризмы не считаются.¦All edges are equal and all vertices alike. 13 solids, not counting prisms and antiprisms.
+har bir uchda bir xil tartibda muntazam ko‘pburchaklar¦в каждой вершине правильные многоугольники в одном порядке¦regular polygons in the same order at every vertex
+Yoqlar turi¦Видов граней¦Kinds of faces
+Uchburchakli yoqlar¦Треугольных граней¦Triangular faces
+Qirrasi 1 dm bo‘lgandagi hajm¦Объём при ребре 1 дм¦Volume for an edge of 1 dm
+kesik tetraedr¦усечённый тетраэдр¦truncated tetrahedron
+kesik kub¦усечённый куб¦truncated cube
+kesik oktaedr¦усечённый октаэдр¦truncated octahedron
+rombokubooktaedr¦ромбокубооктаэдр¦rhombicuboctahedron
+kesik kubooktaedr¦усечённый кубооктаэдр¦truncated cuboctahedron
+burama kub¦курносый куб¦snub cube
+ikosidodekaedr¦икосододекаэдр¦icosidodecahedron
+kesik dodekaedr¦усечённый додекаэдр¦truncated dodecahedron
+kesik ikosaedr¦усечённый икосаэдр¦truncated icosahedron
+romboikosidodekaedr¦ромбоикосододекаэдр¦rhombicosidodecahedron
+kesik ikosidodekaedr¦усечённый икосододекаэдр¦truncated icosidodecahedron
+burama dodekaedr¦курносый додекаэдр¦snub dodecahedron
+Dualni moslash¦Подогнать двойственное¦Fit the dual
+Dual jismning har bir uchi Arximed jismining bitta yog‘i ustida turadi. Ikkalasining markazi bitta.¦Каждая вершина двойственного тела стоит над одной гранью архимедова. Центр у них общий.¦Every vertex of the dual stands over one face of the Archimedean solid. They share a centre.
+Katalan jismi yoqlari F*¦Граней у каталанова тела F*¦Faces of the Catalan solid F*
+Katalan jismi uchlari V*¦Вершин у каталанова тела V*¦Vertices of the Catalan solid V*
+Katalan jismi qirralari E*¦Рёбер у каталанова тела E*¦Edges of the Catalan solid E*
+Arximed jismi uchlari V¦Вершин у архимедова тела V¦Vertices of the Archimedean solid V
+Qirralar orasidagi tirqish¦Зазор между рёбрами¦Gap between the edges
+Yoqning tomonlari soni¦Число сторон грани¦Number of sides of a face
+qirralar tik kesishdi!¦рёбра пересеклись под прямым углом!¦the edges cross at right angles!
+sariq sharchani torting: dual jism o‘lchami¦тяните жёлтый шарик: размер двойственного тела¦pull the yellow ball: size of the dual solid
+Yulduzni yig‘ish¦Собрать звезду¦Build the star
+Yoqlar bir-birini kesib o‘tadi, bunga ruxsat bor. Ichkaridagi kesishish chiziqlari qirra hisoblanmaydi.¦Грани проходят друг сквозь друга, это разрешено. Линии пересечения внутри рёбрами не считаются.¦The faces pass through each other, which is allowed. The crossing lines inside are not counted as edges.
+V − E + F = 2 yoki −6; zichlik 3 yoki 7¦V − E + F = 2 или −6; плотность 3 или 7¦V − E + F = 2 or −6; density 3 or 7
+Zichligi¦Плотность тела¦Density of the solid
+Qo‘yilgan yoqlar¦Поставлено граней¦Faces placed
+kichik yulduzli dodekaedr¦малый звёздчатый додекаэдр¦small stellated dodecahedron
+katta dodekaedr¦большой додекаэдр¦great dodecahedron
+katta yulduzli dodekaedr¦большой звёздчатый додекаэдр¦great stellated dodecahedron
+katta ikosaedr¦большой икосаэдр¦great icosahedron
+kichik yulduz¦малая звезда¦small star
+katta yulduz¦большая звезда¦great star
+sariq sharchani torting yoki bosing: yoqlarni bittadan qo‘ying¦тяните или нажимайте жёлтый шарик: ставьте грани по одной¦pull or press the yellow ball: place the faces one by one
+Kub uchun r = a/2.¦Для куба r = a/2.¦For a cube r = a/2.
+Oktaedr markazidan uchigacha a/√2.¦От центра октаэдра до вершины a/√2.¦From the centre of an octahedron to a vertex it is a/√2.
+Eng katta doira markaz orqali o‘tadi.¦Самый большой круг проходит через центр.¦The largest disc passes through the centre.
+9.42 ≈ 3π, demak R² − z² = 3.¦9.42 ≈ 3π, значит R² − z² = 3.¦9.42 ≈ 3π, so R² − z² = 3.
+Binafsha sharchani oxirigacha aylantiring.¦Поверните фиолетовый шарик до конца.¦Turn the violet ball all the way.
+Uchala radius 1 dm bo‘lsin.¦Все три радиуса должны быть 1 дм.¦All three radii must be 1 dm.
+θ = 0° bo‘lsa, nuqta z o‘qida yotadi.¦При θ = 0° точка лежит на оси z.¦At θ = 0° the point lies on the z axis.
+θ = 45° va r = 2√2 ≈ 2.8.¦θ = 45° и r = 2√2 ≈ 2.8.¦θ = 45° and r = 2√2 ≈ 2.8.
+Yuk (−2.5; −1.5; 0) nuqtadan boshlaydi: a = (4; 2; 0.5).¦Груз стартует из точки (−2.5; −1.5; 0): a = (4; 2; 0.5).¦The load starts at (−2.5; −1.5; 0): a = (4; 2; 0.5).
+1² + 2² + 2² = 3².¦1² + 2² + 2² = 3².¦1² + 2² + 2² = 3².
+4-tartibli o‘q: 360° : 4.¦Ось 4-го порядка: 360° : 4.¦Axis of order 4: 360° : 4.
+3-tartibli o‘q: 120° yoki 240°.¦Ось 3-го порядка: 120° или 240°.¦Axis of order 3: 120° or 240°.
+Qaysi sonning kubi 8 ga teng?¦Куб какого числа равен 8?¦Which number cubed gives 8?
+1.5² = 2.25, ishorasi esa manfiy.¦1.5² = 2.25, а знак отрицательный.¦1.5² = 2.25, and the sign is negative.
+Azimut 45° ga karrali, balandlik 35° bo‘lsin.¦Азимут 45° или симметричный ему, высота 35°.¦The azimuth is 45° or its mirror, the elevation 35°.
+Ko‘zni uychaga yaqinlashtiring.¦Приблизьте глаз к домику.¦Move the eye closer to the house.
+tg 45° = 1.¦tg 45° = 1.¦tan 45° = 1.
+H = 3 va d = 3 yoki H = 2 va d = 6 ni sinab ko‘ring.¦Попробуйте H = 3 и d = 3 или H = 2 и d = 6.¦Try H = 3 with d = 3 or H = 2 with d = 6.
+U kesik ikosaedr deb ataladi.¦Он называется усечённым икосаэдром.¦It is called the truncated icosahedron.
+Bu 80 ta uchburchakli burama jism.¦Это курносое тело с 80 треугольниками.¦It is the snub solid with 80 triangles.
+Bu kubooktaedrning duali, o‘lcham 1 bo‘lsin.¦Это тело, двойственное кубооктаэдру, размер должен быть 1.¦It is the dual of the cuboctahedron, and its size must be 1.
+U burama kubga dual.¦Оно двойственно курносому кубу.¦It is the dual of the snub cube.
+Bu katta yulduzli dodekaedr.¦Это большой звёздчатый додекаэдр.¦It is the great stellated dodecahedron.
+Bu katta ikosaedr.¦Это большой икосаэдр.¦It is the great icosahedron.
+silindrli¦цилиндрическая¦cylindrical
+sferali¦сферическая¦spherical
