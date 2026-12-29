@@ -168,11 +168,11 @@ Gumbaz qoplamasiga ketadigan material, sharsimon idishdagi suyuqlik miqdori, sis
       code: '19.6',
       slug: 'tor',
       order: 6,
-      titleUz: 'Tor',
-      titleEn: 'Torus',
+      titleUz: 'Tor: hajmi va yuzi',
+      titleEn: 'Torus: Volume and Surface',
       difficulty: 'ORTA',
       summary: 'Ponchikning yo‘g‘onligi va halqasini o‘zgartiring, so‘ng uni to‘g‘rilab silindrga aylantiring: hajm formulasi o‘z-o‘zidan chiqadi.',
-      keywords: ['tor', 'ponchik', 'halqa', 'Pappus-Gulden teoremasi', 'qutqaruv chambaragi', 'torus'],
+      keywords: ['tor', 'ponchik', 'halqa', 'Pappus-Gulden teoremasi', 'qutqaruv chambaragi', 'torus: volume and surface'],
       theory: `Doirani uni kesmaydigan o‘q atrofida aylantirsak, **tor** hosil bo‘ladi. Uni ikki son belgilaydi: R — o‘qdan naycha markazigacha masofa, r — naychaning radiusi. R > r bo‘lsa, o‘rtasida teshik qoladi.
 
 Torni qirqib to‘g‘rilaymiz: asosi πr², uzunligi 2πR bo‘lgan silindr chiqadi. Egilganda tashqi tomon cho‘ziladi, ichki tomon esa xuddi shuncha qisqaradi, shuning uchun hajm va sirt o‘zgarmaydi. V = 2π²Rr² va S = 4π²Rr shundan kelib chiqadi.

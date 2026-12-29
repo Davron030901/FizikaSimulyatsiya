@@ -2669,7 +2669,7 @@
       {
         "code": "19.6",
         "slug": "tor",
-        "title": "Tor",
+        "title": "Tor: hajmi va yuzi",
         "scene": "gTorus",
         "formula": "V = 2π²Rr²; S = 4π²Rr"
       },

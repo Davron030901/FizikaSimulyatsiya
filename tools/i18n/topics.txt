@@ -3668,7 +3668,7 @@ spherical cap, spherical segment, spherical sector, zone, watermelon
 Volume of a cap | Volume of a sector | Area of the spherical part
 Height of the piece h | Radius of the ball R
 @19.6
-Тор
+Тор: объём и поверхность
 Меняйте толщину и кольцо пончика, а потом распрямите его в цилиндр: формула объёма получится сама собой.
 тор, пончик, кольцо, теорема Паппа-Гульдина, спасательный круг
 Объём: площадь сечения × путь центра | Поверхность: длина окружности × путь центра | Уравнение тора

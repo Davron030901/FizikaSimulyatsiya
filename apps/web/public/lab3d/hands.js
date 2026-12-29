@@ -129,11 +129,13 @@ globalThis.PhysicsHands=class{
  near(a,q){let b=0,m=Infinity;a.pts.forEach((p,i)=>{const d=hypot(p.x-q.x,p.y-q.y);if(d<m){m=d;b=i;}});return b;}
  /** Yo'l bo'lagiga eng yaqin nuqta. Yo'l o'zini kesib o'tsa ham qiymat sakramasligi uchun hozirgi joyga yaqinlik hisobga olinadi. */
  nearest(a,q,d){const P=a.pts;if(P.length<2)return this.host.values()[a.key];let best=Infinity,v=P[0].v,at=0;if(d.i===undefined){const c=d.from[a.key];for(let i=1;i<P.length;i++)if((P[i-1].v-c)*(P[i].v-c)<=0){d.i=P[i-1].l+(P[i].l-P[i-1].l)*((c-P[i-1].v)/((P[i].v-P[i-1].v)||1));break;}}for(let i=1;i<P.length;i++){const A=P[i-1],B=P[i],dx=B.x-A.x,dy=B.y-A.y,l=dx*dx+dy*dy,t=l>1e-9?clamp(((q.x-A.x)*dx+(q.y-A.y)*dy)/l,0,1):0,s=hypot(A.x+dx*t-q.x,A.y+dy*t-q.y)+(d.i===undefined?0:abs(A.l+(B.l-A.l)*t-d.i)*.25);if(s<best){best=s;v=A.v+(B.v-A.v)*t;at=A.l+(B.l-A.l)*t;}}d.i=at;return v;}
- /** Ikki parametrli jism: ekrandagi nuqtaga Gauss–Nyuton usulida yaqinlashadi. */
+ /** Ikki parametrli jism: ekrandagi nuqtaga Gauss–Nyuton usulida yaqinlashadi. Har qadam xatoni kamaytirishi shart: sirt bukilgan joyda jism boshqa tomonga sakrab ketmaydi. */
  solve(d,q){
-  const K=d.g.keys,w=new T.Vector3(),R=K.map(k=>{const p=this.param(k);return p.max-p.min;}),at=u=>{const p={...this.host.values()};K.forEach((k,i)=>{p[k]=this.back(k,u[i],false);});this.host.pose(p);return this.screen(d.at(w));};let u=K.map(k=>this.unit(k,this.host.values()[k],false));
-  const lin=K.map((k,i)=>{const p=this.param(k);return v=>(v-p.min)/R[i];});u=K.map((k,i)=>this.unit(k,d.cur[k],false));
-  for(let n=0;n<5;n++){const s=at(u),ex=q.x-s.x,ey=q.y-s.y;if(hypot(ex,ey)<.6)break;const J=u.map((x,i)=>{const h=x>.5?-.012:.012,v=u.slice();v[i]+=h;const r=at(v);return [(r.x-s.x)/h,(r.y-s.y)/h];});let a=0,b=0,c=0,g1=0,g2=0;const j=J[0],l=J[1]||[0,0];a=j[0]*j[0]+j[1]*j[1];b=j[0]*l[0]+j[1]*l[1];c=l[0]*l[0]+l[1]*l[1];g1=j[0]*ex+j[1]*ey;g2=l[0]*ex+l[1]*ey;const m=40+.002*(a+c);a+=m;c+=m;const D=a*c-b*b;if(abs(D)<1e-9)break;const s1=clamp((g1*c-g2*b)/D,-.25,.25),s2=clamp((g2*a-g1*b)/D,-.25,.25);u=[clamp(u[0]+s1,0,1),clamp((u[1]??0)+s2,0,1)].slice(0,K.length);if(abs(s1)+abs(s2)<1e-4)break;}
+  const K=d.g.keys,w=new T.Vector3(),P=K.map(k=>this.param(k)),H=K.map((k,i)=>this.host.whole(k)?1/max(1,P[i].max-P[i].min):.012),at=u=>{const p={...this.host.values()};K.forEach((k,i)=>{p[k]=this.back(k,u[i],false);});this.host.pose(p);return this.screen(d.at(w));};
+  let u=K.map(k=>this.unit(k,d.cur[k],false)),s=at(u);const far=r=>hypot(q.x-r.x,q.y-r.y);
+  for(let n=0;n<6;n++){const e=far(s);if(e<.6)break;const J=u.map((x,i)=>{const h=x>.5?-H[i]:H[i],v=u.slice();v[i]+=h;const r=at(v);return [(r.x-s.x)/h,(r.y-s.y)/h];}),ex=q.x-s.x,ey=q.y-s.y,j=J[0],l=J[1]||[0,0];
+   let a=j[0]*j[0]+j[1]*j[1],c=l[0]*l[0]+l[1]*l[1];const b=j[0]*l[0]+j[1]*l[1],g1=j[0]*ex+j[1]*ey,g2=l[0]*ex+l[1]*ey,m=40+.002*(a+c);a+=m;c+=m;const D=a*c-b*b;if(abs(D)<1e-9)break;const s1=clamp((g1*c-g2*b)/D,-.25,.25),s2=clamp((g2*a-g1*b)/D,-.25,.25);
+   let ok=false;for(let f=1;f>.1&&!ok;f/=2){const v=[clamp(u[0]+s1*f,0,1),clamp((u[1]??0)+s2*f,0,1)].slice(0,K.length),r=at(v);if(far(r)<e-.05){u=v;s=r;ok=true;}}if(!ok)break;}
   this.host.pose(null);return Object.fromEntries(K.map((k,i)=>[k,this.back(k,u[i],false)]));
  }
  tell(q){const d=this.drag;if(!d||!d.g)return;this.host.say((d.g.pick&&d.line?d.line.fixed?[d.line.key]:[]:d.g.keys).map(k=>this.host.text(k)).join('   ')||null,q.x,q.y,false,d.touch);}

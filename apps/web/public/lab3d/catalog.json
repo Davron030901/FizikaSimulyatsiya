@@ -20949,8 +20949,8 @@
         "code": "19.6",
         "slug": "tor",
         "order": 6,
-        "titleUz": "Tor",
-        "titleEn": "Torus",
+        "titleUz": "Tor: hajmi va yuzi",
+        "titleEn": "Torus: Volume and Surface",
         "difficulty": "ORTA",
         "summary": "Ponchikning yo‘g‘onligi va halqasini o‘zgartiring, so‘ng uni to‘g‘rilab silindrga aylantiring: hajm formulasi o‘z-o‘zidan chiqadi.",
         "keywords": [
@@ -20959,7 +20959,7 @@
           "halqa",
           "Pappus-Gulden teoremasi",
           "qutqaruv chambaragi",
-          "torus"
+          "torus: volume and surface"
         ],
         "theory": "Doirani uni kesmaydigan o‘q atrofida aylantirsak, **tor** hosil bo‘ladi. Uni ikki son belgilaydi: R — o‘qdan naycha markazigacha masofa, r — naychaning radiusi. R > r bo‘lsa, o‘rtasida teshik qoladi.\n\nTorni qirqib to‘g‘rilaymiz: asosi πr², uzunligi 2πR bo‘lgan silindr chiqadi. Egilganda tashqi tomon cho‘ziladi, ichki tomon esa xuddi shuncha qisqaradi, shuning uchun hajm va sirt o‘zgarmaydi. V = 2π²Rr² va S = 4π²Rr shundan kelib chiqadi.\n\nBu **Pappus–Gulden teoremasining** bir holi: aylanma jism hajmi — shakl yuzi bilan uning og‘irlik markazi bosib o‘tgan yo‘l ko‘paytmasi. Tor topologiyada ham muhim: uning Eyler soni 0, sharda esa 2.\n\n### Hayotiy misol\nPonchik, velosiped shinasi, qutqaruv chambaragi va uzuk — torlar. Transformator o‘zaklari ham tor shaklida: magnit maydon ichida qoladi. Termoyadro reaktori — tokamakda juda qaynoq plazma ham torsimon kamerada aylanib yuradi.",
         "formulas": [
