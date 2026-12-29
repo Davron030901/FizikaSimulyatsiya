@@ -6,7 +6,9 @@ const css=c=>'#'+(c>>>0).toString(16).padStart(6,'0');
 // Harfli indekslar ko'p telefon shriftlarida yo'q: label() ularni oddiy harfdan kichik qilib chizadi.
 const LOW={'ᵢ':'i','ₑ':'e','ₓ':'x','ₖ':'k','ₙ':'n','ₚ':'p','ₛ':'s','ₜ':'t'};
 const sup=n=>String(n).replace(/[-0-9]/g,ch=>({'-':'⁻',0:'⁰',1:'¹',2:'²',3:'³',4:'⁴',5:'⁵',6:'⁶',7:'⁷',8:'⁸',9:'⁹'}[ch]));
-function fmt(x){if(x===null||x===undefined||!Number.isFinite(x))return '—';const a=Math.abs(x);if(a!==0&&(a>=1e5||a<1e-2)){const e=Math.floor(Math.log10(a));return (x/10**e).toFixed(2)+'·10'+sup(e);}return String(+x.toFixed(a>=100?0:a>=10?1:2));}
+/** O'zbekcha yozuv: kasr qismi vergul bilan, manfiy ishora — to'liq chiziqcha. */
+const uz=x=>String(x).replace('.',',').replace('-','−');
+function fmt(x){if(x===null||x===undefined||!Number.isFinite(x))return '—';const a=Math.abs(x);if(a!==0&&(a>=1e5||a<1e-2)){const e=Math.floor(Math.log10(a));return uz((x/10**e).toFixed(2))+'·10'+sup(e);}return uz(+x.toFixed(a>=100?0:a>=10?1:2));}
 /** To'lqin uzunligi (nm) → taxminiy rang; ko'rinmas sohada shartli rang. */
 function spectrum(l){let r=0,g=0,b=0;if(l<380)return 0x9a6bff;if(l>780)return 0xa03030;if(l<440){r=(440-l)/60;b=1;}else if(l<490){g=(l-440)/50;b=1;}else if(l<510){g=1;b=(510-l)/20;}else if(l<580){r=(l-510)/70;g=1;}else if(l<645){r=1;g=(645-l)/65;}else r=1;const f=l<420?.55+.45*(l-380)/40:l>700?.55+.45*(780-l)/80:1,q=x=>Math.round(255*Math.pow(x*f,.8));return q(r)<<16|q(g)<<8|q(b);}
 /** Temperatura → rang (ko'k → oq → qizil). */

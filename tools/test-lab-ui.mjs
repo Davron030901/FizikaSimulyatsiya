@@ -5,6 +5,8 @@ import vm from 'node:vm';
 import {readFileSync} from 'node:fs';
 import {resolve} from 'node:path';
 const root=resolve('apps/web/public/lab3d');
+// Sahifadagi sonlar o'zbekcha yoziladi: kasr qismi vergul bilan.
+const dec=x=>String(x).replace('.',','),num=x=>Number(x.replace(',','.'));
 const catalog=JSON.parse(readFileSync(resolve(root,'catalog.json'),'utf8'));
 // Skriptlar ro'yxati shell.html da; 3D ko'rinish (viewer, hands) va tovush brauzersiz ishlamaydi, app.js ularsiz ham ishlashi kerak.
 const scripts=[...readFileSync(resolve(root,'shell.html'),'utf8').matchAll(/src="([\w-]+)\.js"/g)].map(m=>m[1]).filter(f=>!['catalog','viewer','hands','sound'].includes(f)).map(f=>readFileSync(resolve(root,f+'.js'),'utf8'));
@@ -24,7 +26,7 @@ for(const section of catalog)test(section.titleUz+' UI initialization, controls,
  el('favorite').onclick();assert.ok(storage.get('physicslab-favorites-v2').includes(topic.slug));el('complete').onclick();
  el('snapshot').onclick();assert.equal(el('comparison').hidden,false);el('clear-snapshots').onclick();assert.equal(el('comparison').hidden,true);
  const m=context.PhysicsEngine.models[topic.code],params=m.parameters||[topic.sim.paramA,topic.sim.paramB,...m.extra];
- for(const p of params){const top=p.min+Math.floor((p.max-p.min)/p.step+1e-9)*p.step;el('range-'+p.key).events.input({target:{value:String(top)}});assert.equal(el('number-'+p.key).value,String(p.max),topic.code+' '+p.key+': slider end');}
+ for(const p of params){const top=p.min+Math.floor((p.max-p.min)/p.step+1e-9)*p.step;el('range-'+p.key).events.input({target:{value:String(top)}});assert.equal(el('number-'+p.key).value,dec(p.max),topic.code+' '+p.key+': slider end');}
  el('defaults').onclick();el('timeline').oninput({target:{value:'500'}});el('graph-y').value='0';el('graph-y').onchange();
  el('export').onclick();assert.equal(downloads.at(-1),'physicslab-'+topic.slug+'.csv');el('reset').onclick();
  }
@@ -32,12 +34,12 @@ for(const section of catalog)test(section.titleUz+' UI initialization, controls,
 // Klaviaturadan yozilganda har bir belgidan keyin input hodisasi keladi: «0», «0.», «0.6», «0.63».
 test('Typing a number key by key leaves the field alone and reaches the model',()=>{
  for(const topic of catalog.flatMap(s=>s.topics)){const {el,context}=boot(topic.slug);for(const p of context.PhysicsLab.params){const field=el('number-'+p.key),where=topic.code+' '+p.key,type=text=>{for(let i=1;i<=text.length;i++){field.value=text.slice(0,i);field.events.input({target:field});assert.equal(field.value,text.slice(0,i),where+' while typing '+text);}field.events.change({target:field});};
-  const inside=String(+(p.min+Math.max(1,Math.floor((p.max-p.min)/p.step*.63))*p.step).toFixed(6));type(inside);assert.equal(field.value,inside,where);assert.equal(el('range-'+p.key).value,inside,where);
-  type(String(p.max+1000));assert.equal(field.value,String(p.max),where+' above the limit');
+  const inside=String(+(p.min+Math.max(1,Math.floor((p.max-p.min)/p.step*.63))*p.step).toFixed(6));type(inside);assert.equal(field.value,dec(inside),where);assert.equal(el('range-'+p.key).value,inside,where);
+  type(String(p.max+1000));assert.equal(field.value,dec(p.max),where+' above the limit');
   // O'zbekcha yozuv: kasr vergul bilan ajratiladi.
-  type(inside.replace('.',','));assert.equal(field.value,inside,where+' with a comma');assert.equal(el('range-'+p.key).value,inside,where+' with a comma');
-  type('');type('abc');assert.equal(field.value,inside,where+' keeps the last number');
-  const press=key=>field.events.keydown({key,target:field,preventDefault(){}});press('ArrowDown');const down=Number(field.value);assert.ok(down<Number(inside)&&Number(inside)-down<=p.step*1.5+1e-9,where+' arrow down');press('ArrowUp');assert.ok(Math.abs(Number(field.value)-Number(inside))<=p.step/2+1e-9,where+' arrow up');}}
+  type(dec(inside));assert.equal(field.value,dec(inside),where+' with a comma');assert.equal(el('range-'+p.key).value,inside,where+' with a comma');
+  type('');type('abc');assert.equal(field.value,dec(inside),where+' keeps the last number');
+  const press=key=>field.events.keydown({key,target:field,preventDefault(){}});press('ArrowDown');const down=num(field.value);assert.ok(down<Number(inside)&&Number(inside)-down<=p.step*1.5+1e-9,where+' arrow down');press('ArrowUp');assert.ok(Math.abs(num(field.value)-Number(inside))<=p.step/2+1e-9,where+' arrow up');}}
 });
 test('Catalog search, section and favorite filters',()=>{const {el}=boot('');assert.equal((el('cards').innerHTML.match(/class="topic-card/g)||[]).length,188);el('search').value='xyz-no-match';el('search').events.input();assert.equal(el('empty').hidden,false);el('search').value='';el('section-select').value=catalog[0].slug;el('section-select').events.change();assert.equal((el('cards').innerHTML.match(/class="topic-card/g)||[]).length,catalog[0].topics.length);});
 

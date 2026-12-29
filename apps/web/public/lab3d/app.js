@@ -14,7 +14,7 @@ const topics=catalog.flatMap(s=>s.topics.map(t=>({...t,section:s})));
 const store={get(k){try{const v=JSON.parse(localStorage.getItem(k)||'[]');return Array.isArray(v)?v.filter(x=>typeof x==='string'):[];}catch{return [];}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true;}catch{return false;}}};
 const FAV='physicslab-favorites-v2',DONE='physicslab-completed-v2';let favorites=store.get(FAV),done=store.get(DONE);
 let toastTimer=0;function toast(m){const t=$('toast');t.textContent=m;t.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>{t.hidden=true;},2600);}
-const fmt=x=>S.fmt(x);
+const fmt=x=>S.fmt(x),dec=x=>String(x).replace('.',',');
 const url=new URL(location.href),slug=document.body.dataset.topic,topic=topics.find(t=>t.slug===slug);
 /** Tanlangan bo'limni menyuda belgilaydi; tor ekranda menyu yonga suriladi, shuning uchun u ko'rinadigan joyga keltiriladi. */
 function mark(sec){const n=$('sections');if(!n.querySelectorAll)return;for(const a of n.querySelectorAll('a')){if(a.dataset.section===sec)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');}const c=n.querySelector('[aria-current]');n.scrollLeft=c?c.offsetLeft-n.offsetLeft-12:0;}
@@ -57,13 +57,13 @@ function detail(topic){
  // type=number brauzer tiliga qarab verguldan («0,35») yoki nuqtadan bittasini tashlab yuboradi, shuning uchun son matn maydonida yoziladi va ikkisi ham o'qiladi.
  // iPhone'ning o'nlik klaviaturasida minus yo'q: manfiy qiymatli maydonda to'liq klaviatura ochiladi.
  const read=raw=>{const s=String(raw).replace(/\s/g,'').replace(',','.').replace('−','-');return s?Number(s):NaN;};
- $('controls').innerHTML=params.map(p=>`<div class="control"><div class="control-head"><label for="range-${esc(p.key)}">${nice(p.label)}</label><span><input id="number-${esc(p.key)}" type="text"${p.min<0?'':' inputmode="decimal"'} autocomplete="off" spellcheck="false" value="${p.value}" aria-label="${esc(p.label)} qiymati"> <small>${nice(p.unit)}</small></span></div><div class="control-line"><small>${p.min}</small><input id="range-${esc(p.key)}" type="range" min="${p.min}" max="${p.max}" step="${p.step}" value="${p.value}"><small>${p.max}</small></div></div>`).join('');
+ $('controls').innerHTML=params.map(p=>`<div class="control"><div class="control-head"><label for="range-${esc(p.key)}">${nice(p.label)}</label><span><input id="number-${esc(p.key)}" type="text"${p.min<0?'':' inputmode="decimal"'} autocomplete="off" spellcheck="false" value="${dec(p.value)}" aria-label="${esc(p.label)} qiymati"> <small>${nice(p.unit)}</small></span></div><div class="control-line"><small>${dec(p.min).replace('-','−')}</small><input id="range-${esc(p.key)}" type="range" min="${p.min}" max="${p.max}" step="${p.step}" value="${p.value}"><small>${dec(p.max)}</small></div></div>`).join('');
  const slide=p=>fill($('range-'+p.key),(values[p.key]-p.min)/((p.max-p.min)||1));params.forEach(slide);
- function sync(){for(const p of params){$('range-'+p.key).value=String(values[p.key]);$('number-'+p.key).value=String(values[p.key]);slide(p);}}
+ function sync(){for(const p of params){$('range-'+p.key).value=String(values[p.key]);$('number-'+p.key).value=dec(values[p.key]);slide(p);}}
  // Son terilayotganda maydonga tegilmaydi: «0.63» ning boshidagi «0» hali chegaradan past, uni tuzatish yozuvni buzadi. Chegara maydondan chiqqanda qo'llanadi.
  // Oraliq qadamga qoldiqsiz bo'linmasa (1–5000, qadam 10), slayder 10, 20, … bo'ylab yuradi va oxirgi chegaraga ham yetadi.
  const uneven=p=>Math.abs((p.max-p.min)/p.step-Math.round((p.max-p.min)/p.step))>1e-6,snap=(p,v)=>!uneven(p)?v:p.max-v<p.step?p.max:v-p.min<p.step/2?p.min:+(Math.round(v/p.step)*p.step).toFixed(9);
- function setValue(p,raw,source){let v=read(raw);if(!Number.isFinite(v)||source==='number'&&(v<p.min||v>p.max))return;v=E.clamp(source==='range'?snap(p,v):v,p.min,p.max);if(integer(p))v=Math.round(v);values={...values,[p.key]:v};if(source!=='range')$('range-'+p.key).value=String(v);if(source!=='number')$('number-'+p.key).value=String(v);slide(p);rescale();refresh();refit();}
+ function setValue(p,raw,source){let v=read(raw);if(!Number.isFinite(v)||source==='number'&&(v<p.min||v>p.max))return;v=E.clamp(source==='range'?snap(p,v):v,p.min,p.max);if(integer(p))v=Math.round(v);values={...values,[p.key]:v};if(source!=='range')$('range-'+p.key).value=String(v);if(source!=='number')$('number-'+p.key).value=dec(v);slide(p);rescale();refresh();refit();}
  function rescale(){const u=t/duration;duration=model.duration(values);t=model.dynamic?Math.min(1,u)*duration:0;hold=0;}
  /** Qiymatlarni birdaniga o'rnatadi (sahnadagi jism surilganda yoki tugma bosilganda). */
  function apply(put,exact){for(const p of params)if(p.key in put&&Number.isFinite(put[p.key])){let v=E.clamp(put[p.key],p.min,p.max);if(!exact){v=p.max-v<p.step/2?p.max:E.clamp(p.min+Math.round((v-p.min)/p.step)*p.step,p.min,p.max);v=+v.toFixed(9);}if(integer(p))v=Math.round(v);values={...values,[p.key]:v};}rescale();sync();frame();}
