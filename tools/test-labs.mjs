@@ -1,7 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {createRequire} from 'node:module';
-import {readFileSync,existsSync} from 'node:fs';
+import {readFileSync,existsSync,readdirSync} from 'node:fs';
 import {resolve,dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import vm from 'node:vm';
@@ -160,6 +160,11 @@ test('Playing a topic: missions are won with the real model output, the question
 test('Mission rules: tolerance, comparison and parameter names',()=>{
  const {rule,passes}=PhysicsGame,ok=(text,m,p={})=>passes(rule(text),m,p);
  assert.ok(ok('0~60±2',[61.9]));assert.ok(!ok('0~60±2',[62.1]));assert.ok(ok('0~-2.25e-5±1e-6',[-2.2e-5]));assert.ok(ok('0>5 & theta<45',[6],{theta:44}));assert.ok(!ok('0>5 & theta<45',[6],{theta:45}));assert.ok(ok('T=300',[],{T:300}));assert.ok(!ok('0>5',[null]));assert.throws(()=>rule('0 ga teng'));
+});
+test('Every topic has its picture on the catalog card',()=>{
+ const files=readdirSync(resolve(root,'thumbs')).sort(),names=topics.map(t=>t.slug+'.webp').sort();
+ assert.deepEqual(files,names,'node tools/make-thumbs.mjs');
+ for(const f of files){const b=readFileSync(resolve(root,'thumbs',f));assert.equal(b.toString('latin1',0,4)+b.toString('latin1',8,12),'RIFFWEBP',f);assert.ok(b.length>1500&&b.length<60000,f+': '+b.length+' B');}
 });
 test('Every local script and stylesheet reference resolves',()=>{
  const html=readFileSync(resolve(root,'index.html'),'utf8');for(const match of html.matchAll(/(?:src|href)="([^"#?]+\.(?:js|css))"/g))assert.ok(existsSync(resolve(root,match[1])),match[1]);

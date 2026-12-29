@@ -88,7 +88,7 @@ globalThis.PhysicsViewer=class{
   const P=new T.Vector3(),Q=new T.Vector3(),M=new T.Matrix4(),box=new T.Box3(),S=new T.Vector3(),put=(p,ex,ey,label,dir)=>out.push([p.dot(r),p.dot(u),p.dot(f),ex,ey,label,dir]),root=this.current.root;root.updateMatrixWorld(true);for(const p of this.current.view.fit||[])put(P.set(...p),0,0);
   const walk=fn=>{const go=o=>{if(!o.visible||o.userData.bg)return;fn(o);o.children.forEach(go);};go(root);};
   walk(o=>{const d=o.userData;if(o.isLine)return;
-   if(d.label){if(!o.material.map&&!d.size)return;const w=d.dir;put(P.setFromMatrixPosition(o.matrixWorld),o.scale.x*(d.fill||1)/2,o.scale.y/2,Math.max(d.size/.34,.9),w&&[Q.set(...w).dot(r),Q.dot(u)]);return;}
+   if(d.label){if(!this.labels||!o.material.map&&!d.size)return;const w=d.dir;put(P.setFromMatrixPosition(o.matrixWorld),o.scale.x*(d.fill||1)/2,o.scale.y/2,Math.max(d.size/.34,.9),w&&[Q.set(...w).dot(r),Q.dot(u)]);return;}
    if(!o.geometry)return;const g=o.geometry;if(!g.boundingBox)g.computeBoundingBox();
    if(o.isInstancedMesh){const n=o.count,st=Math.max(1,Math.floor(n/60)),e=[];box.makeEmpty();g.boundingBox.getSize(S);const rad=S.x/2;for(let i=0;i<n;i+=st){o.getMatrixAt(i,M);const s=M.elements,k=Math.hypot(s[0],s[1],s[2]);if(k<1e-6)continue;P.setFromMatrixPosition(M).applyMatrix4(o.matrixWorld);box.expandByPoint(P);e.push([P.clone(),rad*k]);}if(e.length&&box.getSize(S)&&Math.max(S.x,S.y,S.z)<=WIDE+.6)for(const [p,k] of e)put(p,k,k);return;}
    const b=g.boundingBox;box.copy(b).applyMatrix4(o.matrixWorld).getSize(S);if(Math.max(S.x,S.y,S.z)>WIDE)return;

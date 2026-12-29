@@ -106,11 +106,13 @@ Samsung Internet 13+.
 | `play.js`, `game.js` | Topshiriqlar va savollar matni; ularni tekshirish, yulduz va daraja |
 | `viewer.js`, `app.js`, `lab.css`, `shell.html` | Kamera, sahifa mantig'i va ko'rinishi |
 | `index.html`, `<mavzu>.html`, `catalog.*`, `coverage.json` | `build-labs.mjs` yaratadi, qo'lda tahrirlanmaydi |
+| `thumbs/<mavzu>.webp` | Katalog kartalaridagi rasmlar, `make-thumbs.mjs` yaratadi |
 
 ```bash
 node tools/build-labs.mjs     # mavzu ma'lumoti, play.js yoki shell.html o'zgarganda (Node 22.13+)
 node tools/serve-labs.mjs     # http://127.0.0.1:4173/lab3d/index.html
 node --test tools/test-labs.mjs tools/test-lab-ui.mjs
+node tools/make-thumbs.mjs 1.5  # 1.5-mavzu sahnasi o'zgargan bo'lsa, rasmini yangilash (server va Playwright kerak)
 ```
 
 **Sahna qo'shish yoki o'zgartirish.** Sahna `S.add('tur', (k, model) => { … return f => { … } })`
