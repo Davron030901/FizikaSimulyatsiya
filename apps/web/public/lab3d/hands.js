@@ -146,7 +146,7 @@ globalThis.PhysicsHands=class{
  /** Har kadrda: belgilar, qo'lqop va namoyish. true — yana chizish kerak. */
  tick(dt){
   const v=this.v;if(!v.current||!this.items.length&&this.alpha<=0)return false;this.time+=dt;let busy=false;if(this.stale&&!this.drag&&!v.goal)this.aim();
-  const pu=v.h/(2*Math.tan(v.camera.fov*PI/360)),quiet=this.host.running()&&!this.host.live,F=new T.Vector3();v.camera.getWorldDirection(F);const right=new T.Vector3().crossVectors(F,v.camera.up).normalize();
+  const pu=v.h/(2*Math.tan(v.camera.fov*PI/360)),quiet=this.idle=this.host.running()&&!this.host.live,F=new T.Vector3();v.camera.getWorldDirection(F);const right=new T.Vector3().crossVectors(F,v.camera.up).normalize();
   for(const it of this.items){const g=it.g;it.on=this.live(g);if(it.tap){const b=new T.Box3().setFromObject(g.objs[0]);b.getCenter(it.w);}else this.anchor(g,it.w);const z=it.w.clone().sub(v.camera.position).dot(F),s=this.screen(it.w);it.sx=s.x;it.sy=s.y;const me=this.drag&&this.drag.it===it,want=!it.on||z<.2||this.drag||g.quiet?0:this.hover===it?0:quiet?.0:.92,o=it.mark.material;const old=o.opacity;o.opacity+=(want-o.opacity)*min(1,dt*9);if(abs(old-o.opacity)>.004)busy=true;it.mark.visible=o.opacity>.02;const px=(it.tap?20:v.w<620?27:25)*(1+(this.used?0:.09*sin(this.time*4)));it.mark.position.copy(it.w);it.mark.scale.setScalar(px*1.5*z/pu);if(!this.used&&it.mark.visible)busy=true;}
   // Namoyish: qo'lqop birinchi jismni ushlab, yo'li bo'ylab tortib ko'rsatadi.
   if(!this.used&&!this.drag&&!this.hover&&this.time>this.demoAt&&this.items.length){this.demoT=0;this.demoAt=Infinity;const it=this.items.find(i=>i.on);if(it)this.demo=this.plan(it);else this.demoT=undefined;}
