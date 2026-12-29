@@ -2153,5 +2153,158 @@
         "formula": "S = π·(r + r₁)·l; l = √(h² + (r − r₁)²)"
       }
     ]
+  },
+  {
+    "section": "Algebra va analiz: o‘rta",
+    "code": "16",
+    "topics": [
+      {
+        "code": "16.1",
+        "slug": "ikki-ozgaruvchili-funksiya",
+        "title": "Ikki o'zgaruvchili funksiya grafigi",
+        "scene": "sFunc",
+        "formula": "z = f(x; y)"
+      },
+      {
+        "code": "16.2",
+        "slug": "uch-tekislik-sistemasi",
+        "title": "Uch noma'lumli sistema: uch tekislik",
+        "scene": "sSystem",
+        "formula": "x + y + z = a; x − y + z = b; x + y − z = c"
+      },
+      {
+        "code": "16.3",
+        "slug": "tekisliklar-joylashuvi",
+        "title": "Tekisliklarning o'zaro joylashuvi",
+        "scene": "sPlanes",
+        "formula": "α: z = 0,5x + 1; β: z = a·x + b·y + c"
+      },
+      {
+        "code": "16.4",
+        "slug": "skalyar-kopaytma",
+        "title": "Skalyar ko'paytma va burchak",
+        "scene": "sDot",
+        "formula": "a·b = |a|·|b|·cos φ"
+      },
+      {
+        "code": "16.5",
+        "slug": "vektor-kopaytma",
+        "title": "Vektor ko'paytma",
+        "scene": "sCross",
+        "formula": "|a × b| = |a|·|b|·sin φ"
+      },
+      {
+        "code": "16.6",
+        "slug": "aralash-kopaytma",
+        "title": "Aralash ko'paytma va hajm",
+        "scene": "sTriple",
+        "formula": "V = |a·(b × c)|"
+      },
+      {
+        "code": "16.7",
+        "slug": "elliptik-paraboloid",
+        "title": "Elliptik paraboloid",
+        "scene": "sEllPar",
+        "formula": "z = x²/a² + y²/b²"
+      },
+      {
+        "code": "16.8",
+        "slug": "giperbolik-paraboloid",
+        "title": "Giperbolik paraboloid (egar)",
+        "scene": "sSaddle",
+        "formula": "z = x²/a² − y²/a²"
+      },
+      {
+        "code": "16.9",
+        "slug": "giperboloidlar",
+        "title": "Bir va ikki pallali giperboloid",
+        "scene": "sHyper",
+        "formula": "x² + y² − m·z² = c"
+      },
+      {
+        "code": "16.10",
+        "slug": "ellipsoid-va-sferoid",
+        "title": "Ellipsoid va sferoid",
+        "scene": "sEllipsoid",
+        "formula": "x²/a² + y²/b² + z²/c² = 1"
+      },
+      {
+        "code": "16.11",
+        "slug": "konus-sirt-qum-soati",
+        "title": "Konus sirt: z² = x² + y²",
+        "scene": "sCone",
+        "formula": "z² = k²·(x² + y²)"
+      },
+      {
+        "code": "16.12",
+        "slug": "davriy-sirtlar",
+        "title": "Davriy to'lqin sirtlar",
+        "scene": "sWaves",
+        "formula": "z = sin(kx) + cos(ky); z = 1,5·sin(kr)/√(1 + r)"
+      },
+      {
+        "code": "16.13",
+        "slug": "eksponensial-logarifmik-sirt",
+        "title": "Eksponensial va logarifmik sirtlar",
+        "scene": "sExpLog",
+        "formula": "z = 4·e^(−kr); z = 2 + ln(r)/k"
+      },
+      {
+        "code": "16.14",
+        "slug": "qatlam-chiziqlari",
+        "title": "Qatlam chiziqlari va topografik xarita",
+        "scene": "sContour",
+        "formula": "f(x; y) = h"
+      },
+      {
+        "code": "16.15",
+        "slug": "lokal-ekstremumlar",
+        "title": "Lokal maksimum, minimum va egar nuqta",
+        "scene": "sExtrema",
+        "formula": "∂f/∂x = 0; ∂f/∂y = 0; D = f_xx·f_yy − f_xy²"
+      },
+      {
+        "code": "16.16",
+        "slug": "kompleks-modul-faza",
+        "title": "Kompleks funksiya: modul va faza",
+        "scene": "sComplex",
+        "formula": "f(z) = |f|·(cos φ + i·sin φ)"
+      },
+      {
+        "code": "16.17",
+        "slug": "ikki-olchovli-normal-taqsimot",
+        "title": "Ikki o'lchovli normal taqsimot",
+        "scene": "sGauss2",
+        "formula": "f(x; y) = e^(−Q/2)/(2πσ₁σ₂√(1 − ρ²))"
+      },
+      {
+        "code": "16.18",
+        "slug": "tasodifiy-yurish-3d",
+        "title": "Fazoda tasodifiy yurish",
+        "scene": "sWalk",
+        "formula": "√⟨R²⟩ = l·√N"
+      },
+      {
+        "code": "16.19",
+        "slug": "korrelyatsiya-regressiya",
+        "title": "Korrelyatsiya va regressiya tekisligi",
+        "scene": "sRegress",
+        "formula": "z = a·x + b·y + 2"
+      },
+      {
+        "code": "16.20",
+        "slug": "monte-karlo-hajm",
+        "title": "Monte-Karlo usuli bilan hajm",
+        "scene": "sMonte",
+        "formula": "V ≈ V₀·n/N"
+      },
+      {
+        "code": "16.21",
+        "slug": "bezye-splayn-sirtlar",
+        "title": "Bezye va B-splayn sirtlari",
+        "scene": "sBezier",
+        "formula": "S(u; v) = ΣΣ Bᵢ(u)·Bⱼ(v)·Pᵢⱼ"
+      }
+    ]
   }
 ]

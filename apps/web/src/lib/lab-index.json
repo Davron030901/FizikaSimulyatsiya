@@ -1473,5 +1473,110 @@
     "slug": "silindr-konus-sirtlari",
     "title": "Silindr va konus sirtlari",
     "section": "algebra-boshlangich"
+  },
+  {
+    "slug": "ikki-ozgaruvchili-funksiya",
+    "title": "Ikki o'zgaruvchili funksiya grafigi",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "uch-tekislik-sistemasi",
+    "title": "Uch noma'lumli sistema: uch tekislik",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "tekisliklar-joylashuvi",
+    "title": "Tekisliklarning o'zaro joylashuvi",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "skalyar-kopaytma",
+    "title": "Skalyar ko'paytma va burchak",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "vektor-kopaytma",
+    "title": "Vektor ko'paytma",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "aralash-kopaytma",
+    "title": "Aralash ko'paytma va hajm",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "elliptik-paraboloid",
+    "title": "Elliptik paraboloid",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "giperbolik-paraboloid",
+    "title": "Giperbolik paraboloid (egar)",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "giperboloidlar",
+    "title": "Bir va ikki pallali giperboloid",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "ellipsoid-va-sferoid",
+    "title": "Ellipsoid va sferoid",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "konus-sirt-qum-soati",
+    "title": "Konus sirt: z² = x² + y²",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "davriy-sirtlar",
+    "title": "Davriy to'lqin sirtlar",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "eksponensial-logarifmik-sirt",
+    "title": "Eksponensial va logarifmik sirtlar",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "qatlam-chiziqlari",
+    "title": "Qatlam chiziqlari va topografik xarita",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "lokal-ekstremumlar",
+    "title": "Lokal maksimum, minimum va egar nuqta",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "kompleks-modul-faza",
+    "title": "Kompleks funksiya: modul va faza",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "ikki-olchovli-normal-taqsimot",
+    "title": "Ikki o'lchovli normal taqsimot",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "tasodifiy-yurish-3d",
+    "title": "Fazoda tasodifiy yurish",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "korrelyatsiya-regressiya",
+    "title": "Korrelyatsiya va regressiya tekisligi",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "monte-karlo-hajm",
+    "title": "Monte-Karlo usuli bilan hajm",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "bezye-splayn-sirtlar",
+    "title": "Bezye va B-splayn sirtlari",
+    "section": "algebra-orta"
   }
 ]

@@ -3243,3 +3243,245 @@ Ayirma d = 1, hadlar soni 10.¦Разность d = 1, число членов 1
 Geometrik turni tanlang va q ni 1 dan kichik qiling.¦Выберите геометрический вид и сделайте q меньше 1.¦Choose the geometric type and make q less than 1.
 r = 3, h = 4 — Pifagor uchligi.¦r = 3, h = 4 — пифагорова тройка.¦r = 3, h = 4: a Pythagorean triple.
 S = 2πrh formulasidan foydalaning.¦Пользуйтесь формулой S = 2πrh.¦Use the formula S = 2πrh.
+Sirtda yurish¦Гулять по поверхности¦Walk the surface
+Har bir (x; y) juftga bitta z mos keladi, shuning uchun sirt o‘zining ustiga qaytmaydi. 4-funksiya manfiy bo‘lganda 0 deb olinadi.¦Каждой паре (x; y) отвечает одно z, поэтому поверхность не нависает сама над собой. Четвёртая функция вместо отрицательных значений берётся равной 0.¦Each pair (x; y) has one z, so the surface never folds back over itself. The fourth function is set to 0 where it would be negative.
+Funksiya qiymati z = f(x; y)¦Значение функции z = f(x; y)¦Value of the function z = f(x; y)
+Simmetrik nuqtadagi qiymat f(−x; −y)¦Значение в симметричной точке f(−x; −y)¦Value at the mirrored point f(−x; −y)
+Funksiya raqami¦Номер функции¦Function number
+tepalik¦холм¦hill
+egar¦седло¦saddle
+to‘lqinlar¦волны¦waves
+chodir¦шатёр¦tent
+sharchani sirt ustida suring: x va y¦ведите шарик по поверхности: x и y¦move the ball over the surface: x and y
+Tekisliklarni uchrashtirish¦Свести плоскости¦Make the planes meet
+Har bir tenglama — tekislik. Koeffitsiyentlar o‘zgarmaydi, o‘ng tomondagi son tekislikni parallel suradi.¦Каждое уравнение — плоскость. Коэффициенты постоянны, число справа сдвигает плоскость параллельно.¦Each equation is a plane. The coefficients are fixed; the number on the right slides the plane parallel to itself.
+Yechim: x¦Решение: x¦Solution: x
+Yechim: y¦Решение: y¦Solution: y
+Yechim: z¦Решение: z¦Solution: z
+Yechimning boshdan masofasi¦Расстояние решения от начала¦Distance of the solution from the origin
+Uchinchi tenglamaning o‘ng tomoni c¦Правая часть третьего уравнения c¦Right side of the third equation c
+qizil tekislikni suring: a¦двигайте красную плоскость: a¦slide the red plane: a
+yashil tekislikni suring: b¦двигайте зелёную плоскость: b¦slide the green plane: b
+ko‘k tekislikni suring: c¦двигайте синюю плоскость: c¦slide the blue plane: c
+yechim qutidan tashqarida¦решение вне ящика¦the solution is outside the box
+Tekisliklarni burish¦Поворачивать плоскости¦Turn the planes
+Yashil tekislik o‘zgarmaydi, sariq tekislikni siz burasiz.¦Зелёная плоскость неподвижна, жёлтую поворачиваете вы.¦The green plane is fixed; you turn the yellow one.
+Tekisliklar orasidagi burchak¦Угол между плоскостями¦Angle between the planes
+Parallel tekisliklar orasidagi masofa¦Расстояние между параллельными плоскостями¦Distance between the parallel planes
+Holat (0 — parallel, 1 — kesishadi, 2 — ustma-ust)¦Случай (0 — параллельны, 1 — пересекаются, 2 — совпадают)¦Case (0 = parallel, 1 = crossing, 2 = coincident)
+qizil sharchani ko‘taring: a qiyalik¦поднимите красный шарик: наклон a¦lift the red ball: slope a
+yashil sharchani ko‘taring: b qiyalik¦поднимите зелёный шарик: наклон b¦lift the green ball: slope b
+ko‘k sharchani o‘q bo‘ylab suring: c¦двигайте синий шарик по оси: c¦slide the blue ball along the axis: c
+ustma-ust tushdi¦совпали¦they coincide
+parallel: umumiy nuqta yo‘q¦параллельны: общих точек нет¦parallel: no common points
+to‘g‘ri chiziq bo‘ylab kesishadi¦пересекаются по прямой¦they cross along a line
+Soyani tushirish¦Отбросить тень¦Cast the shadow
+Yorug‘lik a vektorga tik tushadi, shuning uchun b ning soyasi — uning a dagi proyeksiyasi.¦Свет падает перпендикулярно вектору a, поэтому тень b — это её проекция на a.¦The light falls at right angles to the vector a, so the shadow of b is its projection on a.
+Skalyar ko‘paytma a·b¦Скалярное произведение a·b¦Dot product a·b
+b ning a dagi proyeksiyasi¦Проекция b на a¦Projection of b on a
+Burchak kosinusi cos φ¦Косинус угла cos φ¦Cosine of the angle cos φ
+Burchak φ¦Угол φ¦Angle φ
+ko‘k uchni suring: a uzunligi¦двигайте синий конец: длина a¦move the blue tip: length of a
+qizil uchni aylantiring: b uzunligi va φ burchak¦вращайте красный конец: длина b и угол φ¦turn the red tip: length of b and angle φ
+proyeksiya {}¦проекция {}¦projection {}
+Gaykani burash¦Крутить гайку¦Turn the nut
+Kalit gaykani buraydi: a — kalit yelkasi, b — kuch. a × b vektor ikkalasiga tik, yo‘nalishi o‘ng vint qoidasi bilan topiladi.¦Ключ крутит гайку: a — плечо ключа, b — сила. Вектор a × b перпендикулярен обоим, направление — по правилу правого винта.¦The wrench turns the nut: a is its arm and b the force. The vector a × b is perpendicular to both; the right-hand screw rule gives its direction.
+Vektor ko‘paytma (z bo‘yicha)¦Векторное произведение (по z)¦Cross product (along z)
+Parallelogramm yuzi S¦Площадь параллелограмма S¦Area of the parallelogram S
+Uchburchak yuzi S/2¦Площадь треугольника S/2¦Area of the triangle S/2
+a dan b gacha burchak φ¦Угол от a до b: φ¦Angle from a to b: φ
+ko‘k uchni suring: a kalit yelkasi¦двигайте синий конец: плечо ключа a¦move the blue tip: wrench arm a
+qizil uchni aylantiring: b kuch va φ burchak¦вращайте красный конец: сила b и угол φ¦turn the red tip: force b and angle φ
+Dastani qiyshaytirish¦Перекосить колоду¦Skew the deck
+Asos vektorlari a (x o‘qi bo‘ylab) va b (y o‘qi bo‘ylab), yon qirra c = (s; 0; h).¦Векторы основания: a (вдоль x) и b (вдоль y), боковое ребро c = (s; 0; h).¦The base vectors are a (along x) and b (along y); the side edge is c = (s; 0; h).
+Aralash ko‘paytma a·(b × c)¦Смешанное произведение a·(b × c)¦Triple product a·(b × c)
+Asos yuzi¦Площадь основания¦Base area
+Yon qirra uzunligi |c|¦Длина бокового ребра |c|¦Length of the side edge |c|
+Balandlik h¦Высота h¦Height h
+Qiyalik siljishi s¦Сдвиг наклона s¦Sideways shift s
+qizil uchni suring: a vektor¦двигайте красный конец: вектор a¦move the red tip: vector a
+yashil uchni suring: b vektor¦двигайте зелёный конец: вектор b¦move the green tip: vector b
+ko‘k uchni suring: dasta qiyshayadi yoki o‘sadi¦двигайте синий конец: колода наклоняется или растёт¦move the blue tip: the deck leans or grows
+V = 0: bitta tekislikda¦V = 0: в одной плоскости¦V = 0: all in one plane
+Kosani cho‘zish¦Растянуть чашу¦Stretch the bowl
+Sharcha ishqalanishsiz dumalaydi, tebranishlari kichik deb olingan.¦Шарик катится без трения, его колебания считаются малыми.¦The ball rolls without friction; its swings are taken as small.
+Kesim ellipsining yarim o‘qi a√h¦Полуось эллипса сечения a√h¦Semi-axis of the section a√h
+Kesim ellipsining yarim o‘qi b√h¦Полуось эллипса сечения b√h¦Semi-axis of the section b√h
+Kesim yuzi πabh¦Площадь сечения πabh¦Area of the section πabh
+Cho‘zilganlik a/b¦Вытянутость a/b¦Stretch a/b
+Kesim balandligi h¦Высота сечения h¦Section height h
+qizil sharchani suring: a bo‘yicha kenglik¦двигайте красный шарик: ширина a¦move the red ball: width a
+yashil sharchani suring: b bo‘yicha kenglik¦двигайте зелёный шарик: ширина b¦move the green ball: width b
+sariq sharchani ko‘taring: kesim balandligi h¦поднимите жёлтый шарик: высота сечения h¦lift the yellow ball: section height h
+Tomni egish¦Согнуть крышу¦Bend the roof
+Tom 6 × 6 kvadrat ustiga qurilgan. Oq to‘sinlar mutlaqo to‘g‘ri.¦Крыша построена над квадратом 6 × 6. Белые балки совершенно прямые.¦The roof stands over a 6 × 6 square. The white beams are perfectly straight.
+Egar nuqtadan tom chetigacha balandlik¦Высота края крыши над седлом¦Height of the roof edge above the saddle
+Kesim giperbolasi uchi a√|h|¦Вершина гиперболы сечения a√|h|¦Vertex of the section hyperbola a√|h|
+Kesim turi (0 — ikki to‘g‘ri chiziq, 1 — giperbola)¦Вид сечения (0 — две прямые, 1 — гипербола)¦Type of section (0 = two lines, 1 = hyperbola)
+To‘sinning qiyaligi (chetida)¦Наклон крайней балки¦Slope of the outer beam
+tomning baland burchagini torting: a egilish¦тяните высокий угол крыши: изгиб a¦pull the high corner of the roof: bend a
+sariq tekislikni suring: kesim balandligi h¦двигайте жёлтую плоскость: высота сечения h¦slide the yellow plane: section height h
+ikki to‘g‘ri chiziq¦две прямые¦two straight lines
+giperbola¦гипербола¦hyperbola
+Minorani siqish¦Сжать башню¦Squeeze the tower
+Sirt z o‘qi atrofida aylanma. c > 0 — bir pallali, c < 0 — ikki pallali, c = 0 — konus.¦Поверхность вращения вокруг оси z. c > 0 — однополостный, c < 0 — двуполостный, c = 0 — конус.¦A surface of revolution about the z axis. c > 0 gives one sheet, c < 0 two sheets, c = 0 a cone.
+Bel radiusi √c¦Радиус талии √c¦Waist radius √c
+Pallalar orasidagi masofa¦Расстояние между полостями¦Gap between the sheets
+Balandligi 3 bo‘lgan joydagi radius¦Радиус на высоте 3¦Radius at height 3
+Yasovchining o‘qqa burchagi¦Угол образующей с осью¦Angle of the generatrix with the axis
+belni torting: c son¦тяните талию: число c¦pull the waist: number c
+yuqori chetni suring: m kenglik¦двигайте верхний край: раскрытие m¦move the upper rim: opening m
+ikki pallali giperboloid¦двуполостный гиперболоид¦two-sheet hyperboloid
+bir pallali giperboloid¦однополостный гиперболоид¦one-sheet hyperboloid
+Tarvuzni cho‘zish¦Растянуть арбуз¦Stretch the watermelon
+a, b, c — yarim o‘qlar. Ikkitasi teng bo‘lsa sferoid, uchchalasi teng bo‘lsa shar.¦a, b, c — полуоси. Если равны две — сфероид, если все три — шар.¦a, b, c are the semi-axes. Two equal ones give a spheroid, three equal ones a ball.
+Hajm V = 4πabc/3¦Объём V = 4πabc/3¦Volume V = 4πabc/3
+Sirt yuzi (taxminan)¦Площадь поверхности (приближённо)¦Surface area (approximate)
+Teng yarim o‘qlar (3 — shar, 1 — sferoid)¦Равные полуоси (3 — шар, 1 — сфероид)¦Equal semi-axes (3 = ball, 1 = spheroid)
+Vertikal yarim o‘q c¦Вертикальная полуось c¦Vertical semi-axis c
+qizil sharchani suring: a yarim o‘q¦двигайте красный шарик: полуось a¦move the red ball: semi-axis a
+yashil sharchani suring: b yarim o‘q¦двигайте зелёный шарик: полуось b¦move the green ball: semi-axis b
+ko‘k sharchani torting: c yarim o‘q¦тяните синий шарик: полуось c¦pull the blue ball: semi-axis c
+sferoid¦сфероид¦spheroid
+ellipsoid¦эллипсоид¦ellipsoid
+Soatni yurgizish¦Запустить часы¦Start the clock
+Qum soati ikki konusdan iborat. Qum bir tekis to‘kiladi.¦Песочные часы состоят из двух конусов. Песок сыплется равномерно.¦The hourglass consists of two cones. The sand runs evenly.
+Kesim radiusi r = h/k¦Радиус сечения r = h/k¦Section radius r = h/k
+Konus uchidagi burchak¦Угол при вершине конуса¦Angle at the tip of the cone
+Qum hajmi V = πr²h/3¦Объём песка V = πr²h/3¦Volume of sand V = πr²h/3
+Pastga tushgan qum¦Песок внизу¦Sand that has fallen
+sariq sharchani ko‘taring: qum sathi h¦поднимите жёлтый шарик: уровень песка h¦lift the yellow ball: sand level h
+qizil sharchani suring: konus qiyaligi k¦двигайте красный шарик: наклон конуса k¦move the red ball: slope of the cone k
+qum soatini yurgizing: vaqtni suring¦запустите часы: двигайте время¦run the hourglass: drag the time
+To‘lqin yasash¦Создать волну¦Make waves
+2-sirtda to‘lqin markazdan har tomonga tarqaladi, uning balandligi masofa bilan kamayadi.¦На второй поверхности волна расходится от центра, её высота убывает с расстоянием.¦On the second surface the wave spreads from the centre and gets lower with distance.
+Davr T = 2π/k¦Период T = 2π/k¦Period T = 2π/k
+Nuqtadagi balandlik z¦Высота в точке z¦Height at the point z
+Oraliqdagi to‘lqinlar soni (6 birlikda)¦Число волн на отрезке длиной 6¦Number of waves on a length of 6
+Nuqtaning x koordinatasi¦Координата x точки¦x coordinate of the point
+Nuqtaning y koordinatasi¦Координата y точки¦y coordinate of the point
+sariq sharchani sirt ustida suring: x va y¦ведите жёлтый шарик по поверхности: x и y¦move the yellow ball over the surface: x and y
+qizil sharchani suring: k to‘lqinlar zichligi¦двигайте красный шарик: густота волн k¦move the red ball: wave density k
+Tepalik va voronka¦Холм и воронка¦Hill and funnel
+r — o‘qdan masofa. Logarifmik sirt markazda cheksiz chuqur, girdob voronkasi unga o‘xshaydi.¦r — расстояние от оси. Логарифмическая поверхность в центре бесконечно глубока, на неё похожа воронка водоворота.¦r is the distance from the axis. The logarithmic surface is infinitely deep at the centre; the funnel of a whirlpool looks like it.
+r masofadagi balandlik z¦Высота z на расстоянии r¦Height z at distance r
+Balandlik ikki marta kamayadigan masofa¦Расстояние, на котором высота падает вдвое¦Distance over which the height halves
+r ikki marta oshganda balandlik o‘zgarishi¦Изменение высоты при удвоении r¦Change of height when r doubles
+Sirt turi (1 — eksponenta, 2 — logarifm)¦Вид поверхности (1 — экспонента, 2 — логарифм)¦Type of surface (1 = exponential, 2 = logarithm)
+eksponenta¦экспонента¦exponential
+logarifm¦логарифм¦logarithm
+sariq halqani suring: o‘qdan masofa r¦двигайте жёлтое кольцо: расстояние от оси r¦slide the yellow ring: distance from the axis r
+qizil sharchani torting: k tiklik¦тяните красный шарик: крутизна k¦pull the red ball: steepness k
+Tog‘larni bostirish¦Затопить горы¦Flood the mountains
+Bitta chiziqdagi hamma nuqta bir xil balandlikda. 1 birlik = 100 m.¦Все точки одной линии на одной высоте. 1 единица = 100 м.¦All points of one line are at the same height. 1 unit = 100 m.
+Suv sathi h¦Уровень воды h¦Water level h
+Suvdan yuqoridagi maydon¦Площадь над водой¦Area above the water
+Orollar soni¦Число островов¦Number of islands
+Xaritadagi chiziqlar soni¦Число линий на карте¦Number of lines on the map
+Topografik xarita¦Топографическая карта¦Topographic map
+suv sathini ko‘taring: h¦поднимите уровень воды: h¦raise the water level: h
+sariq sirpang‘ichni suring: chiziqlar orasi¦двигайте жёлтый ползунок: шаг линий¦move the yellow slider: contour step
+{} m dan¦через {} м¦every {} m
+Muvozanat nuqtalarini topish¦Найти точки равновесия¦Find the balance points
+f(x; y) = (x³ − 3x + y³ − 3y)/2 + 2,5. Sharcha qo‘yilgan joyidan pastga dumalaydi.¦f(x; y) = (x³ − 3x + y³ − 3y)/2 + 2,5. Шарик скатывается вниз с того места, куда его поставили.¦f(x; y) = (x³ − 3x + y³ − 3y)/2 + 2.5. The ball rolls down from where it is placed.
+Balandlik f(x; y)¦Высота f(x; y)¦Height f(x; y)
+Nishab x bo‘yicha f_x¦Уклон по x: f_x¦Slope along x: f_x
+Nishab y bo‘yicha f_y¦Уклон по y: f_y¦Slope along y: f_y
+Diskriminant D¦Дискриминант D¦Discriminant D
+Ikkinchi hosila f_xx¦Вторая производная f_xx¦Second derivative f_xx
+qizil sharchani sirt ustida suring: x va y¦ведите красный шарик по поверхности: x и y¦move the red ball over the surface: x and y
+nishab bor¦есть уклон¦there is a slope
+egar nuqta¦седловая точка¦saddle point
+lokal minimum¦локальный минимум¦local minimum
+lokal maksimum¦локальный максимум¦local maximum
+Kompleks tekislikda yurish¦Гулять по комплексной плоскости¦Walk the complex plane
+Sirt balandligi — modul |f(z)|, rangi — faza φ. z = x + iy.¦Высота поверхности — модуль |f(z)|, цвет — фаза φ. z = x + iy.¦The height of the surface is the modulus |f(z)|, its colour is the phase φ. z = x + iy.
+Modul |f(z)|¦Модуль |f(z)|¦Modulus |f(z)|
+Faza φ¦Фаза φ¦Phase φ
+Haqiqiy qism Re f¦Действительная часть Re f¦Real part Re f
+Mavhum qism Im f¦Мнимая часть Im f¦Imaginary part Im f
+oq sharchani suring: z = x + iy nuqta¦двигайте белый шарик: точка z = x + iy¦move the white ball: the point z = x + iy
+Nayza otish¦Бросать дротики¦Throw the darts
+Nayzalar mo‘ljalga tasodifiy tegadi. Jami 300 ta otish, takrorlanmaydi.¦Дротики попадают в мишень случайно. Всего 300 бросков.¦The darts hit the target at random. There are 300 throws in all.
+Cho‘qqi balandligi f(0; 0)¦Высота вершины f(0; 0)¦Height of the peak f(0; 0)
+Qizil doiraga tekkanlar¦Попали в красный круг¦Hits in the red circle
+Qo‘ng‘iroq ostidagi butun hajm¦Весь объём под колоколом¦Whole volume under the bell
+Korrelyatsiya ρ¦Корреляция ρ¦Correlation ρ
+qizil sharchani suring: x bo‘yicha tarqoqlik σ₁¦двигайте красный шарик: разброс по x, σ₁¦move the red ball: spread along x, σ₁
+yashil sharchani suring: y bo‘yicha tarqoqlik σ₂¦двигайте зелёный шарик: разброс по y, σ₂¦move the green ball: spread along y, σ₂
+sariq sharchani suring: korrelyatsiya ρ¦двигайте жёлтый шарик: корреляция ρ¦move the yellow ball: correlation ρ
+Yaltiroqqo‘ng‘izni uchirish¦Выпустить светлячка¦Release the firefly
+Har bir qadam uzunligi 1, yo‘nalishi tasodifiy: ±x, ±y, ±z. Shamol qadamni +x tomonga ko‘proq buradi.¦Длина каждого шага 1, направление случайное: ±x, ±y, ±z. Ветер чаще направляет шаг в сторону +x.¦Each step has length 1 and a random direction: ±x, ±y, ±z. Wind turns more steps towards +x.
+Qadamlar soni¦Число шагов¦Number of steps
+Boshdan masofa R¦Расстояние от начала R¦Distance from the start R
+Kutilgan masofa √N¦Ожидаемое расстояние √N¦Expected distance √N
+Oxiridagi masofa¦Расстояние в конце¦Distance at the end
+Shamol¦Ветер¦Wind
+Qadamlar N¦Шаги N¦Steps N
+Urinish¦Попытка¦Attempt
+yaltiroqqo‘ng‘izni suring: vaqt¦двигайте светлячка: время¦drag the firefly: time
+Tekislikni moslash¦Подогнать плоскость¦Fit the plane
+24 ta uy: x — maydon, y — metrogacha masofa, z — narx (shartli birliklarda). Haqiqiy bog‘liqlik z = 0,5x − 0,3y + 2, unga tasodifiy tarqoqlik qo‘shilgan.¦24 дома: x — площадь, y — расстояние до метро, z — цена (в условных единицах). Настоящая зависимость z = 0,5x − 0,3y + 2 с добавленным случайным разбросом.¦24 houses: x is the area, y the distance to the metro, z the price (in arbitrary units). The true relation is z = 0.5x − 0.3y + 2 with random scatter added.
+Xatolar kvadratlari yig‘indisi¦Сумма квадратов ошибок¦Sum of squared errors
+Eng kichik mumkin bo‘lgan xato¦Наименьшая возможная ошибка¦Smallest possible error
+Maydon va narx korrelyatsiyasi r¦Корреляция площади и цены r¦Correlation of area and price r
+Eng yaxshi a¦Лучшее a¦Best a
+Eng yaxshi b¦Лучшее b¦Best b
+Narxlarning tarqoqligi σ¦Разброс цен σ¦Scatter of the prices σ
+Narxlar tarqoqligi σ¦Разброс цен σ¦Scatter of prices σ
+tekislikning qizil chetini ko‘taring: a¦поднимите красный край плоскости: a¦lift the red edge of the plane: a
+tekislikning yashil chetini ko‘taring: b¦поднимите зелёный край плоскости: b¦lift the green edge of the plane: b
+xatolar yig‘indisi: {}¦сумма ошибок: {}¦sum of errors: {}
+maydon¦площадь¦area
+metro¦метро¦metro
+narx¦цена¦price
+Nuqta sepish¦Бросать точки¦Scatter points
+Quti hajmi V₀ = 8. Nuqtalar qutiga bir tekis tasodifiy sepiladi. Yurakning aniq hajmi mayda panjara bilan hisoblangan.¦Объём ящика V₀ = 8. Точки равномерно случайны. Точный объём сердца посчитан мелкой сеткой.¦The box has a volume of V₀ = 8. The points are uniformly random. The exact volume of the heart was computed on a fine grid.
+Ichiga tushganlar n¦Попали внутрь n¦Points inside n
+Hajm bahosi V¦Оценка объёма V¦Estimated volume V
+Aniq hajm¦Точный объём¦Exact volume
+Xato¦Ошибка¦Error
+Baho aniqlashmoqda¦Оценка уточняется¦The estimate settles
+aniq¦точно¦exact
+tor¦тор¦torus
+yurak¦сердце¦heart
+Kapotni shakllantirish¦Лепить капот¦Shape the bonnet
+16 ta boshqaruv nuqtasi: to‘rttasining balandligini siz o‘zgartirasiz, qolganlari 0,6 balandlikda. Splayn silliqroq, lekin nuqtalardan uzoqroq o‘tadi.¦16 контрольных точек: высоту четырёх меняете вы, остальные на высоте 0,6. Сплайн глаже, но проходит дальше от точек.¦16 control points: you change the height of four, the others stay at 0.6. The spline is smoother but passes farther from the points.
+Markaz balandligi S(0,5; 0,5)¦Высота центра S(0,5; 0,5)¦Height of the centre S(0.5; 0.5)
+Eng baland boshqaruv nuqtasi¦Самая высокая контрольная точка¦Highest control point
+Burchak balandligi S(0; 0)¦Высота угла S(0; 0)¦Height of the corner S(0; 0)
+3-nuqta balandligi¦Высота точки 3¦Height of point 3
+4-nuqta balandligi¦Высота точки 4¦Height of point 4
+Usul (1 — Bezye, 2 — B-splayn)¦Способ (1 — Безье, 2 — B-сплайн)¦Method (1 = Bézier, 2 = B-spline)
+Bezye¦Безье¦Bézier
+B-splayn¦B-сплайн¦B-spline
+1-boshqaruv nuqtasini torting¦тяните контрольную точку 1¦pull control point 1
+2-boshqaruv nuqtasini torting¦тяните контрольную точку 2¦pull control point 2
+3-boshqaruv nuqtasini torting¦тяните контрольную точку 3¦pull control point 3
+4-boshqaruv nuqtasini torting¦тяните контрольную точку 4¦pull control point 4
+a = x + y + z ekanidan boshlang.¦Начните с того, что a = x + y + z.¦Start from a = x + y + z.
+(0; 0; 2) ni uchala tenglamaga qo‘ying.¦Подставьте (0; 0; 2) во все три уравнения.¦Put (0; 0; 2) into all three equations.
+a va b yashil tekislikniki bilan bir xil bo‘lsin.¦Пусть a и b будут как у зелёной плоскости.¦Give a and b the values of the green plane.
+a ni manfiy va katta qiling.¦Сделайте a отрицательным и большим.¦Make a negative and large.
+Soya butunlay yo‘qolsin.¦Пусть тень совсем исчезнет.¦Let the shadow vanish completely.
+Burchak o‘tmas bo‘lishi kerak: cos 120° = −0,5.¦Угол должен быть тупым: cos 120° = −0,5.¦The angle must be obtuse: cos 120° = −0.5.
+Asos yuzi va balandlikni ko‘paytiring: 4 · 2 · 3.¦Перемножьте площадь основания и высоту: 4 · 2 · 3.¦Multiply the base area by the height: 4 · 2 · 3.
+Balandlik nolga tushsin.¦Опустите высоту до нуля.¦Bring the height down to zero.
+h = 0 da kesim to‘g‘ri chiziqlardan iborat, chet balandligi 9/a².¦При h = 0 сечение состоит из прямых, высота края 9/a².¦At h = 0 the section is made of lines; the edge height is 9/a².
+a√|h| = 2: masalan, h = −0,25.¦a√|h| = 2: например, h = −0,25.¦a√|h| = 2: for example h = −0.25.
+c = 0 va m = 1.¦c = 0 и m = 1.¦c = 0 and m = 1.
+−c/m = 1 bo‘lsin.¦Пусть −c/m = 1.¦Let −c/m = 1.
+T = 2π/k.¦T = 2π/k.¦T = 2π/k.
+Markazga yaqinroq boring.¦Подойдите ближе к центру.¦Go closer to the centre.
+ln 2 ≈ 0,69 = k.¦ln 2 ≈ 0,69 = k.¦ln 2 ≈ 0.69 = k.
+O‘qqa yaqinlashing yoki k ni kamaytiring.¦Подойдите к оси или уменьшите k.¦Get closer to the axis or reduce k.
+Suvni dovondan balandga ko‘taring.¦Поднимите воду выше перевала.¦Raise the water above the pass.
+Eng baland joy 369 m, oraliqni 50 m ga yaqin tanlang.¦Самая высокая точка 369 м, возьмите шаг около 50 м.¦The highest point is 369 m; choose a step of about 50 m.
+i·i = −1.¦i·i = −1.¦i·i = −1.
+z² = 1 bo‘ladigan sonni toping.¦Найдите число, для которого z² = 1.¦Find a number with z² = 1.
+Maydon narxni oshiradi, metrogacha masofa esa tushiradi.¦Площадь повышает цену, а расстояние до метро понижает.¦Area raises the price; distance to the metro lowers it.
+σ ni oshiring.¦Увеличьте σ.¦Increase σ.
+sin kx + cos ky¦sin kx + cos ky¦sin kx + cos ky
+sin kr¦sin kr¦sin kr
+Nuqtalar soni N¦Число точек N¦Number of points N
+Urinish raqami¦Номер попытки¦Attempt number

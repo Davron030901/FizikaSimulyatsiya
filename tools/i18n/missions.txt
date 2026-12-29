@@ -293,3 +293,24 @@
 15.10¦Выберите *шар* и поставьте пробную точку ровно на его *поверхность*¦Постройте *куб* объёмом *27* и заведите точку внутрь¦Choose the *ball* and put the test point exactly on its *surface*¦Build a *cube* with a volume of *27* and bring the point inside
 15.11¦Сложите сумму *1 + 2 + … + 10 = 55*¦Составьте угасающую прогрессию с бесконечной суммой *8*¦Stack the sum *1 + 2 + … + 10 = 55*¦Make a fading progression whose infinite sum is *8*
 15.12¦Сделайте *конус* с образующей *5 дм*¦Сделайте *цилиндр* с боковой площадью *60 дм²*¦Make a *cone* with a generatrix of *5 dm*¦Make a *cylinder* with a lateral area of *60 dm²*
+16.1¦Поднимитесь на вершину *холма*: *z > 3,95*¦На *седле* найдите точку с x > 1 и высотой ровно *2*¦Climb to the top of the *hill*: *z > 3.95*¦On the *saddle* find a point with x > 1 and a height of exactly *2*
+16.2¦Приведите решение в точку *(2; 1; 1)*¦Пусть решение лежит на *оси z* на высоте *2*¦Bring the solution to the point *(2; 1; 1)*¦Put the solution on the *z axis* at height *2*
+16.3¦Сделайте плоскости *параллельными* с расстоянием больше *1*¦Поставьте плоскости *перпендикулярно*¦Make the planes *parallel* and more than *1* apart¦Set the planes *perpendicular*
+16.4¦Сделайте векторы *перпендикулярными*: *a·b = 0*¦Получите *a·b = −6*¦Make the vectors *perpendicular*: *a·b = 0*¦Get *a·b = −6*
+16.5¦Постройте параллелограмм площадью ровно *12*¦Закрутите винт *вниз*: пусть произведение будет меньше *−8*¦Build a parallelogram with an area of exactly *12*¦Drive the screw *down*: make the product less than *−8*
+16.6¦Постройте наклонную (*s > 1*) коробку объёмом *24*¦Уложите все три вектора *в одну плоскость*¦Build a leaning (*s > 1*) box with a volume of *24*¦Lay all three vectors *in one plane*
+16.7¦Сделайте сечение *окружностью* радиуса *2*¦Растяните чашу *вдвое*, пусть площадь сечения будет больше *5*¦Make the section a *circle* of radius *2*¦Stretch the bowl *twofold* with a section area above *5*
+16.8¦Разрежьте крышу по *двум прямым*, а край поднимите на *1*¦На *отрицательной* высоте получите гиперболу с вершиной ровно в *2*¦Cut the roof along *two straight lines* with its edge raised to *1*¦At a *negative* height get a hyperbola with its vertex exactly at *2*
+16.9¦Сделайте *конус* с образующей под *45°*¦Сделайте гиперболоид с расстоянием между полостями ровно *2*¦Make a *cone* whose generatrix leans at *45°*¦Make a hyperboloid whose sheets are exactly *2* apart
+16.10¦Сделайте *шар* радиуса *2 дм*¦Сделайте *сфероид* объёмом больше *50 дм³*¦Make a *ball* of radius *2 dm*¦Make a *spheroid* with a volume above *50 dm³*
+16.11¦Сделайте угол при вершине конуса *90°*¦Пусть радиус будет меньше *2 см*, а объём песка больше *9 см³*¦Make the angle at the tip *90°*¦Keep the radius below *2 cm* with more than *9 cm³* of sand
+16.12¦Сделайте период равным *3,14*¦На *круговой* волне найдите точку выше *1*¦Make the period equal to *3.14*¦On the *circular* wave find a point higher than *1*
+16.13¦Пусть на *экспоненте* высота падает вдвое через каждую *1* единицу¦В *воронке* спуститесь ниже уровня *−0,5*¦On the *exponential* let the height halve every *1* unit¦In the *funnel* go below the level *−0.5*
+16.14¦Пусть из воды торчат ровно *два острова*¦Пусть на карте останется ровно *7* линий, а вода будет выше *300 м*¦Let exactly *two islands* stand out of the water¦Leave exactly *7* lines on the map with the water above *300 m*
+16.15¦Найдите *локальный минимум*: оба уклона ноль, D > 0¦Поставьте шарик в *седловую точку*: оба уклона ноль, D < 0¦Find the *local minimum*: both slopes zero, D > 0¦Go to a *saddle point*: both slopes zero, D < 0
+16.16¦Возьмите *f(z) = z²* и получите *−1*¦Найдите нуль функции *z² − 1*¦Take *f(z) = z²* and get *−1*¦Find a zero of *z² − 1*
+16.17¦Пусть больше *80%* дротиков попадёт в красный круг¦Сделайте корреляцию *0,8*, а высоту вершины *0,25*¦Get more than *80%* of the darts into the red circle¦Set the correlation to *0.8* with a peak height of *0.25*
+16.18¦*100* шагов *без ветра*: найдите попытку, которая кончилась дальше *15*¦*100* шагов *без ветра*: найдите попытку, которая кончилась ближе *5* к началу¦*100* steps, *no wind*: find an attempt that ends farther than *15*¦*100* steps, *no wind*: find an attempt that ends within *5* of the start
+16.19¦При разбросе больше *0,3* сделайте сумму ошибок меньше *6*¦Разбросайте цены так, чтобы корреляция упала ниже *0,6*¦With a spread above *0.3* bring the sum of errors below *6*¦Scatter the prices until the correlation drops below *0.6*
+16.20¦Найдите объём *шара* точнее *1%*, взяв больше *3000* точек¦Измерьте объём *сердца* точнее *2%*¦Find the volume of the *ball* within *1%* using more than *3000* points¦Measure the volume of the *heart* within *2%*
+16.21¦Поднимите центр поверхности *Безье* на высоту *2*¦Поднимите центр *B-сплайна* выше *3*¦Raise the centre of the *Bézier* surface to height *2*¦Raise the centre of the *B-spline* above *3*

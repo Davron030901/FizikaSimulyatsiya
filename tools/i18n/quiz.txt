@@ -293,3 +293,24 @@
 15.10¦Что задаёт неравенство x² + y² + z² ≤ 9?¦Шар радиуса 3¦Шар радиуса 9¦Только поверхность сферы¦What does the inequality x² + y² + z² ≤ 9 describe?¦A ball of radius 3¦A ball of radius 9¦Only the surface of a sphere
 15.11¦Какая это прогрессия: 3, 6, 12, 24…?¦Геометрическая, q = 2¦Арифметическая, d = 3¦Геометрическая, q = 3¦What progression is 3, 6, 12, 24…?¦Geometric, q = 2¦Arithmetic, d = 3¦Geometric, q = 3
 15.12¦Какая поверхность получится, если вращать прямую, параллельную оси?¦Цилиндр¦Конус¦Сфера¦What surface does a line parallel to the axis make when it turns?¦A cylinder¦A cone¦A sphere
+16.1¦Что является графиком функции z = f(x; y)?¦Поверхность в пространстве¦Кривая на плоскости¦Одна точка¦What is the graph of a function z = f(x; y)?¦A surface in space¦A curve on a plane¦A single point
+16.2¦По чему пересекаются две непараллельные плоскости?¦По прямой¦В точке¦По окружности¦Along what do two non-parallel planes meet?¦A straight line¦A point¦A circle
+16.3¦Как расположены плоскости z = 2x + y + 1 и z = 2x + y + 5?¦Параллельны¦Совпадают¦Пересекаются¦How do the planes z = 2x + y + 1 and z = 2x + y + 5 lie?¦Parallel¦Coincident¦Crossing
+16.4¦a·b = 0, и векторы ненулевые. Какой между ними угол?¦90°¦0°¦180°¦a·b = 0 and neither vector is zero. What is the angle between them?¦90°¦0°¦180°
+16.5¦Как направлен вектор a × b?¦Перпендикулярно обоим векторам¦Вдоль a¦Между a и b¦How does the vector a × b point?¦Perpendicular to both vectors¦Along a¦Between a and b
+16.6¦Колоду перекосили, высота та же. А объём?¦Не изменится¦Увеличится¦Уменьшится¦The deck is pushed askew at the same height. What about its volume?¦It stays the same¦It grows¦It shrinks
+16.7¦Какая линия получится в вертикальном сечении эллиптического параболоида?¦Парабола¦Эллипс¦Гипербола¦What curve is a vertical section of an elliptic paraboloid?¦A parabola¦An ellipse¦A hyperbola
+16.8¦Сколько прямых проходит через каждую точку седловой поверхности?¦Две¦Ни одной¦Бесконечно много¦How many straight lines pass through each point of the saddle surface?¦Two¦None¦Infinitely many
+16.9¦Во что превращается однополостный гиперболоид, когда c убывает через ноль?¦Сначала в конус, потом в двуполостный¦Сначала в шар, потом в конус¦В цилиндр¦What does the one-sheet hyperboloid become as c falls through zero?¦First a cone, then two sheets¦First a ball, then a cone¦A cylinder
+16.10¦Шар растянули вдвое только вдоль одной оси. Во сколько раз вырос объём?¦В 2 раза¦В 4 раза¦В 8 раз¦A ball is stretched twofold along one axis only. How many times larger is its volume?¦2 times¦4 times¦8 times
+16.11¦Уровень жидкости в конусе упал в 2 раза. Во сколько раз уменьшился объём?¦В 8 раз¦В 2 раза¦В 4 раза¦The liquid level in a cone falls to a half. How many times smaller is the volume?¦8 times¦2 times¦4 times
+16.12¦Как изменится период волны, если k увеличить вдвое?¦Уменьшится вдвое¦Увеличится вдвое¦Не изменится¦How does the period of the wave change if k is doubled?¦It halves¦It doubles¦It stays the same
+16.13¦Когда высота экспоненциального холма станет равной нулю?¦Никогда¦При r = 1¦При r = k¦When does the height of the exponential hill become zero?¦Never¦At r = 1¦At r = k
+16.14¦Линии уровня на карте идут очень густо. Что это значит?¦Крутой склон¦Ровное место¦Вершину¦The contour lines on a map are very dense. What does it mean?¦A steep slope¦Flat ground¦A peak
+16.15¦Обе частные производные равны нулю, D < 0. Что это за точка?¦Седловая точка¦Максимум¦Минимум¦Both partial derivatives are zero and D < 0. What point is it?¦A saddle point¦A maximum¦A minimum
+16.16¦Что происходит с фазой комплексного числа при возведении в квадрат?¦Удваивается¦Не меняется¦Возводится в квадрат¦What happens to the phase of a complex number when it is squared?¦It doubles¦It stays the same¦It is squared
+16.17¦При меньшем σ колокол сужается. А объём под ним?¦Остаётся равным 1¦Уменьшается¦Увеличивается¦With a smaller σ the bell gets narrower. What about the volume under it?¦It stays equal to 1¦It decreases¦It increases
+16.18¦Шагов стало в 4 раза больше. Во сколько раз вырастет среднее удаление?¦В 2 раза¦В 4 раза¦В 16 раз¦There are 4 times as many steps. How many times farther is the typical distance?¦2 times¦4 times¦16 times
+16.19¦Что означает корреляция r = −0,95?¦Сильную обратную связь¦Отсутствие связи¦Сильную прямую связь¦What does a correlation of r = −0.95 mean?¦A strong inverse link¦No link¦A strong direct link
+16.20¦Во сколько раз нужно увеличить число точек, чтобы ошибка стала в 10 раз меньше?¦В 100 раз¦В 10 раз¦В 20 раз¦How many times more points are needed to make the error 10 times smaller?¦100 times¦10 times¦20 times
+16.21¦Проходит ли поверхность Безье через внутреннюю контрольную точку?¦Обычно нет, она лишь тянется к ней¦Да, всегда¦Только если точка в нуле¦Does a Bézier surface pass through an inner control point?¦Usually not, it is only drawn towards it¦Yes, always¦Only if the point is at zero

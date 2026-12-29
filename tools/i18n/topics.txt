@@ -2963,3 +2963,214 @@ Spin the potter's wheel: a single straight line turning about the axis makes a c
 cylinder surface, cone surface, generatrix, surface of revolution, lateral area
 Equation of the cylinder surface | Lateral area | Length of the generatrix
 Base radius r | Height h
+@@16¦Алгебра и анализ: средний уровень¦Функции двух переменных, системы плоскостей, произведения векторов, квадрики, вероятность и сплайн-поверхности.¦Functions of two variables, systems of planes, vector products, quadrics, probability and spline surfaces.
+@16.1
+График функции двух переменных
+Выберите одну из четырёх поверхностей и ведите по ней шарик. Каждой точке (x; y) отвечает одна высота z = f(x; y).
+функция, две переменные, поверхность, график, сечение
+Функция двух переменных | Сечение при постоянном y | Холм (r — расстояние до вершины)
+Координата x | Координата y
+Pick one of four surfaces and move the ball over it. Every point (x; y) has one height z = f(x; y).
+function, two variables, surface, graph, section
+Function of two variables | Section with y held constant | Hill (r is the distance to the peak)
+x coordinate | y coordinate
+@16.2
+Система с тремя неизвестными: три плоскости
+Двигайте три стеклянные плоскости. Они встречаются в одной точке — это и есть решение системы уравнений.
+система линейных уравнений, плоскость, решение, точка пересечения, крамер
+Первая плоскость | Вторая плоскость | Решение системы
+Первое уравнение: a | Второе уравнение: b
+Slide three glass planes. They meet at one point, and that point is the solution of the system.
+system of linear equations, plane, solution, intersection point, cramer
+First plane | Second plane | Solution of the system
+First equation: a | Second equation: b
+@16.3
+Взаимное расположение плоскостей
+Поворачивайте жёлтую плоскость: сделайте её параллельной зелёной, совместите их или пересеките. Найдите след трёх случаев в числах.
+параллельные плоскости, совпадение, линия пересечения, нормаль, угол между плоскостями
+Угол между плоскостями | Нормаль плоскости | Расстояние между параллельными плоскостями
+Наклон вдоль x: a | Наклон вдоль y: b
+Turn the yellow plane: make it parallel to the green one, lay them together or let them cross. Find how the three cases show in the numbers.
+parallel planes, coincident, line of intersection, normal vector, angle between planes
+Angle between planes | Normal of the plane | Distance between parallel planes
+Slope along x: a | Slope along y: b
+@16.4
+Скалярное произведение и угол
+Поворачивайте красный вектор и смотрите на его тень. Скалярное произведение — это длина одного вектора, умноженная на тень другого.
+скалярное произведение, проекция, косинус, угол, перпендикуляр
+Определение | Через координаты | Условие перпендикулярности
+Длина вектора a | Длина вектора b
+Turn the red vector and look at its shadow. The dot product is the length of one vector times the shadow of the other.
+dot product, projection, cosine, angle, perpendicular
+Definition | Through components | Condition for perpendicular vectors
+Length of vector a | Length of vector b
+@16.5
+Векторное произведение
+Поверните гаечный ключ: из двух векторов рождается третий, перпендикулярный им. Его длина равна площади параллелограмма.
+векторное произведение, площадь параллелограмма, правило правого винта, момент силы, нормаль
+Длина — площадь параллелограмма | При перестановке меняется знак | Площадь треугольника
+Длина вектора a | Длина вектора b
+Turn the wrench: two vectors give birth to a third one perpendicular to both. Its length is the area of the parallelogram.
+cross product, area of a parallelogram, right-hand rule, torque, normal
+Its length is the area | Swapping changes the sign | Area of the triangle
+Length of vector a | Length of vector b
+@16.6
+Смешанное произведение и объём
+Перекосите колоду карт: форма меняется, а объём нет. Смешанное произведение и даёт этот объём.
+смешанное произведение, объём параллелепипеда, определитель, компланарные векторы
+Объём параллелепипеда | Векторы в одной плоскости | Объём тетраэдра
+Длина вектора a | Длина вектора b
+Push the deck of cards askew: its shape changes but its volume does not. The triple product gives exactly that volume.
+triple product, volume of a parallelepiped, determinant, coplanar vectors
+Volume of the parallelepiped | The vectors lie in one plane | Volume of the tetrahedron
+Length of vector a | Length of vector b
+@16.7
+Эллиптический параболоид
+Растяните чашу по-разному в двух направлениях. Сечение станет эллипсом, а шарик будет качаться по ним с разной частотой.
+эллиптический параболоид, эллипс, сечение, полуось, лиссажу
+Эллиптический параболоид | Площадь сечения на высоте h | Сечение — эллипс
+Ширина вдоль x: a | Ширина вдоль y: b
+Stretch the bowl differently in two directions. The section becomes an ellipse and the ball swings at two different rates.
+elliptic paraboloid, ellipse, section, semi-axis, lissajous
+Elliptic paraboloid | Area of the section at height h | The section is an ellipse
+Width along x: a | Width along y: b
+@16.8
+Гиперболический параболоид (седло)
+Изогнутая крыша собрана из одних прямых балок. Согните её и разрежьте на разной высоте.
+гиперболический параболоид, седло, линейчатая поверхность, гипербола, крыша
+Гиперболический параболоид | Горизонтальное сечение — гипербола | Отсюда берутся прямые
+Пологость a | Высота сечения h
+This curved roof is built of straight beams only. Bend it and cut it at different heights.
+hyperbolic paraboloid, saddle, ruled surface, hyperbola, roof
+Hyperbolic paraboloid | A horizontal section is a hyperbola | This is where the straight lines come from
+Flatness a | Section height h
+@16.9
+Однополостный и двуполостный гиперболоид
+Сожмите талию градирни: она превратится в конус, а затем распадётся на две части.
+гиперболоид, однополостный, двуполостный, конус, градирня, башня шухова
+Общее уравнение | Радиус талии (c > 0) | Расстояние между полостями (c < 0)
+Число c | Коэффициент раскрытия m
+Squeeze the waist of a cooling tower: it becomes a cone and then splits in two.
+hyperboloid, one sheet, two sheets, cone, cooling tower, shukhov tower
+General equation | Waist radius (c > 0) | Gap between the sheets (c < 0)
+Number c | Opening factor m
+@16.10
+Эллипсоид и сфероид
+Растяните или сожмите арбуз в трёх направлениях. Три полуоси задают его форму, объём и название.
+эллипсоид, сфероид, полуось, шар, объём, форма земли
+Уравнение эллипсоида | Объём | Шар — частный случай
+Полуось a | Полуось b
+Stretch or squeeze a watermelon in three directions. Three semi-axes set its shape, volume and name.
+ellipsoid, spheroid, semi-axis, ball, volume, shape of the earth
+Equation of the ellipsoid | Volume | The ball is a special case
+Semi-axis a | Semi-axis b
+@16.11
+Коническая поверхность: z² = x² + y²
+Песочные часы — два конуса, стоящие вершина к вершине. Меняйте уровень песка и наклон и запустите часы.
+коническая поверхность, образующая, песочные часы, сечение, объём
+Уравнение конической поверхности | Объём конуса | Угол при вершине конуса
+Наклон k | Уровень песка h
+An hourglass is two cones standing tip to tip. Change the sand level and the slope, then start the clock.
+conical surface, generatrix, hourglass, section, volume
+Equation of the conical surface | Volume of a cone | Angle at the tip
+Slope k | Sand level h
+@16.12
+Периодические волновые поверхности
+Одна похожа на лоток для яиц, другая — на круги от капли. Меняйте густоту волн и ищите период.
+периодическая функция, синус, косинус, волна, период, круговая волна
+Поверхность «лоток» | Круговая волна | Период
+Вид поверхности | Густота волн k
+One looks like an egg tray, the other like rings from a drop. Change how dense the waves are and find the period.
+periodic function, sine, cosine, wave, period, radial wave
+The egg-tray surface | Circular wave | Period
+Type of surface | Wave density k
+@16.13
+Экспоненциальная и логарифмическая поверхности
+Склон вулкана спадает по экспоненте, а воронка водоворота по логарифму уходит в бездну.
+экспонента, логарифм, затухание, расстояние половинного спада, водоворот
+Экспоненциальная поверхность | Логарифмическая поверхность | Расстояние половинного спада
+Крутизна k | Расстояние от оси r
+A volcano's slope falls off exponentially, while the funnel of a whirlpool drops into the abyss logarithmically.
+exponential, logarithm, decay, half distance, vortex
+Exponential surface | Logarithmic surface | Distance over which the height halves
+Steepness k | Distance from the axis r
+@16.14
+Линии уровня и топографическая карта
+Затопите горы: линия берега и есть линия уровня на карте. Когда один остров разделится на два?
+линия уровня, изогипса, карта, рельеф, уклон, горизонталь
+Линия уровня | Уклон: перепад / расстояние | Высоты линий
+Уровень воды h | Шаг линий уровня
+Flood the mountains: the shoreline is exactly a contour line on the map. When does one island split into two?
+contour line, level curve, map, relief, slope, isoline
+Contour line | Slope: rise over spacing | Heights of the lines
+Water level h | Contour step
+@16.15
+Локальный максимум, минимум и седло
+Поставьте шарик на поверхность и отпустите. Где он может стоять спокойно? Найдите четыре точки с горизонтальной касательной плоскостью.
+экстремум, максимум, минимум, седловая точка, касательная плоскость, производная
+Условие критической точки | Дискриминант | Локальный минимум
+Координата x | Координата y
+Put the ball on the surface and let go. Where can it rest? Find the four points where the tangent plane is level.
+extremum, maximum, minimum, saddle point, tangent plane, derivative
+Condition for a critical point | Discriminant | Local minimum
+x coordinate | y coordinate
+@16.16
+Комплексная функция: модуль и фаза
+Увидьте комплексную функцию на одной поверхности: высота — модуль, цвет — фаза. Нули выглядят ямками, а полюсы — пиками.
+комплексное число, модуль, аргумент, фаза, полюс, нуль функции
+Комплексное число | Модуль | Возведение в квадрат
+Действительная часть Re z | Мнимая часть Im z
+See a complex function on a single surface: height is the modulus, colour is the phase. Zeros look like dimples and poles like spikes.
+complex number, modulus, argument, phase, pole, zero
+Complex number | Modulus | Squaring
+Real part Re z | Imaginary part Im z
+@16.17
+Двумерное нормальное распределение
+В мишень брошено триста дротиков. Они собираются под колоколообразной поверхностью. Меняйте меткость.
+нормальное распределение, гаусс, разброс, корреляция, плотность вероятности
+Плотность (ρ = 0) | Высота вершины | Вероятность попасть в круг
+Разброс по x: σ₁ | Разброс по y: σ₂
+Three hundred darts are thrown at a target. They gather under a bell-shaped surface. Change the thrower's skill.
+normal distribution, gauss, spread, correlation, probability density
+Density (ρ = 0) | Height of the peak | Chance to hit the circle
+Spread along x: σ₁ | Spread along y: σ₂
+@16.18
+Случайное блуждание в пространстве
+Светлячок на каждом шаге случайно выбирает одно из шести направлений. Где он окажется через тысячу шагов?
+случайное блуждание, диффузия, броуновское движение, вероятность, закон квадратного корня
+Среднее удаление | Среднее смещение (без ветра) | Пройденный путь
+Число шагов N | Номер попытки
+At every step a firefly picks one of six directions at random. Where will it be after a thousand steps?
+random walk, diffusion, brownian motion, probability, square root law
+Typical distance | Mean displacement (no wind) | Path walked
+Number of steps N | Attempt number
+@16.19
+Корреляция и плоскость регрессии
+Цены двадцати четырёх домов — точки в воздухе. Приложите к ним руками лучшую плоскость.
+регрессия, корреляция, метод наименьших квадратов, прогноз, статистика
+Сумма квадратов ошибок | Коэффициент корреляции | Его границы
+Влияние площади a | Влияние метро b
+The prices of twenty-four houses are points in the air. Fit the best plane to them by hand.
+regression, correlation, least squares, prediction, statistics
+Sum of squared errors | Correlation coefficient | Its limits
+Effect of area a | Effect of the metro b
+@16.20
+Объём методом Монте-Карло
+Бросайте точки в ящик вслепую и считайте попавшие внутрь тела. Случайность измерит объём, даже у сердца.
+монте-карло, случайное число, объём, число пи, ошибка оценки
+Оценка объёма | Как убывает ошибка | Число π с помощью шара
+Тело (1 — шар, 2 — тор, 3 — сердце) | Число точек N
+Scatter points in a box blindly and count those inside the body. Chance will measure the volume, even of a heart.
+monte carlo, random number, volume, pi, estimation error
+Estimate of the volume | How the error shrinks | Finding π from the ball
+Body (1 = ball, 2 = torus, 3 = heart) | Number of points N
+@16.21
+Поверхности Безье и B-сплайны
+Вылепите капот автомобиля, потянув за четыре точки. Именно так дизайнеры создают гладкие формы.
+безье, сплайн, контрольная точка, компьютерная графика, гладкая поверхность
+Поверхность Безье | Многочлен Бернштейна | Сумма весов
+Высота точки 1 | Высота точки 2
+Shape a car bonnet by pulling four points. This is exactly how designers create smooth forms.
+bezier, spline, control point, computer graphics, smooth surface
+Bézier surface | Bernstein polynomial | The weights add up to one
+Height of point 1 | Height of point 2

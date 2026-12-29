@@ -13,6 +13,7 @@ import { optika } from './12-optika';
 import { atomFizikasi } from './13-atom-fizikasi';
 import { nisbiylik } from './14-nisbiylik';
 import { algebraBoshlangich } from './15-algebra-boshlangich';
+import { algebraOrta } from './16-algebra-orta';
 import type { SectionSeed, TopicSeed } from './types';
 
 export const sections: SectionSeed[] = [
@@ -31,6 +32,7 @@ export const sections: SectionSeed[] = [
   atomFizikasi,
   nisbiylik,
   algebraBoshlangich,
+  algebraOrta,
 ];
 
 /** Barcha mavzular bitta tekis ro'yxatda (bo'lim slug'i bilan birga). */
