@@ -76,7 +76,9 @@ globalThis.PhysicsHands=class{
  }
  /** Vaqt bo'yicha yo'l: hozirgi paytning ikki tomonidan, davriy hodisada aylanib o'tadi. */
  track(g,at){
-  const {t,T:D,loop}=this.host.time(),vals=this.host.values(),W=min(D,(typeof g.span==='function'?g.span(vals):g.span)||D),a=loop?t-W/2:max(0,t-W),b=loop?t+W/2:min(D,t+W),n=64,out=[],w=new T.Vector3();
+  const {t,T:D,loop}=this.host.time(),vals=this.host.values(),W=min(D,(typeof g.span==='function'?g.span(vals):g.span)||D),n=64,out=[],w=new T.Vector3();let a=loop?t-W/2:max(0,t-W),b=loop?t+W/2:min(D,t+W);
+  // Davr oxiri boshiga ulanmasa (masalan, jism yana chapdan chiqib kelsa), yo'l faqat shu davr ichida olinadi.
+  if(loop){const o=[D*1e-5,D*(1-1e-5)].map(v=>{this.host.pose(vals,v);at(w);return this.screen(w);});if(hypot(o[0].x-o[1].x,o[0].y-o[1].y)>40){a=max(0,t-W);b=min(D*(1-1e-6),t+W);}}
   for(let i=0;i<=n;i++){const v=a+(b-a)*i/n;this.host.pose(vals,loop?((v%D)+D)%D:v);at(w);const s=this.screen(w);if(s.z<1&&Number.isFinite(s.x+s.y))out.push({v,u:i/n,x:s.x,y:s.y,w:w.clone()});}
   this.host.pose(null);return out;
  }
