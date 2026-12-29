@@ -1,10 +1,10 @@
 PhysicsLab — {} interaktiv tajriba¦PhysicsLab — {} интерактивных опытов¦PhysicsLab — {} interactive experiments
-{} bo‘lim, {} mavzu: o‘zbekcha 3D interaktiv fizika laboratoriyasi. Modellar, grafiklar va boshqariladigan tajribalar.¦{} разделов, {} тем: интерактивная 3D-лаборатория физики. Модели, графики и управляемые опыты.¦{} sections, {} topics: an interactive 3D physics laboratory. Models, graphs and hands-on experiments.
+{} bo‘lim, {} mavzu: o‘zbekcha 3D interaktiv fizika va matematika laboratoriyasi. Modellar, grafiklar va boshqariladigan tajribalar.¦{} разделов, {} тем: интерактивная 3D-лаборатория физики и математики. Модели, графики и управляемые опыты.¦{} sections, {} topics: an interactive 3D physics and mathematics laboratory. Models, graphs and hands-on experiments.
 Asosiy mazmunga o‘tish¦Перейти к содержанию¦Skip to the main content
-FIZIKANI KO‘RIB TUSHUNING¦ФИЗИКА, КОТОРУЮ ВИДНО¦SEE PHYSICS, UNDERSTAND IT
+KO‘RIB TUSHUNING¦УВИДЕТЬ И ПОНЯТЬ¦SEE IT, UNDERSTAND IT
 Barcha tajribalar¦Все опыты¦All experiments
-FIZIKA BO‘LIMLARI¦РАЗДЕЛЫ ФИЗИКИ¦PHYSICS SECTIONS
-Fizika bo‘limlari¦Разделы физики¦Physics sections
+FANLAR VA BO‘LIMLAR¦ПРЕДМЕТЫ И РАЗДЕЛЫ¦SUBJECTS AND SECTIONS
+Fanlar va bo‘limlar¦Предметы и разделы¦Subjects and sections
 Savoldan kashfiyotga.¦От вопроса к открытию.¦From question to discovery.
 Taxmin qiling. Parametrni o‘zgartiring. Natijani solishtiring.¦Предположите. Измените параметр. Сравните результат.¦Make a guess. Change a parameter. Compare the result.
 ● Internetsiz ham ishlaydi¦● Работает и без интернета¦● Works offline too
@@ -14,9 +14,9 @@ Oldingi mavzu: {}¦Предыдущая тема: {}¦Previous topic: {}
 Keyingi mavzu: {}¦Следующая тема: {}¦Next topic: {}
 Keyingi mavzu →¦Следующая тема →¦Next topic →
 TASAVVUR QILING. TAJRIBA QILING. TUSHUNING.¦ПРЕДСТАВЬТЕ. ПОПРОБУЙТЕ. ПОЙМИТЕ.¦IMAGINE. EXPERIMENT. UNDERSTAND.
-Butun bir fizika olami.¦Целый мир физики.¦A whole world of physics.
+Fizika va matematika olami.¦Мир физики и математики.¦A world of physics and mathematics.
 Har bir mavzu — alohida tajriba.¦Каждая тема — отдельный опыт.¦Every topic is an experiment.
-Mexanikadan atom yadrosigacha: jismlarni qo‘lingiz bilan ushlang, otib yuboring, burang va natijani o‘lchang. Topshiriqlarni bajarib, yulduz yig‘ing.¦От механики до атомного ядра: берите тела рукой, запускайте, вращайте и измеряйте результат. Выполняйте задания и собирайте звёзды.¦From mechanics to the atomic nucleus: grab objects by hand, launch them, turn them and measure the result. Complete missions and collect stars.
+Jismlar, sirtlar va maydonlarni qo‘lingiz bilan ushlang, burang, kesib ko‘ring va natijani o‘lchang. Topshiriqlarni bajarib, yulduz yig‘ing.¦Берите тела, поверхности и поля руками, вращайте, разрезайте и измеряйте результат. Выполняйте задания и собирайте звёзды.¦Take hold of bodies, surfaces and fields with your own hands, turn them, cut them open and measure the result. Complete missions and collect stars.
 bo‘lim¦разделов¦sections
 mavzu¦тем¦topics
 ta 3D tajriba¦3D-опытов¦3D experiments
@@ -54,7 +54,7 @@ Tadqiqotchi¦Исследователь¦Researcher
 Olim¦Учёный¦Scientist
 Professor¦Профессор¦Professor
 Akademik¦Академик¦Academician
-Fizik tajribaning 3D tasviri. Strelka tugmalari bilan aylantiring, Shift va strelkalar bilan suring, + va − bilan yaqinlashtiring, bo‘sh joy tugmasi bilan boshlang yoki to‘xtating.¦3D-изображение физического опыта. Вращайте стрелками, сдвигайте с Shift и стрелками, приближайте клавишами + и −, запускайте и останавливайте пробелом.¦3D view of the physics experiment. Rotate with the arrow keys, pan with Shift and the arrows, zoom with + and −, start or stop with the space bar.
+Tajribaning 3D tasviri. Strelka tugmalari bilan aylantiring, Shift va strelkalar bilan suring, + va − bilan yaqinlashtiring, bo‘sh joy tugmasi bilan boshlang yoki to‘xtating.¦3D-изображение опыта. Вращайте стрелками, сдвигайте с Shift и стрелками, приближайте клавишами + и −, запускайте и останавливайте пробелом.¦3D view of the experiment. Rotate with the arrow keys, pan with Shift and the arrows, zoom with + and −, start or stop with the space bar.
 3D tasvir uchun WebGL kerak. Brauzerni yangilang yoki apparat tezlatishni yoqing. Hisoblash va grafiklar quyida ishlayveradi.¦Для 3D нужен WebGL. Обновите браузер или включите аппаратное ускорение. Расчёты и графики ниже продолжают работать.¦The 3D view needs WebGL. Update your browser or turn on hardware acceleration. The calculations and graphs below keep working.
 3D tasvir fayllaridan biri yuklanmadi. Hisoblash va grafiklar quyida ishlayveradi.¦Один из файлов 3D не загрузился. Расчёты и графики ниже продолжают работать.¦One of the 3D files did not load. The calculations and graphs below keep working.
 3D tasvir to‘xtab qoldi.¦3D-изображение остановилось.¦The 3D view has stopped.
@@ -103,7 +103,7 @@ CSV fayl yuklandi¦Файл CSV скачан¦CSV file downloaded
 Gorizontal o‘q¦Горизонтальная ось¦Horizontal axis
 Vertikal o‘q¦Вертикальная ось¦Vertical axis
 Natijani solishtirishga qo‘shish¦Добавить результат к сравнению¦Add the result to the comparison
-Tanlangan fizik kattaliklar grafigi¦График выбранных физических величин¦Graph of the chosen quantities
+Tanlangan kattaliklar grafigi¦График выбранных величин¦Graph of the chosen quantities
 Solishtirish daftari¦Тетрадь сравнений¦Comparison notebook
 Tozalash¦Очистить¦Clear
 O‘quv materiallari¦Учебные материалы¦Study materials
@@ -196,3 +196,9 @@ kutubxonasida (MIT litsenziyasi) chizilgan.¦(лицензия MIT).¦library (M
 Litsenziya matni¦Текст лицензии¦Licence text
 . Yer globusidagi quruqliklar¦. Суша на глобусе взята с карты¦. The land on the globe comes from the
 xaritasidan (jamoat mulki) olingan. Boshqa rasm, naqsh va ovozlar shu sahifaning o‘zida hosil qilinadi.¦(общественное достояние). Остальные картинки, узоры и звуки создаются прямо на странице.¦map (public domain). All other pictures, patterns and sounds are generated on the page itself.
+Matematika¦Математика¦Mathematics
+Fanni tanlang¦Выберите предмет¦Choose a subject
+{} bo‘lim · {} ta tajriba¦разделов: {} · опытов: {}¦{} sections · {} experiments
+Mexanikadan atom yadrosigacha: jismlarni ushlang, otib yuboring va o‘lchang.¦От механики до атомного ядра: берите тела, бросайте и измеряйте.¦From mechanics to the atomic nucleus: grab bodies, launch them and measure.
+Sirtlar, vektorlar, jismlar va fraktallar: formulani qo‘lingiz bilan buring va ichiga qarang.¦Поверхности, векторы, тела и фракталы: поверните формулу руками и загляните внутрь.¦Surfaces, vectors, solids and fractals: turn a formula in your hands and look inside.
+Fizika¦Физика¦Physics

@@ -56,6 +56,8 @@ export interface TopicSeed {
 }
 
 export interface SectionSeed {
+  /** Fan. Yozilmagan bo'lsa — fizika. */
+  subject?: 'matematika';
   code: string;
   slug: string;
   order: number;

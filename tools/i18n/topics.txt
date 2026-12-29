@@ -2842,3 +2842,124 @@ Two black holes circle each other and send ripples through space itself. Bring t
 gravitational waves, ligo, black hole, neutron star, interferometer, general relativity
 Amplitude of the wave | Frequency of the wave | Time to the merger
 Mass of each M | Separation a
+@@15¦Алгебра и анализ: начальный уровень¦Координаты, векторы, плоскость и параболоид, неравенства, прогрессии, поверхности цилиндра и конуса.¦Coordinates, vectors, the plane and the paraboloid, inequalities, progressions, cylinder and cone surfaces.
+@15.1
+Координаты и точка в пространстве
+Двигайте дрон в воздухе: его место точно записывается тремя числами. Каждое число говорит, сколько шагов пройти вдоль одной оси.
+координаты, абсцисса, ордината, аппликата, октант, пространство
+Координаты точки | Расстояние до начала координат | Уравнение плоскости Oxy
+Абсцисса x | Ордината y
+Move the drone through the air: three numbers record its place exactly. Each number tells how many steps to go along one axis.
+coordinates, x axis, y axis, z axis, octant, space
+Coordinates of a point | Distance to the origin | Equation of the Oxy plane
+x coordinate | y coordinate
+@15.2
+Трёхмерная столбчатая диаграмма
+Вода в стеклянных трубках — осадки за год. Тяните столбики и смотрите, как числа превращаются в высоту.
+диаграмма, столбик, среднее значение, статистика, сумма, сравнение
+Среднее значение | Сумма за год | Размах
+Осадки весной | Осадки летом
+The water in the glass tubes is a year of rain. Pull the columns and see numbers turn into height.
+chart, bar, mean, statistics, sum, comparison
+Mean value | Total for the year | Range
+Spring rain | Summer rain
+@15.3
+Трёхмерная поверхность таблицы умножения
+Выученная таблица стала холмом: высота каждого столбика равна a·b. Двигайте шарик и гуляйте по ландшафту произведений.
+таблица умножения, произведение, поверхность, площадь прямоугольника, квадратные числа
+Произведение — высота столбика | Переместительный закон | Прибавка за один шаг
+Первый множитель a | Второй множитель b
+The table you learned by heart has become a hill: each column is a·b high. Move the ball and walk through a landscape of products.
+multiplication table, product, surface, area of a rectangle, square numbers
+The product is the height | Commutative law | Gain for one step
+First factor a | Second factor b
+@15.4
+Плоскость: z = ax + by + c
+Поднимите край доски и следите, куда покатится шарик. Три числа полностью задают плоскость.
+плоскость, линейная функция, угловой коэффициент, уклон, свободный член
+Уравнение плоскости | Наибольший уклон | Пересечение с осью x
+Наклон вдоль x: a | Наклон вдоль y: b
+Lift the edge of the board and watch where the ball rolls. Three numbers fix the plane completely.
+plane, linear function, slope, gradient, constant term
+Equation of a plane | Steepest slope | Crossing the x axis
+Slope along x: a | Slope along y: b
+@15.5
+Параболоид z = x² + y²
+Спутниковая антенна — это повёрнутая парабола. Раскройте чашу, двигайте высоту сечения и смотрите, как лучи собираются в одной точке.
+параболоид, парабола, поверхность вращения, фокус, антенна, сечение
+Уравнение параболоида | Радиус сечения на высоте h | Фокусное расстояние
+Коэффициент k | Высота сечения h
+A satellite dish is a parabola spun around its axis. Open the dish, slide the section height and watch the rays gather at one point.
+paraboloid, parabola, surface of revolution, focus, dish antenna, section
+Equation of the paraboloid | Radius of the section at height h | Focal length
+Coefficient k | Section height h
+@15.6
+Вектор в пространстве: начало и конец
+Двигайте два шарика: вектор указывает путь из точки A в точку B. По этому пути летит бумажный самолётик.
+вектор, начало вектора, конец вектора, направление, координаты, параллельный перенос
+Координаты вектора | Длина вектора | Противоположный вектор
+Точка A: x₁ | Точка A: y₁
+Move the two balls: the vector shows the way from A to B. A paper plane flies along that way.
+vector, initial point, terminal point, direction, components, translation
+Components of the vector | Length of the vector | Opposite vector
+Point A: x₁ | Point A: y₁
+@15.7
+Длина вектора и теорема Пифагора в пространстве
+Какая самая длинная палка войдёт в коробку? Тяните стороны коробки и смотрите, как теорема Пифагора работает дважды.
+теорема пифагора, диагональ, длина вектора, модуль, параллелепипед
+Диагональ основания | Диагональ в пространстве | Длина вектора
+Длина a | Ширина b
+What is the longest stick that fits in a box? Pull the sides of the box and see Pythagoras work twice.
+pythagorean theorem, diagonal, vector length, magnitude, cuboid
+Diagonal of the base | Space diagonal | Length of a vector
+Length a | Width b
+@15.8
+Сложение и вычитание векторов
+Два дрона тянут один груз на верёвках. Двигайте их: груз тянет вдоль диагонали параллелограмма.
+сумма векторов, разность, правило треугольника, правило параллелограмма, равнодействующая
+Сумма векторов | Разность векторов | Неравенство треугольника
+Вектор a: x | Вектор a: y
+Two drones pull one load on ropes. Move them: the load is pulled along the diagonal of the parallelogram.
+vector sum, difference, triangle rule, parallelogram rule, resultant
+Sum of vectors | Difference of vectors | Triangle inequality
+Vector a: x | Vector a: y
+@15.9
+Умножение вектора на число
+Тяните жёлтый конец: вектор растягивается, сжимается или разворачивается, но всегда остаётся на одной прямой.
+вектор, скаляр, умножение на число, коллинеарные векторы, направление
+Умножение на число | Длина результата | Единичный вектор
+Множитель k | Угол поворота
+Pull the yellow tip: the vector stretches, shrinks or turns back, yet it always stays on one line.
+vector, scalar, scalar multiple, collinear vectors, direction
+Scalar multiple | Length of the result | Unit vector
+Factor k | Turning angle
+@15.10
+Неравенства в пространстве: области
+Неравенство вырезает из пространства кусок: полупространство, куб или шар. Точки, где условие верно, загораются.
+неравенство, полупространство, шар, куб, область, модуль
+Шар | Куб | Полупространство
+Вид области | Граница R
+An inequality cuts a piece out of space: a half-space, a cube or a ball. The points that satisfy it light up.
+inequality, half-space, ball, cube, region, absolute value
+Ball | Cube | Half-space
+Type of region | Boundary R
+@15.11
+Прогрессии и суммы
+Складывайте монеты столбиками. В одной прогрессии столбики растут равномерно, в другой — взлетают или угасают.
+арифметическая прогрессия, геометрическая прогрессия, сумма, разность, знаменатель, ряд
+Сумма арифметической прогрессии | Сумма геометрической прогрессии | Бесконечная сумма, |q| < 1
+Первый член a₁ | Число членов n
+Stack coins into columns. In one progression the columns grow evenly, in the other they explode or fade away.
+arithmetic progression, geometric progression, sum, common difference, common ratio, series
+Sum of an arithmetic progression | Sum of a geometric progression | Infinite sum, |q| < 1
+First term a₁ | Number of terms n
+@15.12
+Поверхности цилиндра и конуса
+Крутите гончарный круг: одна прямая, вращаясь вокруг оси, создаёт цилиндр, конус или усечённый конус.
+поверхность цилиндра, поверхность конуса, образующая, поверхность вращения, площадь боковой поверхности
+Уравнение поверхности цилиндра | Площадь боковой поверхности | Длина образующей
+Радиус основания r | Высота h
+Spin the potter's wheel: a single straight line turning about the axis makes a cylinder, a cone or a frustum.
+cylinder surface, cone surface, generatrix, surface of revolution, lateral area
+Equation of the cylinder surface | Lateral area | Length of the generatrix
+Base radius r | Height h

@@ -1413,5 +1413,65 @@
     "slug": "gravitatsion-tolqinlar",
     "title": "Gravitatsion to'lqinlar",
     "section": "nisbiylik-va-kosmologiya"
+  },
+  {
+    "slug": "fazoda-koordinatalar",
+    "title": "Fazodagi koordinatalar va nuqta",
+    "section": "algebra-boshlangich"
+  },
+  {
+    "slug": "ustunli-diagramma-3d",
+    "title": "Sonlarning 3D ustunli diagrammasi",
+    "section": "algebra-boshlangich"
+  },
+  {
+    "slug": "kopaytirish-jadvali-sirti",
+    "title": "Ko'paytirish jadvalining 3D sirti",
+    "section": "algebra-boshlangich"
+  },
+  {
+    "slug": "tekislik-tenglamasi",
+    "title": "Tekislik: z = ax + by + c",
+    "section": "algebra-boshlangich"
+  },
+  {
+    "slug": "paraboloid-antenna",
+    "title": "Paraboloid z = x² + y²",
+    "section": "algebra-boshlangich"
+  },
+  {
+    "slug": "vektor-boshi-va-oxiri",
+    "title": "Fazoda vektor: boshi va oxiri",
+    "section": "algebra-boshlangich"
+  },
+  {
+    "slug": "vektor-uzunligi-pifagor",
+    "title": "Vektor uzunligi va fazoviy Pifagor",
+    "section": "algebra-boshlangich"
+  },
+  {
+    "slug": "vektorlarni-qoshish-ayirish",
+    "title": "Vektorlarni qo'shish va ayirish",
+    "section": "algebra-boshlangich"
+  },
+  {
+    "slug": "vektorni-songa-kopaytirish",
+    "title": "Vektorni songa ko'paytirish",
+    "section": "algebra-boshlangich"
+  },
+  {
+    "slug": "tengsizliklar-sohasi",
+    "title": "Tengsizliklar fazoda: sohalar",
+    "section": "algebra-boshlangich"
+  },
+  {
+    "slug": "progressiyalar-tangalar",
+    "title": "Progressiyalar va yig'indilar",
+    "section": "algebra-boshlangich"
+  },
+  {
+    "slug": "silindr-konus-sirtlari",
+    "title": "Silindr va konus sirtlari",
+    "section": "algebra-boshlangich"
   }
 ]

@@ -281,3 +281,15 @@
 14.12¦Отклоните луч у края *Солнца* на *1,75″*¦Отклоните луч больше чем на *10″*¦Bend a ray grazing the *Sun* by *1.75″*¦Bend the ray by more than *10″*
 14.13¦Поднимите спутник *Земли* на высоту GPS: *+38,5 мкс*¦Найдите высоту над *Землёй*, где часы идут *одинаково*¦Raise the *Earth* satellite to GPS height: *+38.5 μs*¦Find the height above the *Earth* where the clocks run *alike*
 14.14¦Сблизьте пару с массами *30* до частоты *150 Гц*¦Не приближаясь ближе *400 Мпк*, поднимите амплитуду выше *2*¦Bring a pair of mass *30* together until *150 Hz*¦Without coming closer than *400 Mpc*, raise the amplitude above *2*
+15.1¦Приведите дрон в точку *M(3; −2; 4)*¦На высоте *z = 3* удалитесь от начала ровно на *5* единиц¦Bring the drone to the point *M(3; −2; 4)*¦At height *z = 3* get exactly *5* units away from the origin
+15.2¦Доведите годовую сумму до *600 мм*¦Сравняйте все четыре столбика и сделайте среднее *100 мм*¦Bring the yearly total to *600 mm*¦Make all four columns equal with a mean of *100 mm*
+15.3¦Найдите столбик высотой *56*¦Из чисел с суммой *12* соберите наибольшее произведение¦Find the column that is *56* high¦From numbers adding up to *12* make the largest product
+15.4¦Сделайте доску *горизонтальной* на высоте *3*¦Пусть плоскость пересечёт ось x в точке *4*, а ось y — в точке *2*¦Make the board *level* at height *3*¦Let the plane cross the x axis at *4* and the y axis at *2*
+15.5¦Поставьте фокус ровно на высоту *1* единица¦Пусть радиус сечения будет больше *4*, а объём чаши — меньше *60*¦Put the focus at a height of exactly *1* unit¦Get a section radius above *4* with a bowl volume below *60*
+15.6¦Постройте вектор *AB = (2; −3; 1)*¦На одной высоте постройте вектор длиной ровно *5*¦Build the vector *AB = (2; −3; 1)*¦At one height build a vector exactly *5* long
+15.7¦Сделайте диагональ основания ровно *5 дм*¦Соберите коробку с диагональю *7 дм* и объёмом *36 дм³*¦Make the base diagonal exactly *5 dm*¦Build a box with a diagonal of *7 dm* and a volume of *36 dm³*
+15.8¦Тяните груз *строго вверх*: пусть сумма будет *(0; 0; 6)*¦Пусть между дронами будет не больше *1*, а сумма — больше *9*¦Pull the load *straight up*: make the sum *(0; 0; 6)*¦Keep the drones within *1* of each other and the sum above *9*
+15.9¦Отправьте дрон в *противоположную сторону* на 3 единицы¦Выберите направление a, чтобы координаты x и y результата были *равны*, при *k = 1*¦Send the drone 3 units the *opposite way*¦Choose the direction of a so that the x and y components of the result are *equal*, with *k = 1*
+15.10¦Выберите *шар* и поставьте пробную точку ровно на его *поверхность*¦Постройте *куб* объёмом *27* и заведите точку внутрь¦Choose the *ball* and put the test point exactly on its *surface*¦Build a *cube* with a volume of *27* and bring the point inside
+15.11¦Сложите сумму *1 + 2 + … + 10 = 55*¦Составьте угасающую прогрессию с бесконечной суммой *8*¦Stack the sum *1 + 2 + … + 10 = 55*¦Make a fading progression whose infinite sum is *8*
+15.12¦Сделайте *конус* с образующей *5 дм*¦Сделайте *цилиндр* с боковой площадью *60 дм²*¦Make a *cone* with a generatrix of *5 dm*¦Make a *cylinder* with a lateral area of *60 dm²*

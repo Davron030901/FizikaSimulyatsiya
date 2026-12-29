@@ -281,3 +281,15 @@
 14.12¦Что такое тяготение в общей теории относительности?¦Кривизна пространства-времени¦Давление особых частиц¦Разновидность магнитной силы¦What is gravity in general relativity?¦The curvature of spacetime¦The pressure of special particles¦A kind of magnetic force
 14.13¦Где часы идут медленнее?¦Вблизи массивного тела¦Вдали от массивного тела¦Везде одинаково¦Where does a clock run slower?¦Near a massive body¦Far from a massive body¦The same everywhere
 14.14¦С какой скоростью распространяется гравитационная волна?¦Со скоростью света¦Со скоростью звука¦Мгновенно¦How fast does a gravitational wave travel?¦At the speed of light¦At the speed of sound¦Instantly
+15.1¦Где лежит точка (0; 4; 0)?¦На оси y¦На оси x¦В плоскости Oxz¦Where does the point (0; 4; 0) lie?¦On the y axis¦On the x axis¦In the Oxz plane
+15.2¦Числа 10, 20 и 60. Чему равно среднее?¦30¦20¦90¦The numbers are 10, 20 and 60. What is their mean?¦30¦20¦90
+15.3¦В строке a = 7 сделали шаг на одну клетку. На сколько изменится произведение?¦На 7¦На 1¦На 49¦In the row a = 7 you move by one cell. By how much does the product change?¦By 7¦By 1¦By 49
+15.4¦Как изменится z на плоскости z = 2x + 5, если x увеличить на единицу?¦Увеличится на 2¦Увеличится на 5¦Увеличится на 7¦On the plane z = 2x + 5, how does z change when x grows by one?¦It grows by 2¦It grows by 5¦It grows by 7
+15.5¦Какая линия получится, если пересечь параболоид горизонтальной плоскостью?¦Окружность¦Парабола¦Прямая¦What curve does a horizontal plane cut from the paraboloid?¦A circle¦A parabola¦A straight line
+15.6¦Каков вектор AB, если A(1; 0; 2) и B(4; 0; 2)?¦(3; 0; 0)¦(5; 0; 4)¦(−3; 0; 0)¦What is the vector AB if A(1; 0; 2) and B(4; 0; 2)?¦(3; 0; 0)¦(5; 0; 4)¦(−3; 0; 0)
+15.7¦Чему равна длина вектора (1; 2; 2)?¦3¦5¦9¦What is the length of the vector (1; 2; 2)?¦3¦5¦9
+15.8¦a = (1; 2; 0), b = (3; −2; 0). Чему равно a + b?¦(4; 0; 0)¦(4; 4; 0)¦(−2; 4; 0)¦a = (1; 2; 0), b = (3; −2; 0). What is a + b?¦(4; 0; 0)¦(4; 4; 0)¦(−2; 4; 0)
+15.9¦Чем вектор −2·a отличается от a?¦Вдвое длиннее и противоположен¦Вдвое короче и противоположен¦Вдвое длиннее, направление то же¦How does the vector −2·a differ from a?¦Twice as long and opposite¦Half as long and opposite¦Twice as long, same direction
+15.10¦Что задаёт неравенство x² + y² + z² ≤ 9?¦Шар радиуса 3¦Шар радиуса 9¦Только поверхность сферы¦What does the inequality x² + y² + z² ≤ 9 describe?¦A ball of radius 3¦A ball of radius 9¦Only the surface of a sphere
+15.11¦Какая это прогрессия: 3, 6, 12, 24…?¦Геометрическая, q = 2¦Арифметическая, d = 3¦Геометрическая, q = 3¦What progression is 3, 6, 12, 24…?¦Geometric, q = 2¦Arithmetic, d = 3¦Geometric, q = 3
+15.12¦Какая поверхность получится, если вращать прямую, параллельную оси?¦Цилиндр¦Конус¦Сфера¦What surface does a line parallel to the axis make when it turns?¦A cylinder¦A cone¦A sphere

@@ -303,6 +303,18 @@ T('14.11','Kabinalarni tenglashtirish',['*g = 9,8* sayyora bilan raketani farqla
 T('14.12','Nurni burish',['*Quyosh* chetidan o‘tgan nurni *1,75″* ga buring','0~1.75±0.02 & M=1'],['Nurni *10″* dan ko‘proq buring','0>10']);
 T('14.13','Soatlarni sozlash',['*Yer* yo‘ldoshini GPS balandligiga ko‘taring: *+38,5 μs*','n=1 & 2~38.5±0.3'],['*Yer* atrofida soatlar *bir xil* yuradigan balandlikni toping','n=1 & 2~0±0.3']);
 T('14.14','Chirpni tinglash',['Massasi *30* bo‘lgan juftlikni *150 Hz* gacha yaqinlashtiring','M=30 & 0~150±4'],['Masofani *400 Mpk* dan kamaytirmay, amplitudani *2* dan oshiring','1>2 & D>399']);
+T('15.1','Dronni uchirish',['Dronni *M(3; −2; 4)* nuqtaga olib boring','x=3 & y=-2 & z=4',{hint:'Avval x, keyin y, oxirida z bo‘ylab yuring.'}],['*z = 3* balandlikda boshdan roppa-rosa *5* birlik uzoqlashing','3~5±0.01 & z=3',{hint:'Pifagorni ikki marta qo‘llang: 4, 3 va 5 sonlari yordam beradi.'}]);
+T('15.2','Yomg‘irni o‘lchash',['Yillik yig‘indini *600 mm* ga yetkazing','0~600±0.1',{hint:'To‘rt sonning yig‘indisi 600 bo‘lsin.'}],['To‘rtala ustunni tenglang va o‘rtachani *100 mm* qiling','1~100±0.1 & 2=0',{hint:'O‘rtacha 100, farq esa 0 bo‘lishi kerak.'}]);
+T('15.3','Jadvalda yurish',['Balandligi *56* bo‘lgan ustunni toping','0=56',{hint:'7 qatorini kuzating.'}],['Yig‘indisi *12* bo‘lgan sonlardan eng katta ko‘paytmani yig‘ing','1=12 & 0>35',{hint:'Tomonlar qanchalik teng bo‘lsa, yuza shunchalik katta.'}]);
+T('15.4','Taxtani qiyalatish',['Taxtani *gorizontal* qiling, balandligi *3* bo‘lsin','3=0 & c=3',{hint:'a va b nol bo‘lsa, nishab yo‘q.'}],['Tekislik x o‘qini *4* da, y o‘qini *2* da kessin','1~4±0.01 & 2~2±0.01',{hint:'x₀ = −c/a va y₀ = −c/b formulalaridan foydalaning.'}]);
+T('15.5','Antennani sozlash',['Fokusni roppa-rosa *1* birlik balandlikka qo‘ying','2~1±0.01',{hint:'f = 1/(4k) formulasidan k ni toping.'}],['Kesim radiusi *4* dan katta, kosa hajmi esa *60* dan kichik bo‘lsin','0>4 & 3<60',{hint:'Sayoz kosani tanlang va kesimni pasaytiring.'}]);
+T('15.6','Samolyotchani uchirish',['*AB = (2; −3; 1)* vektorini yasang','0=2 & 1=-3 & 2=1',{hint:'Oxiridan boshini ayiring.'}],['Bir xil balandlikda uzunligi roppa-rosa *5* bo‘lgan vektor yasang','2=0 & 3~5±0.001',{hint:'3 va 4 sonlarini eslang.'}]);
+T('15.7','Tayoqni joylash',['Asos diagonalini roppa-rosa *5 dm* qiling','0~5±0.001',{hint:'3 va 4 sonlarini sinang.'}],['Diagonali *7 dm* va hajmi *36 dm³* bo‘lgan quti yasang','1~7±0.001 & 3~36±0.1',{hint:'2, 3 va 6 sonlarining kvadratlarini qo‘shing.'}]);
+T('15.8','Yukni ko‘tarish',['Yukni *tik yuqoriga* torting: yig‘indi *(0; 0; 6)* bo‘lsin','0=0 & 1=0 & 2=6',{hint:'Yon tomonga qarab tortishlar bir-birini yo‘qotsin.'}],['Dronlar orasi *1* dan kam, yig‘indi esa *9* dan katta bo‘lsin','4<1.01 & 3>9',{hint:'Dronlarni bir tomonga uchiring.'}]);
+T('15.9','Vektorni cho‘zish',['Dronni *teskari tomonga* 3 birlik uzoqlikka uchiring','0~3±0.01 & k<0',{hint:'k manfiy bo‘lsin.'}],['a yo‘nalishini tanlab, natijaning x va y koordinatalarini *nol*dan farqli va teng qiling: *k = 1*','k~1±0.01 & f=45',{hint:'Burchakni 45° ga buring.'}]);
+T('15.10','Nuqtalarni yoqish',['*Shar*ni tanlab, sinov nuqtasini roppa-rosa *sirtiga* qo‘ying','n=3 & 0~0±0.001',{hint:'Nuqtani o‘q ustiga qo‘ysangiz oson: masalan (2; 0; 0).'}],['Hajmi *27* bo‘lgan *kub* yasang va nuqtani ichiga kiriting','n=2 & 1~27±0.01 & 2=1',{hint:'Kubning qirrasi 2R ga teng.'}]);
+T('15.11','Tangalarni terish',['*1 + 2 + … + 10 = 55* yig‘indisini tering','t=1 & a=1 & 1=55',{hint:'Ayirma d = 1, hadlar soni 10.'}],['Cheksiz yig‘indisi *8* bo‘lgan so‘nuvchi progressiya tuzing','2~8±0.01',{hint:'Geometrik turni tanlang va q ni 1 dan kichik qiling.'}]);
+T('15.12','Charxni aylantirish',['Yasovchisi *5 dm* bo‘lgan *konus* yasang','c=0 & 0~5±0.02',{hint:'r = 3, h = 4 — Pifagor uchligi.'}],['Yon yuzi *60 dm²* bo‘lgan *silindr* yasang','c=1 & 1~60±0.6',{hint:'S = 2πrh formulasidan foydalaning.'}]);
 
 /* Savollar: avval taxmin qilinadi, keyin sahnada tekshiriladi. */
 Q('1.1','Mashina 72 km/soat bilan ketyapti. Bu bir sekundda necha metr?','20 m','72 m','7,2 m');
@@ -588,4 +600,16 @@ Q('14.11','Tezlanayotgan yopiq raketa ichidagi holat nimaga o‘xshaydi?','Torti
 Q('14.12','Umumiy nisbiylik nazariyasida tortishish nima?','Fazo-vaqtning egriligi','Maxsus zarralar bosimi','Magnit kuchining bir turi');
 Q('14.13','Soat qayerda sekinroq yuradi?','Massiv jism yaqinida','Massiv jismdan uzoqda','Hamma joyda bir xil');
 Q('14.14','Gravitatsion to‘lqin qanday tezlikda tarqaladi?','Yorug‘lik tezligida','Tovush tezligida','Bir zumda');
+Q('15.1','(0; 4; 0) nuqta qayerda yotadi?','y o‘qida','x o‘qida','Oxz tekisligida');
+Q('15.2','Sonlar 10, 20 va 60. O‘rtacha qiymat nechaga teng?','30','20','90');
+Q('15.3','a = 7 qatorida bir katak yurilsa, ko‘paytma qanchaga o‘zgaradi?','7 ga','1 ga','49 ga');
+Q('15.4','z = 2x + 5 tekislikda x bir birlikka oshsa, z qanday o‘zgaradi?','2 ga oshadi','5 ga oshadi','7 ga oshadi');
+Q('15.5','Paraboloidni gorizontal tekislik kessa, qanday chiziq chiqadi?','Aylana','Parabola','To‘g‘ri chiziq');
+Q('15.6','A(1; 0; 2) va B(4; 0; 2) bo‘lsa, AB vektor qanday?','(3; 0; 0)','(5; 0; 4)','(−3; 0; 0)');
+Q('15.7','(1; 2; 2) vektorning uzunligi nechaga teng?','3','5','9');
+Q('15.8','a = (1; 2; 0), b = (3; −2; 0). a + b nimaga teng?','(4; 0; 0)','(4; 4; 0)','(−2; 4; 0)');
+Q('15.9','−2·a vektor a dan nimasi bilan farq qiladi?','Ikki marta uzun va teskari','Ikki marta qisqa va teskari','Ikki marta uzun, yo‘nalishi bir xil');
+Q('15.10','x² + y² + z² ≤ 9 tengsizlik nimani beradi?','Radiusi 3 bo‘lgan sharni','Radiusi 9 bo‘lgan sharni','Faqat sferaning sirtini');
+Q('15.11','3, 6, 12, 24… qanday progressiya?','Geometrik, q = 2','Arifmetik, d = 3','Geometrik, q = 3');
+Q('15.12','O‘qqa parallel to‘g‘ri chiziq aylansa, qanday sirt chiqadi?','Silindr','Konus','Sfera');
 })();

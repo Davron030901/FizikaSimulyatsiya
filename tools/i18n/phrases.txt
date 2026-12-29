@@ -3076,3 +3076,170 @@ qo‘shilishgacha {} soat¦до слияния {} ч¦{} h to the merger
 neytron¦нейтрон¦neutron
 Tezlanish a¦Ускорение a¦Acceleration a
 Hodisa joyi x (yorug‘lik yili)¦Место события x (световых лет)¦Place of the event x (light years)
+Dronni uchirish¦Запустить дрон¦Fly the drone
+Uchta o‘q o‘zaro tik va bir xil masshtabda. Bitta katak — 1 birlik.¦Три оси взаимно перпендикулярны и в одном масштабе. Одна клетка — 1 единица.¦The three axes are mutually perpendicular and share one scale. One square is 1 unit.
+Abssissa x¦Абсцисса x¦x coordinate
+Ordinata y¦Ордината y¦y coordinate
+Aplikata z¦Аппликата z¦z coordinate
+Boshgacha masofa |OM|¦Расстояние до начала |OM|¦Distance to the origin |OM|
+Oktant raqami¦Номер октанта¦Octant number
+dronni suring: x, y, z koordinatalar¦двигайте дрон: координаты x, y, z¦move the drone: coordinates x, y, z
+Muntazam ko‘pyoqlar¦Правильные многогранники¦Regular polyhedra
+Tetraedr¦Тетраэдр¦Tetrahedron
+Kub¦Куб¦Cube
+Oktaedr¦Октаэдр¦Octahedron
+Dodekaedr¦Додекаэдр¦Dodecahedron
+Ikosaedr¦Икосаэдр¦Icosahedron
+Matematik doimiylar¦Математические постоянные¦Mathematical constants
+Yomg‘irni o‘lchash¦Измерить дождь¦Measure the rain
+S = a₁ + a₂ + a₃ + a₄; o‘rtacha = S/4¦S = a₁ + a₂ + a₃ + a₄; среднее = S/4¦S = a₁ + a₂ + a₃ + a₄; mean = S/4
+Ustun balandligi songa proporsional. Samarqand va Urganch qatorlari o‘zgarmaydi, sonlari ko‘p yillik o‘rtachaga yaqin.¦Высота столбика пропорциональна числу. Ряды Самарканда и Ургенча не меняются, их числа близки к многолетним средним.¦The height of a bar is proportional to the number. The rows of Samarkand and Urgench are fixed; their numbers are close to long-term means.
+Toshkentda yillik yog‘in S¦Годовые осадки в Ташкенте S¦Yearly rain in Tashkent S
+Fasllar bo‘yicha o‘rtacha¦Среднее по временам года¦Mean over the seasons
+Eng katta va eng kichik farqi¦Разница наибольшего и наименьшего¦Largest minus smallest
+Bahorning ulushi¦Доля весны¦Share of spring
+Kuzgi yog‘in¦Осадки осенью¦Autumn rain
+Qishki yog‘in¦Осадки зимой¦Winter rain
+Samarqand¦Самарканд¦Samarkand
+Urganch¦Ургенч¦Urgench
+Bahor¦Весна¦Spring
+Yoz¦Лето¦Summer
+Kuz¦Осень¦Autumn
+Qish¦Зима¦Winter
+bahorgi yog‘in ustunini torting¦тяните столбик весенних осадков¦pull the spring rain column
+yozgi yog‘in ustunini torting¦тяните столбик летних осадков¦pull the summer rain column
+kuzgi yog‘in ustunini torting¦тяните столбик осенних осадков¦pull the autumn rain column
+qishki yog‘in ustunini torting¦тяните столбик зимних осадков¦pull the winter rain column
+o‘rtacha {} mm¦среднее {} мм¦mean {} mm
+Jadvalda yurish¦Пройти по таблице¦Walk the table
+Ustun balandligi ko‘paytmaga teng. Yorug‘ to‘g‘ri to‘rtburchak a×b ta katakdan iborat.¦Высота столбика равна произведению. Светлый прямоугольник состоит из a×b клеток.¦The height of a column equals the product. The bright rectangle has a×b cells.
+Ko‘paytma a·b¦Произведение a·b¦Product a·b
+Yig‘indi a + b¦Сумма a + b¦Sum a + b
+Yonma-yon katak bilan farq¦Разница с соседней клеткой¦Difference to the next cell
+sharchani ustunlar ustida suring: a va b¦ведите шарик над столбиками: a и b¦move the ball over the columns: a and b
+Taxtani qiyalatish¦Наклонить доску¦Tilt the board
+Tekislik cheksiz, taxta uning −3…3 oralig‘idagi bo‘lagi. Sharcha eng tik nishab bo‘ylab dumalaydi.¦Плоскость бесконечна, доска — её кусок от −3 до 3. Шарик катится по самому крутому уклону.¦The plane is infinite; the board is its piece from −3 to 3. The ball rolls down the steepest slope.
+z o‘qini kesish nuqtasi¦Пересечение с осью z¦Crossing the z axis
+x o‘qini kesish nuqtasi¦Пересечение с осью x¦Crossing the x axis
+y o‘qini kesish nuqtasi¦Пересечение с осью y¦Crossing the y axis
+Gorizontga qiyalik burchagi¦Угол наклона к горизонту¦Tilt from the horizontal
+Ozod had c¦Свободный член c¦Constant term c
+taxtaning qizil chetini ko‘taring: a koeffitsiyent¦поднимите красный край доски: коэффициент a¦lift the red edge of the board: coefficient a
+taxtaning yashil chetini ko‘taring: b koeffitsiyent¦поднимите зелёный край доски: коэффициент b¦lift the green edge of the board: coefficient b
+ko‘k sharchani o‘q bo‘ylab suring: ozod had c¦двигайте синий шарик по оси: свободный член c¦slide the blue ball along the axis: constant term c
+nishab¦уклон¦slope
+Antennani sozlash¦Настроить антенну¦Tune the dish
+Antennaga nurlar o‘qqa parallel keladi va ideal qaytadi.¦Лучи приходят параллельно оси антенны и отражаются идеально.¦Rays arrive parallel to the axis of the dish and are reflected perfectly.
+Kesim radiusi r = √(h/k)¦Радиус сечения r = √(h/k)¦Section radius r = √(h/k)
+Kesim yuzi¦Площадь сечения¦Area of the section
+Fokus balandligi f¦Высота фокуса f¦Height of the focus f
+Kosa hajmi V¦Объём чаши V¦Volume of the bowl V
+sariq halqani ko‘taring: kesim balandligi h¦поднимите жёлтое кольцо: высота сечения h¦lift the yellow ring: section height h
+qizil sharchani suring: kosaning ochilishi k¦двигайте красный шарик: раскрытие чаши k¦move the red ball: opening of the bowl k
+fokus¦фокус¦focus
+Samolyotchani uchirish¦Запустить самолётик¦Launch the paper plane
+Vektor boshi A, oxiri B. Vektorni parallel ko‘chirsa, koordinatalari o‘zgarmaydi.¦Начало вектора — A, конец — B. При параллельном переносе координаты вектора не меняются.¦The vector starts at A and ends at B. Shifting it parallel to itself keeps its components.
+Vektorning x koordinatasi¦Координата вектора по x¦x component of the vector
+Vektorning y koordinatasi¦Координата вектора по y¦y component of the vector
+Vektorning z koordinatasi¦Координата вектора по z¦z component of the vector
+Uzunligi |AB|¦Длина |AB|¦Length |AB|
+A nuqta: z₁¦Точка A: z₁¦Point A: z₁
+B nuqta: x₂¦Точка B: x₂¦Point B: x₂
+B nuqta: y₂¦Точка B: y₂¦Point B: y₂
+B nuqta: z₂¦Точка B: z₂¦Point B: z₂
+qizil sharchani suring: vektor boshi A¦двигайте красный шарик: начало вектора A¦move the red ball: start of the vector A
+sariq sharchani suring: vektor oxiri B¦двигайте жёлтый шарик: конец вектора B¦move the yellow ball: end of the vector B
+Tayoqni joylash¦Уложить палку¦Fit the stick
+Qutining hamma burchaklari to‘g‘ri. D — unga sig‘adigan eng uzun ingichka tayoq.¦Все углы коробки прямые. D — самая длинная тонкая палка, которая в неё войдёт.¦All the corners of the box are right angles. D is the longest thin stick that fits inside.
+Asos diagonali d¦Диагональ основания d¦Base diagonal d
+Fazoviy diagonal D¦Диагональ коробки D¦Space diagonal D
+Diagonalning asosga burchagi¦Угол диагонали с основанием¦Angle of the diagonal with the base
+Quti hajmi¦Объём коробки¦Volume of the box
+Balandlik c¦Высота c¦Height c
+qizil sharchani suring: quti uzunligi a¦двигайте красный шарик: длина коробки a¦move the red ball: length of the box a
+yashil sharchani suring: quti eni b¦двигайте зелёный шарик: ширина коробки b¦move the green ball: width of the box b
+ko‘k sharchani torting: quti balandligi c¦тяните синий шарик: высота коробки c¦pull the blue ball: height of the box c
+Yukni ko‘tarish¦Поднять груз¦Lift the load
+Arqonlar cho‘zilmaydi, strelka uzunligi kuchga proporsional.¦Верёвки не растягиваются, длина стрелки пропорциональна силе.¦The ropes do not stretch; the length of an arrow is proportional to the force.
+Yig‘indining x koordinatasi¦Сумма: координата x¦x component of the sum
+Yig‘indining y koordinatasi¦Сумма: координата y¦y component of the sum
+Yig‘indining z koordinatasi¦Сумма: координата z¦z component of the sum
+Yig‘indi uzunligi |a + b|¦Длина суммы |a + b|¦Length of the sum |a + b|
+Ayirma uzunligi |a − b|¦Длина разности |a − b|¦Length of the difference |a − b|
+a vektor: z¦Вектор a: z¦Vector a: z
+b vektor: x¦Вектор b: x¦Vector b: x
+b vektor: y¦Вектор b: y¦Vector b: y
+b vektor: z¦Вектор b: z¦Vector b: z
+qizil dronni suring: a vektor¦двигайте красный дрон: вектор a¦move the red drone: vector a
+ko‘k dronni suring: b vektor¦двигайте синий дрон: вектор b¦move the blue drone: vector b
+Vektorni cho‘zish¦Растянуть вектор¦Stretch the vector
+a vektorning uzunligi 1,5 birlik. Manfiy son yo‘nalishni teskarisiga aylantiradi.¦Длина вектора a — 1,5 единицы. Отрицательное число меняет направление на противоположное.¦The vector a is 1.5 units long. A negative number reverses the direction.
+Natijaning uzunligi |k·a|¦Длина результата |k·a|¦Length of the result |k·a|
+Natijaning x koordinatasi¦Результат: координата x¦x component of the result
+Natijaning y koordinatasi¦Результат: координата y¦y component of the result
+Natijaning z koordinatasi¦Результат: координата z¦z component of the result
+sariq uchni suring: k ko‘paytuvchi¦двигайте жёлтый конец: множитель k¦move the yellow tip: factor k
+ko‘k uchni buring: a vektorning yo‘nalishi¦поворачивайте синий конец: направление вектора a¦turn the blue tip: direction of the vector a
+Nuqtalarni yoqish¦Зажечь точки¦Light up the points
+Nuqtalar panjarasi −3…3 kubida. Tengsizlik bajarilgan nuqtalar yonadi.¦Решётка точек в кубе −3…3. Точки, где неравенство верно, светятся.¦A lattice of points in the cube −3…3. Points that satisfy the inequality glow.
+Sirtdan farqi (manfiy — ichida)¦Отклонение от поверхности (минус — внутри)¦Offset from the surface (negative is inside)
+Soha hajmi¦Объём области¦Volume of the region
+Tengsizlik bajarildimi (1 — ha)¦Неравенство верно (1 — да)¦Is the inequality true (1 = yes)
+Sinov nuqtasi x¦Пробная точка x¦Test point x
+Sinov nuqtasi y¦Пробная точка y¦Test point y
+Sinov nuqtasi z¦Пробная точка z¦Test point z
+yarim fazo¦полупространство¦half-space
+kub¦куб¦cube
+oktaedr¦октаэдр¦octahedron
+sariq sinov nuqtasini suring¦двигайте жёлтую пробную точку¦move the yellow test point
+qizil sharchani suring: chegara R¦двигайте красный шарик: граница R¦move the red ball: boundary R
+ichida¦внутри¦inside
+tashqarida¦снаружи¦outside
+Tangalarni terish¦Складывать монеты¦Stack the coins
+Har bir ustun — progressiyaning bitta hadi. Kasr son tanga qalinligining bir qismi bilan ko‘rsatiladi.¦Каждый столбик — один член прогрессии. Дробное число показано частью толщины монеты.¦Each column is one term of the progression. A fraction is shown as part of a coin's thickness.
+Oxirgi had aₙ¦Последний член aₙ¦Last term aₙ
+Hadlar yig‘indisi Sₙ¦Сумма членов Sₙ¦Sum of the terms Sₙ
+Cheksiz qator yig‘indisi¦Сумма бесконечного ряда¦Sum of the infinite series
+Progressiya turi (1 — arifmetik, 2 — geometrik)¦Вид прогрессии (1 — арифметическая, 2 — геометрическая)¦Type of progression (1 = arithmetic, 2 = geometric)
+Ayirma d yoki maxraj q¦Разность d или знаменатель q¦Difference d or ratio q
+arifmetik¦арифметическая¦arithmetic
+geometrik¦геометрическая¦geometric
+birinchi ustunni ko‘taring: a₁¦поднимите первый столбик: a₁¦raise the first column: a₁
+oxirgi ustunni ko‘taring: d yoki q¦поднимите последний столбик: d или q¦raise the last column: d or q
+yashil sharchani suring: hadlar soni n¦двигайте зелёный шарик: число членов n¦move the green ball: number of terms n
+Charxni aylantirish¦Крутить круг¦Spin the wheel
+To‘g‘ri chiziq (yasovchi) o‘q atrofida aylanib, sirt hosil qiladi. r₁ = r bo‘lsa silindr, r₁ = 0 bo‘lsa konus chiqadi.¦Прямая (образующая) вращается вокруг оси и создаёт поверхность. При r₁ = r выходит цилиндр, при r₁ = 0 — конус.¦A straight line (the generatrix) turns about the axis and makes a surface. For r₁ = r it is a cylinder, for r₁ = 0 a cone.
+Yasovchi uzunligi l¦Длина образующей l¦Length of the generatrix l
+Yon sirt yuzi S¦Площадь боковой поверхности S¦Lateral area S
+Chizilgan qismi¦Начерченная часть¦Part drawn
+Yuqori va pastki radius nisbati r₁/r¦Отношение верхнего радиуса к нижнему r₁/r¦Ratio of the top radius to the bottom one r₁/r
+qizil sharchani suring: asos radiusi r¦двигайте красный шарик: радиус основания r¦move the red ball: base radius r
+ko‘k sharchani torting: balandlik h¦тяните синий шарик: высота h¦pull the blue ball: height h
+yashil sharchani suring: yuqori radius r₁¦двигайте зелёный шарик: верхний радиус r₁¦move the green ball: top radius r₁
+charxni buring: yasovchi sirt chizadi¦поворачивайте круг: образующая чертит поверхность¦turn the wheel: the generatrix draws the surface
+konus¦конус¦cone
+kesik konus¦усечённый конус¦frustum
+Avval x, keyin y, oxirida z bo‘ylab yuring.¦Идите от O: сначала x, потом y, в конце z.¦Walk from O: first x, then y, z last.
+Pifagorni ikki marta qo‘llang: 4, 3 va 5 sonlari yordam beradi.¦Примените теорему Пифагора дважды: помогут числа 4, 3 и 5.¦Use Pythagoras twice: the numbers 4, 3 and 5 help.
+To‘rt sonning yig‘indisi 600 bo‘lsin.¦Сумма четырёх чисел должна быть 600.¦The four numbers must add up to 600.
+O‘rtacha 100, farq esa 0 bo‘lishi kerak.¦Среднее должно быть 100, а разница 0.¦The mean must be 100 and the difference 0.
+7 qatorini kuzating.¦Следите за строкой 7.¦Follow the row 7.
+Tomonlar qanchalik teng bo‘lsa, yuza shunchalik katta.¦Чем ближе стороны друг к другу, тем больше площадь.¦The closer the sides, the larger the area.
+a va b nol bo‘lsa, nishab yo‘q.¦При a и b, равных нулю, уклона нет.¦With a and b at zero there is no slope.
+x₀ = −c/a va y₀ = −c/b formulalaridan foydalaning.¦Пользуйтесь формулами x₀ = −c/a и y₀ = −c/b.¦Use the formulas x₀ = −c/a and y₀ = −c/b.
+f = 1/(4k) formulasidan k ni toping.¦Найдите k из формулы f = 1/(4k).¦Find k from the formula f = 1/(4k).
+Sayoz kosani tanlang va kesimni pasaytiring.¦Выберите мелкую чашу и опустите сечение.¦Choose a shallow bowl and lower the section.
+Oxiridan boshini ayiring.¦Из конца вычтите начало.¦Subtract the start from the end.
+3 va 4 sonlarini eslang.¦Вспомните числа 3 и 4.¦Remember the numbers 3 and 4.
+3 va 4 sonlarini sinang.¦Попробуйте числа 3 и 4.¦Try the numbers 3 and 4.
+2, 3 va 6 sonlarining kvadratlarini qo‘shing.¦Сложите квадраты чисел 2, 3 и 6.¦Add the squares of 2, 3 and 6.
+Yon tomonga qarab tortishlar bir-birini yo‘qotsin.¦Пусть боковые силы погасят друг друга.¦Let the sideways pulls cancel each other.
+Dronlarni bir tomonga uchiring.¦Направьте дроны в одну сторону.¦Fly the drones the same way.
+k manfiy bo‘lsin.¦Пусть k будет отрицательным.¦Make k negative.
+Burchakni 45° ga buring.¦Поверните угол на 45°.¦Turn the angle to 45°.
+Nuqtani o‘q ustiga qo‘ysangiz oson: masalan (2; 0; 0).¦Проще поставить точку на ось: например, (2; 0; 0).¦It is easy with the point on an axis, for example (2; 0; 0).
+Kubning qirrasi 2R ga teng.¦Ребро куба равно 2R.¦The edge of the cube is 2R.
+Ayirma d = 1, hadlar soni 10.¦Разность d = 1, число членов 10.¦The difference is d = 1 and there are 10 terms.
+Geometrik turni tanlang va q ni 1 dan kichik qiling.¦Выберите геометрический вид и сделайте q меньше 1.¦Choose the geometric type and make q less than 1.
+r = 3, h = 4 — Pifagor uchligi.¦r = 3, h = 4 — пифагорова тройка.¦r = 3, h = 4: a Pythagorean triple.
+S = 2πrh formulasidan foydalaning.¦Пользуйтесь формулой S = 2πrh.¦Use the formula S = 2πrh.

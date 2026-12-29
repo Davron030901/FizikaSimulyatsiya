@@ -2063,5 +2063,95 @@
         "formula": "h = 4(GM_c)^(5/3)(πν)^(2/3)/(c⁴D)"
       }
     ]
+  },
+  {
+    "section": "Algebra va analiz: boshlang‘ich",
+    "code": "15",
+    "topics": [
+      {
+        "code": "15.1",
+        "slug": "fazoda-koordinatalar",
+        "title": "Fazodagi koordinatalar va nuqta",
+        "scene": "mPoint",
+        "formula": "M(x; y; z); |OM| = √(x² + y² + z²)"
+      },
+      {
+        "code": "15.2",
+        "slug": "ustunli-diagramma-3d",
+        "title": "Sonlarning 3D ustunli diagrammasi",
+        "scene": "mBars",
+        "formula": "S = a₁ + a₂ + a₃ + a₄; o‘rtacha = S/4"
+      },
+      {
+        "code": "15.3",
+        "slug": "kopaytirish-jadvali-sirti",
+        "title": "Ko'paytirish jadvalining 3D sirti",
+        "scene": "mTimes",
+        "formula": "z = a·b"
+      },
+      {
+        "code": "15.4",
+        "slug": "tekislik-tenglamasi",
+        "title": "Tekislik: z = ax + by + c",
+        "scene": "mPlane",
+        "formula": "z = a·x + b·y + c"
+      },
+      {
+        "code": "15.5",
+        "slug": "paraboloid-antenna",
+        "title": "Paraboloid z = x² + y²",
+        "scene": "mDish",
+        "formula": "z = k·(x² + y²); f = 1/(4k)"
+      },
+      {
+        "code": "15.6",
+        "slug": "vektor-boshi-va-oxiri",
+        "title": "Fazoda vektor: boshi va oxiri",
+        "scene": "mSegment",
+        "formula": "AB = (x₂ − x₁; y₂ − y₁; z₂ − z₁)"
+      },
+      {
+        "code": "15.7",
+        "slug": "vektor-uzunligi-pifagor",
+        "title": "Vektor uzunligi va fazoviy Pifagor",
+        "scene": "mDiagonal",
+        "formula": "d² = a² + b²; D² = d² + c²"
+      },
+      {
+        "code": "15.8",
+        "slug": "vektorlarni-qoshish-ayirish",
+        "title": "Vektorlarni qo'shish va ayirish",
+        "scene": "mSum",
+        "formula": "a + b = (a₁ + b₁; a₂ + b₂; a₃ + b₃)"
+      },
+      {
+        "code": "15.9",
+        "slug": "vektorni-songa-kopaytirish",
+        "title": "Vektorni songa ko'paytirish",
+        "scene": "mScale",
+        "formula": "k·a = (k·a₁; k·a₂; k·a₃); |k·a| = |k|·|a|"
+      },
+      {
+        "code": "15.10",
+        "slug": "tengsizliklar-sohasi",
+        "title": "Tengsizliklar fazoda: sohalar",
+        "scene": "mRegion",
+        "formula": "x² + y² + z² ≤ R²"
+      },
+      {
+        "code": "15.11",
+        "slug": "progressiyalar-tangalar",
+        "title": "Progressiyalar va yig'indilar",
+        "scene": "mCoins",
+        "formula": "aₙ = a₁ + d·(n − 1); aₙ = a₁·qⁿ⁻¹"
+      },
+      {
+        "code": "15.12",
+        "slug": "silindr-konus-sirtlari",
+        "title": "Silindr va konus sirtlari",
+        "scene": "mWheel",
+        "formula": "S = π·(r + r₁)·l; l = √(h² + (r − r₁)²)"
+      }
+    ]
   }
 ]

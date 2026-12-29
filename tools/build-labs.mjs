@@ -23,7 +23,7 @@ const require=createRequire(import.meta.url);
 // Fayllar ro'yxati bitta joyda: shell.html. Brauzerga bog'liq qismlar Node'da kerak emas.
 const scripts=[...readFileSync(resolve(out,'shell.html'),'utf8').matchAll(/src="([\w-]+)\.js"/g)].map(m=>m[1]).filter(f=>!['catalog','sound','viewer','hands','search','app'].includes(f));
 for(const file of scripts)require(resolve(out,file+'.js'));
-const topics=sections.flatMap(s=>s.topics.map(t=>({...t,sectionSlug:s.slug,sectionTitle:s.titleUz})));
+const topics=sections.flatMap(s=>s.topics.map(t=>({...t,sectionSlug:s.slug,sectionTitle:s.titleUz,math:s.subject==='matematika'})));
 const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const shell=readFileSync(resolve(out,'shell.html'),'utf8').replaceAll('{{sections}}',sections.length).replaceAll('{{topics}}',topics.length);
 // Every topic page carries its own heading and neighbours, so a slow connection does not show the catalog until app.js arrives. app.js writes the same text again.
@@ -33,6 +33,8 @@ function neighbour(id,t){
  const name='<span>'+escape(t.code)+'<span class="long"> '+escape(t.titleUz)+'</span></span>',next=id==='next';
  return '<a id="'+id+'" href="'+encodeURIComponent(t.slug)+'.html" aria-label="'+(next?'Keyingi':'Oldingi')+' mavzu: '+escape(t.code+' '+t.titleUz)+'">'+(next?name+'→':'←'+name)+'</a>';
 }
+/** Mavzu sahifasi faqat o'z fanining sahnalarini yuklaydi: telefonda tezroq ochiladi. */
+const light=(html,t)=>html.replace(t.math?/<script defer src="scenes-(?!math)[\w-]+\.js"><\/script>/g:/<script defer src="(?:scenes-)?math(?!-core)[\w-]*\.js"><\/script>/g,'');
 const verb=t=>(globalThis.PHYSICS_PLAY[t.code]||{}).go||'Boshlash';
 topics.forEach((t,i)=>{
  const model=globalThis.PhysicsEngine.models[t.code];
@@ -40,7 +42,7 @@ topics.forEach((t,i)=>{
  const html=[
   ['data-topic=""','data-topic="'+escape(t.slug)+'"'],
   ['<title>PhysicsLab — '+topics.length+' interaktiv tajriba</title>','<title>'+escape(t.code+' '+t.titleUz)+' — PhysicsLab</title>'],
-  [sections.length+' bo‘lim, '+topics.length+' mavzu: o‘zbekcha 3D interaktiv fizika laboratoriyasi. Modellar, grafiklar va boshqariladigan tajribalar.',escape(t.summary)+' O‘zbekcha 3D interaktiv tajriba: parametrlar, grafik, formula va tushuntirish.'],
+  [sections.length+' bo‘lim, '+topics.length+' mavzu: o‘zbekcha 3D interaktiv fizika va matematika laboratoriyasi. Modellar, grafiklar va boshqariladigan tajribalar.',escape(t.summary)+' O‘zbekcha 3D interaktiv tajriba: parametrlar, grafik, formula va tushuntirish.'],
   ['<section id="catalog-view">','<section id="catalog-view" hidden>'],
   ['<section id="detail-view" hidden>','<section id="detail-view">'],
   ['<b id="breadcrumb">Barcha tajribalar</b>','<b id="breadcrumb">'+escape(t.titleUz)+'</b>'],
@@ -51,7 +53,7 @@ topics.forEach((t,i)=>{
   ['<p id="topic-summary"></p>','<p id="topic-summary">'+escape(t.summary)+'</p>'],
   ['aria-label="Boshlash" aria-pressed="false">','aria-label="'+escape(verb(t))+'" aria-pressed="false">'],
   ['<span class="txt">Boshlash</span>','<span class="txt">'+escape(verb(t))+'</span>'],
- ].reduce((page,[from,to])=>put(page,from,to),shell);
+ ].reduce((page,[from,to])=>put(page,from,to),light(shell,t));
  writeFileSync(resolve(out,t.slug+'.html'),html);
 });
 writeFileSync(resolve(out,'index.html'),shell);
