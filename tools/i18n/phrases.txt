@@ -1036,8 +1036,8 @@ tovush ketyapti¦звук уходит¦sound going out
 sado qaytyapti¦эхо возвращается¦echo coming back
 HEEEY!¦ЭЭЭЙ!¦HEEEY!
 heeey...¦эээй...¦heeey...
-Sol¦Соль¦Sol
-Lya¦Ля¦La
+sol¦соль¦sol
+lya¦ля¦la
 {} notasi: {} Hz¦нота {}: {} Hz¦note {}: {} Hz
 surgichni torting: 2-garmonika (2ν) ulushi¦потяните ползунок: доля 2-й гармоники (2ν)¦drag the slider: share of the 2nd harmonic (2ν)
 surgichni torting: 3-garmonika (3ν) ulushi¦потяните ползунок: доля 3-й гармоники (3ν)¦drag the slider: share of the 3rd harmonic (3ν)
@@ -1821,11 +1821,11 @@ flint¦флинт¦flint
 tanθ_kr = d/h¦tgθ_кр = d/h¦tanθ_cr = d/h
 mln K¦млн К¦million K
 01 F 123 AA¦01 F 123 AA¦01 F 123 AA
-Do¦До¦Do
-Re¦Ре¦Re
-Mi¦Ми¦Mi
-Fa¦Фа¦Fa
-Si¦Си¦Ti
+do¦до¦do
+re¦ре¦re
+mi¦ми¦mi
+fa¦фа¦fa
+si¦си¦ti
 port¦порт¦port
 a.b.¦а.е.¦AU
 a.m.b.¦а.е.м.¦u
@@ -2106,3 +2106,22 @@ Qarshiliklar magazini R₀¦Магазин сопротивлений R₀¦Resi
 parafin¦парафин¦paraffin
 Tuynukni kichraytiring¦Уменьшите отверстие¦Make the hole smaller
 Yulduzga yaqinroq keling¦Подойдите ближе к звезде¦Move closer to the star
+o.k.¦л. с.¦hp
+v_ch = √(2mg/(CρS)); F_q = CρSv²/2¦v_пр = √(2mg/(CρS)); F_сопр = CρSv²/2¦v_t = √(2mg/(CρS)); F_res = CρSv²/2
+v_max = √(gr(μ + tgθ)/(1 − μ·tgθ))¦v_max = √(gr(μ + tgθ)/(1 − μ·tgθ))¦v_max = √(gr(μ + tanθ)/(1 − μ·tanθ))
+F_A = ρ_s·g·V¦F_A = ρ_ж·g·V¦F_A = ρ_f·g·V
+F = 6πηrv; v = 2(ρ_sh−ρ_s)gr²/(9η)¦F = 6πηrv; v = 2(ρ_ш−ρ_ж)gr²/(9η)¦F = 6πηrv; v = 2(ρ_b−ρ_f)gr²/(9η)
+F = 6πηrv; v = 2r²g(ρ_j − ρ_s)/(9η)¦F = 6πηrv; v = 2r²g(ρ_т − ρ_ж)/(9η)¦F = 6πηrv; v = 2r²g(ρ_b − ρ_f)/(9η)
+r_kv = √(6Dt); D = kT/(6πηr)¦r_кв = √(6Dt); D = kT/(6πηr)¦r_rms = √(6Dt); D = kT/(6πηr)
+v_e = √(2RT/M); v_kv = √(3RT/M)¦v_в = √(2RT/M); v_кв = √(3RT/M)¦v_p = √(2RT/M); v_rms = √(3RT/M)
+I = I_s(e^(eU/kT) − 1); I_K = βI_B¦I = I_s(e^(eU/kT) − 1); I_K = βI_B¦I = I_s(e^(eU/kT) − 1); I_C = βI_B
+Γ_T = F_ob/F_ok; Γ_M = Δ·25/(F_ob·F_ok)¦Γ_T = F_об/F_ок; Γ_M = Δ·25/(F_об·F_ок)¦Γ_T = F_o/F_e; Γ_M = Δ·25/(F_o·F_e)
+tg(θ/2) = kZ₁Z₂e²/(2Eb)¦tg(θ/2) = kZ₁Z₂e²/(2Eb)¦tan(θ/2) = kZ₁Z₂e²/(2Eb)
+P = η(P_d − P_ch); hν = E₂ − E₁¦P = η(P_н − P_пор); hν = E₂ − E₁¦P = η(P_p − P_th); hν = E₂ − E₁
+tg α = μ₀NI/(2rB₀)¦tg α = μ₀NI/(2rB₀)¦tan α = μ₀NI/(2rB₀)
+A = Z + N; r = 1,2·A^(1/3) fm¦A = Z + N; r = 1,2·A^(1/3) фм¦A = Z + N; r = 1.2·A^(1/3) fm
+F_q = {} N¦F_сопр = {} Н¦F_res = {} N
+v_e¦v_в¦v_p
+v_kv¦v_кв¦v_rms
+{} s da A = {} kJ¦за {} с A = {} кДж¦in {} s: A = {} kJ
+I_K = β·I_B = {} mA¦I_K = β·I_B = {} мА¦I_C = β·I_B = {} mA

@@ -13,7 +13,7 @@ export function compile(sections){
  for(const [code,...q] of rows('quiz.txt',9)){out.ru.play[code].push(...q.slice(0,4));out.en.play[code].push(...q.slice(4));}
  const topics=new Map(sections.flatMap(s=>s.topics.map(t=>[t.code,t]))),theory={};
  for(const s of sections)for(const lang of LANGS)for(const part of read('theory/'+s.code+'.'+lang+'.md').split(/^# /m).slice(1)){const i=part.indexOf('\n');theory[lang+part.slice(0,i).trim()]=part.slice(i+1).trim().replace(/^###$/m,EXAMPLE[lang]);}
- const index=Object.fromEntries(rows('latex.txt',3).map(([uz,...to])=>[uz,to])),latex=(s,i)=>s.replace(/_\{([A-Za-z]{2,})\}/g,(m,w)=>w in index?'_{\\text{'+index[w][i]+'}}':m);
+ const index=Object.fromEntries(rows('latex.txt',3).map(([uz,...to])=>[uz,to])),exact=Object.keys(index).filter(k=>k.includes('_')),latex=(s,i)=>exact.reduce((q,k)=>q.replaceAll(k,index[k][i]),s).replace(/_\{([A-Za-z]{2,})\}/g,(m,w)=>w in index?'_{\\text{'+index[w][i]+'}}':m);
  const blocks=read('topics.txt').split(/^@/m).slice(1);
  for(const b of blocks){
   if(b[0]==='@'){const [code,ru,aboutRu,aboutEn]=b.slice(1).trim().split('¦'),s=sections.find(x=>x.code===code);out.ru.sections[code]=[ru,aboutRu];out.en.sections[code]=[s.titleEn,aboutEn];search.sections[code]=[ru,s.titleEn];continue;}

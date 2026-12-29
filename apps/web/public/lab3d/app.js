@@ -198,14 +198,14 @@ function detail(topic){
 function tex(src){
  const SIGN={alpha:'α',beta:'β',gamma:'γ',Gamma:'Γ',delta:'δ',Delta:'Δ',epsilon:'ε',varepsilon:'ε',zeta:'ζ',eta:'η',theta:'θ',Theta:'Θ',kappa:'κ',lambda:'λ',Lambda:'Λ',mu:'μ',nu:'ν',xi:'ξ',pi:'π',rho:'ρ',sigma:'σ',Sigma:'Σ',tau:'τ',phi:'φ',varphi:'φ',Phi:'Φ',chi:'χ',psi:'ψ',Psi:'Ψ',omega:'ω',Omega:'Ω',ell:'ℓ',hbar:'ħ',partial:'∂',infty:'∞',sum:'Σ',int:'∫',cdot:'·',times:'×',pm:'±',mp:'∓',approx:'≈',sim:'~',propto:'∝',le:'≤',leq:'≤',ge:'≥',geq:'≥',ne:'≠',neq:'≠',ll:'≪',gg:'≫',to:'→',rightarrow:'→',Rightarrow:'⇒',parallel:'∥',perp:'⊥',angle:'∠',circ:'°',ldots:'…',dots:'…',cdots:'⋯',odot:'⊙',oplus:'⊕',star:'★',quad:' ',qquad:' ',displaystyle:'',limits:''};
  const WORD=['sin','cos','tan','arcsin','arccos','arctan','ln','log','exp','max','min'],TEXT=['text','mathrm','mathbf','textbf','operatorname'];
- const T=(I.lang==='en'?String(src).replace(/\{,\}/g,'.'):String(src)).match(/\\[A-Za-z]+|\\?[\s\S]/g)||[],box=(name,html)=>`<span class="${name}">${html}</span>`;let i=0;
+ const T=(I.lang==='en'?String(src).replace(/\{,\}/g,'.'):String(src)).match(/\\[A-Za-z]+|\\?[\s\S]/g)||[],box=(name,html)=>`<span class="${name}">${html}</span>`;let i=0,low=0;
  const skip=()=>{while(T[i]===' ')i++;},times=html=>html.replace(/·/g,'<span class="times">·</span>');
  const arg=()=>{skip();if(T[i]==='{'){i++;return run();}return i<T.length?atom(T[i++],''):'';};
- const plain=before=>{skip();let s='';if(T[i]==='{')for(i++;i<T.length&&T[i]!=='}';i++)s+=T[i];i++;return times(esc(/°$/.test(before)?s:I.unit(s)));};
+ const plain=before=>{skip();let s='';if(T[i]==='{')for(i++;i<T.length&&T[i]!=='}';i++)s+=T[i];i++;return times(esc(low||/°$/.test(before)?s:I.unit(s)));};
  function run(){let html='';while(i<T.length){const t=T[i++];if(t==='}')break;html+=atom(t,html);}return html;}
  function atom(t,before){
   if(t==='{')return run();
-  if(t==='_')return `<sub>${arg()}</sub>`;
+  if(t==='_'){low++;const q=arg();low--;return `<sub>${q}</sub>`;} // indeksdagi yozuv birlik emas: T_{C-14} da C — uglerod
   if(t==='^'){const up=arg();if(up==='°')return up;
    // Yadro belgisi (^{A}_{Z}X): asosidan oldin turgan daraja va indeks ustma-ust yoziladi.
    if(T[i]==='_'&&/(^|\s)$/.test(before)){i++;return box('nuclide',`<sup>${up}</sup><sub>${arg()}</sub>`);}return `<sup>${up}</sup>`;}

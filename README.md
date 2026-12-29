@@ -128,7 +128,7 @@ havola shu tilda ochiladi. Kodda va bazada matn o'zbekcha yoziladi, tarjimasi `t
 |------|---------|
 | `ui.txt`, `phrases.txt` | Sahifa matnlari; modellar va sahnalardagi yozuvlar: `o'zbekcha¦ruscha¦inglizcha`, `{}` — son yoki o'zgaruvchi qism |
 | `topics.txt`, `theory/<bo'lim>.<til>.md` | Mavzu va bo'lim nomi, tavsifi, kalit so'zlari, formula va parametr yozuvlari; nazariya |
-| `missions.txt`, `quiz.txt`, `latex.txt` | Topshiriqlar, savollar, formulalardagi so'zli indekslar |
+| `missions.txt`, `quiz.txt`, `latex.txt` | Topshiriqlar, savollar, formulalardagi so'zli indekslar (`_` bor qatorlar formulaning o'sha bo'lagini butunlay almashtiradi) |
 
 Yangi matn yoki mavzu qo'shilganda tarjimasini ham yozib, `build-labs.mjs` ni ishga tushiring: mavzu
 tarjimasi yetishmasa, yig'ish to'xtaydi; sahna, topshiriq yoki tugmada o'zbekcha yozuv qolsa, test

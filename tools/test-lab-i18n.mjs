@@ -25,9 +25,18 @@ for(const lang of ['ru','en'])test('Every label, sign, screen and hint inside th
  assert.deepEqual([...new Set(left)],[]);
 });
 test('Numbers and units follow the language',()=>{
- const ru=world('ru').PhysicsI18n,en=world('en').PhysicsI18n;
+ const worlds={ru:world('ru'),en:world('en')},ru=worlds.ru.PhysicsI18n,en=worlds.en.PhysicsI18n;
  assert.equal(ru.tr('v = 3,5 m/s'),'v = 3,5 м/с');assert.equal(en.tr('v = 3,5 m/s'),'v = 3.5 m/s');
  assert.equal(ru.tr('W = 216 mJ'),'W = 216 мДж');assert.equal(ru.tr('q = CU; W = CU²/2'),'q = CU; W = CU²/2');assert.equal(ru.tr('kPa'),'кПа');
+ assert.equal(ru.tr('U, V'),'U, В');assert.equal(ru.tr('R = 8,314 J/(mol·K)'),'R = 8,314 Дж/(моль·К)');assert.equal(ru.tr('N = 6,022·10²³ 1/mol'),'N = 6,022·10²³ 1/моль');assert.equal(ru.tr('F_q = 5 N'),'F_сопр = 5 Н');
+ // Yolg'iz harf — kattalik (W — ish, V — hajm) yoki element (W — volfram, Si — kremniy); devordagi Mendeleyev jadvali ham shu yo'ldan chiziladi.
+ for(const s of ['mv = (m + M)V; V²/2 = gh','W = CU²/2','Re = 50',...read('worlds.js').match(/const EL='([^']+)'/)[1].split(' ')])for(const I of [ru,en])assert.equal(I.tr(s),s,I.lang+' '+s);
  assert.equal(ru.tr('T = 1 yil'),'T = 1 год');assert.equal(ru.tr('T = 2,5 yil'),'T = 2,5 года');assert.equal(ru.tr('T = 12 yil'),'T = 12 лет');
  assert.equal(ru.unit('J/(mol·K)'),'Дж/(моль·К)');assert.equal(ru.unit('°C'),'°C');assert.equal(ru.tr('To‘xtadi: 25,5 m'),'Остановка: 25,5 м');assert.equal(en.tr('To‘xtadi: 25,5 m'),'Stopped: 25.5 m');
+ // Har bir parametr va natijaning birligi: ruschada lotin harfi, inglizchada o'zbekcha qisqartma qolmasin (I₀, M☉, R, c — kattalik belgisi).
+ const bad={ru:/[A-Za-zΩ]/,en:/o\.k\.|soat|kun|yil|sut|mln|mlrd|marta|ayl|shartli|a\.b\.|a\.m\.b|Mpk|dptr|[А-я‘]/};
+ for(const [lang,c] of Object.entries(worlds))for(const topic of catalog.flatMap(s=>s.topics)){const model=c.PhysicsEngine.models[topic.code],params=model.parameters||[topic.sim.paramA,topic.sim.paramB,...model.extra],r=model.evaluate(Object.fromEntries(params.map(p=>[p.key,p.value])),0);
+  for(const {unit} of [...params,...r.metrics])if(unit)assert.doesNotMatch(c.PhysicsI18n.unit(unit).replace(/°C|I₀|M☉|^[Rc]$/g,''),bad[lang],topic.code+' '+lang+' '+unit);}
+ // Doskadagi formulada o'zbekcha qisqartma indeks bo'lib qolmasin: ρ_sh, v_ch, F_ob. Inglizchada tg emas, tan.
+ for(const [lang,c] of Object.entries(worlds))for(const code in c.PhysicsEngine.models){const s=c.PhysicsI18n.tr(c.PhysicsEngine.models[code].formula);assert.doesNotMatch(s,/_(sh|ob|ok|kv|ch|kr|bot|yuk|kuch|erish|bug|arqon|um|j|q)(?![A-Za-z])/,code+' '+lang+' '+s);if(lang==='en')assert.doesNotMatch(s,/tg/,code+' '+s);}
 });

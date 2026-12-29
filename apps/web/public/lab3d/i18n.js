@@ -4,8 +4,8 @@
 const D=globalThis.PHYSICS_LANG||null,lang=D?D.lang:'uz',hasDom=typeof document!=='undefined'&&!!document.documentElement;
 const RU=lang==='ru',EN=lang==='en',text=D?D.text:{},own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);
 /** O'lchov birliklari: hisob modelida lotincha turadi, ruscha sahifada kirillcha ko'rsatiladi. */
-const UNITS=RU?{m:'м',km:'км',cm:'см',mm:'мм',dm:'дм',nm:'нм',pm:'пм',fm:'фм','μm':'мкм','µm':'мкм',s:'с',ms:'мс',ns:'нс',fs:'фс',ps:'пс','μs':'мкс',min:'мин',h:'ч',soat:'ч',kun:'сут',sut:'сут',yil:'год',kg:'кг',g:'г',mg:'мг',t:'т',N:'Н',kN:'кН',MN:'МН',mN:'мН','μN':'мкН',nN:'нН',J:'Дж',kJ:'кДж',MJ:'МДж',GJ:'ГДж',TJ:'ТДж',mJ:'мДж',nJ:'нДж','μJ':'мкДж',W:'Вт',kW:'кВт',MW:'МВт',GW:'ГВт',mW:'мВт',Wh:'Вт·ч',kWh:'кВт·ч',V:'В',kV:'кВ',mV:'мВ',MV:'МВ','μV':'мкВ',A:'А',mA:'мА','μA':'мкА',kA:'кА',C:'Кл',nC:'нКл','μC':'мкКл',mC:'мКл','Ω':'Ом','kΩ':'кОм',F:'Ф',nF:'нФ',pF:'пФ','μF':'мкФ',H:'Гн',mH:'мГн',T:'Тл',mT:'мТл','μT':'мкТл',Wb:'Вб',mWb:'мВб',Pa:'Па',kPa:'кПа',MPa:'МПа',GPa:'ГПа',hPa:'гПа',mPa:'мПа',atm:'атм',Hz:'Гц',kHz:'кГц',MHz:'МГц',GHz:'ГГц',THz:'ТГц',K:'К',mol:'моль',kmol:'кмоль',eV:'эВ',keV:'кэВ',MeV:'МэВ',GeV:'ГэВ',rad:'рад',l:'л',ml:'мл',dptr:'дптр',D:'дптр',dB:'дБ',Mpk:'Мпк',Bq:'Бк',Lm:'лм',lm:'лм',lx:'лк',cd:'кд'}:EN?{l:'L',ml:'mL',dptr:'D',Mpk:'Mpc',soat:'h',kun:'d',sut:'d',yil:'yr'}:{};
-const SUP='[⁰¹²³⁴⁵⁶⁷⁸⁹⁻]*',ONE='[A-Za-zμµΩ]+'+SUP,EXPR=ONE+'(?:[·/](?:'+ONE+'|\\('+ONE+'(?:[·/]'+ONE+')*\\)))*',END='(?![A-Za-zА-Яа-яёμΩ‘₀-₉_])';
+const UNITS=RU?{m:'м',km:'км',cm:'см',mm:'мм',dm:'дм',nm:'нм',pm:'пм',fm:'фм','μm':'мкм','µm':'мкм',s:'с',ms:'мс',ns:'нс',fs:'фс',ps:'пс','μs':'мкс',min:'мин',h:'ч',soat:'ч',kun:'сут',sut:'сут',yil:'год',kg:'кг',g:'г',mg:'мг',t:'т',kt:'кт',N:'Н',kN:'кН',MN:'МН',mN:'мН','μN':'мкН',nN:'нН',J:'Дж',kJ:'кДж',MJ:'МДж',GJ:'ГДж',TJ:'ТДж',mJ:'мДж',nJ:'нДж','μJ':'мкДж',W:'Вт',kW:'кВт',MW:'МВт',GW:'ГВт',mW:'мВт',Wh:'Вт·ч',kWh:'кВт·ч',V:'В',kV:'кВ',mV:'мВ',MV:'МВ','μV':'мкВ',A:'А',mA:'мА','μA':'мкА',kA:'кА',C:'Кл',nC:'нКл','μC':'мкКл',mC:'мКл','Ω':'Ом','kΩ':'кОм','μΩ':'мкОм',F:'Ф',nF:'нФ',pF:'пФ','μF':'мкФ',H:'Гн',mH:'мГн',T:'Тл',mT:'мТл','μT':'мкТл',Wb:'Вб',mWb:'мВб',Pa:'Па',kPa:'кПа',MPa:'МПа',GPa:'ГПа',hPa:'гПа',mPa:'мПа',atm:'атм',Hz:'Гц',kHz:'кГц',MHz:'МГц',GHz:'ГГц',THz:'ТГц',K:'К',mol:'моль',kmol:'кмоль',eV:'эВ',keV:'кэВ',MeV:'МэВ',GeV:'ГэВ',rad:'рад',l:'л',ml:'мл',dptr:'дптр',D:'дптр',dB:'дБ',Mpk:'Мпк',Bq:'Бк',Lm:'лм',lm:'лм',lx:'лк',cd:'кд'}:EN?{l:'L',ml:'mL',dptr:'D',Mpk:'Mpc',soat:'h',kun:'d',sut:'d',yil:'yr'}:{};
+const SUP='[⁰¹²³⁴⁵⁶⁷⁸⁹⁻]*',ONE='[A-Za-zμµΩ]+'+SUP,EXPR='(?:1/)?'+ONE+'(?:[·/](?:'+ONE+'|\\('+ONE+'(?:[·/]'+ONE+')*\\)))*',END='(?![A-Za-zА-Яа-яёμΩ‘₀-₉_])';
 const AFTER=new RegExp('([\\d⁰¹²³⁴⁵⁶⁷⁸⁹—]\\s)('+EXPR+')'+END,'g'),TAIL=new RegExp('(, )('+EXPR+')$');
 const word=u=>RU&&!(u.match(/°?[A-Za-zμµΩ]+/g)||[]).every(x=>x[0]==='°'||own(UNITS,x))?u:u.replace(/°?[A-Za-zμµΩ]+/g,x=>own(UNITS,x)?UNITS[x]:x);
 const num=s=>EN?String(s).replace(/(\d),(?=\d)/g,'$1.'):String(s);
@@ -17,20 +17,21 @@ const NUMBER=/−?\d+(?:[.,]\d+)?(?:·10[⁻⁰¹²³⁴⁵⁶⁷⁸⁹]+)?/g,fi
 let shapes=null;
 /** «{} m ga ko‘tarildi» kabi qoliplar; eng ko'p so'zlisi birinchi sinaladi. */
 function patterns(){return shapes=Object.keys(text).filter(k=>k.includes('{}')).map(k=>{const bits=k.split('{}');return {to:text[k],size:k.length-2*(bits.length-1),key:bits.reduce((a,b)=>b.length>a.length?b:a,''),re:new RegExp('^'+bits.map(b=>b.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('(.*?)')+'$')};}).filter(p=>/[A-Za-z‘]{2}/.test(p.key)).sort((a,b)=>b.size-a.size);}
-/** Asbob yuzasidagi yolg'iz birlik: «kPa», «N·m». */
-const SIGNS=/^([kM]?Pa|[kM]?Hz|[kM]?J|N·m|m\/s²?|km\/h|rad\/s|[mkμ]?V|[mμ]A|[kM]?eV|kg|km|cm|mm|nm|kW|W)$/;
+/** Asbob yuzasidagi yolg'iz birlik: «kPa», «N·m». Yolg'iz W, V, J bu yerda yo'q: ular ish, hajm, tok zichligi yoki element (volfram, vanadiy) belgisi. */
+const SIGNS=/^([kM]?Pa|[kM]?Hz|[kM]J|N·m|m\/s²?|km\/h|rad\/s|[mkμ]V|[mμ]A|[kM]?eV|kg|km|cm|mm|nm|kW)$/;
 const memo=new Map(),missed=new Set();
 function find(s){
  if(own(text,s))return text[s];
  if(SIGNS.test(s))return word(s);
- if(!/[A-Za-z‘’]{2}/.test(s))return s;
  const nums=[],shape=s.replace(NUMBER,x=>{nums.push(x);return '{}';});
  if(nums.length&&own(text,shape))return fill(text[shape],nums);
+ if(!/[A-Za-z‘’]{2}/.test(s))return s;
  for(const p of shapes||patterns())if(s.includes(p.key)){const m=s.match(p.re);if(m)return fill(p.to,m.slice(1).map(x=>x.trim()?tr(x):x));}
- // Bir necha bo'lakdan tuzilgan yozuv: har bo'lagi alohida qidiriladi.
+ // Qavsli birlik bo'laklarga ajralib ketmasin: «8,314 J/(mol·K)».
+ s=s.replace(AFTER,(m,a,u)=>u.includes('(')?a+word(u):m);
+ // Bir necha bo'lakdan tuzilgan yozuv: har bo'lagi alohida qidiriladi. «p, kPa» dagi birlikni finish() almashtiradi.
  const parts=s.split(/(\s{2,}|\s+[·=≈→—–]\s+|[,;:]\s+|\s*[()«»\n]\s*)/);
- // Tenglik yonidagi yolg'iz harf birlik emas, kattalik: «W = 5 mJ» da W — energiya.
- if(parts.length>1){let hit=false;const out=parts.map((x,i)=>{if(i%2||!x||SIGNS.test(x)&&/[=≈]/.test((parts[i-1]||'')+(parts[i+1]||'')))return x;const y=tr(x);if(y!==x)hit=true;return y;});if(hit)return out.join('');}
+ if(parts.length>1){let hit=false;const out=parts.map((x,i)=>{if(i%2||!x||SIGNS.test(x))return x;const y=tr(x);if(y!==x)hit=true;return y;});if(hit)return out.join('');}
  if(/[A-Za-z‘’]{3}/.test(s)&&missed.size<800)missed.add(s);
  return s;
 }
