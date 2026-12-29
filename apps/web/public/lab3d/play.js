@@ -280,12 +280,29 @@ T('13.20','Tezlatish',['Protonga *20 MeV* energiya bering','1~20±1'],['*20 ayla
 T('13.21','Boshlash',['Tuynuk unga kirgan nurning *99,9 %* dan ko‘pini yutsin','0>99.9'],['Yaltiroq devorli (a < 10 %) kovak ham *98 %* dan ko‘p yutsin','a<10 & 0>98',{hint:'Tuynukni kichraytiring'}]);
 T('13.22','Boshlash',['Sayyorani hayot zonasiga ko‘chiring: *280–300 K*','0>280 & 0<300'],['Sovuq yulduz (*3000 K*) yonida ham *290 K* li sayyora toping','Ts<3100 & 0~290±5',{hint:'Yulduzga yaqinroq keling'}]);
 T('13.23','Boshlash',['β-zarralar *5 cm* radiusli yoy bo‘ylab burilsin','0~5±0.15'],['γ-nurni *4 marta* susaytiring: to‘siqdan 25 % dan kami o‘tsin','3<25',{hint:'Qalin qo‘rg‘oshin kerak'}]);
+T('13.24','Yelkan ochish',['Yer orbitasida (r = 1) kuchni *50 mN* dan oshiring','1>50 & r=1'],['Yelkan *2000 m²* dan katta bo‘lmasin, 30 kunda *10 km/s* tezlik oling','3>10 & S<2001']);
+T('13.25','Izotoplarni ajratish',['*Uglerod-12* ioni radiusi *10 cm* bo‘lgan yoy chizsin','n=1 & 0~10±0.2'],['*Uran-235* va *uran-238* dog‘larini *5 mm* dan uzoqroq ajrating','n=4 & 2>5 & 1<42']);
+T('13.26','Kuchlarni solishtirish',['Ikki *protonni* yaqinlashtirib, yadro kuchini *10 000 N* dan oshiring','n=1 & 0>10000'],['*Proton va neytron* orasida yadro kuchi yo‘qolsin, gravitatsiya esa *10⁻⁴⁰ N* dan katta bo‘lsin','n=2 & 0<1e-40 & 3>1e-40']);
+T('13.27','Antimodda energiyasi',['*Elektron* jufti har biri *1,022 MeV* li ikki foton bersin','n=1 & 0~1.022±0.005'],['*1 million kWh* energiya uchun qancha antimodda kerak? Proton juftini sinang','n=3 & 3~1000000±12000']);
+T('13.28','Zarra yig‘ish',['*Neytron* yig‘ing: zaryadi 0, massasi *940 MeV* atrofida','0=0 & 2~940±1.5'],['*Omega-minus* zarrasini yig‘ing: g‘alatilik *−3*','1=-3']);
+T('13.29','Yergacha yetkazish',['*Muonni* yergacha yetkazing: yo‘li *15 km* dan uzun','n=2 & 2>15000'],['*Taon* yemirilguncha *1 mm* dan ko‘proq uchsin','n=3 & 2>0.001']);
+T('13.30','Zarralarni kashf etish',['*Xiggs bozonini* tanlang va *17 ta* zarraning hammasini tug‘diring','n=17 & 3=17'],['Massasi ham, zaryadi ham *yo‘q* bo‘lgan *kuch tashuvchini* toping','0=0 & 1=0 & 2=1']);
+T('13.31','Qo‘rg‘oshingacha',['*Uran-238* ni barqaror *qo‘rg‘oshin-206* ga aylantiring','0=206 & 1=82 & s=1'],['*Toriy-232* ni barqaror *qo‘rg‘oshin-208* ga aylantiring','0=208 & 1=82 & s=2']);
 /* 14. Nisbiylik va kosmologiya */
 T('14.1','Uchirish',['Kemada *5 yil* o‘tganda Yerda *20 yil* o‘tsin','0~20±1 & t0=5'],['*4,2 yorug‘lik yili* dagi yulduzga yeting','3~4.2±0.2']);
 T('14.2','Uchirish',['Raketani *2 marta* qisqartiring: γ = 2','1~2±0.05'],['*200 m* li raketa *50 m* li tunnelga sig‘sin','L0=200 & 0<50']);
 T('14.3','Boshlash',['Tinch jismda *100 kt* trotilga teng energiya bo‘lsin','3~100±3'],['Kinetik energiya tinchlikdagi energiyadan *oshsin* (γ > 2)','b>0.866']);
 T('14.4','Kuzatish',['Zond soati *2 marta* sekin yursin','1~0.5±0.02'],['Gorizont radiusi *100 km* dan katta bo‘lsin','0>100']);
 T('14.5','Kuzatish',['*20 000 km/s* bilan uzoqlashayotgan galaktikani toping','0~20000±500'],['Habbl vaqti *12 mlrd yil* chiqsin','3~12±0.3']);
+T('14.6','Efirni qidirish',['*30 km/s* shamolda kutilgan siljishni *0,4* yo‘lga yetkazing','v=30 & 0~0.4±0.02'],['Shamol *50 km/s* dan oshmasin, kutilgan siljish *1* yo‘ldan katta bo‘lsin','0>1 & v<51']);
+T('14.7','O‘qlarni og‘dirish',['*x = 2, t = 1* hodisa raketada *t′ = 0* da yuz bersin','1~0±0.02 & x=2 & t=1'],['Raketani shunday tezlatingki, *γ = 2* bo‘lsin','2~2±0.05']);
+T('14.8','Ikki chaqmoq',['Chaqmoqlar poyezddagi yo‘lovchi uchun ham *bir vaqtda* ursin','0=0 & L>90'],['Yo‘lovchi uchun farqni *1000 ns* ga yetkazing','0~1000±30']);
+T('14.9','Zond uchirish',['Kema *0,5c* bilan uchsin, zond Yerga nisbatan *0,8c* olsin','0~0.8±0.003 & v=0.5'],['Oddiy yig‘indi *1,5c* dan oshsin, haqiqiy tezlik esa *0,99c* dan kichik bo‘lsin','1>1.5 & 0<0.99']);
+T('14.10','Zarrani tezlatish',['*Elektronni* *0,99c* dan tezroq uchiring','n=1 & 0>0.99'],['*Protonni* Katta adron kollayderidagidek tezlating: *γ > 6900*','n=2 & 3>6900']);
+T('14.11','Kabinalarni tenglashtirish',['*g = 9,8* sayyora bilan raketani farqlab bo‘lmaydigan qiling','0~588±4 & g=9.8'],['Ikkala tarozi ham Marsdagidek *222 N* ko‘rsatsin','0~222±1 & 1~222±1']);
+T('14.12','Nurni burish',['*Quyosh* chetidan o‘tgan nurni *1,75″* ga buring','0~1.75±0.02 & M=1'],['Nurni *10″* dan ko‘proq buring','0>10']);
+T('14.13','Soatlarni sozlash',['*Yer* yo‘ldoshini GPS balandligiga ko‘taring: *+38,5 μs*','n=1 & 2~38.5±0.3'],['*Yer* atrofida soatlar *bir xil* yuradigan balandlikni toping','n=1 & 2~0±0.3']);
+T('14.14','Chirpni tinglash',['Massasi *30* bo‘lgan juftlikni *150 Hz* gacha yaqinlashtiring','M=30 & 0~150±4'],['Masofani *400 Mpk* dan kamaytirmay, amplitudani *2* dan oshiring','1>2 & D>399']);
 
 /* Savollar: avval taxmin qilinadi, keyin sahnada tekshiriladi. */
 Q('1.1','Mashina 72 km/soat bilan ketyapti. Bu bir sekundda necha metr?','20 m','72 m','7,2 m');
@@ -549,9 +566,26 @@ Q('13.20','Siklotronda protonning energiyasini nima oshiradi?','Tirqishdagi elek
 Q('13.21','Kunduzi ko‘chadan qaraganda ochiq deraza nega qora ko‘rinadi?','Yorug‘lik xonaga kirib, deyarli qaytib chiqmaydi','Xona devorlari doim qora bo‘ladi','Xonada havo yorug‘likni yutadi');
 Q('13.22','Sayyora yulduzdan to‘rt marta uzoqlashsa, uning mutlaq temperaturasi qanday o‘zgaradi?','Ikki marta kamayadi','To‘rt marta kamayadi','O‘n olti marta kamayadi');
 Q('13.23','Magnit maydonda uch nurdan qaysi biri burilmaydi?','Gamma','Beta','Alfa');
+Q('13.24','Yorug‘lik qaysi sirtga kattaroq bosim beradi?','Ko‘zguga','Qora sirtga','Ikkalasiga bir xil');
+Q('13.25','Izotoplar bir-biridan nimasi bilan farq qiladi?','Neytronlar soni bilan','Protonlar soni bilan','Elektronlar soni bilan');
+Q('13.26','To‘rt fundamental kuchdan qaysi biri eng zaif?','Gravitatsiya','Kuchsiz ta’sir','Elektromagnit ta’sir');
+Q('13.27','Pozitron elektrondan nimasi bilan farq qiladi?','Zaryadining ishorasi bilan','Massasi bilan','Spini bilan');
+Q('13.28','Proton qaysi kvarklardan iborat?','u, u, d','u, d, d','d, d, d');
+Q('13.29','Qaysi zaryadlangan lepton barqaror?','Elektron','Muon','Taon');
+Q('13.30','Elektromagnit ta’sirni qaysi zarra tashiydi?','Foton','Glyuon','Xiggs bozoni');
+Q('13.31','Beta yemirilishda element davriy jadvalda qanday siljiydi?','Bir katak o‘ngga','Ikki katak chapga','Bir katak chapga');
 Q('14.1','Yorug‘likka yaqin tezlikda uchayotgan kema soati Yerdan qaraganda qanday yuradi?','Sekinroq','Tezroq','Bir xil');
 Q('14.2','Tez uchayotgan raketaning qaysi o‘lchami qisqaradi?','Faqat harakat yo‘nalishidagisi','Hamma o‘lchami','Faqat balandligi');
 Q('14.3','Jismni yorug‘lik tezligigacha tezlatib bo‘ladimi?','Yo‘q, cheksiz energiya kerak','Ha, uzoqroq tezlatilsa','Ha, og‘ir jism bo‘lsa');
 Q('14.4','Qora tuynukka yaqin turgan soat uzoqdan qaraganda qanday yuradi?','Sekinroq','Tezroq','O‘zgarmaydi');
 Q('14.5','Bizdan 2 marta uzoqroq galaktika qanday tezlikda uzoqlashadi?','2 marta tezroq','2 marta sekinroq','Bir xil tezlikda');
+Q('14.6','Maykelson tajribasi nimani ko‘rsatdi?','Yorug‘lik tezligi yo‘nalishga bog‘liq emas','Efir shamoli juda kuchli','Yorug‘lik efirda sekinlashadi');
+Q('14.7','Hamma inersial kuzatuvchi uchun bir xil bo‘lgan kattalik qaysi?','Interval','Hodisa vaqti','Hodisa koordinatasi');
+Q('14.8','Nega yo‘lovchi oldingi chaqmoqni avval ko‘radi?','U oldingi nurga qarshi harakatlanadi','Oldingi nur tezroq uchadi','Oldingi chaqmoq yorqinroq');
+Q('14.9','0,5c bilan uchayotgan kemadan oldinga nur yuborildi. Yerdagi odam uchun nur tezligi qancha?','c','1,5c','0,5c');
+Q('14.10','Tezlik c ga yaqinlashganda berilgan energiya nimani oshiradi?','Impuls va to‘la energiyani','Asosan tezlikni','Zarra zaryadini');
+Q('14.11','Tezlanayotgan yopiq raketa ichidagi holat nimaga o‘xshaydi?','Tortishish maydonida tinch turishga','Vaznsizlikka','Tekis harakatga');
+Q('14.12','Umumiy nisbiylik nazariyasida tortishish nima?','Fazo-vaqtning egriligi','Maxsus zarralar bosimi','Magnit kuchining bir turi');
+Q('14.13','Soat qayerda sekinroq yuradi?','Massiv jism yaqinida','Massiv jismdan uzoqda','Hamma joyda bir xil');
+Q('14.14','Gravitatsion to‘lqin qanday tezlikda tarqaladi?','Yorug‘lik tezligida','Tovush tezligida','Bir zumda');
 })();

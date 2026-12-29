@@ -15089,6 +15089,460 @@
             "value": 3
           }
         }
+      },
+      {
+        "code": "13.24",
+        "slug": "yoruglik-bosimi",
+        "order": 24,
+        "titleUz": "Yorug'lik bosimi",
+        "titleEn": "Radiation Pressure",
+        "difficulty": "ORTA",
+        "summary": "Quyosh yelkanini yoying: yorug'lik zarralari unga urilib qaytadi va kemani yoqilg'isiz haydaydi. Ko'zgu qora matodan ikki marta kuchli itariladi.",
+        "keywords": [
+          "yorug'lik bosimi",
+          "quyosh yelkani",
+          "foton impulsi",
+          "lebedev tajribasi",
+          "kosmik kema",
+          "radiation pressure"
+        ],
+        "theory": "Fotonning massasi yo'q, lekin **impulsi** bor. U sirtga tushganda impulsini beradi, ya'ni sirtni itaradi. Bu juda kichik kuch, lekin har sekundda milliard-milliard foton uriladi va **yorug'lik bosimi** yig'iladi.\n\nQora sirt fotonni yutadi va uning impulsini oladi. Ko'zgudan esa foton orqaga qaytadi: impuls ishorasini o'zgartiradi, shuning uchun ko'zguga **ikki marta** katta kuch ta'sir qiladi. Yer yonida bu bosim atigi 9 μPa: 1 m² ga chivin og'irligidan ham kam kuch.\n\n1899-yilda Pyotr Lebedev nihoyatda nozik tajribada bu bosimni birinchi bo'lib o'lchadi. Kometa dumi doim Quyoshdan teskari tomonga qarashida ham yorug'lik bosimining hissasi bor.\n\n### Hayotiy misol\nKoinotda ishqalanish yo'q, shuning uchun kichik kuch ham oylab ta'sir etib, katta tezlik beradi. 2010-yilda Yaponiyaning IKAROS kemasi aynan shunday yelkanda Venera tomon uchdi.",
+        "formulas": [
+          {
+            "latex": "p = \\frac{I}{c}(1 + \\rho)",
+            "label": "Yorug'lik bosimi"
+          },
+          {
+            "latex": "p_f = \\frac{h}{\\lambda}",
+            "label": "Foton impulsi"
+          },
+          {
+            "latex": "F = p S",
+            "label": "Yelkanga ta'sir etuvchi kuch"
+          }
+        ],
+        "sim": {
+          "demoType": "particles",
+          "accent": "#65A30D",
+          "formula": "p = \\frac{I}{c}(1 + \\rho)",
+          "paramA": {
+            "key": "S",
+            "label": "Yelkan yuzasi S",
+            "unit": "m²",
+            "min": 100,
+            "max": 10000,
+            "step": 100,
+            "value": 1000
+          },
+          "paramB": {
+            "key": "q",
+            "label": "Qaytarish ulushi ρ",
+            "unit": "",
+            "min": 0,
+            "max": 1,
+            "step": 0.05,
+            "value": 0.9
+          }
+        }
+      },
+      {
+        "code": "13.25",
+        "slug": "izotoplar-mass-spektrometr",
+        "order": 25,
+        "titleUz": "Izotoplar va mass-spektrometr",
+        "titleEn": "Isotopes and the Mass Spectrometer",
+        "difficulty": "ORTA",
+        "summary": "Bitta elementning atomlari har xil og'irlikda bo'lar ekan! Magnit maydon ularni yoylar bo'ylab ajratib, detektorga alohida-alohida tushiradi.",
+        "keywords": [
+          "izotop",
+          "mass-spektrometr",
+          "uglerod",
+          "uran",
+          "neytron",
+          "atom massasi",
+          "magnit maydon",
+          "isotopes and the mass spectrometer"
+        ],
+        "theory": "Bir elementning hamma atomida protonlar soni bir xil, lekin **neytronlar soni** farq qilishi mumkin. Bunday atomlar **izotoplar** deyiladi. Kimyoviy jihatdan ular deyarli bir xil, massasi esa har xil.\n\nMass-spektrometrda atomlar ionlashtiriladi, kuchlanish bilan tezlashtiriladi va magnit maydonga kiritiladi. Lorens kuchi ularni aylana bo'ylab buradi. Og'ir ion **kattaroq radius** bilan aylanadi, shuning uchun izotoplar detektorning turli joyiga tushadi. Dog'ning yorqinligi izotop ulushini ko'rsatadi.\n\nTabiiy xlorning 76 % i xlor-35, 24 % i xlor-37. Davriy jadvaldagi 35,45 shu ikkisining o'rtachasidir.\n\n### Hayotiy misol\nArxeologlar yog'och yoki suyakning yoshini uglerod-14 izotopi orqali aniqlaydi. Doping nazoratida, dori tekshirishda va atom stansiyasi uchun uran tayyorlashda ham izotoplarni ajratish kerak bo'ladi.",
+        "formulas": [
+          {
+            "latex": "r = \\frac{1}{B} \\sqrt{\\frac{2 m U}{e}}",
+            "label": "Ion trayektoriyasining radiusi"
+          },
+          {
+            "latex": "e U = \\frac{m v^2}{2}",
+            "label": "Ionning tezlashishi"
+          },
+          {
+            "latex": "A = Z + N",
+            "label": "Massa soni"
+          }
+        ],
+        "sim": {
+          "demoType": "particles",
+          "accent": "#65A30D",
+          "formula": "r = \\frac{1}{B} \\sqrt{\\frac{2 m U}{e}}",
+          "paramA": {
+            "key": "n",
+            "label": "Element: 1 — uglerod, 2 — neon, 3 — xlor, 4 — uran",
+            "unit": "",
+            "min": 1,
+            "max": 4,
+            "step": 1,
+            "value": 2
+          },
+          "paramB": {
+            "key": "U",
+            "label": "Tezlatuvchi kuchlanish U",
+            "unit": "kV",
+            "min": 0.5,
+            "max": 10,
+            "step": 0.1,
+            "value": 2
+          }
+        }
+      },
+      {
+        "code": "13.26",
+        "slug": "tort-fundamental-kuch",
+        "order": 26,
+        "titleUz": "To'rt fundamental kuch",
+        "titleEn": "The Four Fundamental Forces",
+        "difficulty": "ORTA",
+        "summary": "Ikki protonni bir-biriga yaqinlashtiring. Ular itarishadi, itarishadi... va 10⁻¹⁵ metrda birdan kuchli ta'sir ularni yelimdek yopishtiradi.",
+        "keywords": [
+          "fundamental kuchlar",
+          "kuchli ta'sir",
+          "kuchsiz ta'sir",
+          "elektromagnit ta'sir",
+          "gravitatsiya",
+          "yadro kuchi",
+          "the four fundamental forces"
+        ],
+        "theory": "Tabiatdagi hamma kuchlar — ishqalanish, taranglik, tortishish — aslida **to'rtta asosiy ta'sirning** ko'rinishlari. **Kuchli ta'sir** kvarklarni va yadroni ushlab turadi, lekin faqat 10⁻¹⁵ m atrofida ishlaydi.\n\n**Elektromagnit ta'sir** zaryadlar orasida bo'ladi va cheksiz masofaga cho'ziladi. Kimyo, elektr, yorug'lik va hatto stulning sizni ushlab turishi — hammasi shu. **Kuchsiz ta'sir** 10⁻¹⁸ m da ishlaydi va beta yemirilishga sabab bo'ladi.\n\n**Gravitatsiya** eng zaifi: ikki proton orasida u elektr kuchidan 10³⁶ marta kichik. Lekin u hech qachon itarmaydi va so'nmaydi, shuning uchun sayyora va galaktikalarni aynan u boshqaradi.\n\n### Hayotiy misol\nKichkina muzlatgich magniti qog'oz qisqichni butun Yer sharining tortishiga qarshi ko'tarib turadi: elektromagnit kuch qanchalik kuchli ekanini shundan bilsa bo'ladi. Quyosh esa to'rttalasi birga ishlagani uchun porlaydi.",
+        "formulas": [
+          {
+            "latex": "F = k \\frac{e^2}{r^2}",
+            "label": "Elektromagnit ta'sir"
+          },
+          {
+            "latex": "F = G \\frac{m_1 m_2}{r^2}",
+            "label": "Gravitatsiya"
+          },
+          {
+            "latex": "r_0 = \\frac{\\hbar}{m c}",
+            "label": "Tashuvchi zarra massasi va ta'sir radiusi"
+          }
+        ],
+        "sim": {
+          "demoType": "vector",
+          "accent": "#65A30D",
+          "formula": "F = k \\frac{e^2}{r^2}",
+          "paramA": {
+            "key": "x",
+            "label": "Masofa 10^x m",
+            "unit": "",
+            "min": -18,
+            "max": -9,
+            "step": 0.05,
+            "value": -10
+          },
+          "paramB": {
+            "key": "n",
+            "label": "Juftlik: 1 — p–p, 2 — p–n, 3 — e–e, 4 — e–p",
+            "unit": "",
+            "min": 1,
+            "max": 4,
+            "step": 1,
+            "value": 1
+          }
+        }
+      },
+      {
+        "code": "13.27",
+        "slug": "zarra-va-antizarra",
+        "order": 27,
+        "titleUz": "Zarra va antizarra. Annigilyatsiya",
+        "titleEn": "Particle and Antiparticle: Annihilation",
+        "difficulty": "ORTA",
+        "summary": "Elektron va pozitronni uchrashtiring: ikkalasi ham yo'q bo'lib, o'rnida ikki foton uchib chiqadi. Butun massa energiyaga aylanadi.",
+        "keywords": [
+          "antizarra",
+          "pozitron",
+          "annigilyatsiya",
+          "antimodda",
+          "foton",
+          "pet tomografiya",
+          "dirak",
+          "particle and antiparticle: annihilation"
+        ],
+        "theory": "Har bir zarraning «ko'zgudagi aksi» — **antizarrasi** bor. Massasi aynan bir xil, zaryadi esa teskari: elektronniki pozitron, protonniki antiproton. Ularni Pol Dirak 1928-yilda formuladan bashorat qildi, 1932-yilda esa Karl Anderson pozitronni kosmik nurlarda topdi.\n\nZarra antizarrasi bilan uchrashsa, ikkalasi **annigilyatsiya** qiladi: butun massasi energiyaga aylanadi. Impuls saqlanishi uchun kamida ikkita foton teskari tomonga uchadi. Tinch elektron juftida har bir foton 0,511 MeV oladi.\n\nTeskarisi ham bo'ladi: yetarli energiyali foton yadro yonida zarra-antizarra juftini **tug'diradi**.\n\n### Hayotiy misol\nShifoxonadagi PET tomografiya shu asosda ishlaydi: bemorga pozitron chiqaruvchi modda yuboriladi, apparat esa qarama-qarshi uchgan ikki fotonni tutib, o'simta joyini aniqlaydi. 1 mg antimodda bir xonadonni bir necha yil energiya bilan ta'minlardi, lekin uni yaratish hozircha nihoyatda qimmat.",
+        "formulas": [
+          {
+            "latex": "e^- + e^+ \\to 2 \\gamma",
+            "label": "Annigilyatsiya"
+          },
+          {
+            "latex": "E = 2 m c^2",
+            "label": "Ajralgan energiya"
+          },
+          {
+            "latex": "\\lambda = \\frac{h}{m c}",
+            "label": "Tinch juftlik fotonlarining to'lqini"
+          }
+        ],
+        "sim": {
+          "demoType": "particles",
+          "accent": "#65A30D",
+          "formula": "e^- + e^+ \\to 2 \\gamma",
+          "paramA": {
+            "key": "n",
+            "label": "Juftlik: 1 — elektron, 2 — muon, 3 — proton",
+            "unit": "",
+            "min": 1,
+            "max": 3,
+            "step": 1,
+            "value": 1
+          },
+          "paramB": {
+            "key": "k",
+            "label": "Kinetik energiya / mc²",
+            "unit": "",
+            "min": 0,
+            "max": 3,
+            "step": 0.05,
+            "value": 0
+          }
+        }
+      },
+      {
+        "code": "13.28",
+        "slug": "kvarklar",
+        "order": 28,
+        "titleUz": "Kvarklar",
+        "titleEn": "Quarks",
+        "difficulty": "ORTA",
+        "summary": "Uchta kvark tanlang va zarra yig'ing: u, u, d — proton, u, d, d — neytron. Ularni ajratib olishga urinib ko'ring: yangi juftlik tug'iladi!",
+        "keywords": [
+          "kvark",
+          "proton",
+          "neytron",
+          "barion",
+          "glyuon",
+          "rang zaryadi",
+          "konfaynment",
+          "gell-man",
+          "quarks"
+        ],
+        "theory": "Proton va neytron bo'linmas zarra emas: ularning har biri uchta **kvarkdan** iborat. Kvarklarning zaryadi kasr: u kvarkniki +2/3, d kvarkniki −1/3. Shuning uchun uud yig'indisi +1 (proton), udd esa 0 (neytron).\n\nKvarklar uch xil **rang zaryadiga** ega. Bu oddiy rang emas, shunchaki nom. Glyuon almashib, ular rangini uzluksiz o'zgartiradi, lekin zarra doim «oq» bo'lib qoladi: qizil, yashil va ko'k birga.\n\nKvarkni ajratib olish mumkin emas. Uzoqlashtirgan sari glyuon tori rezinadek tortiladi, energiya yetganda esa u uziladi va uchlarida **yangi kvark va antikvark** paydo bo'ladi. Bu **konfaynment**.\n\n### Hayotiy misol\nKvarklarning o'z massasi proton massasining atigi 1 % i. Demak, tarozida ko'radigan vazningizning 99 foizi — kvarklarni bog'lab turgan kuchli ta'sirning energiyasi!",
+        "formulas": [
+          {
+            "latex": "p = u u d",
+            "label": "Proton tarkibi"
+          },
+          {
+            "latex": "n = u d d",
+            "label": "Neytron tarkibi"
+          },
+          {
+            "latex": "q_u = +\\frac{2}{3} e, q_d = -\\frac{1}{3} e",
+            "label": "Kvarklar zaryadi"
+          }
+        ],
+        "sim": {
+          "demoType": "particles",
+          "accent": "#65A30D",
+          "formula": "p = u u d",
+          "paramA": {
+            "key": "q1",
+            "label": "Birinchi kvark: 1 — u, 2 — d, 3 — s, 4 — c",
+            "unit": "",
+            "min": 1,
+            "max": 4,
+            "step": 1,
+            "value": 1
+          },
+          "paramB": {
+            "key": "q2",
+            "label": "Ikkinchi kvark: 1 — u, 2 — d, 3 — s, 4 — c",
+            "unit": "",
+            "min": 1,
+            "max": 4,
+            "step": 1,
+            "value": 1
+          }
+        }
+      },
+      {
+        "code": "13.29",
+        "slug": "leptonlar",
+        "order": 29,
+        "titleUz": "Leptonlar",
+        "titleEn": "Leptons",
+        "difficulty": "ORTA",
+        "summary": "15 kilometr balandda muon tug'ildi. Umri ikki mikrosekund, yergacha yetib bora oladimi? Tezligini oshirib ko'ring.",
+        "keywords": [
+          "lepton",
+          "elektron",
+          "muon",
+          "taon",
+          "neytrino",
+          "kosmik nurlar",
+          "zarra umri",
+          "leptons"
+        ],
+        "theory": "**Leptonlar** — kuchli ta'sirni «sezmaydigan» yengil zarralar. Ular oltita: elektron, muon, taon va har birining o'z **neytrinosi**. Hozirgacha ularning ichida hech qanday tuzilma topilmagan.\n\nMuon elektronning og'ir «akasi»: massasi 207 marta katta. Taon esa protondan ham og'ir. Og'ir leptonlar yashay olmaydi: muon 2,2 μs da, taon 0,3 ps da yemirilib, elektron va neytrinolarga aylanadi. Elektron esa eng yengili, shuning uchun u **barqaror**.\n\nKosmik nurlar atmosferaning yuqorisida muon hosil qiladi. Umri davomida u atigi 660 m uchishi kerak edi, lekin yergacha 15 km ni bosib o'tadi: tez uchgani uchun uning **vaqti sekinlashadi**.\n\n### Hayotiy misol\nHozir ham kaftingizdan har sekundda bittacha muon o'tib ketyapti, neytrinolar esa milliardlab. Muonlar bilan Misrdagi Xeops ehromini «rentgen» qilib, ichidan yashirin bo'shliq topishgan.",
+        "formulas": [
+          {
+            "latex": "\\mu^- \\to e^- + \\nu + \\bar{\\nu}",
+            "label": "Muon yemirilishi"
+          },
+          {
+            "latex": "s = \\gamma v \\tau_0",
+            "label": "Yemirilguncha yo'l"
+          },
+          {
+            "latex": "\\gamma = \\frac{E}{m c^2}",
+            "label": "Lorens ko'paytuvchisi"
+          }
+        ],
+        "sim": {
+          "demoType": "particles",
+          "accent": "#65A30D",
+          "formula": "\\mu^- \\to e^- + \\nu + \\bar{\\nu}",
+          "paramA": {
+            "key": "n",
+            "label": "Lepton: 1 — elektron, 2 — muon, 3 — taon",
+            "unit": "",
+            "min": 1,
+            "max": 3,
+            "step": 1,
+            "value": 2
+          },
+          "paramB": {
+            "key": "g",
+            "label": "Lorens ko'paytuvchisi γ",
+            "unit": "",
+            "min": 1.05,
+            "max": 50,
+            "step": 0.05,
+            "value": 10
+          }
+        }
+      },
+      {
+        "code": "13.30",
+        "slug": "standart-model",
+        "order": 30,
+        "titleUz": "Standart model",
+        "titleEn": "The Standard Model",
+        "difficulty": "ORTA",
+        "summary": "Butun olam 17 ta «g'ishtcha»dan yig'ilgan. Tezlatgich energiyasini oshiring va yangi zarralar birin-ketin yonishini ko'ring.",
+        "keywords": [
+          "standart model",
+          "elementar zarralar",
+          "kvark",
+          "lepton",
+          "bozon",
+          "xiggs bozoni",
+          "katta adron kollayderi",
+          "the standard model"
+        ],
+        "theory": "**Standart model** — bizga ma'lum hamma elementar zarralarning «davriy jadvali». Unda 12 ta modda zarrasi bor: olti kvark va olti lepton. Ular uch **avlodga** bo'linadi: har keyingi avlod avvalgisining og'irroq nusxasi.\n\nAtrofimizdagi hamma narsa faqat birinchi avloddan yasalgan: u va d kvarklar hamda elektron. Kuchlarni esa **bozonlar** tashiydi: foton — elektromagnit, glyuon — kuchli, W va Z — kuchsiz ta'sirni.\n\nOg'ir zarrani tug'dirish uchun E = mc² bo'yicha katta energiya kerak. Shuning uchun tobora kuchliroq tezlatgichlar quriladi. 2012-yilda Katta adron kollayderida zarralarga massa beruvchi maydonning izi — **Xiggs bozoni** topildi va jadval to'ldi.\n\n### Hayotiy misol\nModelga gravitatsiya hali sig'magan, qorong'i modda ham izohsiz. Aytgancha, internet sahifalari (WWW) ham aynan shu zarrachilar markazida, CERN da ixtiro qilingan.",
+        "formulas": [
+          {
+            "latex": "E \\ge 2 m c^2",
+            "label": "Juft tug'ilish sharti"
+          },
+          {
+            "latex": "6 + 6 + 4 + 1 = 17",
+            "label": "Kvark, lepton, bozon va Xiggs"
+          },
+          {
+            "latex": "m_H \\approx 125",
+            "label": "Xiggs bozoni massasi, GeV"
+          }
+        ],
+        "sim": {
+          "demoType": "particles",
+          "accent": "#65A30D",
+          "formula": "E \\ge 2 m c^2",
+          "paramA": {
+            "key": "n",
+            "label": "Zarra raqami",
+            "unit": "",
+            "min": 1,
+            "max": 17,
+            "step": 1,
+            "value": 1
+          },
+          "paramB": {
+            "key": "x",
+            "label": "Tezlatgich energiyasi 10^x MeV",
+            "unit": "",
+            "min": -1,
+            "max": 7,
+            "step": 0.1,
+            "value": 2
+          }
+        }
+      },
+      {
+        "code": "13.31",
+        "slug": "siljish-qoidalari",
+        "order": 31,
+        "titleUz": "Siljish qoidalari",
+        "titleEn": "Displacement Rules",
+        "difficulty": "ORTA",
+        "summary": "Uran yadrosidan alfa va beta zarralarni birma-bir chiqaring. Har safar u boshqa elementga aylanadi, oxiri esa barqaror qo'rg'oshin.",
+        "keywords": [
+          "siljish qoidasi",
+          "alfa yemirilish",
+          "beta yemirilish",
+          "radioaktiv qator",
+          "uran",
+          "qo'rg'oshin",
+          "soddi",
+          "displacement rules"
+        ],
+        "theory": "Radioaktiv yadro zarra chiqarganda boshqa elementga aylanadi. Natijani oldindan aytish oson: **massa soni** va **zaryad** saqlanadi. Bu qoidalarni 1913-yilda Soddi va Fayans topgan.\n\n**Alfa yemirilishda** geliy yadrosi uchib chiqadi: massa soni 4 ga, tartib raqami 2 ga kamayadi. Element davriy jadvalda **ikki katak chapga** siljiydi.\n\n**Beta yemirilishda** yadrodagi neytron protonga aylanadi va elektron chiqadi: massa soni o'zgarmaydi, tartib raqami 1 ga ortadi. Element **bir katak o'ngga** siljiydi. Shunday zanjir bo'ylab uran-238 sakkiz alfa va olti beta yemirilishdan keyin barqaror qo'rg'oshin-206 ga aylanadi.\n\n### Hayotiy misol\nTog' jinsidagi uran va qo'rg'oshin nisbatini o'lchab, Yerning yoshini topishgan: 4,5 milliard yil. Yerto'lada to'planadigan radon gazi ham shu zanjirning bir bo'g'ini, shuning uchun yerto'lani shamollatib turish kerak.",
+        "formulas": [
+          {
+            "latex": "^{A}_{Z}X \\to ^{A-4}_{Z-2}Y + ^{4}_{2}He",
+            "label": "Alfa yemirilish"
+          },
+          {
+            "latex": "^{A}_{Z}X \\to ^{A}_{Z+1}Y + e^-",
+            "label": "Beta yemirilish"
+          },
+          {
+            "latex": "A = A_0 - 4 n_{\\alpha}",
+            "label": "Massa soni"
+          }
+        ],
+        "sim": {
+          "demoType": "particles",
+          "accent": "#65A30D",
+          "formula": "^{A}_{Z}X \\to ^{A-4}_{Z-2}Y + ^{4}_{2}He",
+          "paramA": {
+            "key": "a",
+            "label": "Alfa yemirilishlar soni",
+            "unit": "",
+            "min": 0,
+            "max": 8,
+            "step": 1,
+            "value": 1
+          },
+          "paramB": {
+            "key": "b",
+            "label": "Beta yemirilishlar soni",
+            "unit": "",
+            "min": 0,
+            "max": 6,
+            "step": 1,
+            "value": 0
+          }
+        }
       }
     ]
   },
@@ -15377,6 +15831,516 @@
             "max": 100,
             "step": 1,
             "value": 70
+          }
+        }
+      },
+      {
+        "code": "14.6",
+        "slug": "yoruglik-tezligining-ozgarmasligi",
+        "order": 6,
+        "titleUz": "Yorug'lik tezligining o'zgarmasligi",
+        "titleEn": "The Constancy of the Speed of Light",
+        "difficulty": "ORTA",
+        "summary": "Maykelsonning mashhur stolini buring. Nazariya bo'yicha yo'llar siljishi kerak edi, tajribada esa ular qimirlamadi. Shundan nisbiylik nazariyasi boshlandi.",
+        "keywords": [
+          "yorug'lik tezligi",
+          "maykelson morli tajribasi",
+          "efir",
+          "interferometr",
+          "eynshteyn postulatlari",
+          "the constancy of the speed of light"
+        ],
+        "theory": "XIX asrda yorug'lik butun olamni to'ldirgan **efirda** tarqaladi deb o'ylashgan. Unda Yer efir ichida 30 km/s tezlikda uchadi va «efir shamoli» esishi kerak: shamol bo'ylab va ko'ndalang ketgan nurlar har xil vaqtda qaytadi.\n\n1887-yilda Maykelson va Morli nurni ikkiga bo'lib, tik yelkalarga yubordi va qayta uchrashtirdi. Stol burilganda interferensiya yo'llari 0,4 yo'l siljishi kutilgan edi. Tajribada esa **hech qanday siljish** bo'lmadi.\n\n1905-yilda Eynshteyn buni asos qilib oldi: vakuumda yorug'lik tezligi hamma inersial sanoq sistemasida **bir xil** va manba tezligiga bog'liq emas. Buning evaziga vaqt va uzunlik nisbiy bo'lib chiqadi.\n\n### Hayotiy misol\nBugun metr ham shu tezlik orqali aniqlanadi: yorug'lik 1/299 792 458 sekundda bosib o'tgan yo'l. Telefoningizdagi GPS ham yo'ldoshgacha masofani radio signal vaqtini c ga ko'paytirib topadi. Shunday interferometr hozir gravitatsion to'lqinlarni tutadi.",
+        "formulas": [
+          {
+            "latex": "c = 299792458",
+            "label": "Yorug'lik tezligi, m/s"
+          },
+          {
+            "latex": "\\Delta N = \\frac{2 L v^2}{\\lambda c^2}",
+            "label": "Efir nazariyasi kutgan siljish"
+          },
+          {
+            "latex": "t = \\frac{2 L}{c}",
+            "label": "Nurning borib-kelish vaqti"
+          }
+        ],
+        "sim": {
+          "demoType": "wave",
+          "accent": "#C026D3",
+          "formula": "c = 299792458",
+          "paramA": {
+            "key": "v",
+            "label": "Efir shamoli v",
+            "unit": "km/s",
+            "min": 0,
+            "max": 300,
+            "step": 5,
+            "value": 30
+          },
+          "paramB": {
+            "key": "a",
+            "label": "Stol burilishi φ",
+            "unit": "°",
+            "min": 0,
+            "max": 90,
+            "step": 1,
+            "value": 0
+          }
+        }
+      },
+      {
+        "code": "14.7",
+        "slug": "lorens-almashtirishlari",
+        "order": 7,
+        "titleUz": "Lorens almashtirishlari",
+        "titleEn": "Lorentz Transformations",
+        "difficulty": "QIYIN",
+        "summary": "Bitta hodisa, ikki kuzatuvchi. Raketa tezligini oshirsangiz, uning koordinata o'qlari og'adi va hodisaning vaqti ham, joyi ham boshqacha bo'lib chiqadi.",
+        "keywords": [
+          "lorens almashtirishlari",
+          "minkovskiy diagrammasi",
+          "fazo-vaqt",
+          "interval",
+          "yorug'lik konusi",
+          "sanoq sistemasi",
+          "lorentz transformations"
+        ],
+        "theory": "Oddiy hayotda poyezddagi koordinatani topish uchun tezlikni vaqtga ko'paytirib ayiramiz, vaqt esa hamma uchun bir xil. Bu Galiley almashtirishi. Lekin unda yorug'lik tezligi har kimga har xil bo'lib chiqadi, tajriba esa buni rad etadi.\n\n**Lorens almashtirishlarida** vaqt ham o'zgaradi: raketadagi t′ hodisaning joyiga ham bog'liq. Diagrammada raketaning ikkala o'qi yorug'lik chizig'i tomon qaychidek yopiladi. Yorug'lik chizig'ining o'zi esa joyida qoladi, chunki c hamma uchun bir xil.\n\nJoy va vaqt nisbiy, lekin ularning birikmasi — **interval** hamma kuzatuvchi uchun bir xil. Interval vaqtsimon bo'lsa, bir hodisa ikkinchisiga sabab bo'la oladi va tartibi hech qachon almashmaydi.\n\n### Hayotiy misol\nTezlik kichik bo'lganda γ ≈ 1 va oddiy formulalar qaytadi, shuning uchun avtomobilda buni sezmaymiz. Zarra tezlatgichlari va GPS dasturlari esa har kuni aynan shu formulalar bilan ishlaydi.",
+        "formulas": [
+          {
+            "latex": "x' = \\gamma (x - v t)",
+            "label": "Koordinata almashtirishi"
+          },
+          {
+            "latex": "t' = \\gamma (t - \\frac{v x}{c^2})",
+            "label": "Vaqt almashtirishi"
+          },
+          {
+            "latex": "s^2 = c^2 t^2 - x^2",
+            "label": "Interval (o'zgarmaydi)"
+          }
+        ],
+        "sim": {
+          "demoType": "motion",
+          "accent": "#C026D3",
+          "formula": "x' = \\gamma (x - v t)",
+          "paramA": {
+            "key": "v",
+            "label": "Raketa tezligi v/c",
+            "unit": "",
+            "min": -0.95,
+            "max": 0.95,
+            "step": 0.01,
+            "value": 0.3
+          },
+          "paramB": {
+            "key": "x",
+            "label": "Hodisa joyi x (yorug‘lik yili)",
+            "unit": "",
+            "min": -3,
+            "max": 3,
+            "step": 0.1,
+            "value": 2
+          }
+        }
+      },
+      {
+        "code": "14.8",
+        "slug": "bir-vaqtlilikning-nisbiyligi",
+        "order": 8,
+        "titleUz": "Bir vaqtlilikning nisbiyligi",
+        "titleEn": "Relativity of Simultaneity",
+        "difficulty": "QIYIN",
+        "summary": "Poyezdning ikki uchiga chaqmoq urdi. Platformadagi odam uchun — bir vaqtda, poyezddagi yo'lovchi uchun esa yo'q! Ikkalasi ham haq.",
+        "keywords": [
+          "bir vaqtlilik",
+          "nisbiylik",
+          "eynshteyn poyezdi",
+          "chaqmoq",
+          "sanoq sistemasi",
+          "yorug'lik signali",
+          "relativity of simultaneity"
+        ],
+        "theory": "«Hozir» degan so'z hamma uchun bir xil ma'noni bildiradimi? Eynshteyn buni xayoliy tajriba bilan tekshirdi. Poyezdning old va orqa uchiga chaqmoq uradi. Platforma o'rtasidagi odamga ikkala nur birga yetadi, demak u uchun chaqmoqlar **bir vaqtda** urgan.\n\nPoyezddagi yo'lovchi esa oldingi nurga qarshi, orqadagisidan qochib ketyapti. Unga avval oldingi nur yetadi. Yorug'lik tezligi uning uchun ham c, vagon uchlari undan teng uzoqda. Demak, u uchun oldingi chaqmoq **chindan ham oldin** urgan.\n\nBu ko'z aldanishi emas: har bir sanoq sistemasining o'z «hozir»i bor. Fazoda ajralgan hodisalarning bir vaqtliligi nisbiy. Lekin sabab va oqibat hech qachon o'rin almashmaydi.\n\n### Hayotiy misol\nKundalik tezliklarda farq juda kichik: 100 m li tezyurar poyezdda atigi 10⁻¹⁴ s. Ammo qit'alararo atom soatlarini moslashda Yer aylanishi tufayli aynan shu ta'sir hisobga olinadi.",
+        "formulas": [
+          {
+            "latex": "\\Delta t' = \\gamma \\frac{v L}{c^2}",
+            "label": "Poyezddagi vaqt farqi"
+          },
+          {
+            "latex": "\\gamma = \\frac{1}{\\sqrt{1 - v^2 / c^2}}",
+            "label": "Lorens ko'paytuvchisi"
+          },
+          {
+            "latex": "t = \\frac{L}{2 (c + v)}",
+            "label": "Oldingi nur yo'lovchiga yetishi"
+          }
+        ],
+        "sim": {
+          "demoType": "motion",
+          "accent": "#C026D3",
+          "formula": "\\Delta t' = \\gamma \\frac{v L}{c^2}",
+          "paramA": {
+            "key": "v",
+            "label": "Poyezd tezligi v/c",
+            "unit": "",
+            "min": 0,
+            "max": 0.6,
+            "step": 0.05,
+            "value": 0.5
+          },
+          "paramB": {
+            "key": "L",
+            "label": "Chaqmoqlar orasi L",
+            "unit": "m",
+            "min": 20,
+            "max": 400,
+            "step": 10,
+            "value": 100
+          }
+        }
+      },
+      {
+        "code": "14.9",
+        "slug": "tezliklarni-qoshish",
+        "order": 9,
+        "titleUz": "Tezliklarni relyativistik qo'shish",
+        "titleEn": "Relativistic Velocity Addition",
+        "difficulty": "ORTA",
+        "summary": "0,8c bilan uchayotgan kemadan 0,8c tezlikda zond uchiring. 1,6c bo'ladimi? Yo'q, yorug'likni quvib o'tib bo'lmaydi!",
+        "keywords": [
+          "tezliklarni qo'shish",
+          "relyativistik",
+          "yorug'lik tezligi",
+          "kema",
+          "zond",
+          "nisbiylik",
+          "relativistic velocity addition"
+        ],
+        "theory": "Poyezd ichida oldinga yursangiz, tezligingiz poyezdnikiga qo'shiladi: 100 + 5 = 105 km/h. Bu qoida juda aniq ishlaydi, lekin faqat tezlik yorug'liknikidan ancha kichik bo'lganda.\n\nYorug'likka yaqin tezliklarda maxrajdagi **1 + u′v/c²** ko'paytuvchi kuchga kiradi. Yarim c ga yarim c qo'shilsa, bir c emas, balki 0,8c chiqadi. Chunki kemadagi soat va chizg'ich yerdagilardan boshqacha o'lchaydi.\n\nKemadan zond o'rniga nur yuborilsa, u′ = c va formula aynan **c** beradi. Demak, nurga kema tezligi umuman qo'shilmaydi — Eynshteyn postulati bajariladi. Qancha qo'shsangiz ham, c dan oshib bo'lmaydi.\n\n### Hayotiy misol\n1851-yilda Fizo oqayotgan suvda yorug'lik tezligini o'lchab, natija oddiy qo'shishdan kichikligini ko'rgan edi. Yarim asrdan keyin buni aynan shu formula tushuntirdi. Tezlatgichdagi zarra parchalari tezligi ham shu formula bilan hisoblanadi.",
+        "formulas": [
+          {
+            "latex": "u = \\frac{u' + v}{1 + u' v / c^2}",
+            "label": "Relyativistik qo'shish"
+          },
+          {
+            "latex": "u = u' + v",
+            "label": "Oddiy qo'shish (kichik tezlikda)"
+          },
+          {
+            "latex": "u' = c \\Rightarrow u = c",
+            "label": "Yorug'lik uchun"
+          }
+        ],
+        "sim": {
+          "demoType": "motion",
+          "accent": "#C026D3",
+          "formula": "u = \\frac{u' + v}{1 + u' v / c^2}",
+          "paramA": {
+            "key": "v",
+            "label": "Kema tezligi v/c",
+            "unit": "",
+            "min": 0,
+            "max": 0.99,
+            "step": 0.01,
+            "value": 0.5
+          },
+          "paramB": {
+            "key": "u",
+            "label": "Zondning kemaga nisbatan tezligi",
+            "unit": "c",
+            "min": 0,
+            "max": 1,
+            "step": 0.01,
+            "value": 0.3
+          }
+        }
+      },
+      {
+        "code": "14.10",
+        "slug": "relyativistik-impuls-energiya",
+        "order": 10,
+        "titleUz": "Relyativistik impuls va energiya",
+        "titleEn": "Relativistic Momentum and Energy",
+        "difficulty": "QIYIN",
+        "summary": "Elektronni tezlatgichda haydang. Energiya ming marta oshadi, tezlik esa c ga yaqinlashib, undan o'ta olmaydi.",
+        "keywords": [
+          "relyativistik impuls",
+          "to'la energiya",
+          "kinetik energiya",
+          "tezlatgich",
+          "kollayder",
+          "elektron",
+          "proton",
+          "relativistic momentum and energy"
+        ],
+        "theory": "Nyuton mexanikasida kinetik energiya mv²/2, demak energiya bersak, tezlik cheksiz oshaveradi. Lekin 1964-yilda Bertotsi elektronlarni tezlatib o'lchaganda, tezlik yorug'liknikida **to'xtab qolgani** ko'rindi.\n\nHaqiqiy formulalarda **γ** ko'paytuvchi bor: p = γmv va E = γmc². v tezlik c ga yaqinlashsa, γ cheksiz o'sadi. Shuning uchun berilgan energiya endi tezlikni emas, impuls va to'la energiyani oshiradi.\n\nTinch turgan zarraning ham energiyasi bor: E₀ = mc². Massasiz foton uchun esa E = pc, u faqat c tezlikda ucha oladi.\n\n### Hayotiy misol\nKatta adron kollayderida protonning γ si 7000 ga yaqin, tezligi c dan atigi 3 m/s ga kam. Eski televizor kineskopida ham elektronlar 0,3c tezlikda uchgan, shuning uchun muhandislar nisbiylik nazariyasini hisobga olishgan. Shifoxonadagi nur bilan davolash apparatida elektron 0,999c gacha tezlanadi.",
+        "formulas": [
+          {
+            "latex": "p = \\gamma m v",
+            "label": "Relyativistik impuls"
+          },
+          {
+            "latex": "E = \\gamma m c^2",
+            "label": "To'la energiya"
+          },
+          {
+            "latex": "E^2 = (p c)^2 + (m c^2)^2",
+            "label": "Energiya va impuls bog'lanishi"
+          },
+          {
+            "latex": "E_k = (\\gamma - 1) m c^2",
+            "label": "Kinetik energiya"
+          }
+        ],
+        "sim": {
+          "demoType": "particles",
+          "accent": "#C026D3",
+          "formula": "p = \\gamma m v",
+          "paramA": {
+            "key": "x",
+            "label": "Kinetik energiya 10^x MeV",
+            "unit": "",
+            "min": -3,
+            "max": 7,
+            "step": 0.05,
+            "value": -1
+          },
+          "paramB": {
+            "key": "n",
+            "label": "Zarra: 1 — elektron, 2 — proton",
+            "unit": "",
+            "min": 1,
+            "max": 2,
+            "step": 1,
+            "value": 1
+          }
+        }
+      },
+      {
+        "code": "14.11",
+        "slug": "ekvivalentlik-prinsipi",
+        "order": 11,
+        "titleUz": "Ekvivalentlik prinsipi",
+        "titleEn": "The Equivalence Principle",
+        "difficulty": "ORTA",
+        "summary": "Derazasiz kabinada turibsiz. Oyog'ingiz polga bosilyapti: siz Yerdamisiz yoki tezlanayotgan raketadami? Hech qanday tajriba buni ayta olmaydi!",
+        "keywords": [
+          "ekvivalentlik prinsipi",
+          "umumiy nisbiylik",
+          "tezlanish",
+          "tortishish",
+          "raketa",
+          "lift",
+          "vaznsizlik",
+          "the equivalence principle"
+        ],
+        "theory": "Eynshteyn «hayotimdagi eng baxtli fikr» deb atagan g'oya oddiy: erkin tushayotgan odam o'z vaznini sezmaydi. Demak, tortishish va tezlanish **bir-biriga ekvivalent**.\n\nRaketa 9,8 m/s² tezlanish bilan uchsa, ichidagi tarozi, tushayotgan shar, mayatnik — hammasi xuddi Yerdagidek ishlaydi. Sababi, **inert massa gravitatsion massaga teng**. Bu tenglik tajribada 10⁻¹⁵ aniqlik bilan tekshirilgan.\n\nBundan ajoyib xulosa chiqadi. Tezlanayotgan kabinada ko'ndalang ketgan nur egiladi, chunki pol unga qarab ko'tariladi. Demak, **tortishish ham nurni egadi**! Shu fikrdan umumiy nisbiylik nazariyasi o'sib chiqdi.\n\n### Hayotiy misol\nBuni o'zingiz ham his qilasiz: lift yuqoriga siltanganda og'irlashasiz, pastga siltanganda yengillashasiz. Kosmonavtlar erkin tushayotgan samolyotda vaznsizlikka o'rganadi, sentrifugada esa katta «tortishish»ga chidashni mashq qiladi.",
+        "formulas": [
+          {
+            "latex": "m_{in} = m_{gr}",
+            "label": "Inert va gravitatsion massa tengligi"
+          },
+          {
+            "latex": "N = m a = m g",
+            "label": "Tarozi ko'rsatishi"
+          },
+          {
+            "latex": "\\delta = \\frac{g L^2}{2 c^2}",
+            "label": "Kabinada nurning egilishi"
+          }
+        ],
+        "sim": {
+          "demoType": "motion",
+          "accent": "#C026D3",
+          "formula": "m_{in} = m_{gr}",
+          "paramA": {
+            "key": "a",
+            "label": "Raketa tezlanishi a",
+            "unit": "m/s²",
+            "min": 0,
+            "max": 30,
+            "step": 0.1,
+            "value": 5
+          },
+          "paramB": {
+            "key": "g",
+            "label": "Sayyorada erkin tushish tezlanishi g",
+            "unit": "m/s²",
+            "min": 1.6,
+            "max": 24.8,
+            "step": 0.1,
+            "value": 9.8
+          }
+        }
+      },
+      {
+        "code": "14.12",
+        "slug": "fazo-vaqt-egriligi",
+        "order": 12,
+        "titleUz": "Fazo-vaqt egriligi. Nurning og'ishi",
+        "titleEn": "Curved Spacetime and the Bending of Light",
+        "difficulty": "QIYIN",
+        "summary": "Yulduz fazo-vaqt to'rini chuqurga aylantiradi, yonidan o'tgan nur esa buriladi. Shuning uchun Quyosh ortidagi yulduz boshqa joyda ko'rinadi.",
+        "keywords": [
+          "fazo-vaqt egriligi",
+          "umumiy nisbiylik",
+          "nurning og'ishi",
+          "gravitatsion linza",
+          "eddington",
+          "quyosh tutilishi",
+          "curved spacetime and the bending of light"
+        ],
+        "theory": "Nyuton tortishishni kuch deb bilgan. Eynshteyn 1915-yilda boshqacha tushuntirdi: massa atrofidagi **fazo-vaqtni egadi**, jismlar va nur esa shu egri fazo-vaqtda eng to'g'ri yo'ldan ketadi. Uilerning so'zi bilan: «Modda fazo-vaqtga qanday egilishni, fazo-vaqt moddaga qanday harakatlanishni aytadi».\n\nNurning massasi yo'q, lekin u ham **og'adi**. Quyosh yonidan sirpanib o'tgan nur 1,75 yoy sekundiga buriladi — Nyuton bo'yicha hisoblangandan aynan ikki marta ko'p.\n\n1919-yilda Eddington Quyosh tutilishi paytida Quyosh yonidagi yulduzlarni suratga oldi: ular haqiqatan siljib ko'ringan edi. Shu kundan Eynshteyn butun dunyoga mashhur bo'ldi.\n\n### Hayotiy misol\nBugun astronomlar butun galaktikalardan ulkan **gravitatsion linza** sifatida foydalanadi: ular ortidagi juda uzoq yulduzlarni kattalashtirib beradi. Merkuriy orbitasining asta burilishi ham, qora tuynuklar ham shu egrilikdan kelib chiqadi.",
+        "formulas": [
+          {
+            "latex": "\\delta = \\frac{4 G M}{c^2 b}",
+            "label": "Nurning og'ish burchagi"
+          },
+          {
+            "latex": "r_s = \\frac{2 G M}{c^2}",
+            "label": "Shvarsshild radiusi"
+          },
+          {
+            "latex": "R_{\\mu\\nu} - \\frac{1}{2} R g_{\\mu\\nu} = \\frac{8 \\pi G}{c^4} T_{\\mu\\nu}",
+            "label": "Eynshteyn tenglamasi"
+          }
+        ],
+        "sim": {
+          "demoType": "orbit",
+          "accent": "#C026D3",
+          "formula": "\\delta = \\frac{4 G M}{c^2 b}",
+          "paramA": {
+            "key": "M",
+            "label": "Yulduz massasi M",
+            "unit": "M☉",
+            "min": 0.1,
+            "max": 10,
+            "step": 0.1,
+            "value": 1
+          },
+          "paramB": {
+            "key": "b",
+            "label": "Nurgacha masofa b (Quyosh radiusida)",
+            "unit": "",
+            "min": 1,
+            "max": 20,
+            "step": 0.1,
+            "value": 3
+          }
+        }
+      },
+      {
+        "code": "14.13",
+        "slug": "gravitatsion-vaqt-sekinlashishi",
+        "order": 13,
+        "titleUz": "Gravitatsion vaqt sekinlashishi",
+        "titleEn": "Gravitational Time Dilation",
+        "difficulty": "QIYIN",
+        "summary": "Yo'ldoshdagi soat yerdagidan tezroq yuradi! Yo'ldoshni ko'taring va GPS nega har kuni 38 mikrosekundga tuzatilishini bilib oling.",
+        "keywords": [
+          "vaqt sekinlashishi",
+          "gravitatsion",
+          "gps",
+          "yo'ldosh",
+          "atom soati",
+          "neytron yulduz",
+          "umumiy nisbiylik",
+          "gravitational time dilation"
+        ],
+        "theory": "Umumiy nisbiylik nazariyasiga ko'ra, massa yaqinida **vaqt sekinroq** oqadi. Tog' cho'qqisidagi soat dengiz bo'yidagidan sal tezroq yuradi. 2010-yilda olimlar buni soatni atigi 33 sm ko'tarib ham o'lchashdi!\n\nYo'ldosh soatiga ikki ta'sir bor. Balandda tortishish kuchsiz — soat **tezlashadi**. Yo'ldosh tez uchadi — maxsus nisbiylik bo'yicha soat **sekinlashadi**. Balandlik Yer radiusining yarmiga teng bo'lganda bu ikkisi bir-birini aynan yo'qotadi.\n\nGPS yo'ldoshlari 20 200 km balandda uchadi: tortishish +45,7 μs, tezlik −7,2 μs beradi, jami kuniga **+38,5 μs**. Shuni tuzatmasa, telefoningizdagi xarita har kuni 11 km ga adashib ketardi.\n\n### Hayotiy misol\nNeytron yulduz sirtida soat uzoqdagidan 20 foizdan ko'proq sekin yuradi, qora tuynuk ufqida esa tashqaridan qaraganda butunlay to'xtaydi. «Yulduzlararo» filmidagi bir soat yetti yilga teng bo'lgan sayyora ham shu haqda.",
+        "formulas": [
+          {
+            "latex": "\\Delta \\tau = \\Delta t \\sqrt{1 - \\frac{2 G M}{r c^2}}",
+            "label": "Tortishish maydonidagi soat"
+          },
+          {
+            "latex": "\\Delta \\tau = \\Delta t \\sqrt{1 - \\frac{3 G M}{r c^2}}",
+            "label": "Doiraviy orbitadagi soat"
+          },
+          {
+            "latex": "\\frac{\\Delta \\nu}{\\nu} = \\frac{g H}{c^2}",
+            "label": "Balandlikda chastota siljishi"
+          }
+        ],
+        "sim": {
+          "demoType": "orbit",
+          "accent": "#C026D3",
+          "formula": "\\Delta \\tau = \\Delta t \\sqrt{1 - \\frac{2 G M}{r c^2}}",
+          "paramA": {
+            "key": "h",
+            "label": "Balandlik h / R",
+            "unit": "",
+            "min": 0,
+            "max": 10,
+            "step": 0.01,
+            "value": 1
+          },
+          "paramB": {
+            "key": "n",
+            "label": "Jism: 1 — Yer, 2 — Quyosh, 3 — oq mitti, 4 — neytron yulduz",
+            "unit": "",
+            "min": 1,
+            "max": 4,
+            "step": 1,
+            "value": 1
+          }
+        }
+      },
+      {
+        "code": "14.14",
+        "slug": "gravitatsion-tolqinlar",
+        "order": 14,
+        "titleUz": "Gravitatsion to'lqinlar",
+        "titleEn": "Gravitational Waves",
+        "difficulty": "QIYIN",
+        "summary": "Ikki qora tuynuk bir-biri atrofida aylanib, fazoning o'zini to'lqinlantiradi. Ularni yaqinlashtiring va LIGO detektori nimani «eshitganini» ko'ring.",
+        "keywords": [
+          "gravitatsion to'lqinlar",
+          "ligo",
+          "qora tuynuk",
+          "neytron yulduz",
+          "interferometr",
+          "umumiy nisbiylik",
+          "gravitational waves"
+        ],
+        "theory": "Suvga tosh tashlasangiz, to'lqin tarqaladi. Eynshteyn 1916-yilda og'ir jismlar tezlanish bilan harakatlansa, **fazo-vaqtning o'zida** ham to'lqin tarqalishini hisoblab chiqdi. U yorug'lik tezligida yuradi va yo'lidagi hamma narsani navbat bilan cho'zib, siqadi.\n\nIkki qora tuynuk aylanib, to'lqin bilan energiya yo'qotadi, yaqinlashadi va tobora tez aylanadi. Oxirgi soniyalarda chastota va kuch birdan oshadi: bu **«chirp»**, qushning chirqillashiga o'xshash tovush.\n\nYerga yetganda to'lqin juda zaif: LIGO ning 4 km li yelkasi proton diametridan ming marta kichik miqdorga o'zgaradi. Buni lazerli Maykelson interferometri sezadi.\n\n### Hayotiy misol\n2015-yil 14-sentabrda 1,3 milliard yil oldin qo'shilgan ikki qora tuynukning to'lqini birinchi marta tutildi va 2017-yilda bunga Nobel mukofoti berildi. Neytron yulduzlar qo'shilganda esa oltin va platina hosil bo'ladi: uzugingizdagi oltin ham shunday to'qnashuvdan qolgan bo'lishi mumkin.",
+        "formulas": [
+          {
+            "latex": "h = \\frac{\\Delta L}{L}",
+            "label": "To'lqin amplitudasi"
+          },
+          {
+            "latex": "\\nu = \\frac{1}{\\pi} \\sqrt{\\frac{2 G M}{a^3}}",
+            "label": "To'lqin chastotasi"
+          },
+          {
+            "latex": "T = \\frac{5 c^5 a^4}{512 G^3 M^3}",
+            "label": "Qo'shilishgacha vaqt"
+          }
+        ],
+        "sim": {
+          "demoType": "wave",
+          "accent": "#C026D3",
+          "formula": "h = \\frac{\\Delta L}{L}",
+          "paramA": {
+            "key": "M",
+            "label": "Har birining massasi M",
+            "unit": "M☉",
+            "min": 5,
+            "max": 50,
+            "step": 1,
+            "value": 30
+          },
+          "paramB": {
+            "key": "a",
+            "label": "Oradagi masofa a",
+            "unit": "km",
+            "min": 200,
+            "max": 2000,
+            "step": 5,
+            "value": 900
           }
         }
       }

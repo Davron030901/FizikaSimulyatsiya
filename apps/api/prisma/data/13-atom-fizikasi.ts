@@ -815,5 +815,245 @@ Tutun datchigida kuchsiz alfa manba havoni ionlashtiradi: tutun kirsa, tok kamay
         paramB: { key: 'd', label: "To'siq qalinligi d", unit: 'mm', min: 0.1, max: 50, step: 0.1, value: 3 },
       },
     },
+    {
+      code: '13.24',
+      slug: 'yoruglik-bosimi',
+      order: 24,
+      titleUz: "Yorug'lik bosimi",
+      titleEn: 'Radiation Pressure',
+      difficulty: 'ORTA',
+      summary: "Quyosh yelkanini yoying: yorug'lik zarralari unga urilib qaytadi va kemani yoqilg'isiz haydaydi. Ko'zgu qora matodan ikki marta kuchli itariladi.",
+      keywords: ["yorug'lik bosimi", 'quyosh yelkani', 'foton impulsi', 'lebedev tajribasi', 'kosmik kema', 'radiation pressure'],
+      theory: `Fotonning massasi yo'q, lekin **impulsi** bor. U sirtga tushganda impulsini beradi, ya'ni sirtni itaradi. Bu juda kichik kuch, lekin har sekundda milliard-milliard foton uriladi va **yorug'lik bosimi** yig'iladi.
+
+Qora sirt fotonni yutadi va uning impulsini oladi. Ko'zgudan esa foton orqaga qaytadi: impuls ishorasini o'zgartiradi, shuning uchun ko'zguga **ikki marta** katta kuch ta'sir qiladi. Yer yonida bu bosim atigi 9 μPa: 1 m² ga chivin og'irligidan ham kam kuch.
+
+1899-yilda Pyotr Lebedev nihoyatda nozik tajribada bu bosimni birinchi bo'lib o'lchadi. Kometa dumi doim Quyoshdan teskari tomonga qarashida ham yorug'lik bosimining hissasi bor.
+
+### Hayotiy misol
+Koinotda ishqalanish yo'q, shuning uchun kichik kuch ham oylab ta'sir etib, katta tezlik beradi. 2010-yilda Yaponiyaning IKAROS kemasi aynan shunday yelkanda Venera tomon uchdi.`,
+      formulas: [
+        { latex: 'p = \\frac{I}{c}(1 + \\rho)', label: "Yorug'lik bosimi" },
+        { latex: 'p_f = \\frac{h}{\\lambda}', label: 'Foton impulsi' },
+        { latex: 'F = p S', label: "Yelkanga ta'sir etuvchi kuch" },
+      ],
+      sim: {
+        demoType: 'particles',
+        accent: ACCENT,
+        formula: 'p = \\frac{I}{c}(1 + \\rho)',
+        paramA: { key: 'S', label: 'Yelkan yuzasi S', unit: 'm²', min: 100, max: 10000, step: 100, value: 1000 },
+        paramB: { key: 'q', label: 'Qaytarish ulushi ρ', unit: '', min: 0, max: 1, step: 0.05, value: 0.9 },
+      },
+    },
+    {
+      code: '13.25',
+      slug: 'izotoplar-mass-spektrometr',
+      order: 25,
+      titleUz: 'Izotoplar va mass-spektrometr',
+      titleEn: 'Isotopes and the Mass Spectrometer',
+      difficulty: 'ORTA',
+      summary: "Bitta elementning atomlari har xil og'irlikda bo'lar ekan! Magnit maydon ularni yoylar bo'ylab ajratib, detektorga alohida-alohida tushiradi.",
+      keywords: ['izotop', 'mass-spektrometr', 'uglerod', 'uran', 'neytron', 'atom massasi', 'magnit maydon', 'isotopes and the mass spectrometer'],
+      theory: `Bir elementning hamma atomida protonlar soni bir xil, lekin **neytronlar soni** farq qilishi mumkin. Bunday atomlar **izotoplar** deyiladi. Kimyoviy jihatdan ular deyarli bir xil, massasi esa har xil.
+
+Mass-spektrometrda atomlar ionlashtiriladi, kuchlanish bilan tezlashtiriladi va magnit maydonga kiritiladi. Lorens kuchi ularni aylana bo'ylab buradi. Og'ir ion **kattaroq radius** bilan aylanadi, shuning uchun izotoplar detektorning turli joyiga tushadi. Dog'ning yorqinligi izotop ulushini ko'rsatadi.
+
+Tabiiy xlorning 76 % i xlor-35, 24 % i xlor-37. Davriy jadvaldagi 35,45 shu ikkisining o'rtachasidir.
+
+### Hayotiy misol
+Arxeologlar yog'och yoki suyakning yoshini uglerod-14 izotopi orqali aniqlaydi. Doping nazoratida, dori tekshirishda va atom stansiyasi uchun uran tayyorlashda ham izotoplarni ajratish kerak bo'ladi.`,
+      formulas: [
+        { latex: 'r = \\frac{1}{B} \\sqrt{\\frac{2 m U}{e}}', label: 'Ion trayektoriyasining radiusi' },
+        { latex: 'e U = \\frac{m v^2}{2}', label: 'Ionning tezlashishi' },
+        { latex: 'A = Z + N', label: 'Massa soni' },
+      ],
+      sim: {
+        demoType: 'particles',
+        accent: ACCENT,
+        formula: 'r = \\frac{1}{B} \\sqrt{\\frac{2 m U}{e}}',
+        paramA: { key: 'n', label: 'Element: 1 — uglerod, 2 — neon, 3 — xlor, 4 — uran', unit: '', min: 1, max: 4, step: 1, value: 2 },
+        paramB: { key: 'U', label: 'Tezlatuvchi kuchlanish U', unit: 'kV', min: 0.5, max: 10, step: 0.1, value: 2 },
+      },
+    },
+    {
+      code: '13.26',
+      slug: 'tort-fundamental-kuch',
+      order: 26,
+      titleUz: "To'rt fundamental kuch",
+      titleEn: 'The Four Fundamental Forces',
+      difficulty: 'ORTA',
+      summary: "Ikki protonni bir-biriga yaqinlashtiring. Ular itarishadi, itarishadi... va 10⁻¹⁵ metrda birdan kuchli ta'sir ularni yelimdek yopishtiradi.",
+      keywords: ['fundamental kuchlar', "kuchli ta'sir", "kuchsiz ta'sir", "elektromagnit ta'sir", 'gravitatsiya', 'yadro kuchi', 'the four fundamental forces'],
+      theory: `Tabiatdagi hamma kuchlar — ishqalanish, taranglik, tortishish — aslida **to'rtta asosiy ta'sirning** ko'rinishlari. **Kuchli ta'sir** kvarklarni va yadroni ushlab turadi, lekin faqat 10⁻¹⁵ m atrofida ishlaydi.
+
+**Elektromagnit ta'sir** zaryadlar orasida bo'ladi va cheksiz masofaga cho'ziladi. Kimyo, elektr, yorug'lik va hatto stulning sizni ushlab turishi — hammasi shu. **Kuchsiz ta'sir** 10⁻¹⁸ m da ishlaydi va beta yemirilishga sabab bo'ladi.
+
+**Gravitatsiya** eng zaifi: ikki proton orasida u elektr kuchidan 10³⁶ marta kichik. Lekin u hech qachon itarmaydi va so'nmaydi, shuning uchun sayyora va galaktikalarni aynan u boshqaradi.
+
+### Hayotiy misol
+Kichkina muzlatgich magniti qog'oz qisqichni butun Yer sharining tortishiga qarshi ko'tarib turadi: elektromagnit kuch qanchalik kuchli ekanini shundan bilsa bo'ladi. Quyosh esa to'rttalasi birga ishlagani uchun porlaydi.`,
+      formulas: [
+        { latex: 'F = k \\frac{e^2}{r^2}', label: "Elektromagnit ta'sir" },
+        { latex: 'F = G \\frac{m_1 m_2}{r^2}', label: 'Gravitatsiya' },
+        { latex: 'r_0 = \\frac{\\hbar}{m c}', label: "Tashuvchi zarra massasi va ta'sir radiusi" },
+      ],
+      sim: {
+        demoType: 'vector',
+        accent: ACCENT,
+        formula: 'F = k \\frac{e^2}{r^2}',
+        paramA: { key: 'x', label: 'Masofa 10^x m', unit: '', min: -18, max: -9, step: 0.05, value: -10 },
+        paramB: { key: 'n', label: 'Juftlik: 1 — p–p, 2 — p–n, 3 — e–e, 4 — e–p', unit: '', min: 1, max: 4, step: 1, value: 1 },
+      },
+    },
+    {
+      code: '13.27',
+      slug: 'zarra-va-antizarra',
+      order: 27,
+      titleUz: 'Zarra va antizarra. Annigilyatsiya',
+      titleEn: 'Particle and Antiparticle: Annihilation',
+      difficulty: 'ORTA',
+      summary: "Elektron va pozitronni uchrashtiring: ikkalasi ham yo'q bo'lib, o'rnida ikki foton uchib chiqadi. Butun massa energiyaga aylanadi.",
+      keywords: ['antizarra', 'pozitron', 'annigilyatsiya', 'antimodda', 'foton', 'pet tomografiya', 'dirak', 'particle and antiparticle: annihilation'],
+      theory: `Har bir zarraning «ko'zgudagi aksi» — **antizarrasi** bor. Massasi aynan bir xil, zaryadi esa teskari: elektronniki pozitron, protonniki antiproton. Ularni Pol Dirak 1928-yilda formuladan bashorat qildi, 1932-yilda esa Karl Anderson pozitronni kosmik nurlarda topdi.
+
+Zarra antizarrasi bilan uchrashsa, ikkalasi **annigilyatsiya** qiladi: butun massasi energiyaga aylanadi. Impuls saqlanishi uchun kamida ikkita foton teskari tomonga uchadi. Tinch elektron juftida har bir foton 0,511 MeV oladi.
+
+Teskarisi ham bo'ladi: yetarli energiyali foton yadro yonida zarra-antizarra juftini **tug'diradi**.
+
+### Hayotiy misol
+Shifoxonadagi PET tomografiya shu asosda ishlaydi: bemorga pozitron chiqaruvchi modda yuboriladi, apparat esa qarama-qarshi uchgan ikki fotonni tutib, o'simta joyini aniqlaydi. 1 mg antimodda bir xonadonni bir necha yil energiya bilan ta'minlardi, lekin uni yaratish hozircha nihoyatda qimmat.`,
+      formulas: [
+        { latex: 'e^- + e^+ \\to 2 \\gamma', label: 'Annigilyatsiya' },
+        { latex: 'E = 2 m c^2', label: 'Ajralgan energiya' },
+        { latex: '\\lambda = \\frac{h}{m c}', label: "Tinch juftlik fotonlarining to'lqini" },
+      ],
+      sim: {
+        demoType: 'particles',
+        accent: ACCENT,
+        formula: 'e^- + e^+ \\to 2 \\gamma',
+        paramA: { key: 'n', label: 'Juftlik: 1 — elektron, 2 — muon, 3 — proton', unit: '', min: 1, max: 3, step: 1, value: 1 },
+        paramB: { key: 'k', label: 'Kinetik energiya / mc²', unit: '', min: 0, max: 3, step: 0.05, value: 0 },
+      },
+    },
+    {
+      code: '13.28',
+      slug: 'kvarklar',
+      order: 28,
+      titleUz: 'Kvarklar',
+      titleEn: 'Quarks',
+      difficulty: 'ORTA',
+      summary: "Uchta kvark tanlang va zarra yig'ing: u, u, d — proton, u, d, d — neytron. Ularni ajratib olishga urinib ko'ring: yangi juftlik tug'iladi!",
+      keywords: ['kvark', 'proton', 'neytron', 'barion', 'glyuon', 'rang zaryadi', 'konfaynment', 'gell-man', 'quarks'],
+      theory: `Proton va neytron bo'linmas zarra emas: ularning har biri uchta **kvarkdan** iborat. Kvarklarning zaryadi kasr: u kvarkniki +2/3, d kvarkniki −1/3. Shuning uchun uud yig'indisi +1 (proton), udd esa 0 (neytron).
+
+Kvarklar uch xil **rang zaryadiga** ega. Bu oddiy rang emas, shunchaki nom. Glyuon almashib, ular rangini uzluksiz o'zgartiradi, lekin zarra doim «oq» bo'lib qoladi: qizil, yashil va ko'k birga.
+
+Kvarkni ajratib olish mumkin emas. Uzoqlashtirgan sari glyuon tori rezinadek tortiladi, energiya yetganda esa u uziladi va uchlarida **yangi kvark va antikvark** paydo bo'ladi. Bu **konfaynment**.
+
+### Hayotiy misol
+Kvarklarning o'z massasi proton massasining atigi 1 % i. Demak, tarozida ko'radigan vazningizning 99 foizi — kvarklarni bog'lab turgan kuchli ta'sirning energiyasi!`,
+      formulas: [
+        { latex: 'p = u u d', label: 'Proton tarkibi' },
+        { latex: 'n = u d d', label: 'Neytron tarkibi' },
+        { latex: 'q_u = +\\frac{2}{3} e, q_d = -\\frac{1}{3} e', label: 'Kvarklar zaryadi' },
+      ],
+      sim: {
+        demoType: 'particles',
+        accent: ACCENT,
+        formula: 'p = u u d',
+        paramA: { key: 'q1', label: 'Birinchi kvark: 1 — u, 2 — d, 3 — s, 4 — c', unit: '', min: 1, max: 4, step: 1, value: 1 },
+        paramB: { key: 'q2', label: 'Ikkinchi kvark: 1 — u, 2 — d, 3 — s, 4 — c', unit: '', min: 1, max: 4, step: 1, value: 1 },
+      },
+    },
+    {
+      code: '13.29',
+      slug: 'leptonlar',
+      order: 29,
+      titleUz: 'Leptonlar',
+      titleEn: 'Leptons',
+      difficulty: 'ORTA',
+      summary: "15 kilometr balandda muon tug'ildi. Umri ikki mikrosekund, yergacha yetib bora oladimi? Tezligini oshirib ko'ring.",
+      keywords: ['lepton', 'elektron', 'muon', 'taon', 'neytrino', 'kosmik nurlar', 'zarra umri', 'leptons'],
+      theory: `**Leptonlar** — kuchli ta'sirni «sezmaydigan» yengil zarralar. Ular oltita: elektron, muon, taon va har birining o'z **neytrinosi**. Hozirgacha ularning ichida hech qanday tuzilma topilmagan.
+
+Muon elektronning og'ir «akasi»: massasi 207 marta katta. Taon esa protondan ham og'ir. Og'ir leptonlar yashay olmaydi: muon 2,2 μs da, taon 0,3 ps da yemirilib, elektron va neytrinolarga aylanadi. Elektron esa eng yengili, shuning uchun u **barqaror**.
+
+Kosmik nurlar atmosferaning yuqorisida muon hosil qiladi. Umri davomida u atigi 660 m uchishi kerak edi, lekin yergacha 15 km ni bosib o'tadi: tez uchgani uchun uning **vaqti sekinlashadi**.
+
+### Hayotiy misol
+Hozir ham kaftingizdan har sekundda bittacha muon o'tib ketyapti, neytrinolar esa milliardlab. Muonlar bilan Misrdagi Xeops ehromini «rentgen» qilib, ichidan yashirin bo'shliq topishgan.`,
+      formulas: [
+        { latex: '\\mu^- \\to e^- + \\nu + \\bar{\\nu}', label: 'Muon yemirilishi' },
+        { latex: 's = \\gamma v \\tau_0', label: "Yemirilguncha yo'l" },
+        { latex: '\\gamma = \\frac{E}{m c^2}', label: "Lorens ko'paytuvchisi" },
+      ],
+      sim: {
+        demoType: 'particles',
+        accent: ACCENT,
+        formula: '\\mu^- \\to e^- + \\nu + \\bar{\\nu}',
+        paramA: { key: 'n', label: 'Lepton: 1 — elektron, 2 — muon, 3 — taon', unit: '', min: 1, max: 3, step: 1, value: 2 },
+        paramB: { key: 'g', label: "Lorens ko'paytuvchisi γ", unit: '', min: 1.05, max: 50, step: 0.05, value: 10 },
+      },
+    },
+    {
+      code: '13.30',
+      slug: 'standart-model',
+      order: 30,
+      titleUz: 'Standart model',
+      titleEn: 'The Standard Model',
+      difficulty: 'ORTA',
+      summary: "Butun olam 17 ta «g'ishtcha»dan yig'ilgan. Tezlatgich energiyasini oshiring va yangi zarralar birin-ketin yonishini ko'ring.",
+      keywords: ['standart model', 'elementar zarralar', 'kvark', 'lepton', 'bozon', 'xiggs bozoni', 'katta adron kollayderi', 'the standard model'],
+      theory: `**Standart model** — bizga ma'lum hamma elementar zarralarning «davriy jadvali». Unda 12 ta modda zarrasi bor: olti kvark va olti lepton. Ular uch **avlodga** bo'linadi: har keyingi avlod avvalgisining og'irroq nusxasi.
+
+Atrofimizdagi hamma narsa faqat birinchi avloddan yasalgan: u va d kvarklar hamda elektron. Kuchlarni esa **bozonlar** tashiydi: foton — elektromagnit, glyuon — kuchli, W va Z — kuchsiz ta'sirni.
+
+Og'ir zarrani tug'dirish uchun E = mc² bo'yicha katta energiya kerak. Shuning uchun tobora kuchliroq tezlatgichlar quriladi. 2012-yilda Katta adron kollayderida zarralarga massa beruvchi maydonning izi — **Xiggs bozoni** topildi va jadval to'ldi.
+
+### Hayotiy misol
+Modelga gravitatsiya hali sig'magan, qorong'i modda ham izohsiz. Aytgancha, internet sahifalari (WWW) ham aynan shu zarrachilar markazida, CERN da ixtiro qilingan.`,
+      formulas: [
+        { latex: 'E \\ge 2 m c^2', label: "Juft tug'ilish sharti" },
+        { latex: '6 + 6 + 4 + 1 = 17', label: 'Kvark, lepton, bozon va Xiggs' },
+        { latex: 'm_H \\approx 125', label: 'Xiggs bozoni massasi, GeV' },
+      ],
+      sim: {
+        demoType: 'particles',
+        accent: ACCENT,
+        formula: 'E \\ge 2 m c^2',
+        paramA: { key: 'n', label: 'Zarra raqami', unit: '', min: 1, max: 17, step: 1, value: 1 },
+        paramB: { key: 'x', label: 'Tezlatgich energiyasi 10^x MeV', unit: '', min: -1, max: 7, step: 0.1, value: 2 },
+      },
+    },
+    {
+      code: '13.31',
+      slug: 'siljish-qoidalari',
+      order: 31,
+      titleUz: 'Siljish qoidalari',
+      titleEn: 'Displacement Rules',
+      difficulty: 'ORTA',
+      summary: "Uran yadrosidan alfa va beta zarralarni birma-bir chiqaring. Har safar u boshqa elementga aylanadi, oxiri esa barqaror qo'rg'oshin.",
+      keywords: ['siljish qoidasi', 'alfa yemirilish', 'beta yemirilish', 'radioaktiv qator', 'uran', "qo'rg'oshin", 'soddi', 'displacement rules'],
+      theory: `Radioaktiv yadro zarra chiqarganda boshqa elementga aylanadi. Natijani oldindan aytish oson: **massa soni** va **zaryad** saqlanadi. Bu qoidalarni 1913-yilda Soddi va Fayans topgan.
+
+**Alfa yemirilishda** geliy yadrosi uchib chiqadi: massa soni 4 ga, tartib raqami 2 ga kamayadi. Element davriy jadvalda **ikki katak chapga** siljiydi.
+
+**Beta yemirilishda** yadrodagi neytron protonga aylanadi va elektron chiqadi: massa soni o'zgarmaydi, tartib raqami 1 ga ortadi. Element **bir katak o'ngga** siljiydi. Shunday zanjir bo'ylab uran-238 sakkiz alfa va olti beta yemirilishdan keyin barqaror qo'rg'oshin-206 ga aylanadi.
+
+### Hayotiy misol
+Tog' jinsidagi uran va qo'rg'oshin nisbatini o'lchab, Yerning yoshini topishgan: 4,5 milliard yil. Yerto'lada to'planadigan radon gazi ham shu zanjirning bir bo'g'ini, shuning uchun yerto'lani shamollatib turish kerak.`,
+      formulas: [
+        { latex: '^{A}_{Z}X \\to ^{A-4}_{Z-2}Y + ^{4}_{2}He', label: 'Alfa yemirilish' },
+        { latex: '^{A}_{Z}X \\to ^{A}_{Z+1}Y + e^-', label: 'Beta yemirilish' },
+        { latex: 'A = A_0 - 4 n_{\\alpha}', label: 'Massa soni' },
+      ],
+      sim: {
+        demoType: 'particles',
+        accent: ACCENT,
+        formula: '^{A}_{Z}X \\to ^{A-4}_{Z-2}Y + ^{4}_{2}He',
+        paramA: { key: 'a', label: 'Alfa yemirilishlar soni', unit: '', min: 0, max: 8, step: 1, value: 1 },
+        paramB: { key: 'b', label: 'Beta yemirilishlar soni', unit: '', min: 0, max: 6, step: 1, value: 0 },
+      },
+    },
   ],
 };

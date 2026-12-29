@@ -1305,6 +1305,46 @@
     "section": "atom-va-yadro-fizikasi"
   },
   {
+    "slug": "yoruglik-bosimi",
+    "title": "Yorug'lik bosimi",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "izotoplar-mass-spektrometr",
+    "title": "Izotoplar va mass-spektrometr",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "tort-fundamental-kuch",
+    "title": "To'rt fundamental kuch",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "zarra-va-antizarra",
+    "title": "Zarra va antizarra. Annigilyatsiya",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "kvarklar",
+    "title": "Kvarklar",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "leptonlar",
+    "title": "Leptonlar",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "standart-model",
+    "title": "Standart model",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "siljish-qoidalari",
+    "title": "Siljish qoidalari",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
     "slug": "vaqt-sekinlashishi",
     "title": "Vaqt sekinlashishi",
     "section": "nisbiylik-va-kosmologiya"
@@ -1327,6 +1367,51 @@
   {
     "slug": "koinot-kengayishi",
     "title": "Koinot kengayishi",
+    "section": "nisbiylik-va-kosmologiya"
+  },
+  {
+    "slug": "yoruglik-tezligining-ozgarmasligi",
+    "title": "Yorug'lik tezligining o'zgarmasligi",
+    "section": "nisbiylik-va-kosmologiya"
+  },
+  {
+    "slug": "lorens-almashtirishlari",
+    "title": "Lorens almashtirishlari",
+    "section": "nisbiylik-va-kosmologiya"
+  },
+  {
+    "slug": "bir-vaqtlilikning-nisbiyligi",
+    "title": "Bir vaqtlilikning nisbiyligi",
+    "section": "nisbiylik-va-kosmologiya"
+  },
+  {
+    "slug": "tezliklarni-qoshish",
+    "title": "Tezliklarni relyativistik qo'shish",
+    "section": "nisbiylik-va-kosmologiya"
+  },
+  {
+    "slug": "relyativistik-impuls-energiya",
+    "title": "Relyativistik impuls va energiya",
+    "section": "nisbiylik-va-kosmologiya"
+  },
+  {
+    "slug": "ekvivalentlik-prinsipi",
+    "title": "Ekvivalentlik prinsipi",
+    "section": "nisbiylik-va-kosmologiya"
+  },
+  {
+    "slug": "fazo-vaqt-egriligi",
+    "title": "Fazo-vaqt egriligi. Nurning og'ishi",
+    "section": "nisbiylik-va-kosmologiya"
+  },
+  {
+    "slug": "gravitatsion-vaqt-sekinlashishi",
+    "title": "Gravitatsion vaqt sekinlashishi",
+    "section": "nisbiylik-va-kosmologiya"
+  },
+  {
+    "slug": "gravitatsion-tolqinlar",
+    "title": "Gravitatsion to'lqinlar",
     "section": "nisbiylik-va-kosmologiya"
   }
 ]

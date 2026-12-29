@@ -2812,3 +2812,267 @@ parda sirtini ko‘taring: qalinlik d¦поднимите поверхность
 Davr T¦Период T¦Period T
 Bikrlik k¦Жёсткость k¦Stiffness k
 I = P/(4πr²); L = 10·lg(I/I₀)¦I = P/(4πr²); L = 10·lg(I/I₀)¦I = P/(4πr²); L = 10·log(I/I₀)
+Yelkan ochish¦Раскрыть парус¦Open the sail
+Yelkan nurlarga tik turadi. Quyosh nuri intensivligi Yer orbitasida 1361 W/m² va masofa kvadratiga teskari proporsional. Quyoshning tortishi hisobga olinmagan.¦Парус стоит перпендикулярно лучам. Интенсивность солнечного света на орбите Земли 1361 Вт/м² и обратно пропорциональна квадрату расстояния. Притяжение Солнца не учтено.¦The sail faces the rays squarely. Sunlight at the Earth's orbit is 1361 W/m² and falls as the square of the distance. The Sun's gravity is left out.
+Yorug‘lik bosimi p¦Давление света p¦Radiation pressure p
+Yelkanga ta’sir etuvchi kuch F¦Сила, действующая на парус F¦Force on the sail F
+30 kunda olingan tezlik¦Скорость, набранная за 30 дней¦Speed gained in 30 days
+Quyoshgacha masofa r (Yerniki = 1)¦Расстояние до Солнца r (Земля = 1)¦Distance to the Sun r (Earth = 1)
+Kema massasi m¦Масса корабля m¦Mass of the ship m
+Yelkan yuzasi S¦Площадь паруса S¦Sail area S
+Qaytarish ulushi ρ¦Доля отражения ρ¦Reflected share ρ
+kemani suring: Quyoshgacha masofa r¦двигайте корабль: расстояние до Солнца r¦move the ship: distance to the Sun r
+yelkan burchagini torting: yuza S¦тяните угол паруса: площадь S¦pull the corner of the sail: area S
+Izotoplarni ajratish¦Разделить изотопы¦Separate the isotopes
+Ionlar bir marta zaryadlangan (+e) va magnit maydonga tik kiradi. Ular yarim aylana chizib, detektorga tushadi. Izotoplarning tabiatdagi ulushi haqiqiy.¦Ионы однозарядные (+e) и влетают перпендикулярно магнитному полю. Описав полуокружность, они попадают на детектор. Доли изотопов настоящие, природные.¦The ions carry one charge (+e) and enter at right angles to the field. After half a circle they hit the detector. The isotope shares are the real natural ones.
+Radius 42 cm dan katta: ionlar kamera devoriga uriladi.¦Радиус больше 42 см: ионы ударяются о стенку камеры.¦The radius is above 42 cm: the ions hit the wall of the chamber.
+Yengil izotop radiusi r₁¦Радиус лёгкого изотопа r₁¦Radius of the light isotope r₁
+Og‘ir izotop radiusi r₂¦Радиус тяжёлого изотопа r₂¦Radius of the heavy isotope r₂
+Detektordagi dog‘lar orasi¦Расстояние между пятнами¦Distance between the spots
+O‘rtacha nisbiy atom massasi¦Средняя относительная атомная масса¦Average relative atomic mass
+Izotoplar ulushi¦Доли изотопов¦Isotope shares
+Tezlatuvchi kuchlanish U¦Ускоряющее напряжение U¦Accelerating voltage U
+uglerod¦углерод¦carbon
+neon¦неон¦neon
+xlor¦хлор¦chlorine
+uran¦уран¦uranium
+ion manbaini oldinga suring: kuchlanish U¦сдвиньте источник ионов вперёд: напряжение U¦push the ion source forward: voltage U
+Kuchlarni solishtirish¦Сравнить силы¦Compare the forces
+Fₑ = ke²/r²; F_g = Gm₁m₂/r²; kuchli: r ≲ 10⁻¹⁵ m¦Fₑ = ke²/r²; F_g = Gm₁m₂/r²; сильное: r ≲ 10⁻¹⁵ м¦Fₑ = ke²/r²; F_g = Gm₁m₂/r²; strong: r ≲ 10⁻¹⁵ m
+Kuchli va kuchsiz ta’sir Yukava formulasi bilan taxminan hisoblangan: ta’sir radiuslari 1,4·10⁻¹⁵ m va 2,5·10⁻¹⁸ m.¦Сильное и слабое взаимодействия оценены по формуле Юкавы с радиусами действия 1,4·10⁻¹⁵ м и 2,5·10⁻¹⁸ м.¦The strong and weak forces are estimated with Yukawa's formula, with ranges of 1.4·10⁻¹⁵ m and 2.5·10⁻¹⁸ m.
+Kuchli ta’sir (yadro kuchi)¦Сильное взаимодействие (ядерная сила)¦Strong force (nuclear force)
+Elektromagnit ta’sir¦Электромагнитное взаимодействие¦Electromagnetic force
+Kuchsiz ta’sir¦Слабое взаимодействие¦Weak force
+Gravitatsiya¦Гравитация¦Gravity
+kuchli¦сильное¦strong
+elektromagnit¦электромагнитное¦electromagnetic
+kuchsiz¦слабое¦weak
+gravitatsiya¦гравитация¦gravity
+eng kuchlisi: kuchli¦сильнее всех: сильное¦strongest: strong
+eng kuchlisi: elektromagnit¦сильнее всех: электромагнитное¦strongest: electromagnetic
+eng kuchlisi: kuchsiz¦сильнее всех: слабое¦strongest: weak
+eng kuchlisi: gravitatsiya¦сильнее всех: гравитация¦strongest: gravity
+Masofa 10^x m¦Расстояние 10^x м¦Distance 10^x m
+zarrani suring: masofa 10^x¦двигайте частицу: расстояние 10^x¦move the particle: distance 10^x
+Antimodda energiyasi¦Энергия антивещества¦Energy of antimatter
+Zarra va antizarra bir xil tezlikda ro‘para uchrashadi va ikkita fotonga aylanadi. Aslida proton juftida ko‘pincha avval pionlar hosil bo‘ladi, bu yerda ko‘rsatilmagan.¦Частица и античастица сталкиваются лоб в лоб с одинаковой скоростью и превращаются в два фотона. На деле протонная пара чаще даёт сначала пионы, здесь это не показано.¦The particle and antiparticle meet head-on at equal speed and turn into two photons. In reality a proton pair mostly makes pions first; that is not shown here.
+Har bir foton energiyasi¦Энергия каждого фотона¦Energy of each photon
+Foton to‘lqin uzunligi¦Длина волны фотона¦Wavelength of the photon
+Umumiy energiya 2mc² + E_k¦Полная энергия 2mc² + E_к¦Total energy 2mc² + E_k
+Shuncha antimodda energiyasi¦Энергия этой массы антивещества¦Energy of this mass of antimatter
+Antimodda massasi¦Масса антивещества¦Mass of antimatter
+Kinetik energiya / mc²¦Кинетическая энергия / mc²¦Kinetic energy / mc²
+pozitron¦позитрон¦positron
+muon¦мюон¦muon
+antimuon¦антимюон¦antimuon
+antiproton¦антипротон¦antiproton
+zarralar yo‘qoldi, ikkita foton uchib ketdi¦частицы исчезли, улетели два фотона¦the particles are gone, two photons flew off
+antizarrani zarraga yaqinlashtiring¦подведите античастицу к частице¦bring the antiparticle to the particle
+Zarra yig‘ish¦Собрать частицу¦Build a particle
+Uchta valent kvark ko‘rsatilgan. Glyuon torining tarangligi 0,9 GeV/fm deb olingan. Massalar — tajribada o‘lchangan qiymatlar.¦Показаны три валентных кварка. Натяжение глюонной струны принято 0,9 ГэВ/фм. Массы — измеренные на опыте.¦Three valence quarks are shown. The tension of the gluon string is taken as 0.9 GeV/fm. The masses are measured values.
+Zarraning zaryadi¦Заряд частицы¦Charge of the particle
+G‘alatilik¦Странность¦Strangeness
+Zarraning massasi¦Масса частицы¦Mass of the particle
+Cho‘zilgan tor energiyasi¦Энергия растянутой струны¦Energy of the stretched string
+Uchinchi kvark: 1 — u, 2 — d, 3 — s, 4 — c¦Третий кварк: 1 — u, 2 — d, 3 — s, 4 — c¦Third quark: 1 — u, 2 — d, 3 — s, 4 — c
+Kvarklar orasi r¦Расстояние между кварками r¦Distance between the quarks r
+yangi kvark-antikvark jufti tug‘ildi¦родилась новая пара кварк-антикварк¦a new quark-antiquark pair was born
+hali topilmagan¦пока не найдена¦not found yet
+delta¦дельта¦delta
+sigma¦сигма¦sigma
+lambda¦лямбда¦lambda
+ksi¦кси¦xi
+omega¦омега¦omega
+lambda-c¦лямбда-c¦lambda-c
+sigma-c¦сигма-c¦sigma-c
+ksi-c¦кси-c¦xi-c
+omega-c¦омега-c¦omega-c
+ksi-cc¦кси-cc¦xi-cc
+kvarkni torting: glyuon tori cho‘ziladi¦тяните кварк: глюонная струна растягивается¦pull the quark: the gluon string stretches
+Yergacha yetkazish¦Довести до земли¦Bring it to the ground
+Lepton 15 km balandlikda tug‘iladi va pastga uchadi. Aynan o‘rtacha umr davomida yashaydi deb olingan; aslida yemirilish tasodifiy.¦Лептон рождается на высоте 15 км и летит вниз. Считается, что он живёт ровно среднее время жизни; на деле распад случаен.¦The lepton is born 15 km up and flies down. It is taken to live exactly its mean lifetime; in reality decay is random.
+Tinchlikdagi energiya¦Энергия покоя¦Rest energy
+Yerdagi soat bo‘yicha umri¦Время жизни по земным часам¦Lifetime by the clocks on Earth
+Yemirilguncha yo‘li¦Путь до распада¦Path before decay
+Elektrondan necha marta og‘ir¦Во сколько раз тяжелее электрона¦Times heavier than the electron
+Lorens ko‘paytuvchisi γ¦Множитель Лоренца γ¦Lorentz factor γ
+taon¦тау¦tau
+zarra yerga yetib keldi¦частица долетела до земли¦the particle reached the ground
+yo‘lda yemirildi¦распалась по дороге¦it decayed on the way
+yemirilmaydi¦не распадается¦it does not decay
+yo‘li: {} m¦путь: {} м¦path: {} m
+zarrani pastga olib tushing¦опустите частицу вниз¦bring the particle down
+Zarralarni kashf etish¦Открывать частицы¦Discover particles
+6 kvark + 6 lepton + 4 bozon + Xiggs¦6 кварков + 6 лептонов + 4 бозона + Хиггс¦6 quarks + 6 leptons + 4 bosons + Higgs
+Zarra o‘z antizarrasi bilan juft bo‘lib tug‘iladi, buning uchun kamida 2mc² energiya kerak. Neytrino massasi juda kichik va aniq ma’lum emas.¦Частица рождается в паре со своей античастицей, для этого нужна энергия не меньше 2mc². Масса нейтрино очень мала и точно не известна.¦A particle is born together with its antiparticle, which takes at least 2mc² of energy. The neutrino mass is tiny and not known exactly.
+Massasi mc²¦Масса mc²¦Mass mc²
+Zaryadi¦Заряд¦Charge
+Spini¦Спин¦Spin
+Shu energiyada tug‘iladigan zarralar¦Частицы, рождающиеся при этой энергии¦Particles created at this energy
+Tezlatgich energiyasi 10^x MeV¦Энергия ускорителя 10^x МэВ¦Collider energy 10^x MeV
+Zarra raqami¦Номер частицы¦Particle number
+yuqori kvark¦верхний кварк¦up quark
+maftunkor kvark¦очарованный кварк¦charm quark
+haqiqiy kvark¦истинный кварк¦top quark
+quyi kvark¦нижний кварк¦down quark
+g‘alati kvark¦странный кварк¦strange quark
+ajoyib kvark¦прелестный кварк¦bottom quark
+elektron neytrino¦электронное нейтрино¦electron neutrino
+muon neytrino¦мюонное нейтрино¦muon neutrino
+taon neytrino¦тау-нейтрино¦tau neutrino
+foton¦фотон¦photon
+glyuon¦глюон¦gluon
+Z bozon¦Z-бозон¦Z boson
+W bozon¦W-бозон¦W boson
+Xiggs bozoni¦бозон Хиггса¦Higgs boson
+bu energiyada tug‘iladi¦рождается при этой энергии¦created at this energy
+energiya yetmaydi¦энергии не хватает¦not enough energy
+massasiz¦без массы¦massless
+massasi deyarli nol¦масса почти ноль¦almost no mass
+zarrani almashtiring¦смените частицу¦change the particle
+Qo‘rg‘oshingacha¦До свинца¦Down to lead
+Yemirilishlar tartibi va vaqti ko‘rsatilmagan: faqat yadro raqamlari hisoblanadi. Tabiatda har uchala qator qo‘rg‘oshin bilan tugaydi.¦Порядок и время распадов не показаны: считаются только числа ядра. В природе все три ряда кончаются свинцом.¦The order and timing of the decays are not shown: only the numbers of the nucleus are worked out. In nature all three series end in lead.
+Zaryad soni Z¦Зарядовое число Z¦Atomic number Z
+Neytronlar soni N¦Число нейтронов N¦Number of neutrons N
+Chiqqan zarralar soni¦Число вылетевших частиц¦Number of particles emitted
+Boshlang‘ich yadro: 1 — uran-238, 2 — toriy-232, 3 — uran-235¦Начальное ядро: 1 — уран-238, 2 — торий-232, 3 — уран-235¦Starting nucleus: 1 — uranium-238, 2 — thorium-232, 3 — uranium-235
+uran-238¦уран-238¦uranium-238
+toriy-232¦торий-232¦thorium-232
+uran-235¦уран-235¦uranium-235
+Alfa yemirilishlar¦Альфа-распады¦Alpha decays
+Beta yemirilishlar¦Бета-распады¦Beta decays
+Yadrolar xaritasi¦Карта ядер¦Chart of nuclei
+barqaror qo‘rg‘oshin!¦стабильный свинец!¦stable lead!
+yana bitta alfa chiqaring¦выпустите ещё одну альфа¦fire one more alpha
+yana bitta beta chiqaring¦выпустите ещё одну бета¦fire one more beta
+Efirni qidirish¦Искать эфир¦Look for the ether
+ΔN = (L·v²/λc²)·(1 − cos 2φ) — kutilgan; tajribada 0¦ΔN = (L·v²/λc²)·(1 − cos 2φ) — ожидалось; в опыте 0¦ΔN = (L·v²/λc²)·(1 − cos 2φ) — expected; 0 in the experiment
+Yorug‘lik λ = 550 nm. Kutilgan siljish efir nazariyasi bo‘yicha hisoblangan; tajribada esa hech qanday siljish topilmagan.¦Свет λ = 550 нм. Ожидаемый сдвиг рассчитан по теории эфира; в опыте никакого сдвига не нашли.¦Light of λ = 550 nm. The expected shift follows the ether theory; the experiment found no shift at all.
+Efir nazariyasi kutgan siljish¦Сдвиг, ожидаемый по теории эфира¦Shift expected by the ether theory
+Tajribada kuzatilgan siljish¦Сдвиг, наблюдаемый в опыте¦Shift seen in the experiment
+Nurning borib-kelish vaqti¦Время хода луча туда и обратно¦Round-trip time of the beam
+Kutilgan vaqt farqi¦Ожидаемая разница времени¦Expected time difference
+Yelka uzunligi L¦Длина плеча L¦Arm length L
+Efir shamoli v¦Эфирный ветер v¦Ether wind v
+Stol burilishi φ¦Поворот стола φ¦Turn of the table φ
+efir nazariyasi kutgan¦ждала теория эфира¦the ether theory expected
+efir shamoli (taxmin)¦эфирный ветер (гипотеза)¦ether wind (hypothesis)
+tajribada¦в опыте¦in the experiment
+stolni burang: φ¦поверните стол: φ¦turn the table: φ
+O‘qlarni og‘dirish¦Наклонить оси¦Tilt the axes
+Bitta fazoviy o‘lchov, masofa yorug‘lik yilida, vaqt yilda. Ikkala sanoq sistemasining boshi t = t′ = 0 da ustma-ust tushgan.¦Одно пространственное измерение, расстояние в световых годах, время в годах. Начала обеих систем отсчёта совпадают при t = t′ = 0.¦One dimension of space, distance in light years, time in years. The origins of both frames coincide at t = t′ = 0.
+Raketadagi koordinata x′¦Координата в ракете x′¦Position in the rocket x′
+Raketadagi vaqt t′¦Время в ракете t′¦Time in the rocket t′
+Interval t² − x²¦Интервал t² − x²¦Interval t² − x²
+Hodisa vaqti t¦Время события t¦Time of the event t
+Hodisa joyi x¦Место события x¦Place of the event x
+Raketa tezligi v/c¦Скорость ракеты v/c¦Rocket speed v/c
+hodisani suring: joyi x va vaqti t¦двигайте событие: место x и время t¦move the event: place x and time t
+interval fazosimon: tartibi nisbiy¦интервал пространственноподобный: порядок относителен¦spacelike interval: the order is relative
+interval vaqtsimon: sabab bo‘la oladi¦интервал времениподобный: может быть причиной¦timelike interval: can be a cause
+interval yorug‘liksimon¦интервал светоподобный¦lightlike interval
+yashil t′ o‘qini og‘diring: tezlik v¦наклоните зелёную ось t′: скорость v¦tilt the green t′ axis: speed v
+yorug‘lik¦свет¦light
+Ikki chaqmoq¦Две молнии¦Two strikes
+Ikki chaqmoq platforma bo‘yicha aynan bir vaqtda uradi. Yo‘lovchi shu paytda ularning o‘rtasida bo‘ladi. Harakat juda sekinlashtirib ko‘rsatilgan.¦По часам платформы молнии бьют точно одновременно. Пассажир в этот миг посередине между ними. Движение показано сильно замедленным.¦By the platform clocks both strikes are exactly simultaneous. At that moment the passenger is midway between them. The motion is shown greatly slowed down.
+Yo‘lovchi uchun vaqt farqi Δt′¦Разница времени для пассажира Δt′¦Time difference for the passenger Δt′
+Oldingi nur yo‘lovchiga yetishi¦Приход переднего луча к пассажиру¦Front flash reaches the passenger
+Orqadagi nur yo‘lovchiga yetishi¦Приход заднего луча к пассажиру¦Rear flash reaches the passenger
+Poyezd tezligi v/c¦Скорость поезда v/c¦Train speed v/c
+Chaqmoqlar orasi L¦Расстояние между молниями L¦Distance between the strikes L
+platformada: bir vaqtda¦на платформе: одновременно¦on the platform: simultaneous
+poyezdda ham bir vaqtda¦в поезде тоже одновременно¦simultaneous in the train too
+poyezdda: oldingisi {} ns oldin¦в поезде: передняя на {} нс раньше¦in the train: the front one {} ns earlier
+poyezdni suring: vaqt¦двигайте поезд: время¦move the train: time
+yo‘lovchi oldingi chaqmoqni ko‘rdi¦пассажир увидел переднюю молнию¦the passenger saw the front strike
+Zond uchirish¦Запустить зонд¦Launch a probe
+Zond kema harakati yo‘nalishida uchiriladi. Tezliklar yorug‘lik tezligi ulushlarida berilgan.¦Зонд запускают по ходу корабля. Скорости даны в долях скорости света.¦The probe is launched in the ship's direction of motion. Speeds are given as fractions of the speed of light.
+Zondning Yerga nisbatan tezligi u¦Скорость зонда относительно Земли u¦Speed of the probe relative to the Earth u
+Oddiy qo‘shish bo‘yicha u′ + v¦По обычному сложению u′ + v¦By simple addition u′ + v
+Zond tezligi¦Скорость зонда¦Speed of the probe
+Yorug‘likdan necha foiz orqada¦На сколько процентов отстаёт от света¦Per cent behind light
+Kema tezligi v/c¦Скорость корабля v/c¦Ship speed v/c
+Zondning kemaga nisbatan tezligi¦Скорость зонда относительно корабля¦Speed of the probe relative to the ship
+— bunday bo‘lmaydi¦— так не бывает¦— impossible
+{}c — bunday bo‘lmaydi¦{}c — так не бывает¦{}c — impossible
+kema¦корабль¦ship
+zond¦зонд¦probe
+nur¦луч¦light beam
+oddiy qo‘shish¦обычное сложение¦simple addition
+zondni suring: vaqt¦двигайте зонд: время¦move the probe: time
+Zarrani tezlatish¦Разогнать частицу¦Speed up a particle
+Zarra tezlatgichda faqat elektr maydondan energiya oladi, nurlanishga yo‘qotish hisobga olinmaydi.¦В ускорителе частица получает энергию только от электрического поля, потери на излучение не учтены.¦In the accelerator the particle gains energy only from the electric field; losses to radiation are ignored.
+Tezlik v/c¦Скорость v/c¦Speed v/c
+Impuls p¦Импульс p¦Momentum p
+Kinetik energiya 10^x MeV¦Кинетическая энергия 10^x МэВ¦Kinetic energy 10^x MeV
+Tezlik va energiya¦Скорость и энергия¦Speed and energy
+lg E, MeV¦lg E, МэВ¦log E, MeV
+Nyuton¦Ньютон¦Newton
+Eynshteyn¦Эйнштейн¦Einstein
+tezlatuvchi halqalarni torting: energiya¦тяните ускоряющие кольца: энергия¦pull the accelerating rings: energy
+Kabinalarni tenglashtirish¦Уравнять кабины¦Match the cabins
+m_inert = m_grav: a = g¦m_инерт = m_грав: a = g¦m_inert = m_grav: a = g
+Raketa yulduzlararo fazoda tezlanish bilan uchmoqda, ikkinchi kabina sayyora sirtida turibdi. Odam massasi 60 kg, shar 2 m balandlikdan qo‘yib yuboriladi. Nurning egilishi rasmda juda kattalashtirilgan.¦Ракета летит с ускорением в межзвёздном пространстве, вторая кабина стоит на поверхности планеты. Масса человека 60 кг, шар отпускают с высоты 2 м. Изгиб луча на рисунке сильно преувеличен.¦The rocket accelerates in interstellar space; the second cabin stands on a planet. The person's mass is 60 kg and the ball is released from 2 m. The bending of light is hugely exaggerated in the picture.
+Raketada tarozi ko‘rsatishi¦Показания весов в ракете¦Scales in the rocket
+Sayyorada tarozi ko‘rsatishi¦Показания весов на планете¦Scales on the planet
+Raketada shar tushish vaqti¦Время падения шара в ракете¦Fall time of the ball in the rocket
+4 m kabinada nurning egilishi¦Изгиб луча в кабине 4 м¦Bending of light across a 4 m cabin
+Raketa tezlanishi a¦Ускорение ракеты a¦Rocket acceleration a
+raketa¦ракета¦rocket
+sayyora¦планета¦planet
+alangani pastga torting: tezlanish a¦тяните пламя вниз: ускорение a¦pull the flame down: acceleration a
+sharni qo‘yib yuboring: vaqt¦отпустите шар: время¦release the ball: time
+ichkaridan farqlab bo‘lmaydi!¦изнутри не отличить!¦no way to tell from inside!
+kabinalar farq qiladi¦кабины различаются¦the cabins differ
+Nurni burish¦Отклонить луч¦Bend the ray
+Nur kuchsiz maydondan o‘tadi: egilish burchagi juda kichik deb olingan. Sahnada chuqurlik va egilish kattalashtirib ko‘rsatilgan.¦Луч идёт в слабом поле: угол отклонения считается очень малым. На сцене прогиб и отклонение преувеличены.¦The ray passes through a weak field: the deflection is taken to be very small. In the scene the dent and the bending are exaggerated.
+Nurning egilish burchagi δ¦Угол отклонения луча δ¦Deflection angle of the ray δ
+Nyuton bo‘yicha (yarmi)¦По Ньютону (половина)¦By Newton (half)
+Shvarsshild radiusi r_s¦Радиус Шварцшильда r_s¦Schwarzschild radius r_s
+Nurning kechikishi (1 a.b. gacha)¦Запаздывание луча (до 1 а.е.)¦Delay of the ray (up to 1 AU)
+Yulduz massasi M¦Масса звезды M¦Mass of the star M
+Nurgacha masofa b¦Расстояние до луча b¦Distance to the ray b
+b = {} Quyosh radiusi¦b = {} радиуса Солнца¦b = {} solar radii
+ko‘rinadigan joyi¦видимое место¦apparent place
+yulduzning haqiqiy joyi¦настоящее место звезды¦true place of the star
+nurni suring: yulduzdan masofa b¦двигайте луч: расстояние от звезды b¦move the ray: distance from the star b
+yulduzni bosing: massa M¦нажмите на звезду: масса M¦press the star: mass M
+Soatlarni sozlash¦Настроить часы¦Set the clocks
+Yo‘ldosh doiraviy orbitada, jism aylanmaydi. Taqqoslanadi: bir kunda yo‘ldosh soati sirtdagi soatdan qancha oldinda ketadi.¦Спутник на круговой орбите, тело не вращается. Сравнивается, насколько за сутки часы спутника уходят вперёд от часов на поверхности.¦The satellite is on a circular orbit and the body does not rotate. We compare how far the satellite clock gets ahead of the surface clock in a day.
+Tortishish hissasi (kuniga)¦Вклад тяготения (в сутки)¦Share of gravity (per day)
+Tezlik hissasi (kuniga)¦Вклад скорости (в сутки)¦Share of speed (per day)
+Yo‘ldosh soati jami oldinda¦Часы спутника впереди всего на¦Satellite clock ahead in total
+Tuzatilmasa, GPS xatosi (kuniga)¦Ошибка GPS без поправки (в сутки)¦GPS error if not corrected (per day)
+Balandlik h / R¦Высота h / R¦Height h / R
+oq mitti¦белый карлик¦white dwarf
+neytron yulduz¦нейтронная звезда¦neutron star
+Oq mitti¦Белый карлик¦White dwarf
+Neytron yulduz¦Нейтронная звезда¦Neutron star
+tortishish¦тяготение¦gravity
+tezlik¦скорость¦speed
+jami¦всего¦total
+kuniga {} μs oldinda¦за сутки впереди на {} мкс¦{} μs ahead per day
+kuniga {} μs orqada¦за сутки отстаёт на {} мкс¦{} μs behind per day
+sirtdagi soat¦часы на поверхности¦surface clock
+yo‘ldosh soati¦часы спутника¦satellite clock
+soatlar bir xil yuradi¦часы идут одинаково¦the clocks run alike
+yo‘ldoshni suring: balandlik h¦двигайте спутник: высота h¦move the satellite: height h
+Chirpni tinglash¦Услышать чирп¦Hear the chirp
+Ikkita bir xil qora tuynuk doiraviy orbitada. Yaqinlashish Kepler va Peters formulalari bilan hisoblangan. Orbita juda sekinlashtirilgan, to‘lqin va yelkalar o‘zgarishi kattalashtirilgan.¦Две одинаковые чёрные дыры на круговой орбите. Сближение рассчитано по формулам Кеплера и Петерса. Вращение сильно замедлено, волна и изменение плеч преувеличены.¦Two equal black holes on a circular orbit. Their approach follows Kepler's and Peters' formulas. The orbit is greatly slowed down; the wave and the change in the arms are exaggerated.
+To‘lqin chastotasi ν¦Частота волны ν¦Frequency of the wave ν
+To‘lqin amplitudasi h (10⁻²¹ da)¦Амплитуда волны h (в 10⁻²¹)¦Amplitude of the wave h (in 10⁻²¹)
+LIGO 4 km yelkasining o‘zgarishi¦Изменение плеча LIGO 4 км¦Change of LIGO's 4 km arm
+Qo‘shilishgacha qolgan vaqt¦Время до слияния¦Time left to the merger
+Qora tuynuklar qo‘shilib ketdi: ufqlari tegib turibdi.¦Чёрные дыры слились: их горизонты соприкасаются.¦The black holes have merged: their horizons touch.
+Yergacha masofa D¦Расстояние до Земли D¦Distance to the Earth D
+Har birining massasi M¦Масса каждой M¦Mass of each M
+Oradagi masofa a¦Расстояние между ними a¦Separation a
+Detektor yozuvi¦Запись детектора¦Detector trace
+qora tuynuklar qo‘shildi¦чёрные дыры слились¦the black holes merged
+qora tuynukni suring: oradagi masofa a¦двигайте чёрную дыру: расстояние a¦move the black hole: separation a
+qo‘shilishgacha {} ms¦до слияния {} мс¦{} ms to the merger
+qo‘shilishgacha {} s¦до слияния {} с¦{} s to the merger
+qo‘shilishgacha {} soat¦до слияния {} ч¦{} h to the merger
+neytron¦нейтрон¦neutron
+Tezlanish a¦Ускорение a¦Acceleration a
+Hodisa joyi x (yorug‘lik yili)¦Место события x (световых лет)¦Place of the event x (light years)

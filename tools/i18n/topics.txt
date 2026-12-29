@@ -2621,6 +2621,86 @@ A magnetic field separates the three kinds of rays, while paper, aluminium and l
 alpha rays, beta rays, gamma rays, radioactivity, penetrating power, magnetic field
 Radius of the particle's path | Attenuation of gamma rays | Half-value thickness
 Magnetic field B | Thickness of the barrier d
+@13.24
+Давление света
+Раскройте солнечный парус: частицы света отскакивают от него и гонят корабль без топлива. Зеркало толкает вдвое сильнее чёрной ткани.
+давление света, солнечный парус, импульс фотона, опыт лебедева, космический корабль
+Давление света | Импульс фотона | Сила, действующая на парус
+Площадь паруса S | Доля отражения ρ
+Unfurl a solar sail: particles of light bounce off it and drive the ship with no fuel. A mirror is pushed twice as hard as black cloth.
+radiation pressure, solar sail, photon momentum, lebedev experiment, spacecraft
+Radiation pressure | Momentum of a photon | Force on the sail
+Sail area S | Reflected share ρ
+@13.25
+Изотопы и масс-спектрометр
+Оказывается, атомы одного элемента бывают разной массы! Магнитное поле разводит их по дугам и сажает на детектор порознь.
+изотоп, масс-спектрометр, углерод, уран, нейтрон, атомная масса, магнитное поле
+Радиус траектории иона | Разгон иона | Массовое число
+Элемент: 1 — углерод, 2 — неон, 3 — хлор, 4 — уран | Ускоряющее напряжение U
+Atoms of one element turn out to have different masses! A magnetic field sends them along separate arcs to separate spots on the detector.
+isotope, mass spectrometer, carbon, uranium, neutron, atomic mass, magnetic field
+Radius of the ion's path | Acceleration of the ion | Mass number
+Element: 1 — carbon, 2 — neon, 3 — chlorine, 4 — uranium | Accelerating voltage U
+@13.26
+Четыре фундаментальных взаимодействия
+Сближайте два протона. Они отталкиваются всё сильнее... и вдруг на 10⁻¹⁵ метра сильное взаимодействие склеивает их.
+фундаментальные взаимодействия, сильное взаимодействие, слабое взаимодействие, электромагнитное взаимодействие, гравитация, ядерные силы
+Электромагнитное взаимодействие | Гравитация | Масса переносчика и радиус действия
+Расстояние 10^x м | Пара: 1 — p–p, 2 — p–n, 3 — e–e, 4 — e–p
+Bring two protons together. They repel harder and harder... and suddenly at 10⁻¹⁵ metres the strong force glues them.
+fundamental forces, strong force, weak force, electromagnetic force, gravity, nuclear force
+Electromagnetic force | Gravity | Carrier mass and range of a force
+Distance 10^x m | Pair: 1 — p–p, 2 — p–n, 3 — e–e, 4 — e–p
+@13.27
+Частица и античастица. Аннигиляция
+Сведите электрон с позитроном: оба исчезнут, а вместо них вылетят два фотона. Вся масса превратится в энергию.
+античастица, позитрон, аннигиляция, антивещество, фотон, пэт томография, дирак
+Аннигиляция | Выделившаяся энергия | Волна фотонов от покоящейся пары
+Пара: 1 — электрон, 2 — мюон, 3 — протон | Кинетическая энергия / mc²
+Let an electron meet a positron: both vanish and two photons fly out instead. All the mass turns into energy.
+antiparticle, positron, annihilation, antimatter, photon, pet scan, dirac
+Annihilation | Energy released | Photon wavelength for a pair at rest
+Pair: 1 — electron, 2 — muon, 3 — proton | Kinetic energy / mc²
+@13.28
+Кварки
+Выберите три кварка и соберите частицу: u, u, d — протон, u, d, d — нейтрон. Попробуйте растащить их: родится новая пара!
+кварк, протон, нейтрон, барион, глюон, цветовой заряд, конфайнмент, гелл-ман
+Состав протона | Состав нейтрона | Заряды кварков
+Первый кварк: 1 — u, 2 — d, 3 — s, 4 — c | Второй кварк: 1 — u, 2 — d, 3 — s, 4 — c
+Pick three quarks and build a particle: u, u, d is a proton, u, d, d a neutron. Try to pull them apart: a new pair is born!
+quark, proton, neutron, baryon, gluon, colour charge, confinement, gell-mann
+Make-up of the proton | Make-up of the neutron | Charges of the quarks
+First quark: 1 — u, 2 — d, 3 — s, 4 — c | Second quark: 1 — u, 2 — d, 3 — s, 4 — c
+@13.29
+Лептоны
+На высоте 15 километров родился мюон. Живёт он две микросекунды — долетит ли до земли? Прибавьте ему скорости.
+лептон, электрон, мюон, тау-лептон, нейтрино, космические лучи, время жизни частицы
+Распад мюона | Путь до распада | Множитель Лоренца
+Лептон: 1 — электрон, 2 — мюон, 3 — тау | Множитель Лоренца γ
+A muon is born 15 kilometres up. It lives two microseconds: will it reach the ground? Give it more speed.
+lepton, electron, muon, tau, neutrino, cosmic rays, lifetime of a particle
+Decay of the muon | Path before decay | Lorentz factor
+Lepton: 1 — electron, 2 — muon, 3 — tau | Lorentz factor γ
+@13.30
+Стандартная модель
+Весь мир собран из 17 «кирпичиков». Поднимайте энергию ускорителя и смотрите, как частицы загораются одна за другой.
+стандартная модель, элементарные частицы, кварк, лептон, бозон, бозон хиггса, большой адронный коллайдер
+Условие рождения пары | Кварки, лептоны, бозоны и Хиггс | Масса бозона Хиггса, ГэВ
+Номер частицы | Энергия ускорителя 10^x МэВ
+The whole world is built from 17 "bricks". Raise the energy of the collider and watch the particles light up one by one.
+standard model, elementary particles, quark, lepton, boson, higgs boson, large hadron collider
+Condition for pair creation | Quarks, leptons, bosons and the Higgs | Mass of the Higgs boson, GeV
+Particle number | Collider energy 10^x MeV
+@13.31
+Правила смещения
+Выпускайте из ядра урана альфа- и бета-частицы. Каждый раз оно превращается в другой элемент, а в конце — стабильный свинец.
+правило смещения, альфа-распад, бета-распад, радиоактивный ряд, уран, свинец, содди
+Альфа-распад | Бета-распад | Массовое число
+Число альфа-распадов | Число бета-распадов
+Fire alpha and beta particles out of a uranium nucleus one by one. Each time it becomes another element, and at the end stands stable lead.
+displacement rule, alpha decay, beta decay, decay series, uranium, lead, soddy
+Alpha decay | Beta decay | Mass number
+Number of alpha decays | Number of beta decays
 @@14¦Относительность и космология¦Замедление времени, сокращение длины, масса и энергия, чёрные дыры, расширение Вселенной.¦Time dilation, length contraction, mass and energy, black holes and the expanding Universe.
 @14.1
 Замедление времени
@@ -2672,3 +2752,93 @@ The farther a galaxy is, the faster it recedes: Hubble's law.
 Hubble's law, redshift, Big Bang, galaxy
 Hubble's law | Estimating the age of the Universe | Redshift (for small v)
 Distance to the galaxy d | Hubble constant H0
+@14.6
+Постоянство скорости света
+Поверните знаменитый стол Майкельсона. По теории полосы должны были сдвинуться, а в опыте не шелохнулись. С этого началась теория относительности.
+скорость света, опыт майкельсона морли, эфир, интерферометр, постулаты эйнштейна
+Скорость света, м/с | Сдвиг, ожидаемый по теории эфира | Время хода луча туда и обратно
+Эфирный ветер v | Поворот стола φ
+Turn Michelson's famous table. Theory said the fringes must shift, but in the experiment they did not budge. That is where relativity began.
+speed of light, michelson morley experiment, ether, interferometer, einstein postulates
+Speed of light, m/s | Shift expected by the ether theory | Round-trip time of the beam
+Ether wind v | Turn of the table φ
+@14.7
+Преобразования Лоренца
+Одно событие, два наблюдателя. Прибавьте скорость ракеты, и её оси координат наклонятся: другими станут и время события, и его место.
+преобразования лоренца, диаграмма минковского, пространство-время, интервал, световой конус, система отсчёта
+Преобразование координаты | Преобразование времени | Интервал (не меняется)
+Скорость ракеты v/c | Место события x
+One event, two observers. Speed up the rocket and its axes tilt: both the time and the place of the event come out different.
+lorentz transformations, minkowski diagram, spacetime, interval, light cone, reference frame
+Transformation of position | Transformation of time | Interval (unchanged)
+Rocket speed v/c | Place of the event x
+@14.8
+Относительность одновременности
+Молнии ударили в оба конца поезда. Для человека на платформе — одновременно, а для пассажира — нет! И оба правы.
+одновременность, относительность, поезд эйнштейна, молния, система отсчёта, световой сигнал
+Разница времени в поезде | Множитель Лоренца | Приход переднего луча к пассажиру
+Скорость поезда v/c | Расстояние между молниями L
+Lightning strikes both ends of a train. For the person on the platform it is simultaneous, for the passenger it is not! And both are right.
+simultaneity, relativity, einstein train, lightning, reference frame, light signal
+Time difference in the train | Lorentz factor | Front flash reaches the passenger
+Train speed v/c | Distance between the strikes L
+@14.9
+Релятивистское сложение скоростей
+Запустите зонд со скоростью 0,8c с корабля, летящего на 0,8c. Выйдет 1,6c? Нет, свет не обогнать!
+сложение скоростей, релятивистский, скорость света, корабль, зонд, относительность
+Релятивистское сложение | Обычное сложение (при малых скоростях) | Для света
+Скорость корабля v/c | Скорость зонда относительно корабля
+Launch a probe at 0.8c from a ship already doing 0.8c. Is that 1.6c? No: you cannot outrun light!
+velocity addition, relativistic, speed of light, ship, probe, relativity
+Relativistic addition | Ordinary addition (at low speed) | For light
+Ship speed v/c | Speed of the probe relative to the ship
+@14.10
+Релятивистские импульс и энергия
+Разгоняйте электрон в ускорителе. Энергия растёт в тысячи раз, а скорость подбирается к c и никак её не перейдёт.
+релятивистский импульс, полная энергия, кинетическая энергия, ускоритель, коллайдер, электрон, протон
+Релятивистский импульс | Полная энергия | Связь энергии и импульса | Кинетическая энергия
+Кинетическая энергия 10^x МэВ | Частица: 1 — электрон, 2 — протон
+Drive an electron through an accelerator. Its energy grows a thousandfold while its speed creeps up to c and never gets past.
+relativistic momentum, total energy, kinetic energy, accelerator, collider, electron, proton
+Relativistic momentum | Total energy | Energy-momentum relation | Kinetic energy
+Kinetic energy 10^x MeV | Particle: 1 — electron, 2 — proton
+@14.11
+Принцип эквивалентности
+Вы в кабине без окон, ноги прижаты к полу. Вы на Земле или в ускоряющейся ракете? Никакой опыт этого не скажет!
+принцип эквивалентности, общая теория относительности, ускорение, тяготение, ракета, лифт, невесомость
+Равенство инертной и гравитационной масс | Показания весов | Отклонение луча в кабине
+Ускорение ракеты a | Ускорение свободного падения на планете g
+You are in a cabin with no windows, your feet pressed to the floor. Are you on Earth or in an accelerating rocket? No experiment can tell!
+equivalence principle, general relativity, acceleration, gravity, rocket, lift, weightlessness
+Equality of inertial and gravitational mass | Reading of the scales | Bending of light in the cabin
+Rocket acceleration a | Free-fall acceleration on the planet g
+@14.12
+Кривизна пространства-времени. Отклонение света
+Звезда продавливает сетку пространства-времени, и луч рядом с ней сворачивает. Поэтому звезда за Солнцем видна не там, где она есть.
+кривизна пространства-времени, общая теория относительности, отклонение света, гравитационная линза, эддингтон, солнечное затмение
+Угол отклонения луча | Радиус Шварцшильда | Уравнение Эйнштейна
+Масса звезды M | Расстояние до луча b (в радиусах Солнца)
+A star dents the grid of spacetime, and a ray passing by is turned. That is why a star behind the Sun appears where it is not.
+curved spacetime, general relativity, light bending, gravitational lens, eddington, solar eclipse
+Deflection angle of light | Schwarzschild radius | Einstein's equation
+Mass of the star M | Distance to the ray b (in solar radii)
+@14.13
+Гравитационное замедление времени
+Часы на спутнике идут быстрее земных! Поднимите спутник и узнайте, почему GPS каждый день поправляют на 38 микросекунд.
+замедление времени, гравитационное, gps, спутник, атомные часы, нейтронная звезда, общая теория относительности
+Часы в поле тяготения | Часы на круговой орбите | Сдвиг частоты с высотой
+Высота h / R | Тело: 1 — Земля, 2 — Солнце, 3 — белый карлик, 4 — нейтронная звезда
+A clock on a satellite runs faster than one on Earth! Raise the satellite and find out why GPS is corrected by 38 microseconds every day.
+time dilation, gravitational, gps, satellite, atomic clock, neutron star, general relativity
+Clock in a gravitational field | Clock on a circular orbit | Frequency shift with height
+Height h / R | Body: 1 — Earth, 2 — Sun, 3 — white dwarf, 4 — neutron star
+@14.14
+Гравитационные волны
+Две чёрные дыры кружат друг вокруг друга и гонят волны по самому пространству. Сблизьте их и посмотрите, что «услышал» детектор LIGO.
+гравитационные волны, ligo, чёрная дыра, нейтронная звезда, интерферометр, общая теория относительности
+Амплитуда волны | Частота волны | Время до слияния
+Масса каждой M | Расстояние между ними a
+Two black holes circle each other and send ripples through space itself. Bring them closer and see what the LIGO detector "heard".
+gravitational waves, ligo, black hole, neutron star, interferometer, general relativity
+Amplitude of the wave | Frequency of the wave | Time to the merger
+Mass of each M | Separation a

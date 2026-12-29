@@ -1901,6 +1901,62 @@
         "title": "Alfa, beta va gamma nurlari",
         "scene": "abgRays",
         "formula": "r = mv/(|q|B); I = I₀·e^(−μd)"
+      },
+      {
+        "code": "13.24",
+        "slug": "yoruglik-bosimi",
+        "title": "Yorug'lik bosimi",
+        "scene": "lightPressure",
+        "formula": "p = (1 + ρ)·I/c; F = p·S"
+      },
+      {
+        "code": "13.25",
+        "slug": "izotoplar-mass-spektrometr",
+        "title": "Izotoplar va mass-spektrometr",
+        "scene": "massSpec",
+        "formula": "r = √(2mU/e)/B"
+      },
+      {
+        "code": "13.26",
+        "slug": "tort-fundamental-kuch",
+        "title": "To'rt fundamental kuch",
+        "scene": "fourForces",
+        "formula": "Fₑ = ke²/r²; F_g = Gm₁m₂/r²; kuchli: r ≲ 10⁻¹⁵ m"
+      },
+      {
+        "code": "13.27",
+        "slug": "zarra-va-antizarra",
+        "title": "Zarra va antizarra. Annigilyatsiya",
+        "scene": "annihilation",
+        "formula": "E = 2mc² → 2γ"
+      },
+      {
+        "code": "13.28",
+        "slug": "kvarklar",
+        "title": "Kvarklar",
+        "scene": "quarkBag",
+        "formula": "q = q₁ + q₂ + q₃"
+      },
+      {
+        "code": "13.29",
+        "slug": "leptonlar",
+        "title": "Leptonlar",
+        "scene": "leptons",
+        "formula": "s = γ·v·τ₀"
+      },
+      {
+        "code": "13.30",
+        "slug": "standart-model",
+        "title": "Standart model",
+        "scene": "standardModel",
+        "formula": "6 kvark + 6 lepton + 4 bozon + Xiggs"
+      },
+      {
+        "code": "13.31",
+        "slug": "siljish-qoidalari",
+        "title": "Siljish qoidalari",
+        "scene": "shiftRules",
+        "formula": "α: A − 4, Z − 2; β⁻: A, Z + 1"
       }
     ]
   },
@@ -1942,6 +1998,69 @@
         "title": "Koinot kengayishi",
         "scene": "cosmos",
         "formula": "v = H₀d; t ≈ 1/H₀"
+      },
+      {
+        "code": "14.6",
+        "slug": "yoruglik-tezligining-ozgarmasligi",
+        "title": "Yorug'lik tezligining o'zgarmasligi",
+        "scene": "michelson",
+        "formula": "ΔN = (L·v²/λc²)·(1 − cos 2φ) — kutilgan; tajribada 0"
+      },
+      {
+        "code": "14.7",
+        "slug": "lorens-almashtirishlari",
+        "title": "Lorens almashtirishlari",
+        "scene": "minkowski",
+        "formula": "x′ = γ(x − vt); t′ = γ(t − vx/c²)"
+      },
+      {
+        "code": "14.8",
+        "slug": "bir-vaqtlilikning-nisbiyligi",
+        "title": "Bir vaqtlilikning nisbiyligi",
+        "scene": "simultaneity",
+        "formula": "Δt′ = γ·v·L/c²"
+      },
+      {
+        "code": "14.9",
+        "slug": "tezliklarni-qoshish",
+        "title": "Tezliklarni relyativistik qo'shish",
+        "scene": "velocityAdd",
+        "formula": "u = (u′ + v)/(1 + u′v/c²)"
+      },
+      {
+        "code": "14.10",
+        "slug": "relyativistik-impuls-energiya",
+        "title": "Relyativistik impuls va energiya",
+        "scene": "relMomentum",
+        "formula": "p = γmv; E = γmc²; E² = (pc)² + (mc²)²"
+      },
+      {
+        "code": "14.11",
+        "slug": "ekvivalentlik-prinsipi",
+        "title": "Ekvivalentlik prinsipi",
+        "scene": "equivalence",
+        "formula": "m_inert = m_grav: a = g"
+      },
+      {
+        "code": "14.12",
+        "slug": "fazo-vaqt-egriligi",
+        "title": "Fazo-vaqt egriligi. Nurning og'ishi",
+        "scene": "spaceCurve",
+        "formula": "δ = 4GM/(c²b); r_s = 2GM/c²"
+      },
+      {
+        "code": "14.13",
+        "slug": "gravitatsion-vaqt-sekinlashishi",
+        "title": "Gravitatsion vaqt sekinlashishi",
+        "scene": "gravClock",
+        "formula": "Δτ = Δt·√(1 − 2GM/(rc²))"
+      },
+      {
+        "code": "14.14",
+        "slug": "gravitatsion-tolqinlar",
+        "title": "Gravitatsion to'lqinlar",
+        "scene": "gravWaves",
+        "formula": "h = 4(GM_c)^(5/3)(πν)^(2/3)/(c⁴D)"
       }
     ]
   }
