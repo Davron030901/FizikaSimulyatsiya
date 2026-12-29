@@ -1050,6 +1050,111 @@
         "title": "Avgust psixrometri",
         "scene": "psychro",
         "formula": "e = E(t₂) − A·(t₁ − t₂)·H; φ = e/E(t₁)"
+      },
+      {
+        "code": "10.22",
+        "slug": "moddaning-tuzilishi",
+        "title": "Moddaning tuzilishi",
+        "scene": "stateOfMatter",
+        "formula": "l ~ ∛(M/(ρN_A)); E_k ~ kT"
+      },
+      {
+        "code": "10.23",
+        "slug": "nisbiy-molekulyar-massa",
+        "title": "Nisbiy molekulyar massa",
+        "scene": "molarMass",
+        "formula": "M_r = ΣA_r; m₀ = M_r·1 a.m.b."
+      },
+      {
+        "code": "10.24",
+        "slug": "modda-miqdori-avogadro",
+        "title": "Modda miqdori. Avogadro soni",
+        "scene": "moleCount",
+        "formula": "ν = m/M = N/N_A; N = νN_A"
+      },
+      {
+        "code": "10.25",
+        "slug": "temperatura-shkalalari",
+        "title": "Temperatura shkalalari",
+        "scene": "tempScales",
+        "formula": "T = t + 273,15; t_F = 1,8t + 32; ΔT = Δt; Δt_F = 1,8Δt"
+      },
+      {
+        "code": "10.26",
+        "slug": "izobarik-jarayon",
+        "title": "Izobarik jarayon",
+        "scene": "isobaric",
+        "formula": "V/T = const; V₂ = V₁·T₂/T₁; A = pΔV"
+      },
+      {
+        "code": "10.27",
+        "slug": "izoxorik-jarayon",
+        "title": "Izoxorik jarayon",
+        "scene": "isochoric",
+        "formula": "p/T = const; p₂ = p₁·T₂/T₁"
+      },
+      {
+        "code": "10.28",
+        "slug": "izotermik-jarayon",
+        "title": "Izotermik jarayon",
+        "scene": "isothermal",
+        "formula": "pV = const; p₂ = p₁V₁/V₂; A = p₁V₁·ln(V₂/V₁)"
+      },
+      {
+        "code": "10.29",
+        "slug": "dalton-qonuni",
+        "title": "Dalton qonuni",
+        "scene": "dalton",
+        "formula": "p = p₁ + p₂ + p₃; p_i = ν_iRT/V"
+      },
+      {
+        "code": "10.30",
+        "slug": "solishtirma-issiqlik-sigimi",
+        "title": "Solishtirma issiqlik sig'imi",
+        "scene": "specificHeat",
+        "formula": "Q = Pt = cmΔT; c = Q/(mΔT)"
+      },
+      {
+        "code": "10.31",
+        "slug": "issiqlik-balansi",
+        "title": "Issiqlik balansi",
+        "scene": "heatBalance",
+        "formula": "c₁m₁(t₁ − t) = c₂m₂(t − t₂)"
+      },
+      {
+        "code": "10.32",
+        "slug": "birinchi-qonun-izojarayonlarda",
+        "title": "Birinchi qonun izojarayonlarda",
+        "scene": "firstLawIso",
+        "formula": "Q = ΔU + A; izobara: A = pΔV; izoxora: A = 0; izoterma: ΔU = 0; adiabata: Q = 0"
+      },
+      {
+        "code": "10.33",
+        "slug": "qaynash",
+        "title": "Qaynash",
+        "scene": "boiling",
+        "formula": "p_b(t) = p_tashqi; t_q = f(p)"
+      },
+      {
+        "code": "10.34",
+        "slug": "toyingan-bug",
+        "title": "To'yingan bug'",
+        "scene": "saturatedVapour",
+        "formula": "p_t = f(T); φ = p/p_t; pV = νRT (to‘yinmagan bug‘)"
+      },
+      {
+        "code": "10.35",
+        "slug": "kristall-va-amorf-jismlar",
+        "title": "Kristall va amorf jismlar",
+        "scene": "crystal",
+        "formula": "Kristall: t_e = const; amorf: aniq t_e yo‘q"
+      },
+      {
+        "code": "10.36",
+        "slug": "yoqilgining-yonish-issiqligi",
+        "title": "Yoqilg'ining yonish issiqligi",
+        "scene": "fuelHeat",
+        "formula": "Q = qm; Q_f = ηQ = cM(t₂ − t₁)"
       }
     ]
   },

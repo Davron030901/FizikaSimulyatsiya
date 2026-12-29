@@ -2252,3 +2252,194 @@ strelkani torting: shlangdagi tezlik v₁¦тяните стрелку: скор
 uchlikni qising yoki oching: diametr d₂¦сожмите или раскройте наконечник: диаметр d₂¦pinch or open the nozzle: diameter d₂
 Tebranish davri T¦Период колебаний T¦Period T
 η = mgh/(F·l) = tg α/(tg α + μ); F = mg(sin α + μ·cos α)¦η = mgh/(F·l) = tg α/(tg α + μ); F = mg(sin α + μ·cos α)¦η = mgh/(F·l) = tan α/(tan α + μ); F = mg(sin α + μ·cos α)
+Suv molekulalari soddalashtirib shar ko‘rinishida chizilgan. Bosim normal: muz 0 °C da eriydi, suv 100 °C da qaynaydi. Bug‘ zichligi ideal gaz formulasidan olingan.¦Молекулы воды показаны упрощённо, шариками. Давление нормальное: лёд тает при 0 °C, вода кипит при 100 °C. Плотность пара взята из формулы идеального газа.¦Water molecules are drawn simply, as balls. The pressure is normal: ice melts at 0 °C and water boils at 100 °C. The steam density comes from the ideal gas formula.
+Molekulalar orasidagi o‘rtacha masofa¦Среднее расстояние между молекулами¦Mean distance between molecules
+Molekulaning o‘rtacha kvadratik tezligi¦Средняя квадратичная скорость молекулы¦RMS speed of a molecule
+Ko‘rish maydoni kengligi¦Ширина поля зрения¦Width of the field of view
+Kattalashtirish 10^z¦Увеличение 10^z¦Magnification 10^z
+lupani suring: kattalashtirish 10^z¦двигайте лупу: увеличение 10^z¦move the magnifier: magnification 10^z
+gaz jo‘mragini burang: temperatura t¦поверните газовый кран: температура t¦turn the gas tap: temperature t
+Nisbiy atom massalari butun songacha yaxlitlangan: C — 12, H — 1, O — 16. Yig‘ilgan molekula haqiqatda mavjud bo‘lmasligi ham mumkin.¦Относительные атомные массы округлены до целых: C — 12, H — 1, O — 16. Собранной молекулы может и не быть в природе.¦Relative atomic masses are rounded to whole numbers: C — 12, H — 1, O — 16. The molecule you build may not exist in nature.
+Nisbiy molekulyar massa M_r¦Относительная молекулярная масса M_r¦Relative molecular mass M_r
+Molyar massa M¦Молярная масса M¦Molar mass M
+Bitta molekula massasi¦Масса одной молекулы¦Mass of one molecule
+Kislorodning massa ulushi¦Массовая доля кислорода¦Mass fraction of oxygen
+Kislorod atomlari O¦Атомы кислорода O¦Oxygen atoms O
+karbonat angidrid¦углекислый газ¦carbon dioxide
+metan¦метан¦methane
+kislorod¦кислород¦oxygen
+spirt (etanol)¦спирт (этанол)¦ethanol
+atsetilen¦ацетилен¦acetylene
+propan¦пропан¦propane
+is gazi¦угарный газ¦carbon monoxide
+ozon¦озон¦ozone
+vodorod peroksid¦пероксид водорода¦hydrogen peroxide
+metanol¦метанол¦methanol
+etilen¦этилен¦ethylene
+etan¦этан¦ethane
+uglerod C = 12¦углерод C = 12¦carbon C = 12
+vodorod H = 1¦водород H = 1¦hydrogen H = 1
+kislorod O = 16¦кислород O = 16¦oxygen O = 16
+uglerod atomlarini qo‘shing: C¦добавьте атомы углерода: C¦add carbon atoms: C
+vodorod atomlarini qo‘shing: H¦добавьте атомы водорода: H¦add hydrogen atoms: H
+kislorod atomlarini qo‘shing: O¦добавьте атомы кислорода: O¦add oxygen atoms: O
+Avogadro doimiysi N_A = 6,022·10²³ 1/mol. Osh tuzi uchun zarra deb bitta NaCl juftligi olingan.¦Постоянная Авогадро N_A = 6,022·10²³ 1/моль. Для соли частицей считается одна пара NaCl.¦The Avogadro constant is N_A = 6.022·10²³ 1/mol. For salt, one NaCl pair counts as a particle.
+Modda miqdori ν¦Количество вещества ν¦Amount of substance ν
+Zarralar soni N¦Число частиц N¦Number of particles N
+Hajmi¦Объём¦Volume
+osh tuzi¦соль¦salt
+Namuna massasi m¦Масса образца m¦Mass of the sample m
+pallani torting: namuna massasi m¦тяните чашу весов: масса образца m¦pull the pan: mass of the sample m
+1 mol = 6,022·10²³¦1 моль = 6,022·10²³¦1 mol = 6.022·10²³
+Uchala termometr bitta idishga botirilgan. Suv va muz belgilari normal bosimga tegishli.¦Все три термометра опущены в один сосуд. Отметки воды и льда относятся к нормальному давлению.¦All three thermometers sit in the same tank. The marks for ice and water refer to normal pressure.
+Selsiy shkalasi t¦Шкала Цельсия t¦Celsius scale t
+Kelvin shkalasi T¦Шкала Кельвина T¦Kelvin scale T
+Farengeyt shkalasi t_F¦Шкала Фаренгейта t_F¦Fahrenheit scale t_F
+Farengeytda o‘zgarish Δt_F¦Изменение по Фаренгейту Δt_F¦Change in Fahrenheit Δt_F
+Selsiy, °C¦Цельсий, °C¦Celsius, °C
+Kelvin, K¦Кельвин, К¦Kelvin, K
+Farengeyt, °F¦Фаренгейт, °F¦Fahrenheit, °F
+suyuq kislorod¦жидкий кислород¦liquid oxygen
+choynak¦чайник¦teapot
+O‘zgarish Δt¦Изменение Δt¦Change Δt
+termometr ustunini suring: boshlang‘ich temperatura t¦двигайте столбик термометра: начальная температура t¦move the thermometer column: initial temperature t
+yashil tasmani cho‘zing: temperatura o‘zgarishi Δt¦растяните зелёную полоску: изменение температуры Δt¦stretch the green strip: temperature change Δt
+Ideal gaz 300 K da 1 l hajmni egallaydi. Porshen ishqalanishsiz siljiydi, yuzasi 50 cm². Tashqi bosim 100 kPa, porshen massasi hisobga olinmaydi.¦Идеальный газ при 300 К и без груза занимает 1 л. Поршень площадью 50 см² движется без трения. Внешнее давление 100 кПа, масса поршня не учитывается.¦The ideal gas fills 1 l at 300 K with no load. The piston has an area of 50 cm² and moves without friction. The outside pressure is 100 kPa and the piston's mass is ignored.
+V/T nisbati¦Отношение V/T¦Ratio V/T
+300 K dan boshlab bajarilgan ish A¦Работа, считая от 300 К, A¦Work done counting from 300 K, A
+Porshendagi yuk m¦Груз на поршне m¦Load on the piston m
+Izobara: V/T = const¦Изобара: V/T = const¦Isobar: V/T = const
+toshni ko‘taring yoki bosing: yuk massasi m¦поднимите или опустите гирю: масса груза m¦lift or press the weight: load mass m
+Kolba hajmi o‘zgarmaydi, gaz ideal. p₁ — 300 K dagi bosim. Klapan 400 kPa da ochiladi.¦Объём колбы не меняется, газ идеальный. p₁ — давление при 300 К. Клапан открывается при 400 кПа.¦The vessel keeps its volume and the gas is ideal. p₁ is the pressure at 300 K. The valve opens at 400 kPa.
+Klapan ochildi: bosim 400 kPa ga yetdi.¦Клапан открылся: давление достигло 400 кПа.¦The valve opened: the pressure reached 400 kPa.
+p/T nisbati¦Отношение p/T¦Ratio p/T
+Bajarilgan ish A¦Совершённая работа A¦Work done A
+Molekulalarning o‘rtacha kvadratik tezligi (havo)¦Средняя квадратичная скорость молекул (воздух)¦RMS speed of the molecules (air)
+Izoxora: p/T = const¦Изохора: p/T = const¦Isochore: p/T = const
+nasosni bosing: 300 K dagi bosim p₁¦нажимайте на насос: давление при 300 К p₁¦push the pump: pressure at 300 K p₁
+klapan ochildi¦клапан открылся¦the valve opened
+Shprits juda sekin siljitiladi, gaz suv bilan bir xil temperaturada qoladi. Gaz ideal, 300 K va 60 ml da bosim 100 kPa.¦Поршень двигают очень медленно, газ сохраняет температуру воды. Газ идеальный, при 300 К и 60 мл давление 100 кПа.¦The plunger moves very slowly and the gas keeps the temperature of the water. The gas is ideal; at 300 K and 60 ml its pressure is 100 kPa.
+pV ko‘paytmasi¦Произведение pV¦Product pV
+Porshenga qo‘yilgan kuch¦Сила, приложенная к поршню¦Force applied to the plunger
+Gaz zichligi boshlang‘ichiga nisbatan¦Плотность газа относительно начальной¦Gas density relative to the start
+Suv temperaturasi T¦Температура воды T¦Water temperature T
+Izoterma: pV = const¦Изотерма: pV = const¦Isotherm: pV = const
+shprits porshenini siljiting: hajm V¦двигайте поршень шприца: объём V¦move the plunger: volume V
+Gazlar ideal va bir-biri bilan reaksiyaga kirishmaydi. Idish hajmi 10 l.¦Газы идеальные и не вступают в реакцию друг с другом. Объём сосуда 10 л.¦The gases are ideal and do not react with one another. The vessel holds 10 l.
+Umumiy bosim p¦Общее давление p¦Total pressure p
+Azotning parsial bosimi¦Парциальное давление азота¦Partial pressure of nitrogen
+Kislorodning parsial bosimi¦Парциальное давление кислорода¦Partial pressure of oxygen
+Karbonat angidridning parsial bosimi¦Парциальное давление углекислого газа¦Partial pressure of carbon dioxide
+Karbonat angidrid miqdori ν₃¦Количество углекислого газа ν₃¦Amount of carbon dioxide ν₃
+ko‘k ballon jo‘mragini burang: azot ν₁¦поверните кран синего баллона: азот ν₁¦turn the tap of the blue cylinder: nitrogen ν₁
+qizil ballon jo‘mragini burang: kislorod ν₂¦поверните кран красного баллона: кислород ν₂¦turn the tap of the red cylinder: oxygen ν₂
+yashil ballon jo‘mragini burang: karbonat angidrid ν₃¦поверните кран зелёного баллона: углекислый газ ν₃¦turn the tap of the green cylinder: carbon dioxide ν₃
+Isitgich quvvati 500 W, issiqlik yo‘qotilmaydi. Boshlang‘ich temperatura 20 °C, suv 100 °C dan keyin qaynaydi. Jism ichida temperatura bir xil.¦Мощность нагревателя 500 Вт, потерь тепла нет. Начальная температура 20 °C, при 100 °C вода кипит. Температура внутри тела одинакова.¦The heater gives 500 W and no heat is lost. The start is 20 °C, and water boils at 100 °C. The temperature is the same throughout the body.
+Temperatura t¦Температура t¦Temperature t
+Berilgan issiqlik Q¦Сообщённая теплота Q¦Heat supplied Q
+Solishtirma issiqlik sig‘imi c¦Удельная теплоёмкость c¦Specific heat capacity c
+10 °C ga isitish vaqti¦Время нагрева на 10 °C¦Time to warm by 10 °C
+Bir xil quvvatda isitish¦Нагрев при равной мощности¦Heating at equal power
+suv (solishtirish uchun)¦вода (для сравнения)¦water (for comparison)
+kungaboqar yog‘i¦подсолнечное масло¦sunflower oil
+yog‘¦масло¦oil
+namunani yuqoriga torting: massa m¦тяните образец вверх: масса m¦pull the sample up: mass m
+t, s¦t, с¦t, s
+t, °C¦t, °C¦t, °C
+Kalorimetr issiqlikni tashqariga o‘tkazmaydi va o‘z issiqlik sig‘imi hisobga olinmaydi. Ikkala suyuqlik ham suv, sovuq suv massasi 1 kg. Aralashish 6 s davom etadi.¦Калориметр не пропускает тепло наружу, его собственная теплоёмкость не учитывается. Обе жидкости — вода, масса холодной 1 кг. Смешивание длится 6 с.¦The calorimeter lets no heat out and its own heat capacity is ignored. Both liquids are water, with 1 kg of cold. Mixing takes 6 s.
+Aralashma temperaturasi t¦Температура смеси t¦Temperature of the mixture t
+Issiq suv bergan issiqlik¦Теплота, отданная горячей водой¦Heat given by the hot water
+Sovuq suv olgan issiqlik¦Теплота, полученная холодной водой¦Heat gained by the cold water
+Issiq suv qancha soviydi¦На сколько остынет горячая вода¦How much the hot water cools
+Sovuq suv temperaturasi t₂¦Температура холодной воды t₂¦Temperature of cold water t₂
+Issiq suv massasi m₁¦Масса горячей воды m₁¦Mass of hot water m₁
+issiq¦горячая¦hot
+sovuq¦холодная¦cold
+ko‘zani ko‘taring: issiq suv massasi m₁¦поднимите кувшин: масса горячей воды m₁¦lift the jug: mass of hot water m₁
+suvni aralashtiring¦перемешайте воду¦stir the water
+ustunni suring: issiq suv t₁¦двигайте столбик: горячая вода t₁¦move the column: hot water t₁
+ustunni suring: sovuq suv t₂¦двигайте столбик: холодная вода t₂¦move the column: cold water t₂
+Bir atomli ideal gaz, 1 mol, boshlang‘ich holat 300 K va 100 kPa. Izotermik jarayonda gaz berilgan issiqlik hisobiga kengayadi; adiabatik jarayonda issiqlik berilmaydi, gaz shu Q ga teng ishni o‘z energiyasi hisobiga bajaradi.¦Одноатомный идеальный газ, 1 моль, начальное состояние 300 К и 100 кПа. В изотермическом процессе газ расширяется за счёт полученной теплоты; в адиабатном теплоту не подводят, и газ совершает работу, равную этому Q, за счёт своей энергии.¦One mole of a monatomic ideal gas, starting at 300 K and 100 kPa. In the isothermal process the gas expands on the heat it receives; in the adiabatic one no heat is supplied and the gas does work equal to this Q at the expense of its own energy.
+Q = ΔU + A; izobara: A = pΔV; izoxora: A = 0; izoterma: ΔU = 0; adiabata: Q = 0¦Q = ΔU + A; изобара: A = pΔV; изохора: A = 0; изотерма: ΔU = 0; адиабата: Q = 0¦Q = ΔU + A; isobar: A = pΔV; isochore: A = 0; isotherm: ΔU = 0; adiabat: Q = 0
+Ichki energiya o‘zgarishi ΔU¦Изменение внутренней энергии ΔU¦Change in internal energy ΔU
+Gaz bajargan ish A¦Работа газа A¦Work done by the gas A
+Oxirgi temperatura T¦Конечная температура T¦Final temperature T
+Issiqlik yoki ish Q¦Теплота или работа Q¦Heat or work Q
+izobarik¦изобарный¦isobaric
+izoxorik¦изохорный¦isochoric
+izotermik¦изотермический¦isothermal
+adiabatik¦адиабатный¦adiabatic
+izobarik: Q = ΔU + A¦изобарный: Q = ΔU + A¦isobaric: Q = ΔU + A
+izoxorik: Q = ΔU¦изохорный: Q = ΔU¦isochoric: Q = ΔU
+izotermik: Q = A¦изотермический: Q = A¦isothermal: Q = A
+adiabatik: A = −ΔU¦адиабатный: A = −ΔU¦adiabatic: A = −ΔU
+pV diagramma¦pV-диаграмма¦pV diagram
+porshenni ko‘taring: energiya Q¦поднимите поршень: энергия Q¦lift the piston: energy Q
+Suv toza, idish yopiq va undagi bosimni nasos boshqaradi. Isitgich suvni qaynash nuqtasidan yuqoriga qizdira olmaydi: ortiqcha issiqlik bug‘lanishga ketadi.¦Вода чистая, сосуд закрыт, давление в нём задаёт насос. Нагреватель не может нагреть воду выше точки кипения: лишняя теплота уходит на парообразование.¦The water is pure, the vessel is closed and the pump sets its pressure. The heater cannot warm water above its boiling point: the extra heat goes into vaporisation.
+p_b(t) = p_tashqi; t_q = f(p)¦p_п(t) = p_внеш; t_кип = f(p)¦p_v(t) = p_ext; t_b = f(p)
+Qaynash temperaturasi¦Температура кипения¦Boiling point
+Suvning temperaturasi¦Температура воды¦Temperature of the water
+Bug‘ bosimi p_b¦Давление пара p_п¦Vapour pressure p_v
+Shu bosimdagi balandlik¦Высота с таким давлением¦Altitude with this pressure
+Isitish darajasi¦Степень нагрева¦Heating level
+Idishdagi bosim p¦Давление в сосуде p¦Pressure in the vessel p
+gaz jo‘mragini burang: isitish¦поверните газовый кран: нагрев¦turn the gas tap: heating
+nasos g‘ildiragini burang: bosim p¦поверните колесо насоса: давление p¦turn the pump wheel: pressure p
+t_q = {} °C¦t_кип = {} °C¦t_b = {} °C
+suv qaynayapti¦вода кипит¦the water is boiling
+Qaynash egri chizig‘i¦Кривая кипения¦Boiling curve
+Everest¦Эверест¦Everest
+dengiz sathi¦уровень моря¦sea level
+bosimli qozon¦скороварка¦pressure cooker
+19 km balandlik¦высота 19 км¦19 km up
+Idishda faqat 0,3 g suv va uning bug‘i bor, havo yo‘q. Porshen sekin siljiydi, temperatura berilgan qiymatda ushlab turiladi. To‘yinmagan bug‘ ideal gaz deb olinadi.¦В сосуде только 0,3 г воды и её пар, воздуха нет. Поршень движется медленно, температура поддерживается постоянной. Ненасыщенный пар считается идеальным газом.¦The vessel holds only 0.3 g of water and its vapour, no air. The piston moves slowly and the temperature is kept constant. Unsaturated vapour is treated as an ideal gas.
+p_t = f(T); φ = p/p_t; pV = νRT (to‘yinmagan bug‘)¦p_н = f(T); φ = p/p_н; pV = νRT (ненасыщенный пар)¦p_s = f(T); φ = p/p_s; pV = νRT (unsaturated vapour)
+Bug‘ bosimi p¦Давление пара p¦Vapour pressure p
+To‘yingan bug‘ bosimi p_t¦Давление насыщенного пара p_н¦Saturated vapour pressure p_s
+Suyuq holda qolgan suv¦Осталось жидкой воды¦Water left as liquid
+Bug‘ izotermasi¦Изотерма пара¦Isotherm of vapour
+to‘yingan bug‘¦насыщенный пар¦saturated vapour
+to‘yinmagan bug‘¦ненасыщенный пар¦unsaturated vapour
+Ikkala namuna bir xil quvvat bilan sekin qizdiriladi. Kristall — naftalin (erish nuqtasi 80 °C), amorf jism — mum aralashmasi, u 40–90 °C da asta yumshaydi. Issiqlik yo‘qotilmaydi.¦Оба образца медленно нагревают с одинаковой мощностью. Кристалл — нафталин (плавится при 80 °C), аморфное тело — смесь восков, она размягчается при 40–90 °C. Потерь тепла нет.¦Both samples are heated slowly at the same power. The crystal is naphthalene (melting at 80 °C), the amorphous solid is a wax blend that softens between 40 and 90 °C. No heat is lost.
+Kristall: t_e = const; amorf: aniq t_e yo‘q¦Кристалл: t_пл = const; аморфное тело: точной t_пл нет¦Crystal: t_m = const; amorphous: no fixed t_m
+Kristall temperaturasi¦Температура кристалла¦Temperature of the crystal
+Kristallning erigan ulushi¦Расплавленная доля кристалла¦Melted share of the crystal
+Amorf jism temperaturasi¦Температура аморфного тела¦Temperature of the amorphous solid
+Amorf jismning yumshash darajasi¦Степень размягчения аморфного тела¦Softening of the amorphous solid
+Isitgich quvvati P¦Мощность нагревателя P¦Heater power P
+namuna¦образец¦sample
+zarralar¦частицы¦particles
+amorf jism¦аморфное тело¦amorphous solid
+kristall eriyapti: t = const¦кристалл плавится: t = const¦the crystal is melting: t = const
+Qizdirish egri chiziqlari¦Кривые нагревания¦Heating curves
+Suv 20 °C dan isiydi, solishtirma issiqlik sig‘imi 4200 J/(kg·K). Issiqlikning faqat FIK ulushi suvga yetadi. Bug‘lanish faqat 100 °C da hisobga olinadi.¦Вода нагревается от 20 °C, её удельная теплоёмкость 4200 Дж/(кг·К). До воды доходит только доля теплоты, равная КПД. Испарение учитывается только при 100 °C.¦The water warms up from 20 °C and its specific heat is 4200 J/(kg·K). Only the share given by the efficiency reaches the water. Evaporation is counted only at 100 °C.
+Ajralgan issiqlik Q¦Выделенная теплота Q¦Heat released Q
+Suvga yetgan issiqlik¦Теплота, дошедшая до воды¦Heat that reached the water
+Suvning oxirgi temperaturasi¦Конечная температура воды¦Final temperature of the water
+Solishtirma yonish issiqligi q¦Удельная теплота сгорания q¦Specific heat of combustion q
+Suv massasi M¦Масса воды M¦Mass of water M
+Pechning FIK η¦КПД печи η¦Stove efficiency η
+Yoqilg‘i massasi m¦Масса топлива m¦Mass of fuel m
+o‘tin¦дрова¦firewood
+ko‘mir¦уголь¦coal
+tabiiy gaz¦природный газ¦natural gas
+yoqilg‘i qo‘shing: massa m¦добавьте топлива: масса m¦add fuel: mass m
+qozonni torting: suv massasi M¦тяните котёл: масса воды M¦pull the cauldron: mass of water M
+Hajm V¦Объём V¦Volume V
+Nisbiy namlik φ¦Относительная влажность φ¦Relative humidity φ
+porshenni ko‘taring yoki bosing: hajm V¦поднимите или опустите поршень: объём V¦lift or press the piston: volume V
+Molekulani ko‘rish¦Увидеть молекулу¦See the molecule
+Molekula yig‘ish¦Собрать молекулу¦Build a molecule
+Mol o‘lchash¦Отмерить моль¦Weigh out a mole
+Uch termometr¦Три термометра¦Three thermometers
+Porshenni ko‘tarish¦Поднять поршень¦Lift the piston
+Klapan sinovi¦Проверка клапана¦Test the valve
+Shprits tajribasi¦Опыт со шприцем¦Syringe experiment
+Havo tayyorlash¦Приготовить воздух¦Prepare air
+Isitish poygasi¦Гонка нагрева¦Heating race
+Vanna tayyorlash¦Приготовить ванну¦Prepare a bath
+Issiqlik qayerga ketdi¦Куда ушла теплота¦Where the heat went
+Iliq qaynash¦Тёплое кипение¦Lukewarm boiling
+Shudring tushirish¦Получить росу¦Make dew
+Ikki xil erish¦Два вида плавления¦Two ways to melt
+Qozon qaynatish¦Вскипятить котёл¦Boil the cauldron

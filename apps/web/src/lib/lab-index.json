@@ -710,6 +710,81 @@
     "section": "termodinamika"
   },
   {
+    "slug": "moddaning-tuzilishi",
+    "title": "Moddaning tuzilishi",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "nisbiy-molekulyar-massa",
+    "title": "Nisbiy molekulyar massa",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "modda-miqdori-avogadro",
+    "title": "Modda miqdori. Avogadro soni",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "temperatura-shkalalari",
+    "title": "Temperatura shkalalari",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "izobarik-jarayon",
+    "title": "Izobarik jarayon",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "izoxorik-jarayon",
+    "title": "Izoxorik jarayon",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "izotermik-jarayon",
+    "title": "Izotermik jarayon",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "dalton-qonuni",
+    "title": "Dalton qonuni",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "solishtirma-issiqlik-sigimi",
+    "title": "Solishtirma issiqlik sig'imi",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "issiqlik-balansi",
+    "title": "Issiqlik balansi",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "birinchi-qonun-izojarayonlarda",
+    "title": "Birinchi qonun izojarayonlarda",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "qaynash",
+    "title": "Qaynash",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "toyingan-bug",
+    "title": "To'yingan bug'",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "kristall-va-amorf-jismlar",
+    "title": "Kristall va amorf jismlar",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "yoqilgining-yonish-issiqligi",
+    "title": "Yoqilg'ining yonish issiqligi",
+    "section": "termodinamika"
+  },
+  {
     "slug": "kulon-qonuni",
     "title": "Elektr zaryadi va Kulon qonuni",
     "section": "elektr-va-magnetizm"

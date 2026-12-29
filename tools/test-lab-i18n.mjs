@@ -13,7 +13,7 @@ function world(lang){
  const c=vm.createContext({console:{log(){},warn(){},error(){}},Uint8ClampedArray,Float32Array,Uint8Array,Uint16Array,Uint32Array,TextDecoder,AbortController,atob,performance,URL,setTimeout,navigator:{userAgent:''},PhysicsViewer(){},document:{createElement:canvas,createElementNS:canvas,body:{dataset:{}},addEventListener(){}},localStorage:{getItem:()=>null}});c.self=c;
  for(const f of ['vendor/three.min','i18n/'+lang,...scripts])vm.runInContext(read(f+'.js'),c,{filename:f+'.js'});I=c.PhysicsI18n;return c;
 }
-for(const lang of ['ru','en'])test('Every label, sign, screen and hint inside the 222 scenes is translated: '+lang,()=>{
+for(const lang of ['ru','en'])test('Every label, sign, screen and hint inside the 237 scenes is translated: '+lang,()=>{
  const c=world(lang),I=c.PhysicsI18n,dict=c.PHYSICS_LANG.text,to=new Set(Object.values(dict).flatMap(split)),uz=new Set(Object.keys(dict).flatMap(split).filter(w=>!to.has(w))),left=[];let seed=3;const rnd=()=>(seed=(seed*1103515245+12345)&0x7fffffff)/0x7fffffff;
  // Birlik va formula belgilari tarjima qilinmaydi (birliklarni i18n.js o'zi almashtiradi).
  const plain=new Set('const max min atm mol mln dptr nkt ohm li na dt da'.split(' '));I.missed.clear();
@@ -36,7 +36,7 @@ test('Numbers and units follow the language',()=>{
  // Har bir parametr va natijaning birligi: ruschada lotin harfi, inglizchada o'zbekcha qisqartma qolmasin (I₀, M☉, R, c — kattalik belgisi).
  const bad={ru:/[A-Za-zΩ]/,en:/o\.k\.|soat|kun|yil|sut|mln|mlrd|marta|ayl|shartli|a\.b\.|a\.m\.b|Mpk|dptr|[А-я‘]/};
  for(const [lang,c] of Object.entries(worlds))for(const topic of catalog.flatMap(s=>s.topics)){const model=c.PhysicsEngine.models[topic.code],params=model.parameters||[topic.sim.paramA,topic.sim.paramB,...model.extra],r=model.evaluate(Object.fromEntries(params.map(p=>[p.key,p.value])),0);
-  for(const {unit} of [...params,...r.metrics])if(unit)assert.doesNotMatch(c.PhysicsI18n.unit(unit).replace(/°C|I₀|M☉|^[Rc]$/g,''),bad[lang],topic.code+' '+lang+' '+unit);}
+  for(const {unit} of [...params,...r.metrics])if(unit)assert.doesNotMatch(c.PhysicsI18n.unit(unit).replace(/°[CF]|I₀|M☉|^[Rc]$/g,''),bad[lang],topic.code+' '+lang+' '+unit);}
  // Doskadagi formulada o'zbekcha qisqartma indeks bo'lib qolmasin: ρ_sh, v_ch, F_ob. Inglizchada tg emas, tan.
  for(const [lang,c] of Object.entries(worlds))for(const code in c.PhysicsEngine.models){const s=c.PhysicsI18n.tr(c.PhysicsEngine.models[code].formula);assert.doesNotMatch(s,/_(sh|ob|ok|kv|ch|kr|bot|yuk|kuch|erish|bug|arqon|um|j|q)(?![A-Za-z])/,code+' '+lang+' '+s);if(lang==='en')assert.doesNotMatch(s,/tg/,code+' '+s);}
 });

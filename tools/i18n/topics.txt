@@ -1428,6 +1428,156 @@ One dry thermometer, one wet: how the difference between them tells you the humi
 psychrometer, humidity, wet bulb, evaporation, absolute humidity
 Relative humidity | Psychrometric formula | Absolute humidity
 Dry thermometer t₁ | Relative humidity of the air φ
+@10.22
+Строение вещества
+Увеличьте воду в стакане в 10 миллионов раз: лёд, вода и пар состоят из одинаковых молекул, только расположены они по-разному.
+строение вещества, молекула, атом, агрегатное состояние, лёд, пар
+Среднее расстояние между молекулами | Число молекул в единице объёма | Средняя квадратичная скорость
+Температура t | Увеличение 10^z
+Magnify the water in a glass ten million times: ice, water and steam are made of the same molecules, only arranged differently.
+structure of matter, molecule, atom, state of matter, ice, steam
+Mean distance between molecules | Number of molecules per unit volume | Root-mean-square speed
+Temperature t | Magnification 10^z
+@10.23
+Относительная молекулярная масса
+Соберите молекулу из атомов сами: воду, метан, спирт. Весы покажут её массу в атомных единицах.
+молекулярная масса, молярная масса, атомная масса, химическая формула, углеродная единица
+Сумма масс атомов в молекуле | Определение относительной массы | Масса одной молекулы
+Атомы углерода C | Атомы водорода H
+Build a molecule from atoms yourself: water, methane, ethanol. The scale shows its mass in atomic units.
+molecular mass, molar mass, atomic mass, chemical formula, carbon unit
+Sum of the masses of the atoms | Definition of relative mass | Mass of one molecule
+Carbon atoms C | Hydrogen atoms H
+@10.24
+Количество вещества. Число Авогадро
+Отмерьте граммы на весах и сосчитайте атомы: моль воды весит всего 18 г, а моль золота — 197 г.
+количество вещества, моль, число авогадро, молярная масса, число частиц
+Количество вещества | Число частиц | Постоянная Авогадро, 1/моль
+Масса образца m | Вещество: 1 — вода, 2 — алюминий, 3 — медь, 4 — соль, 5 — золото
+Weigh out grams and count the atoms: a mole of water is only 18 g, while a mole of gold is 197 g.
+amount of substance, mole, avogadro number, molar mass, number of particles
+Amount of substance | Number of particles | Avogadro constant, 1/mol
+Mass of the sample m | Substance: 1 — water, 2 — aluminium, 3 — copper, 4 — salt, 5 — gold
+@10.25
+Температурные шкалы
+Три термометра опущены в один сосуд, но показывают три разных числа. И шаг при нагреве у них разный.
+температура, цельсий, кельвин, фаренгейт, абсолютный ноль, термометр
+Перевод из Цельсия в Кельвины | Перевод из Цельсия в Фаренгейты | Кельвин и градус — равные шаги
+Начальная температура t | Изменение Δt
+Three thermometers sit in the same tank yet show three different numbers. Their steps differ too when you heat it.
+temperature, celsius, kelvin, fahrenheit, absolute zero, thermometer
+From Celsius to kelvin | From Celsius to Fahrenheit | A kelvin and a degree are equal steps
+Initial temperature t | Change Δt
+@10.26
+Изобарный процесс
+Нагрейте газ: поршень поднимается вместе с гирей, но давление не меняется. Отношение V/T стоит на месте.
+изобарный процесс, закон гей-люссака, объём, постоянное давление, поршень
+Закон Гей-Люссака | Объём после нагревания | Работа газа
+Температура T | Груз на поршне m
+Heat the gas: the piston rises together with the weight, yet the pressure stays the same. The ratio V/T does not budge.
+isobaric process, charles's law, volume, constant pressure, piston
+Charles's law | Volume after heating | Work done by the gas
+Temperature T | Load on the piston m
+@10.27
+Изохорный процесс
+Нагрейте закрытый баллон: газу некуда деться, и давление растёт вслед за температурой. При 400 кПа откроется клапан.
+изохорный процесс, закон шарля, давление, постоянный объём, баллон, клапан
+Закон Шарля | Давление после нагревания | Объём постоянен — работы нет
+Температура T | Давление при 300 К p₁
+Heat a closed vessel: the gas has nowhere to go and the pressure climbs with the temperature. At 400 kPa the valve opens.
+isochoric process, gay-lussac law, pressure, constant volume, gas cylinder, valve
+Pressure law | Pressure after heating | No volume change, no work
+Temperature T | Pressure at 300 K p₁
+@10.28
+Изотермический процесс
+Закройте кончик шприца и нажмите на поршень: объём вдвое меньше — давление вдвое больше. Это чувствует и палец.
+изотермический процесс, закон бойля-мариотта, изотерма, шприц, давление, объём
+Закон Бойля — Мариотта | Давление после сжатия | Работа при изотермическом расширении
+Объём V | Температура воды T
+Close the tip of a syringe and press the plunger: half the volume, twice the pressure. Your finger can feel it.
+isothermal process, boyle's law, isotherm, syringe, pressure, volume
+Boyle's law | Pressure after compression | Work in isothermal expansion
+Volume V | Water temperature T
+@10.29
+Закон Дальтона
+Впустите три газа в один сосуд: каждый давит так, будто он один, а манометр показывает сумму.
+закон дальтона, парциальное давление, смесь газов, азот, кислород, воздух
+Давление смеси | Парциальное давление | Доля давления равна доле молей
+Количество азота ν₁ | Количество кислорода ν₂
+Let three gases into one vessel: each presses as if it were alone, and the gauge shows the sum.
+dalton's law, partial pressure, gas mixture, nitrogen, oxygen, air
+Pressure of the mixture | Partial pressure | Pressure share equals mole share
+Amount of nitrogen ν₁ | Amount of oxygen ν₂
+@10.30
+Удельная теплоёмкость
+Две одинаковые плитки, равные массы: медь раскаляется мигом, а вода ещё тёплая. Почему у моря мягкая зима?
+удельная теплоёмкость, количество теплоты, нагревание, вода, металл
+Теплота, нужная для нагревания | Удельная теплоёмкость | Теплота от нагревателя
+Масса m | Вещество: 1 — вода, 2 — масло, 3 — алюминий, 4 — железо, 5 — медь
+Two identical heaters, equal masses: copper gets hot in no time while water is still lukewarm. Why are winters mild by the sea?
+specific heat capacity, quantity of heat, heating, water, metal
+Heat needed for warming | Specific heat capacity | Heat from the heater
+Mass m | Substance: 1 — water, 2 — oil, 3 — aluminium, 4 — iron, 5 — copper
+@10.31
+Тепловой баланс
+Долейте горячую воду к холодной и предскажите результат. Сколько теплоты отдала горячая вода, столько получила холодная.
+тепловой баланс, теплообмен, калориметр, смешивание, тепловое равновесие
+Уравнение теплового баланса | Температура смеси воды | В замкнутой системе энергия сохраняется
+Масса горячей воды m₁ | Температура горячей воды t₁
+Pour hot water into cold and predict the result. The heat lost by the hot water equals the heat gained by the cold.
+heat balance, heat exchange, calorimeter, mixing, thermal equilibrium
+Heat balance equation | Temperature of mixed water | Energy is conserved in a closed system
+Mass of hot water m₁ | Temperature of hot water t₁
+@10.32
+Первый закон в изопроцессах
+Одна и та же теплота в четырёх процессах делится по-разному: греет газ, поднимает поршень или делает и то и другое.
+первый закон термодинамики, изопроцесс, внутренняя энергия, работа, адиабатный, изотермический
+Первый закон термодинамики | Изменение внутренней энергии | Изотермическая работа
+Теплота или работа Q | Процесс: 1 — изобарный, 2 — изохорный, 3 — изотермический, 4 — адиабатный
+The same heat splits differently in four processes: it warms the gas, lifts the piston, or does both.
+first law of thermodynamics, isoprocess, internal energy, work, adiabatic, isothermal
+First law of thermodynamics | Change in internal energy | Isothermal work
+Heat or work Q | Process: 1 — isobaric, 2 — isochoric, 3 — isothermal, 4 — adiabatic
+@10.33
+Кипение
+Откачайте воздух насосом: вода закипит, даже если она едва тёплая и не обжигает руку.
+кипение, давление пара, температура кипения, вакуум, скороварка, высота
+Условие кипения | Теплота парообразования | Высота, где такое давление
+Давление в сосуде p | Степень нагрева
+Pump the air out: the water starts to boil even when it is barely warm and would not burn your hand.
+boiling, vapour pressure, boiling point, vacuum, pressure cooker, altitude
+Condition for boiling | Heat of vaporisation | Altitude with this pressure
+Pressure in the vessel p | Heating level
+@10.34
+Насыщенный пар
+Нажмите на поршень: давление растёт, растёт и вдруг останавливается. В этот миг на стенках появляются первые капли.
+насыщенный пар, конденсация, испарение, точка росы, влажность, давление пара
+Давление насыщенного пара зависит только от температуры | Относительная влажность | Для ненасыщенного пара
+Объём V | Температура t
+Press the piston: the pressure climbs and climbs and suddenly stops. At that moment the first drops appear on the wall.
+saturated vapour, condensation, evaporation, dew point, humidity, vapour pressure
+Saturated vapour pressure depends on temperature alone | Relative humidity | For unsaturated vapour
+Volume V | Temperature t
+@10.35
+Кристаллические и аморфные тела
+Нагрейте оба: кристалл при 80 °C останавливается и плавится, а воск постепенно размягчается и растекается без чёткой границы.
+кристалл, аморфное тело, кристаллическая решётка, температура плавления, стекло, воск
+Кристалл плавится при постоянной температуре | Теплота плавления | До плавления и после него
+Мощность нагревателя P | Вид: 1 — образец, 2 — частицы
+Heat both: the crystal pauses at 80 °C and melts, while the wax softens gradually and flows with no sharp border.
+crystal, amorphous solid, crystal lattice, melting point, glass, wax
+A crystal melts at a fixed temperature | Heat of fusion | Before and after melting
+Heater power P | View: 1 — sample, 2 — particles
+@10.36
+Теплота сгорания топлива
+Сколько дров нужно, чтобы вскипятить котёл? Сравните с углём, бензином и водородом и поднимите КПД печи.
+топливо, теплота сгорания, дрова, уголь, бензин, водород, печь
+Теплота, выделенная при сгорании | КПД печи | Теплота, дошедшая до воды
+Масса топлива m | Топливо: 1 — дрова, 2 — уголь, 3 — спирт, 4 — бензин, 5 — газ, 6 — водород
+How much firewood does it take to boil a cauldron? Compare it with coal, petrol and hydrogen, and raise the stove's efficiency.
+fuel, heat of combustion, firewood, coal, petrol, hydrogen, stove
+Heat released by burning | Efficiency of the stove | Heat that reached the water
+Mass of fuel m | Fuel: 1 — wood, 2 — coal, 3 — alcohol, 4 — petrol, 5 — gas, 6 — hydrogen
 @@11¦Электричество и магнетизм¦Заряды, электрическое поле, законы тока, магнитное поле и электромагнитная индукция.¦Charges, electric fields, current laws, magnetic fields and electromagnetic induction.
 @11.1
 Электрический заряд и закон Кулона
