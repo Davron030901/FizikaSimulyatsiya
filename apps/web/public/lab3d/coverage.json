@@ -1406,6 +1406,139 @@
         "title": "O'zinduksiya",
         "scene": "selfInduction",
         "formula": "I = I₀(1 − e^(−t/τ)); τ = L/R; W = LI²/2"
+      },
+      {
+        "code": "11.36",
+        "slug": "zaryadning-saqlanish-qonuni",
+        "title": "Elektr zaryadining saqlanish qonuni",
+        "scene": "chargeShare",
+        "formula": "q₁ + q₂ = q₁′ + q₂′; q₁′/q₂′ = R₁/R₂"
+      },
+      {
+        "code": "11.37",
+        "slug": "tok-zichligi",
+        "title": "Tok zichligi",
+        "scene": "currentDensity",
+        "formula": "j = I/S = e·n·v"
+      },
+      {
+        "code": "11.38",
+        "slug": "solishtirma-qarshilik",
+        "title": "Solishtirma qarshilik",
+        "scene": "resistivity",
+        "formula": "R = ρl/S"
+      },
+      {
+        "code": "11.39",
+        "slug": "aralash-ulash",
+        "title": "Aralash ulash",
+        "scene": "mixedCircuit",
+        "formula": "R = R₁ + R₂R₃/(R₂ + R₃)"
+      },
+      {
+        "code": "11.40",
+        "slug": "qisqa-tutashuv",
+        "title": "Qisqa tutashuv",
+        "scene": "shortCircuit",
+        "formula": "I = P/U; qisqa tutashuv: I = U/r"
+      },
+      {
+        "code": "11.41",
+        "slug": "metallar-qarshiligi-otaotkazuvchanlik",
+        "title": "Metallar qarshiligi. O'ta o'tkazuvchanlik",
+        "scene": "superconductor",
+        "formula": "ρ = ρ₀(1 + αt); T < T_k: ρ = 0"
+      },
+      {
+        "code": "11.42",
+        "slug": "gazlarda-tok-razryad",
+        "title": "Gazlarda elektr toki. Razryad",
+        "scene": "gasDischarge",
+        "formula": "U_t = B·pd/(ln(A·pd) − ln ln(1 + 1/γ))"
+      },
+      {
+        "code": "11.43",
+        "slug": "termoelektron-emissiya",
+        "title": "Termoelektron emissiya",
+        "scene": "thermionic",
+        "formula": "j = AT²·exp(−W/kT); I ~ U^(3/2)"
+      },
+      {
+        "code": "11.44",
+        "slug": "magnit-oqim",
+        "title": "Magnit oqim",
+        "scene": "magneticFlux",
+        "formula": "Φ = B·S·cos α"
+      },
+      {
+        "code": "11.45",
+        "slug": "dia-para-ferromagnitlar",
+        "title": "Dia-, para- va ferromagnitlar",
+        "scene": "magnetism",
+        "formula": "B = μμ₀H; μ = 1 + χ"
+      },
+      {
+        "code": "11.46",
+        "slug": "lens-qoidasi",
+        "title": "Lens qoidasi",
+        "scene": "lenzTube",
+        "formula": "F = −kv; v_o‘rn = mg/k"
+      },
+      {
+        "code": "11.47",
+        "slug": "induktivlik",
+        "title": "Induktivlik va magnit maydon energiyasi",
+        "scene": "inductance",
+        "formula": "L = μμ₀N²S/l; W = LI²/2"
+      },
+      {
+        "code": "11.48",
+        "slug": "aktiv-induktiv-sigim-qarshilik",
+        "title": "Aktiv, induktiv va sig'im qarshilik",
+        "scene": "acElements",
+        "formula": "X_L = 2πfL; X_C = 1/(2πfC)"
+      },
+      {
+        "code": "11.49",
+        "slug": "tola-qarshilik-impedans",
+        "title": "To'la qarshilik (impedans)",
+        "scene": "impedance",
+        "formula": "Z = √(R² + (X_L − X_C)²); tg φ = (X_L − X_C)/R"
+      },
+      {
+        "code": "11.50",
+        "slug": "elektr-energiyasini-uzatish",
+        "title": "Elektr energiyasini uzatish",
+        "scene": "powerLine",
+        "formula": "ΔP/P = PR/U²"
+      },
+      {
+        "code": "11.51",
+        "slug": "tebranish-konturi",
+        "title": "Tebranish konturi",
+        "scene": "lcCircuit",
+        "formula": "T = 2π√(LC); LI²/2 + q²/2C = const"
+      },
+      {
+        "code": "11.52",
+        "slug": "sonuvchi-majburiy-elektromagnit-tebranish",
+        "title": "So'nuvchi va majburiy elektromagnit tebranishlar",
+        "scene": "dampedEM",
+        "formula": "u ~ e^(−Rt/2L); rezonans: ω = 1/√(LC)"
+      },
+      {
+        "code": "11.53",
+        "slug": "elektromagnit-tolqinlar-shkalasi",
+        "title": "Elektromagnit to'lqinlar shkalasi",
+        "scene": "emSpectrum",
+        "formula": "ν = c/λ; E = hν; λ_m = b/T"
+      },
+      {
+        "code": "11.54",
+        "slug": "radioaloqa",
+        "title": "Radioaloqa",
+        "scene": "radioLink",
+        "formula": "ν = 1/(2π√(LC)); u = U(1 + m·sin Ωt)·sin ωt"
       }
     ]
   },

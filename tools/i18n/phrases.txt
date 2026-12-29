@@ -2443,3 +2443,236 @@ Iliq qaynash¦Тёплое кипение¦Lukewarm boiling
 Shudring tushirish¦Получить росу¦Make dew
 Ikki xil erish¦Два вида плавления¦Two ways to melt
 Qozon qaynatish¦Вскипятить котёл¦Boil the cauldron
+Zaryadni bo‘lish¦Разделить заряд¦Share the charge
+Sharlar metalldan va atrofdan izolyatsiya qilingan. Tegishgan sharlarning potensiali tenglashadi, shuning uchun zaryad radiuslarga proporsional bo‘linadi. Chap shar radiusi 10 cm.¦Шары металлические и изолированы от окружения. При касании их потенциалы выравниваются, поэтому заряд делится пропорционально радиусам. Радиус левого шара 10 см.¦The balls are metal and insulated from the surroundings. Touching equalises their potentials, so the charge is shared in proportion to the radii. The left ball has a radius of 10 cm.
+Chap sharning oxirgi zaryadi q₁′¦Конечный заряд левого шара q₁′¦Final charge of the left ball q₁′
+O‘ng sharning oxirgi zaryadi q₂′¦Конечный заряд правого шара q₂′¦Final charge of the right ball q₂′
+Umumiy zaryad (o‘zgarmaydi)¦Общий заряд (не меняется)¦Total charge (does not change)
+Bir shardan ikkinchisiga o‘tgan elektronlar¦Электроны, перешедшие с шара на шар¦Electrons passed between the balls
+Sharlar radiuslari nisbati R₂/R₁¦Отношение радиусов шаров R₂/R₁¦Ratio of the radii R₂/R₁
+Chap shar zaryadi q₁¦Заряд левого шара q₁¦Charge of the left ball q₁
+O‘ng shar zaryadi q₂¦Заряд правого шара q₂¦Charge of the right ball q₂
+elektronlar o‘tyapti¦электроны переходят¦electrons are crossing
+sharni ikkinchisiga tekkizing¦коснитесь шаром другого¦touch the ball to the other one
+sharni kattalashtiring: R₂/R₁¦увеличьте шар: R₂/R₁¦make the ball bigger: R₂/R₁
+Xavfsiz sim¦Безопасный провод¦Safe wire
+Sim misdan, 1 m³ da n = 8,5·10²⁸ ta erkin elektron bor. Tok kesim bo‘ylab bir tekis taqsimlangan. Rasmda elektronlar siljishi taxminan 1000 marta tezlashtirilgan.¦Провод медный, в 1 м³ n = 8,5·10²⁸ свободных электронов. Ток распределён по сечению равномерно. На рисунке движение электронов ускорено примерно в 1000 раз.¦The wire is copper with n = 8.5·10²⁸ free electrons per m³. The current is spread evenly over the cross-section. The drawing shows the drift about 1000 times faster.
+Tok zichligi 10 A/mm² dan katta: sim qizib, izolyatsiya erib ketishi mumkin.¦Плотность тока больше 10 А/мм²: провод нагреется, изоляция может расплавиться.¦The current density is above 10 A/mm²: the wire heats up and its insulation may melt.
+Tok zichligi j¦Плотность тока j¦Current density j
+Elektronlarning tartibli tezligi¦Дрейфовая скорость электронов¦Drift speed of the electrons
+Bir sekundda o‘tgan elektronlar¦Электронов за одну секунду¦Electrons per second
+Elektron 1 m masofani o‘tish vaqti¦Время, за которое электрон пройдёт 1 м¦Time for an electron to drift 1 m
+elektronlar¦электроны¦electrons
+kesim halqasini torting: yuza S¦тяните кольцо сечения: площадь S¦pull the ring: cross-section S
+strelkani torting: tok kuchi I¦тяните стрелку: сила тока I¦pull the arrow: current I
+Reostat yasash¦Сделать реостат¦Make a rheostat
+Temperatura 20 °C, kontaktlar qarshiligi hisobga olinmaydi. Batareya 6 V, lampochka qarshiligi 5 Ω, u simga ketma-ket ulangan.¦Температура 20 °C, сопротивление контактов не учитывается. Батарея 6 В, лампочка сопротивлением 5 Ом включена последовательно с проводом.¦The temperature is 20 °C and contact resistance is ignored. The battery gives 6 V; the 5 Ω bulb is in series with the wire.
+Sim qarshiligi R¦Сопротивление провода R¦Resistance of the wire R
+Zanjirdagi tok I¦Ток в цепи I¦Current in the circuit I
+Lampochka quvvati¦Мощность лампочки¦Power of the bulb
+Sim kesimi S¦Сечение провода S¦Cross-section S
+kontaktni suring: sim uzunligi l¦двигайте контакт: длина провода l¦slide the contact: length l
+simni yo‘g‘onlashtiring: kesim S¦сделайте провод толще: сечение S¦make the wire thicker: cross-section S
+Zanjir yig‘ish¦Собрать цепь¦Build the circuit
+Manba kuchlanishi 12 V, ichki qarshiligi yo‘q. Simlar qarshiligi hisobga olinmaydi.¦Напряжение источника 12 В, внутреннего сопротивления нет. Сопротивление проводов не учитывается.¦The source gives 12 V and has no internal resistance. The resistance of the wires is ignored.
+Umumiy qarshilik R¦Общее сопротивление R¦Total resistance R
+Umumiy tok I¦Общий ток I¦Total current I
+R₁ dagi kuchlanish¦Напряжение на R₁¦Voltage across R₁
+R₂ va R₃ dagi kuchlanish¦Напряжение на R₂ и R₃¦Voltage across R₂ and R₃
+Qarshilik R₁¦Сопротивление R₁¦Resistance R₁
+R₁ surgichini suring: ketma-ket qarshilik¦двигайте ползунок R₁: последовательное сопротивление¦move the R₁ slider: series resistance
+R₂ surgichini suring: yuqori tarmoq¦двигайте ползунок R₂: верхняя ветвь¦move the R₂ slider: upper branch
+R₃ surgichini suring: quyi tarmoq¦двигайте ползунок R₃: нижняя ветвь¦move the R₃ slider: lower branch
+Uy elektrigi¦Домашний электрик¦House electrician
+Tarmoq kuchlanishi 220 V, har bir asbob 1 kW, simlar qarshiligi r = 0,5 Ω. Saqlagich nominalidan katta tokda darhol uziladi.¦Напряжение сети 220 В, каждый прибор 1 кВт, сопротивление проводов r = 0,5 Ом. Предохранитель срабатывает сразу, как только ток превысит номинал.¦The mains voltage is 220 V, each appliance takes 1 kW and the wires have r = 0.5 Ω. The fuse blows as soon as the current exceeds its rating.
+I = P/U; qisqa tutashuv: I = U/r¦I = P/U; короткое замыкание: I = U/r¦I = P/U; short circuit: I = U/r
+Qisqa tutashuv: tok 440 A ga yetdi, saqlagich zanjirni uzdi.¦Короткое замыкание: ток достиг 440 А, предохранитель разорвал цепь.¦Short circuit: the current reached 440 A and the fuse opened the circuit.
+Ortiqcha yuklama: saqlagich zanjirni uzdi.¦Перегрузка: предохранитель разорвал цепь.¦Overload: the fuse opened the circuit.
+Asboblar talab qilgan tok¦Ток, который берут приборы¦Current drawn by the appliances
+Simdagi tok (saqlagich uzilguncha)¦Ток в проводе (до срабатывания)¦Current in the wire (before the fuse blows)
+Simda ajraladigan quvvat¦Мощность, теряемая в проводе¦Power lost in the wire
+Uydagi foydali quvvat¦Полезная мощность в доме¦Useful power in the house
+Saqlagich nominali¦Номинал предохранителя¦Fuse rating
+sozlik¦исправно¦normal
+tutashuv¦замыкание¦short
+qisqa tutashuv: saqlagich kuydi¦короткое замыкание: предохранитель сгорел¦short circuit: the fuse blew
+ortiqcha yuklama: saqlagich kuydi¦перегрузка: предохранитель сгорел¦overload: the fuse blew
+metall kalitni simlarga tashlang: qisqa tutashuv¦бросьте ключ на провода: короткое замыкание¦drop the key across the wires: short circuit
+Muallaq magnit¦Парящий магнит¦Floating magnet
+Sim uzunligi 1 m, kesimi 1 mm². Juda past temperaturada qarshilik qoldiq qiymatga intiladi, o‘ta o‘tkazgichda esa kritik temperaturadan pastda nolga tushadi. Egri chiziq tajriba ma’lumotining soddalashtirilgan ko‘rinishi.¦Провод длиной 1 м и сечением 1 мм². При очень низкой температуре сопротивление стремится к остаточному значению, а у сверхпроводника ниже критической температуры падает до нуля. Кривая — упрощённый вид опытных данных.¦The wire is 1 m long with a cross-section of 1 mm². At very low temperature the resistance levels off at a residual value; in a superconductor it drops to zero below the critical temperature. The curve is a simplified view of measured data.
+ρ = ρ₀(1 + αt); T < T_k: ρ = 0¦ρ = ρ₀(1 + αt); T < T_к: ρ = 0¦ρ = ρ₀(1 + αt); T < T_c: ρ = 0
+Qarshilik R¦Сопротивление R¦Resistance R
+20 °C dagiga nisbatan¦Относительно значения при 20 °C¦Relative to the value at 20 °C
+Kritik temperatura T_k¦Критическая температура T_к¦Critical temperature T_c
+niobiy¦ниобий¦niobium
+suyuq geliy¦жидкий гелий¦liquid helium
+suyuq azot¦жидкий азот¦liquid nitrogen
+xona¦комната¦room
+pech¦печь¦furnace
+R = 0: o‘ta o‘tkazuvchan¦R = 0: сверхпроводник¦R = 0: superconductor
+Qarshilik va temperatura¦Сопротивление и температура¦Resistance and temperature
+disk ustidagi magnitni bosing: temperatura T¦нажмите на магнит над диском: температура T¦press the magnet above the disc: temperature T
+Nayni yoqish¦Зажечь трубку¦Light the tube
+Gaz — havo, teshilish kuchlanishi Pashen qonunidan topilgan (A = 11 1/(Pa·m), B = 274 V/(Pa·m), γ = 0,01). Bosim o‘qi logarifmik: p = 10^x Pa.¦Газ — воздух, напряжение пробоя найдено по закону Пашена (A = 11 1/(Па·м), B = 274 В/(Па·м), γ = 0,01). Ось давления логарифмическая: p = 10^x Па.¦The gas is air and the breakdown voltage follows Paschen's law (A = 11 1/(Pa·m), B = 274 V/(Pa·m), γ = 0.01). The pressure axis is logarithmic: p = 10^x Pa.
+U_t = B·pd/(ln(A·pd) − ln ln(1 + 1/γ))¦U_п = B·pd/(ln(A·pd) − ln ln(1 + 1/γ))¦U_b = B·pd/(ln(A·pd) − ln ln(1 + 1/γ))
+Teshilish kuchlanishi U_t¦Напряжение пробоя U_п¦Breakdown voltage U_b
+Gaz bosimi p¦Давление газа p¦Gas pressure p
+Atmosfera bosimidan necha marta past¦Во сколько раз ниже атмосферного¦Times below atmospheric pressure
+Elektrodlar orasi d¦Расстояние между электродами d¦Gap between the electrodes d
+Gaz bosimi 10^x Pa¦Давление газа 10^x Па¦Gas pressure 10^x Pa
+miltillama razryad¦тлеющий разряд¦glow discharge
+uchqunli razryad¦искровой разряд¦spark discharge
+razryad yo‘q¦разряда нет¦no discharge
+U_t = {} kV¦U_п = {} кВ¦U_b = {} kV
+elektrodni suring: oraliq d¦двигайте электрод: расстояние d¦move the electrode: gap d
+Diodni ishga tushirish¦Запустить диод¦Start the diode
+Katod — volfram (chiqish ishi 4,5 eV), yuzasi 1 cm². Anod 1 mm uzoqda. Kichik kuchlanishda tokni elektron buluti cheklaydi, kattasida katod bera oladigan eng katta tok — to‘yinish.¦Катод вольфрамовый (работа выхода 4,5 эВ), площадь 1 см². Анод на расстоянии 1 мм. При малом напряжении ток ограничивает облако электронов, при большом — то, что может дать катод (насыщение).¦The cathode is tungsten (work function 4.5 eV) with an area of 1 cm². The anode is 1 mm away. At low voltage the electron cloud limits the current, at high voltage the cathode itself does (saturation).
+Anod toki I¦Анодный ток I¦Anode current I
+To‘yinish toki I_t¦Ток насыщения I_н¦Saturation current I_s
+Elektronning anoddagi energiyasi¦Энергия электрона у анода¦Energy of an electron at the anode
+Elektronning anoddagi tezligi¦Скорость электрона у анода¦Speed of an electron at the anode
+Katod temperaturasi T¦Температура катода T¦Cathode temperature T
+Anod kuchlanishi U¦Анодное напряжение U¦Anode voltage U
+Diodning volt-amper xarakteristikasi¦Вольт-амперная характеристика диода¦Current-voltage curve of the diode
+to‘yinish: hamma elektron anodga yetdi¦насыщение: все электроны дошли до анода¦saturation: every electron reached the anode
+elektron buluti¦облако электронов¦electron cloud
+katodni qizdiring: temperatura T¦нагрейте катод: температура T¦heat the cathode: temperature T
+anodni torting: kuchlanish U¦тяните анод: напряжение U¦pull the anode: voltage U
+Chiziqlarni tutish¦Поймать линии¦Catch the lines
+Maydon bir jinsli, ramka yassi. α — maydon va ramka tekisligiga tik chiziq (normal) orasidagi burchak.¦Поле однородное, рамка плоская. α — угол между полем и перпендикуляром к плоскости рамки (нормалью).¦The field is uniform and the loop is flat. α is the angle between the field and the line perpendicular to the loop (the normal).
+Magnit oqim Φ¦Магнитный поток Φ¦Magnetic flux Φ
+Eng katta oqim BS¦Наибольший поток BS¦Greatest flux BS
+Eng katta qiymatga nisbatan¦Относительно наибольшего¦Relative to the greatest
+0,1 s da 0 gacha kamaysa, EYuK¦ЭДС, если за 0,1 с он упадёт до 0¦EMF if it falls to 0 in 0.1 s
+Ramka yuzasi S¦Площадь рамки S¦Area of the loop S
+normalni burang: burchak α¦поверните нормаль: угол α¦turn the normal: angle α
+ramka burchagini torting: yuza S¦тяните угол рамки: площадь S¦pull the corner of the loop: area S
+Magnit sinovi¦Проверка магнитом¦Magnet test
+Temir uchun yumshoq po‘latning to‘yinish magnitlanishi 1,7 MA/m, Kyuri nuqtasi 770 °C olingan. Gisterezis hisobga olinmaydi. Vismut, mis va alyuminiyda temperatura ta’siri juda kichik, shuning uchun e’tiborga olinmagan.¦Для железа взяты намагниченность насыщения мягкой стали 1,7 МА/м и точка Кюри 770 °C. Гистерезис не учитывается. У висмута, меди и алюминия влияние температуры очень мало и не учтено.¦For iron the saturation magnetisation of mild steel, 1.7 MA/m, and a Curie point of 770 °C are used. Hysteresis is ignored. In bismuth, copper and aluminium the effect of temperature is tiny and left out.
+Magnit singdiruvchanlik μ¦Магнитная проницаемость μ¦Relative permeability μ
+Modda ichidagi induksiya B¦Индукция внутри вещества B¦Field inside the material B
+Tashqi maydon B₀¦Внешнее поле B₀¦External field B₀
+Magnitlanish M¦Намагниченность M¦Magnetisation M
+Maydon H¦Поле H¦Field H
+vismut¦висмут¦bismuth
+diamagnetik¦диамагнетик¦diamagnet
+paramagnetik¦парамагнетик¦paramagnet
+ferromagnetik¦ферромагнетик¦ferromagnet
+atomlarning magnit momentlari¦магнитные моменты атомов¦magnetic moments of the atoms
+namunani qizdiring: temperatura t¦нагрейте образец: температура t¦heat the sample: temperature t
+Magnitni sekinlatish¦Замедлить магнит¦Slow the magnet
+F = −kv; v_o‘rn = mg/k¦F = −kv; v_уст = mg/k¦F = −kv; v_t = mg/k
+Magnit 20 g, nay uzunligi 1 m, ishqalanish yo‘q. Uyurma toklarning tormozlovchi kuchi tezlikka proporsional deb olingan, k qiymati 2 mm li mis nay tajribasiga moslangan.¦Магнит 20 г, длина трубки 1 м, трения нет. Тормозящая сила вихревых токов считается пропорциональной скорости, значение k подобрано по опыту с медной трубкой толщиной 2 мм.¦The magnet weighs 20 g, the tube is 1 m long and there is no friction. The braking force of the eddy currents is taken proportional to the speed; k is fitted to an experiment with a 2 mm copper tube.
+Naydan tushish vaqti¦Время падения через трубку¦Time to fall through the tube
+Tormozlovchi kuch (oxirida)¦Тормозящая сила (в конце)¦Braking force (at the end)
+Nayda ajralgan issiqlik¦Теплота, выделенная в трубке¦Heat released in the tube
+Magnit kuchi (nisbiy)¦Сила магнита (относительная)¦Strength of the magnet (relative)
+Magnit kuchi¦Сила магнита¦Magnet strength
+Nay devori qalinligi¦Толщина стенки трубки¦Wall thickness
+uyurma toklar¦вихревые токи¦eddy currents
+magnitsiz temir¦простое железо¦plain iron
+magnitni qo‘lingiz bilan tushiring¦опускайте магнит рукой¦lower the magnet by hand
+Energiya yig‘ish¦Накопить энергию¦Store energy
+G‘altak uzunligi 20 cm, kesimi 4 cm². Po‘lat o‘zak to‘liq kirganda μ = 200, qisman kirganda chiziqli o‘zgaradi deb olingan. To‘yinish hisobga olinmaydi.¦Длина катушки 20 см, сечение 4 см². При полностью вдвинутом стальном сердечнике μ = 200, при частичном меняется линейно. Насыщение не учитывается.¦The coil is 20 cm long with a cross-section of 4 cm². With the steel core fully in, μ = 200; in between it is taken to change linearly. Saturation is ignored.
+Induktivlik L¦Индуктивность L¦Inductance L
+Magnit maydon energiyasi W¦Энергия магнитного поля W¦Energy of the magnetic field W
+O‘zakning singdiruvchanligi μ¦Проницаемость сердечника μ¦Permeability of the core μ
+O‘zakning kirgan qismi x¦Вдвинутая часть сердечника x¦Inserted part of the core x
+po‘lat o‘zakni g‘altakka kiriting: x¦вдвиньте стальной сердечник в катушку: x¦slide the steel core into the coil: x
+Lampochkalar bahsi¦Спор лампочек¦Contest of the bulbs
+Uchta tarmoq parallel ulangan, kuchlanish 12 V (ta’sir etuvchi qiymat). R = 100 Ω. G‘altak va simlarning aktiv qarshiligi yo‘q. Tebranish sekinlashtirib ko‘rsatilgan.¦Три ветви соединены параллельно, напряжение 12 В (действующее значение). R = 100 Ом. Активного сопротивления у катушки и проводов нет. Колебания показаны замедленно.¦The three branches are in parallel at 12 V (rms). R = 100 Ω. The coil and the wires have no resistance. The oscillation is shown in slow motion.
+Induktiv qarshilik X_L¦Индуктивное сопротивление X_L¦Inductive reactance X_L
+Sig‘im qarshiligi X_C¦Ёмкостное сопротивление X_C¦Capacitive reactance X_C
+G‘altakdagi tok¦Ток в катушке¦Current in the coil
+Kondensatordagi tok¦Ток в конденсаторе¦Current in the capacitor
+Kuchlanish va toklar¦Напряжение и токи¦Voltage and currents
+Uchburchak yasash¦Построить треугольник¦Build the triangle
+R, L va C ketma-ket ulangan, kuchlanish 100 V (ta’sir etuvchi qiymat). Tebranish sekinlashtirib ko‘rsatilgan.¦R, L и C соединены последовательно, напряжение 100 В (действующее значение). Колебания показаны замедленно.¦R, L and C are in series at 100 V (rms). The oscillation is shown in slow motion.
+Z = √(R² + (X_L − X_C)²); tg φ = (X_L − X_C)/R¦Z = √(R² + (X_L − X_C)²); tg φ = (X_L − X_C)/R¦Z = √(R² + (X_L − X_C)²); tan φ = (X_L − X_C)/R
+To‘la qarshilik Z¦Полное сопротивление Z¦Impedance Z
+Faza siljishi φ¦Сдвиг фаз φ¦Phase shift φ
+Aktiv quvvat P¦Активная мощность P¦Real power P
+Aktiv qarshilik R¦Активное сопротивление R¦Resistance R
+Induktiv X_L¦Индуктивное X_L¦Inductive X_L
+Sig‘im X_C¦Ёмкостное X_C¦Capacitive X_C
+Tok va kuchlanish fazasi¦Фазы тока и напряжения¦Phases of current and voltage
+strelkani torting: aktiv qarshilik R¦тяните стрелку: активное сопротивление R¦pull the arrow: resistance R
+strelkani torting: induktiv qarshilik X_L¦тяните стрелку: индуктивное сопротивление X_L¦pull the arrow: inductive reactance X_L
+strelkani torting: sig‘im qarshiligi X_C¦тяните стрелку: ёмкостное сопротивление X_C¦pull the arrow: capacitive reactance X_C
+Shaharni yoritish¦Осветить город¦Light up the city
+Bir fazali soddalashtirilgan liniya, quvvat koeffitsiyenti 1. Ikki simning 1 km uzunlikdagi qarshiligi 0,1 Ω. Yo‘qotish 100 % dan oshsa, bunday quvvatni uzatib bo‘lmaydi.¦Упрощённая однофазная линия, коэффициент мощности 1. Сопротивление двух проводов 0,1 Ом на 1 км. Если потери больше 100 %, такую мощность передать нельзя.¦A simplified single-phase line with a power factor of 1. The two wires have 0.1 Ω per km. If the losses exceed 100%, that much power cannot be sent.
+Kuchlanish juda past: hamma energiya simlarda yo‘qoladi.¦Напряжение слишком низкое: вся энергия теряется в проводах.¦The voltage is too low: all the energy is lost in the wires.
+Liniyadagi tok I¦Ток в линии I¦Current in the line I
+Liniyada yo‘qotilgan quvvat¦Мощность, потерянная в линии¦Power lost in the line
+Yo‘qotish ulushi¦Доля потерь¦Share of losses
+Shaharga yetgan quvvat¦Мощность, дошедшая до города¦Power that reached the city
+Liniya uzunligi l¦Длина линии l¦Length of the line l
+yo‘qotish: {} %¦потери: {} %¦losses: {} %
+shaharga {} MW¦в город {} МВт¦to the city {} MW
+minorani ko‘taring: kuchlanish U¦поднимите опору: напряжение U¦raise the pylon: voltage U
+Konturni sozlash¦Настроить контур¦Tune the circuit
+Konturning qarshiligi yo‘q, tebranish so‘nmaydi. Kondensator 10 V gacha zaryadlangan. Harakat sekinlashtirilgan: bir tebranish ekranda 4 s davom etadi.¦Сопротивления в контуре нет, колебания не затухают. Конденсатор заряжен до 10 В. Движение замедлено: одно колебание на экране длится 4 с.¦The circuit has no resistance and the oscillations do not die out. The capacitor is charged to 10 V. The motion is slowed down: one oscillation takes 4 s on the screen.
+Eng katta tok I₀¦Наибольший ток I₀¦Greatest current I₀
+Kontur energiyasi W¦Энергия контура W¦Energy of the circuit W
+prujinali mayatnik¦пружинный маятник¦spring pendulum
+plastinalarni yaqinlashtiring: sig‘im C¦сблизьте пластины: ёмкость C¦bring the plates closer: capacitance C
+aravachani suring: tebranish vaqti¦двигайте тележку: время колебания¦move the cart: time of oscillation
+Rezonansni topish¦Найти резонанс¦Find the resonance
+Kontur: L = 100 mH, C = 2,5 μF, xususiy chastotasi 318 Hz. Majburiy rejimda generator kuchlanishi 1 V va tebranish barqarorlashgan. Vaqt 500 marta sekinlashtirilgan.¦Контур: L = 100 мГн, C = 2,5 мкФ, собственная частота 318 Гц. В вынужденном режиме напряжение генератора 1 В и колебания установились. Время замедлено в 500 раз.¦The circuit has L = 100 mH and C = 2.5 μF, with a natural frequency of 318 Hz. In driven mode the generator gives 1 V and the oscillation has settled. Time is slowed down 500 times.
+u ~ e^(−Rt/2L); rezonans: ω = 1/√(LC)¦u ~ e^(−Rt/2L); резонанс: ω = 1/√(LC)¦u ~ e^(−Rt/2L); resonance: ω = 1/√(LC)
+Xususiy chastota ν₀¦Собственная частота ν₀¦Natural frequency ν₀
+Amplituda e marta kamayadigan vaqt¦Время уменьшения амплитуды в e раз¦Time for the amplitude to fall e times
+Majburiy tok amplitudasi I¦Амплитуда вынужденного тока I¦Amplitude of the driven current I
+Kontur aslligi¦Добротность контура¦Quality factor of the circuit
+Rejim: 1 — so‘nuvchi, 2 — majburiy¦Режим: 1 — затухание, 2 — вынужденный¦Mode: 1 — damped, 2 — driven
+Generator chastotasi ν¦Частота генератора ν¦Generator frequency ν
+so‘nuvchi¦затухание¦damped
+majburiy¦вынужденные¦driven
+So‘nuvchi tebranish¦Затухающее колебание¦Damped oscillation
+Majburiy tebranish¦Вынужденное колебание¦Driven oscillation
+so‘nyapti¦затухает¦dying out
+rezistorni almashtiring: qarshilik R¦меняйте резистор: сопротивление R¦change the resistor: resistance R
+Shkala bo‘ylab¦По шкале¦Along the scale
+To‘lqin uzunligi o‘qi logarifmik: λ = 10^x m. Turlar chegarasi shartli. Jism absolyut qora deb olingan: λ_m — uning nurlanishi eng kuchli bo‘lgan to‘lqin.¦Ось длин волн логарифмическая: λ = 10^x м. Границы диапазонов условные. Тело считается абсолютно чёрным: λ_m — длина волны, на которой оно излучает сильнее всего.¦The wavelength axis is logarithmic: λ = 10^x m. The borders between the ranges are conventional. The body is taken as black: λ_m is the wavelength at which it shines most.
+Jism temperaturasi T¦Температура тела T¦Body temperature T
+Jism eng kuchli nurlaydigan to‘lqin λ_m¦Длина волны максимума излучения λ_m¦Wavelength of strongest radiation λ_m
+Foton energiyasi E¦Энергия фотона E¦Photon energy E
+To‘lqin uzunligi 10^x m¦Длина волны 10^x м¦Wavelength 10^x m
+Jism temperaturasi 10^y K¦Температура тела 10^y К¦Body temperature 10^y K
+gamma nurlar¦гамма-лучи¦gamma rays
+rentgen nurlari¦рентгеновские лучи¦X-rays
+ultrabinafsha nurlar¦ультрафиолетовые лучи¦ultraviolet rays
+ko‘rinadigan yorug‘lik¦видимый свет¦visible light
+infraqizil nurlar¦инфракрасные лучи¦infrared rays
+mikroto‘lqinlar¦микроволны¦microwaves
+radioto‘lqinlar¦радиоволны¦radio waves
+gamma¦гамма¦gamma
+rentgen¦рентген¦X-ray
+UB¦УФ¦UV
+IQ¦ИК¦IR
+mikro¦микро¦micro
+radio¦радио¦radio
+ko‘rinadigan¦видимый¦visible
+ko‘rsatkichni shkala bo‘ylab suring: λ = 10^x¦двигайте указатель по шкале: λ = 10^x¦move the pointer along the scale: λ = 10^x
+yulduzni qizdiring: temperatura 10^y¦нагрейте звезду: температура 10^y¦heat the star: temperature 10^y
+Stansiya qidirish¦Найти станцию¦Find a station
+Uchta stansiya 600, 900 va 1200 kHz da ishlaydi. Qabul qilgich konturi: L = 0,2 mH, aslligi 50. Signal kuchi masofaga teskari proporsional. To‘lqin sekinlashtirib ko‘rsatilgan.¦Три станции работают на 600, 900 и 1200 кГц. Контур приёмника: L = 0,2 мГн, добротность 50. Сила сигнала обратно пропорциональна расстоянию. Волна показана замедленно.¦Three stations work at 600, 900 and 1200 kHz. The receiver circuit has L = 0.2 mH and a quality factor of 50. The signal falls off inversely with distance. The wave is shown in slow motion.
+Kontur sig‘imi C¦Ёмкость контура C¦Capacitance of the circuit C
+To‘lqin uzunligi λ¦Длина волны λ¦Wavelength λ
+Qabul qilingan signal kuchi¦Сила принятого сигнала¦Strength of the received signal
+Ovoz balandligi¦Громкость звука¦Sound volume
+Modulyatsiya chuqurligi m¦Глубина модуляции m¦Modulation depth m
+Modulyatsiya m¦Модуляция m¦Modulation m
+Qabul chastotasi ν¦Частота приёма ν¦Receiving frequency ν
+Masofa¦Расстояние¦Distance
+musiqa¦музыка¦music
+yangiliklar¦новости¦news
+sport¦спорт¦sports
+jimjit: modulyatsiya yo‘q¦тишина: нет модуляции¦silence: no modulation
+shovqin: stansiya topilmadi¦шум: станция не найдена¦noise: no station found
+radio dastagini burang: chastota ν¦крутите ручку радио: частота ν¦turn the radio knob: frequency ν
+Yoqilgan asboblar n¦Включено приборов n¦Appliances on n
+Uzatish kuchlanishi U¦Напряжение линии U¦Line voltage U
+Stansiya quvvati P¦Мощность станции P¦Station power P
+Induktiv qarshilik¦Индуктивное сопротивление¦Inductive reactance
+Sig‘im qarshiligi¦Ёмкостное сопротивление¦Capacitive reactance

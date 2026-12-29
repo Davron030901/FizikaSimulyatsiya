@@ -1371,5 +1371,575 @@ Avtomobilning o't oldirish g'altagi shu uchqundan foydalanadi: 12 V li zanjir uz
         },
       },
     },
+    {
+      code: '11.36',
+      slug: 'zaryadning-saqlanish-qonuni',
+      order: 36,
+      titleUz: 'Elektr zaryadining saqlanish qonuni',
+      titleEn: 'Conservation of Electric Charge',
+      difficulty: 'OSON',
+      summary: "Zaryadlangan sharni ikkinchisiga tekkizing: zaryad ular orasida qayta bo'linadi, lekin yig'indisi bir elektronga ham o'zgarmaydi.",
+      keywords: ['zaryad saqlanishi', 'elektr zaryad', 'elektron', 'metall shar', 'yopiq sistema', 'conservation of electric charge'],
+      theory: `Elektr zaryadi yo'qdan paydo bo'lmaydi va yo'qolib ketmaydi. Jismni ishqalaganda ham, tekkizganda ham elektronlar faqat **bir jismdan ikkinchisiga o'tadi**. Shuning uchun yopiq sistemadagi zaryadlarning algebraik yig'indisi o'zgarmaydi. Bu tabiatning eng aniq bajariladigan qonunlaridan biri.
+
+Ikkita **bir xil** metall shar tekkanda umumiy zaryad teng bo'linadi: +12 nC va −4 nC bo'lsa, har birida +4 nC qoladi. Manfiy zaryad musbat zaryadning bir qismini «so'ndiradi», lekin yig'indi baribir +8 nC.
+
+Sharlar har xil bo'lsa, zaryad radiuslarga proporsional taqsimlanadi, chunki tekkanda ularning potensiali tenglashadi.
+
+### Hayotiy misol
+Avtomobildan tushib eshikka qo'l tekkizganda chertki yegandek bo'lasiz: o'rindiqqa ishqalanib yig'ilgan zaryad qo'lingizdan kuzovga o'tadi. Yonilg'i quyish shoxobchasida sisternani oldin yerga ulashlari ham shundan.`,
+      formulas: [
+        { latex: 'q_1 + q_2 + ... + q_n = const', label: 'Yopiq sistemada zaryad saqlanadi' },
+        { latex: "q_1' = q_2' = \\frac{q_1 + q_2}{2}", label: 'Bir xil sharlar tekkanda' },
+        { latex: 'q = N e', label: 'Zaryad elementar zaryadga karrali' },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: 'q_1 + q_2 + ... + q_n = const',
+        paramA: { key: 'q1', label: 'Chap shar zaryadi q₁', unit: 'nC', min: -20, max: 20, step: 1, value: 12 },
+        paramB: { key: 'q2', label: "O'ng shar zaryadi q₂", unit: 'nC', min: -20, max: 20, step: 1, value: -4 },
+      },
+    },
+    {
+      code: '11.37',
+      slug: 'tok-zichligi',
+      order: 37,
+      titleUz: 'Tok zichligi',
+      titleEn: 'Current Density',
+      difficulty: 'ORTA',
+      summary: 'Sim ichiga kiring: xuddi shu tok ingichka simda elektronlarni tezroq haydaydi va simni qizdiradi.',
+      keywords: ['tok zichligi', 'kesim yuzasi', 'erkin elektron', 'dreyf tezligi', 'mis sim', 'current density'],
+      theory: `**Tok zichligi** — simning bir birlik kesim yuzasidan o'tayotgan tok. Tok kuchi butun simga, tok zichligi esa simning har bir nuqtasiga tegishli kattalik. U vektor bo'lib, musbat zaryadlar harakati tomonga yo'nalgan.
+
+Metallda erkin elektronlar juda ko'p, shuning uchun ular hayratlanarli darajada **sekin** siljiydi: maishiy simda sekundiga millimetrning o'ndan bir qismicha. Lampochka esa darhol yonadi, chunki maydon simda deyarli yorug'lik tezligida tarqaladi va hamma elektronlar birdaniga qo'zg'aladi.
+
+Bir xil tokda sim kesimi ikki marta kichik bo'lsa, tok zichligi va elektronlar tezligi ikki marta ortadi, sim ham kuchliroq qiziydi.
+
+### Hayotiy misol
+Elektrik xonadonda simni aynan shu bo'yicha tanlaydi: mis uchun 6–10 A/mm² dan oshirmaydi. Konditsionerga ingichka sim tortilsa, devor ichida qizib, yong'inga olib kelishi mumkin.`,
+      formulas: [
+        { latex: 'j = \\frac{I}{S}', label: 'Tok zichligi' },
+        { latex: 'j = e n v', label: 'Elektronlar tezligi orqali' },
+        { latex: '\\vec{j} = \\sigma \\vec{E}', label: 'Om qonunining differensial shakli' },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: 'j = \\frac{I}{S}',
+        paramA: { key: 'I', label: 'Tok kuchi I', unit: 'A', min: 0, max: 20, step: 0.5, value: 5 },
+        paramB: { key: 'S', label: 'Kesim yuzasi S', unit: 'mm²', min: 0.5, max: 10, step: 0.5, value: 2.5 },
+      },
+    },
+    {
+      code: '11.38',
+      slug: 'solishtirma-qarshilik',
+      order: 38,
+      titleUz: 'Solishtirma qarshilik',
+      titleEn: 'Resistivity',
+      difficulty: 'OSON',
+      summary: "Kontaktni sim bo'ylab suring: sim uzaysa, qarshilik ortadi va lampochka xiralashadi. Mis simda esa buni deyarli sezmaysiz.",
+      keywords: ['solishtirma qarshilik', 'sim qarshiligi', 'uzunlik', 'kesim', 'nixrom', 'mis', 'reostat', 'resistivity'],
+      theory: `Simning qarshiligi uch narsaga bog'liq: uzunligiga, kesimiga va **nimadan yasalganiga**. Uzun simda elektron ko'proq to'qnashadi, yo'g'on simda esa bir vaqtning o'zida ko'proq elektron o'tadi.
+
+**Solishtirma qarshilik** ρ — uzunligi 1 m, kesimi 1 mm² bo'lgan simning qarshiligi. Misniki 0,017 Ω·mm²/m, temirniki 0,1, nixromniki 1,1. Demak, bir xil o'lchamda nixrom sim misdan 64 marta ko'p qarshilik ko'rsatadi.
+
+Shu sababli elektr simlari misdan, isitgich spirallari esa nixromdan yasaladi: birinchisida issiqlik kerak emas, ikkinchisida aynan shu kerak.
+
+### Hayotiy misol
+Uzun uzaytirgich orqali ulangan dazmol yaxshi qizimasa, aybdor — uzun va ingichka simning qarshiligi. Uni g'altakka o'ralgan holda ishlatsangiz, sim qizib ham ketadi.`,
+      formulas: [
+        { latex: 'R = \\rho \\frac{l}{S}', label: 'Sim qarshiligi' },
+        { latex: '\\rho = \\frac{R S}{l}', label: 'Solishtirma qarshilik' },
+        { latex: 'I = \\frac{U}{R}', label: 'Zanjirdagi tok' },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: 'R = \\rho \\frac{l}{S}',
+        paramA: { key: 'l', label: 'Sim uzunligi l', unit: 'm', min: 0.5, max: 10, step: 0.1, value: 4 },
+        paramB: { key: 'n', label: 'Sim: 1 — mis, 2 — alyuminiy, 3 — temir, 4 — nixrom, 5 — grafit', unit: '', min: 1, max: 5, step: 1, value: 4 },
+      },
+    },
+    {
+      code: '11.39',
+      slug: 'aralash-ulash',
+      order: 39,
+      titleUz: 'Aralash ulash',
+      titleEn: 'Series-Parallel Circuit',
+      difficulty: 'ORTA',
+      summary: "Bitta lampochka ketma-ket, ikkitasi parallel. Birining qarshiligini o'zgartirsangiz, uchalasining yorug'ligi ham o'zgaradi.",
+      keywords: ['aralash ulash', 'ketma-ket', 'parallel', 'umumiy qarshilik', 'elektr zanjir', 'lampochka', 'series-parallel circuit'],
+      theory: `Haqiqiy sxemalarda ketma-ket va parallel ulanishlar deyarli doim birga uchraydi. Bunday **aralash ulash** qismlarga bo'lib hisoblanadi: avval parallel guruhning qarshiligi topiladi, so'ng u ketma-ket qarshilikka qo'shiladi.
+
+Tarmoqlanmagan qismda to'liq tok oqadi, tugunda esa u ikkiga bo'linadi. Tok **qarshiligi kichik** tarmoqni ko'proq tanlaydi. Parallel tarmoqlarda kuchlanish bir xil.
+
+R₂ ni kamaytirsangiz, umumiy qarshilik kamayadi va umumiy tok ortadi. R₁ da kuchlanish ko'payadi, parallel guruhga esa kamroq qoladi: shuning uchun birinchi lampochka yorqinlashadi, uchinchisi xiralashadi.
+
+### Hayotiy misol
+Uyda ham shunday: kuchli isitgich yoqilganda chiroq biroz xiralashadi. Tarmoq simlari R₁ rolini o'ynaydi va qo'shimcha tok ularda kuchlanishning bir qismini «yeb qo'yadi».`,
+      formulas: [
+        { latex: 'R = R_1 + \\frac{R_2 R_3}{R_2 + R_3}', label: 'Umumiy qarshilik' },
+        { latex: 'I_1 = I_2 + I_3', label: "Tok tugunda bo'linadi" },
+        { latex: 'U = U_1 + U_{23}', label: "Kuchlanishlar yig'indisi" },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: 'R = R_1 + \\frac{R_2 R_3}{R_2 + R_3}',
+        paramA: { key: 'R2', label: 'Qarshilik R₂', unit: 'Ω', min: 1, max: 30, step: 1, value: 6 },
+        paramB: { key: 'R3', label: 'Qarshilik R₃', unit: 'Ω', min: 1, max: 30, step: 1, value: 30 },
+      },
+    },
+    {
+      code: '11.40',
+      slug: 'qisqa-tutashuv',
+      order: 40,
+      titleUz: 'Qisqa tutashuv',
+      titleEn: 'Short Circuit',
+      difficulty: 'OSON',
+      summary: 'Metall kalitni ikki simga tashlang: tok yuzlab amperga sakraydi va saqlagich bir zumda kuyib, uyni qutqaradi.',
+      keywords: ['qisqa tutashuv', 'saqlagich', 'avtomat', 'ortiqcha yuklama', 'elektr xavfsizligi', 'rozetka', 'short circuit'],
+      theory: `Ikki sim yuksiz, to'g'ridan-to'g'ri ulansa, **qisqa tutashuv** bo'ladi. Zanjirda faqat simlarning kichik qarshiligi qoladi, shuning uchun tok o'nlab va yuzlab marta ortadi. Simda ajraladigan issiqlik tokning kvadratiga proporsional: sim bir necha soniyada qizib yonadi.
+
+Bundan **saqlagich** himoya qiladi. Eski saqlagichda ingichka simcha erib uziladi, zamonaviy avtomatda esa elektromagnit yoki bimetall plastina zanjirni uzadi.
+
+Tok tutashuvsiz ham ortib ketishi mumkin. Har biri 1 kW li beshta asbob 23 A tok oladi, 16 A li avtomat esa bunga chidamaydi: bu **ortiqcha yuklama**.
+
+### Hayotiy misol
+Avtomat tez-tez uzilsa, uni kuchliroq bilan almashtirmang va «simcha» tiqmang: u simlarni himoya qilyapti. Ko'p yong'inlar aynan shunday «ta'mirlangan» uylarda chiqadi.`,
+      formulas: [
+        { latex: 'I_q = \\frac{\\varepsilon}{r}', label: 'Qisqa tutashuv toki' },
+        { latex: 'I = \\frac{P}{U}', label: 'Asboblar talab qiladigan tok' },
+        { latex: 'Q = I^2 r t', label: 'Simda ajraladigan issiqlik' },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: 'I_q = \\frac{\\varepsilon}{r}',
+        paramA: { key: 'n', label: 'Yoqilgan asboblar n', unit: '', min: 0, max: 6, step: 1, value: 2 },
+        paramB: { key: 's', label: 'Holat: 0 — sozlik, 1 — tutashuv', unit: '', min: 0, max: 1, step: 1, value: 0 },
+      },
+    },
+    {
+      code: '11.41',
+      slug: 'metallar-qarshiligi-otaotkazuvchanlik',
+      order: 41,
+      titleUz: "Metallar qarshiligi. O'ta o'tkazuvchanlik",
+      titleEn: 'Resistance of Metals and Superconductivity',
+      difficulty: 'ORTA',
+      summary: "Metallni suyuq geliygacha soviting: qo'rg'oshinning qarshiligi birdan nolga tushadi va magnit uning ustida muallaq qoladi.",
+      keywords: ["o'ta o'tkazuvchanlik", 'metall qarshiligi', 'kritik temperatura', 'meysner effekti', 'suyuq geliy', 'levitatsiya', 'resistance of metals and superconductivity'],
+      theory: `Metallda tokni erkin elektronlar tashiydi, qarshilikni esa panjara ionlarining tebranishi yaratadi. Metall qizisa, ionlar kuchliroq tebranadi, elektron ko'proq to'qnashadi va **qarshilik ortadi**: har 1 °C da taxminan 0,4 %. Sovitilsa, aksincha, kamayadi.
+
+1911-yilda gollandiyalik Kamerling-Onnes simobni 4,2 K gacha sovitib, kutilmagan hodisani ko'rdi: qarshilik kamaymadi, balki **butunlay yo'qoldi**. Bu **o'ta o'tkazuvchanlik**. Uning boshlanish temperaturasi kritik temperatura deyiladi: qo'rg'oshinda 7,2 K, niobiyda 9,25 K. Misda esa u kuzatilmagan.
+
+O'ta o'tkazgich magnit maydonini o'z ichidan siqib chiqaradi (**Meysner effekti**), shuning uchun magnit uning ustida suzib turadi.
+
+### Hayotiy misol
+Kasalxonadagi MRT apparatining ichida aynan shunday g'altak bor: suyuq geliyda sovitilgan simda tok yillab manbasiz aylanib yuradi. Yaponiyaning maglev poyezdi ham shunday g'altaklar yordamida yo'l ustida ko'tarilib uchadi.`,
+      formulas: [
+        { latex: 'R = R_0 (1 + \\alpha t)', label: "Qarshilikning temperaturaga bog'liqligi" },
+        { latex: '\\rho = \\rho_0 (1 + \\alpha t)', label: 'Solishtirma qarshilik uchun' },
+        { latex: 'T < T_k: R = 0', label: "O'ta o'tkazuvchan holat" },
+      ],
+      sim: {
+        demoType: 'particles',
+        accent: ACCENT,
+        formula: 'R = R_0 (1 + \\alpha t)',
+        paramA: { key: 'T', label: 'Temperatura T', unit: 'K', min: 2, max: 600, step: 0.1, value: 293 },
+        paramB: { key: 'n', label: "Metall: 1 — mis, 2 — qo'rg'oshin, 3 — simob, 4 — niobiy", unit: '', min: 1, max: 4, step: 1, value: 2 },
+      },
+    },
+    {
+      code: '11.42',
+      slug: 'gazlarda-tok-razryad',
+      order: 42,
+      titleUz: 'Gazlarda elektr toki. Razryad',
+      titleEn: 'Current in Gases: Discharge',
+      difficulty: 'QIYIN',
+      summary: "Naydagi havoni so'rib oling: uchqun o'rniga butun nay binafsha rangda yorishadi. Bosimni qaytarsangiz, chaqmoq chaqnaydi.",
+      keywords: ['gaz razryadi', 'ionlanish', 'uchqun', 'chaqmoq', 'miltillama razryad', 'neon lampa', 'plazma', 'current in gases: discharge'],
+      theory: `Oddiy havo tokni o'tkazmaydi: unda erkin zaryadlar deyarli yo'q. Kuchli maydonda esa tasodifiy elektron tezlashib, molekulaga uriladi va undan yangi elektron urib chiqaradi. Bu **zarba bilan ionlash**. Elektronlar qor ko'chkisidek ko'payadi va gaz birdan o'tkazgichga aylanadi: **razryad** boshlanadi.
+
+Buning uchun elektron ikki to'qnashuv orasida yetarli energiya olishi kerak. Zich gazda yo'li qisqa, shuning uchun yuqori kuchlanish kerak: 1 cm havoga taxminan 30 kV. Bosim kamaysa, teshilish oson bo'ladi, lekin juda siyrak gazda to'qnashadigan molekula ham qolmaydi.
+
+Siyrak gazda **miltillama razryad** hosil bo'ladi va butun nay nurlanadi, atmosfera bosimida esa **uchqun** sakraydi. Payvandlashda ishlatiladigan yoy razryadi ham shu oiladan.
+
+### Hayotiy misol
+Momaqaldiroq paytidagi chaqmoq — kilometrli uchqun: undagi havo 30 000 °C gacha qizib kengayadi va gumburlagan tovushni eshitamiz. Do'kon peshtoqidagi neon yozuv esa siyrak gazning sokin nuri.`,
+      formulas: [
+        { latex: 'U_t = f(p d)', label: 'Pashen qonuni' },
+        { latex: 'E = \\frac{U}{d}', label: 'Elektrodlar orasidagi maydon' },
+        { latex: 'e E \\lambda \\ge W_i', label: 'Zarba bilan ionlash sharti' },
+      ],
+      sim: {
+        demoType: 'particles',
+        accent: ACCENT,
+        formula: 'U_t = f(p d)',
+        paramA: { key: 'U', label: 'Kuchlanish U', unit: 'kV', min: 0, max: 30, step: 0.5, value: 5 },
+        paramB: { key: 'x', label: 'Gaz bosimi 10^x Pa', unit: '', min: 0, max: 5, step: 0.1, value: 5 },
+      },
+    },
+    {
+      code: '11.43',
+      slug: 'termoelektron-emissiya',
+      order: 43,
+      titleUz: 'Termoelektron emissiya',
+      titleEn: 'Thermionic Emission',
+      difficulty: 'QIYIN',
+      summary: "Volfram tolani qizdiring: elektronlar undan «bug'lanib» chiqadi. Anodga kuchlanish bersangiz, vakuum orqali tok oqadi.",
+      keywords: ['termoelektron emissiya', 'vakuumli diod', 'katod', 'anod', 'chiqish ishi', "to'yinish toki", 'elektron lampa', 'thermionic emission'],
+      theory: `Metalldagi erkin elektronlar uni osonlikcha tark eta olmaydi: buning uchun **chiqish ishi**ni bajarish kerak. Metall qizdirilganda ayrim elektronlar yetarli energiya oladi va sirtdan uchib chiqadi. Bu hodisa **termoelektron emissiya**, u suyuqlikning bug'lanishiga juda o'xshaydi.
+
+Vakuumli diodda qizigan katod atrofida elektronlar buluti hosil bo'ladi. Anodga musbat kuchlanish berilsa, ular anodga uchadi. Kuchlanish oshgani sari tok ortadi va oxiri **to'yinadi**: katod chiqargan hamma elektron anodga yetib boradi. Endi tokni faqat katodni qizdirib oshirish mumkin.
+
+To'yinish toki temperaturaga juda sezgir: 2000 K dan 2500 K ga o'tganda u 200 martadan ko'proq ortadi.
+
+### Hayotiy misol
+Rentgen trubkasida ham, eski televizor kineskopida ham elektronlar manbai — aynan shunday qizigan tola. Tish suratini oldirganingizda ham uning ishini ko'rasiz.`,
+      formulas: [
+        { latex: 'j = A T^2 e^{-W/kT}', label: "Richardson qonuni: to'yinish toki" },
+        { latex: 'I \\sim U^{3/2}', label: 'Kichik kuchlanishda («uch ikkidan» qonuni)' },
+        { latex: '\\frac{m v^2}{2} = e U', label: 'Elektronning anoddagi energiyasi' },
+      ],
+      sim: {
+        demoType: 'particles',
+        accent: ACCENT,
+        formula: 'j = A T^2 e^{-W/kT}',
+        paramA: { key: 'T', label: 'Katod temperaturasi T', unit: 'K', min: 1200, max: 2800, step: 10, value: 2000 },
+        paramB: { key: 'U', label: 'Anod kuchlanishi U', unit: 'V', min: 0, max: 200, step: 1, value: 60 },
+      },
+    },
+    {
+      code: '11.44',
+      slug: 'magnit-oqim',
+      order: 44,
+      titleUz: 'Magnit oqim',
+      titleEn: 'Magnetic Flux',
+      difficulty: 'OSON',
+      summary: "Ramkani maydonda aylantiring va undan nechta chiziq o'tayotganini sanang: magnit oqim aynan shuni o'lchaydi.",
+      keywords: ['magnit oqim', 'veber', 'ramka', 'normal', 'magnit induksiya', 'kuch chiziqlari', 'magnetic flux'],
+      theory: `**Magnit oqim** yuzadan qancha maydon chizig'i o'tayotganini ko'rsatadi. U uch narsaga bog'liq: maydon induksiyasi B, ramka yuzasi S va ramkaning burilishi. Birligi — veber: 1 Wb = 1 T·m².
+
+Burchak ramkaning o'zidan emas, unga tik chiziqdan — **normaldan** o'lchanadi. Maydon ramkaga tik kirsa, α = 0 va oqim eng katta: BS. Ramka maydonga parallel bo'lsa, α = 90° va birorta chiziq uni kesib o'tmaydi: oqim nol. 90° dan keyin chiziqlar teskari tomondan kiradi va oqim manfiy bo'ladi.
+
+Oqimning o'zi tok hosil qilmaydi, uning **o'zgarishi** hosil qiladi. Generatorda ramka aylanganda burchak uzluksiz o'zgaradi va shu tufayli kuchlanish paydo bo'ladi.
+
+### Hayotiy misol
+Telefonni simsiz quvvatlagichga noto'g'ri qo'ysangiz, sekin quvvatlanadi: g'altagidan o'tayotgan oqim kamaygan bo'ladi. Quyosh paneliga nur qiyshiq tushganda ham hisob xuddi shu kosinus bilan yuradi.`,
+      formulas: [
+        { latex: '\\Phi = B S \\cos \\alpha', label: 'Magnit oqim' },
+        { latex: '\\varepsilon = -\\frac{\\Delta \\Phi}{\\Delta t}', label: "Oqim o'zgarsa, EYuK paydo bo'ladi" },
+        { latex: '\\Phi_{max} = B S', label: "Ramka maydonga tik bo'lganda" },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: '\\Phi = B S \\cos \\alpha',
+        paramA: { key: 'a', label: 'Normal va maydon orasidagi burchak α', unit: '°', min: 0, max: 180, step: 1, value: 60 },
+        paramB: { key: 'B', label: 'Magnit induksiya B', unit: 'T', min: 0, max: 2, step: 0.05, value: 1 },
+      },
+    },
+    {
+      code: '11.45',
+      slug: 'dia-para-ferromagnitlar',
+      order: 45,
+      titleUz: 'Dia-, para- va ferromagnitlar',
+      titleEn: 'Dia-, Para- and Ferromagnets',
+      difficulty: 'QIYIN',
+      summary: "Vismut magnitdan qochadi, alyuminiy zo'rg'a tortiladi, temir esa yopishib qoladi. Temirni 770 °C ga qizdiring va u ham magnitni «unutadi».",
+      keywords: ['diamagnetik', 'paramagnetik', 'ferromagnetik', 'domen', 'kyuri nuqtasi', 'magnit singdiruvchanlik', 'temir', 'dia-, para- and ferromagnets'],
+      theory: `Har qanday modda magnit maydoniga javob beradi, faqat har biri o'zicha. **Diamagnetiklar** (vismut, mis, suv) maydonni biroz susaytiradi va undan itariladi: μ birdan ozgina kichik. **Paramagnetiklar** (alyuminiy, kislorod) uni sal kuchaytiradi va kuchsiz tortiladi.
+
+**Ferromagnetiklar** — temir, nikel, kobalt — maydonni yuzlab va minglab marta kuchaytiradi. Ularning ichida **domenlar** bor: atomlarning magnit momentlari bir tomonga qaragan mayda sohalar. Maydon domenlarni buradi va birlashtiradi, hammasi buralib bo'lgach, modda to'yinadi.
+
+Issiqlik harakati bu tartibni buzadi. **Kyuri nuqtasida** (temir uchun 770 °C) domenlar yo'qoladi va ferromagnetik oddiy paramagnetikka aylanadi.
+
+### Hayotiy misol
+Elektr guruch qozonining o'zi o'chishi shu hodisaga asoslangan: suv bug'lanib tugagach, qozon tagi 100 °C dan oshadi, kichik ferrit magnit o'z Kyuri nuqtasidan o'tib, tortishni to'xtatadi va kalit uziladi.`,
+      formulas: [
+        { latex: 'B = \\mu \\mu_0 H', label: 'Modda ichidagi maydon' },
+        { latex: '\\mu = 1 + \\chi', label: 'Magnit singdiruvchanlik' },
+        { latex: 'T > T_K: \\mu \\approx 1', label: 'Kyuri nuqtasidan yuqorida' },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: 'B = \\mu \\mu_0 H',
+        paramA: { key: 'H', label: 'Magnit maydon kuchlanganligi H', unit: 'kA/m', min: 0, max: 50, step: 1, value: 20 },
+        paramB: { key: 'n', label: 'Modda: 1 — vismut, 2 — mis, 3 — alyuminiy, 4 — temir', unit: '', min: 1, max: 4, step: 1, value: 3 },
+      },
+    },
+    {
+      code: '11.46',
+      slug: 'lens-qoidasi',
+      order: 46,
+      titleUz: 'Lens qoidasi',
+      titleEn: "Lenz's Law",
+      difficulty: 'ORTA',
+      summary: 'Magnitni mis nayga tashlang: u devorga tegmasa ham sekin suzib tushadi. Uyurma toklar har harakatga qarshi chiqadi.',
+      keywords: ['lens qoidasi', 'uyurma toklar', 'mis nay', 'induksiya toki', 'tormozlanish', 'magnit', "lenz's law"],
+      theory: `**Lens qoidasi**: induksiya toki doim shunday yo'naladiki, uning magnit maydoni o'zini paydo qilgan sababga **qarshilik ko'rsatadi**. Magnit yaqinlashsa, tok uni itaradi, uzoqlashsa, orqasidan tortadi.
+
+Mis nayga tushayotgan magnit ostida oqim ortadi, ustida esa kamayadi. Devorda ikki halqa **uyurma tok** hosil bo'ladi: pastkisi magnitni itaradi, yuqorigisi tortib turadi. Tezlik qancha katta bo'lsa, toklar shuncha kuchli. Tez orada ularning kuchi og'irlikka tenglashadi va magnit o'zgarmas tezlikda tushadi.
+
+Bu energiyaning saqlanish qonunidan kelib chiqadi. Tok harakatga yordam berganda edi, magnit o'zi tezlashib, yo'qdan energiya olardi. Aslida potensial energiya nayda **issiqlikka** aylanadi. Plastikda tok bo'lmaydi va magnit erkin tushadi.
+
+### Hayotiy misol
+Tez poyezdlar va attraksionlarda aynan shunday tormoz ishlaydi: hech narsa ishqalanmaydi va yeyilmaydi.`,
+      formulas: [
+        { latex: '\\varepsilon = -\\frac{\\Delta \\Phi}{\\Delta t}', label: 'Minus ishorasi — Lens qoidasi' },
+        { latex: 'm g = k v', label: "Tushish tezligi o'zgarmay qolganda" },
+        { latex: 'm g h = \\frac{m v^2}{2} + Q', label: 'Energiya issiqlikka aylanadi' },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: '\\varepsilon = -\\frac{\\Delta \\Phi}{\\Delta t}',
+        paramA: { key: 'w', label: 'Nay devori qalinligi w', unit: 'mm', min: 0.5, max: 5, step: 0.5, value: 1 },
+        paramB: { key: 'n', label: 'Nay: 1 — plastik, 2 — alyuminiy, 3 — mis', unit: '', min: 1, max: 3, step: 1, value: 3 },
+      },
+    },
+    {
+      code: '11.47',
+      slug: 'induktivlik',
+      order: 47,
+      titleUz: 'Induktivlik va magnit maydon energiyasi',
+      titleEn: 'Inductance and Magnetic Energy',
+      difficulty: 'ORTA',
+      summary: "G'altakka po'lat o'zak suring: o'ramlar ham, tok ham o'sha, lekin induktivlik va maydon energiyasi 200 marta ortadi.",
+      keywords: ['induktivlik', 'genri', "g'altak", "o'zak", 'magnit maydon energiyasi', 'solenoid', 'inductance and magnetic energy'],
+      theory: `G'altakdan tok o'tganda uning ichida magnit maydon paydo bo'ladi. Shu maydonning oqimi tokka proporsional: Φ = LI. Proporsionallik koeffitsiyenti **induktivlik** deyiladi va genrida o'lchanadi. U tokka emas, g'altakning tuzilishiga bog'liq: o'ramlar sonining **kvadratiga**, kesimiga, uzunligiga va o'zagiga.
+
+Po'lat o'zak maydonni yuzlab marta kuchaytiradi, shuning uchun induktivlik ham shuncha ortadi.
+
+Tokni oshirish uchun batareya maydonni «qurib» chiqishi kerak. Sarflangan ish yo'qolmaydi, u **magnit maydon energiyasi** bo'lib saqlanadi: W = LI²/2. Formula kinetik energiyaga juda o'xshaydi, induktivlik bu yerda massa rolini o'ynaydi.
+
+### Hayotiy misol
+Zanjir uzilganda bu energiya bir zumda qaytadi. Avtomobilning o't oldirish g'altagi aynan shunday ishlaydi: 12 V li akkumulyator tufayli minglab voltli uchqun paydo bo'lib, benzinni yondiradi.`,
+      formulas: [
+        { latex: 'W = \\frac{L I^2}{2}', label: 'Magnit maydon energiyasi' },
+        { latex: 'L = \\mu \\mu_0 \\frac{N^2 S}{l}', label: 'Solenoid induktivligi' },
+        { latex: '\\Phi = L I', label: 'Oqim tokka proporsional' },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: 'W = \\frac{L I^2}{2}',
+        paramA: { key: 'N', label: "O'ramlar soni N", unit: '', min: 50, max: 1000, step: 10, value: 300 },
+        paramB: { key: 'I', label: 'Tok kuchi I', unit: 'A', min: 0, max: 5, step: 0.1, value: 2 },
+      },
+    },
+    {
+      code: '11.48',
+      slug: 'aktiv-induktiv-sigim-qarshilik',
+      order: 48,
+      titleUz: "Aktiv, induktiv va sig'im qarshilik",
+      titleEn: 'Resistance and Reactance',
+      difficulty: 'ORTA',
+      summary: "Uch lampochka bitta generatorda. Chastotani oshirsangiz, g'altakli lampochka o'chadi, kondensatorlisi yonadi, rezistorlisi esa parvo qilmaydi.",
+      keywords: ['aktiv qarshilik', 'induktiv qarshilik', "sig'im qarshiligi", "o'zgaruvchan tok", 'chastota', 'faza', 'resistance and reactance'],
+      theory: `O'zgaruvchan tokka uch xil element uch xil qarshilik ko'rsatadi. **Aktiv qarshilik** R energiyani issiqlikka aylantiradi va chastotaga bog'liq emas. Undagi tok kuchlanish bilan bir fazada.
+
+G'altakda o'zgarayotgan tok o'ziga qarshi EYuK hosil qiladi. Chastota ortgani sari bu qarshilik kuchayadi: X_L = 2πνL. Tok kuchlanishdan **chorak davr orqada** qoladi.
+
+Kondensator orqali zaryad o'tmaydi, lekin u uzluksiz zaryadlanib-razryadlanib turadi. Chastota ortsa, u tez-tez qayta zaryadlanadi va tok ko'payadi: X_C kamayadi. Bu yerda tok kuchlanishdan **chorak davr oldinda**. G'altak ham, kondensator ham o'rtacha energiya yutmaydi: olganini qaytarib beradi.
+
+### Hayotiy misol
+Akustik kolonkada baland tovushlar karnayi kondensator orqali, past tovushlarniki esa g'altak orqali ulanadi: har biri «o'z» chastotasini oladi.`,
+      formulas: [
+        { latex: 'X_L = 2 \\pi \\nu L', label: 'Induktiv qarshilik' },
+        { latex: 'X_C = \\frac{1}{2 \\pi \\nu C}', label: "Sig'im qarshiligi" },
+        { latex: 'I = \\frac{U}{X}', label: 'Tarmoqdagi tok' },
+      ],
+      sim: {
+        demoType: 'wave',
+        accent: ACCENT,
+        formula: 'X_L = 2 \\pi \\nu L',
+        paramA: { key: 'f', label: 'Chastota ν', unit: 'Hz', min: 10, max: 500, step: 5, value: 50 },
+        paramB: { key: 'C', label: "Sig'im C", unit: 'μF', min: 1, max: 100, step: 1, value: 10 },
+      },
+    },
+    {
+      code: '11.49',
+      slug: 'tola-qarshilik-impedans',
+      order: 49,
+      titleUz: "To'la qarshilik (impedans)",
+      titleEn: 'Impedance',
+      difficulty: 'QIYIN',
+      summary: "Uch strelkani o'zingiz torting: R yon tomonga, X_L yuqoriga, X_C pastga. Ular birga to'la qarshilikni chizadi.",
+      keywords: ['impedans', "to'la qarshilik", 'vektor diagramma', 'faza siljishi', 'rezonans', "o'zgaruvchan tok", 'impedance'],
+      theory: `Rezistor, g'altak va kondensator ketma-ket ulansa, ulardan bir xil tok o'tadi, lekin kuchlanishlar eng katta qiymatiga **turli paytda** yetadi. Shuning uchun qarshiliklarni oddiy qo'shib bo'lmaydi: 40 + 80 emas.
+
+Ularni **vektorlardek** qo'shamiz. R gorizontal, X_L yuqoriga, X_C pastga yo'naladi. X_L va X_C bir-birini qisman yo'q qiladi, qolgani R bilan to'g'ri burchak hosil qiladi. Gipotenuza — **to'la qarshilik** Z. Uning og'ish burchagi φ tok kuchlanishdan qancha orqada qolishini ko'rsatadi.
+
+X_L = X_C bo'lsa, ular bir-birini to'liq yo'qotadi, Z = R bo'lib qoladi va tok eng katta bo'ladi. Bu **kuchlanishlar rezonansi**.
+
+### Hayotiy misol
+Zavod motorlarida φ katta bo'ladi: tok oqadi-yu, foydali ish kam. Elektrchilar kondensator ulab, cos φ ni birga yaqinlashtiradi va elektr uchun kamroq to'laydi. Quloqchinda yozilgan 32 Ω ham aynan impedansdir.`,
+      formulas: [
+        { latex: 'Z = \\sqrt{R^2 + (X_L - X_C)^2}', label: "To'la qarshilik" },
+        { latex: '\\tan \\varphi = \\frac{X_L - X_C}{R}', label: 'Faza siljishi' },
+        { latex: 'P = I U \\cos \\varphi', label: 'Aktiv quvvat' },
+      ],
+      sim: {
+        demoType: 'wave',
+        accent: ACCENT,
+        formula: 'Z = \\sqrt{R^2 + (X_L - X_C)^2}',
+        paramA: { key: 'R', label: 'Aktiv qarshilik R', unit: 'Ω', min: 5, max: 100, step: 1, value: 40 },
+        paramB: { key: 'XL', label: 'Induktiv qarshilik X_L', unit: 'Ω', min: 0, max: 100, step: 1, value: 80 },
+      },
+    },
+    {
+      code: '11.50',
+      slug: 'elektr-energiyasini-uzatish',
+      order: 50,
+      titleUz: 'Elektr energiyasini uzatish',
+      titleEn: 'Power Transmission',
+      difficulty: 'ORTA',
+      summary: "Shaharga 100 MW yuboring. 35 kV da simlar cho'g'lanadi va chiroqlar o'chadi, 220 kV da esa deyarli hammasi yetib boradi.",
+      keywords: ['elektr uzatish liniyasi', 'yuqori kuchlanish', "energiya yo'qotilishi", 'transformator', 'elektr stansiya', 'power transmission'],
+      theory: `Elektr stansiya odatda shahardan yuzlab kilometr uzoqda. Simlarning qarshiligi kichik bo'lsa ham, shuncha masofada sezilarli bo'ladi va energiyaning bir qismi havoni isitishga ketadi.
+
+Yo'qotilgan quvvat **tokning kvadratiga** proporsional: ΔP = I²R. Bir xil quvvatni kichik tok bilan yuborish uchun esa kuchlanishni oshirish kerak: P = UI. Kuchlanish 10 marta oshirilsa, tok 10 marta, yo'qotish esa **100 marta** kamayadi.
+
+Shuning uchun stansiyada kuchlanish transformator bilan 110–500 kV gacha ko'tariladi, shahar yaqinida esa bosqichma-bosqich 220 V gacha tushiriladi. Transformator o'zgaruvchan tokda ishlaydi va dunyo o'zgaruvchan tokni tanlaganining asosiy sababi ham shu.
+
+### Hayotiy misol
+Yo'l bo'yidagi ustunlardagi shisha yoki chinni «likopchalar» — izolyatorlar. Ularni sanasangiz, kuchlanishni taxmin qila olasiz: bittasi taxminan 10–15 kV ga to'g'ri keladi.`,
+      formulas: [
+        { latex: '\\frac{\\Delta P}{P} = \\frac{P R}{U^2}', label: "Yo'qotishlar ulushi" },
+        { latex: '\\Delta P = I^2 R', label: "Simlarda yo'qotilgan quvvat" },
+        { latex: 'I = \\frac{P}{U}', label: 'Liniyadagi tok' },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: '\\frac{\\Delta P}{P} = \\frac{P R}{U^2}',
+        paramA: { key: 'U', label: 'Uzatish kuchlanishi U', unit: 'kV', min: 10, max: 500, step: 5, value: 60 },
+        paramB: { key: 'P', label: 'Stansiya quvvati P', unit: 'MW', min: 5, max: 300, step: 5, value: 60 },
+      },
+    },
+    {
+      code: '11.51',
+      slug: 'tebranish-konturi',
+      order: 51,
+      titleUz: 'Tebranish konturi',
+      titleEn: 'LC Circuit',
+      difficulty: 'ORTA',
+      summary: "Energiya kondensatordan g'altakka, g'altakdan kondensatorga sakrab yuradi. Yonidagi prujinali mayatnik xuddi shu raqsni takrorlaydi.",
+      keywords: ['tebranish konturi', 'tomson formulasi', 'kondensator', "g'altak", 'elektromagnit tebranish', 'davr', 'chastota', 'lc circuit'],
+      theory: `Zaryadlangan kondensatorni g'altakka ulasak, u darhol bo'shab qolmaydi. G'altak tokni asta oshirtiradi, kondensator bo'shaganda esa tokni to'xtatmay davom ettiradi va kondensator **teskari ishorada** qayta zaryadlanadi. Keyin hammasi orqaga takrorlanadi: bu **elektromagnit tebranish**.
+
+Energiya ikki xil ko'rinishda bo'ladi: kondensatordagi elektr maydon va g'altakdagi magnit maydon. Biri kamaysa, ikkinchisi ortadi, yig'indisi esa o'zgarmaydi.
+
+Bu prujinali mayatnikning aynan o'zi: zaryad — siljish, tok — tezlik, induktivlik — massa, 1/C esa bikrlik. Davr **Tomson formulasi** bilan topiladi: T = 2π√(LC).
+
+### Hayotiy misol
+Radio dastagini buraganingizda konturning sig'imi o'zgaradi va u faqat bitta stansiya chastotasiga «jo'r» bo'ladi. Metrodagi kontaktsiz karta ham ichidagi konturi bilan o'quvchi qurilmaga javob beradi.`,
+      formulas: [
+        { latex: 'T = 2 \\pi \\sqrt{L C}', label: 'Tomson formulasi' },
+        { latex: '\\frac{q^2}{2C} + \\frac{L I^2}{2} = const', label: 'Energiya saqlanadi' },
+        { latex: 'I_0 = q_0 \\omega', label: 'Eng katta tok' },
+      ],
+      sim: {
+        demoType: 'wave',
+        accent: ACCENT,
+        formula: 'T = 2 \\pi \\sqrt{L C}',
+        paramA: { key: 'L', label: 'Induktivlik L', unit: 'mH', min: 1, max: 250, step: 1, value: 40 },
+        paramB: { key: 'C', label: "Sig'im C", unit: 'μF', min: 1, max: 100, step: 1, value: 10 },
+      },
+    },
+    {
+      code: '11.52',
+      slug: 'sonuvchi-majburiy-elektromagnit-tebranish',
+      order: 52,
+      titleUz: "So'nuvchi va majburiy elektromagnit tebranishlar",
+      titleEn: 'Damped and Driven Electromagnetic Oscillations',
+      difficulty: 'QIYIN',
+      summary: "Qarshilik konturning tebranishini so'ndiradi. Generator ulab, aniq chastotasini topsangiz, lampochka yarq etib yonadi.",
+      keywords: ["so'nuvchi tebranish", 'majburiy tebranish', 'rezonans', 'asllik', 'kontur', 'generator', 'ossillograf', 'damped and driven electromagnetic oscillations'],
+      theory: `Haqiqiy konturda doim qarshilik bor va u har tebranishda energiyaning bir qismini issiqlikka aylantiradi. Tebranish amplitudasi eksponenta bo'yicha kamayadi: bu **so'nuvchi tebranish**. Qarshilik qancha katta bo'lsa, u shuncha tez so'nadi.
+
+Tebranishni davom ettirish uchun energiya berib turish kerak. Konturga generator ulansa, u **majburan** generator chastotasida tebranadi, o'z chastotasida emas.
+
+Generator chastotasi konturning xususiy chastotasiga yaqinlashganda tok keskin ortadi: bu **rezonans**. Qarshilik kichik bo'lsa, rezonans cho'qqisi baland va ingichka bo'ladi. Buni **asllik** Q bilan baholaydilar: u energiya necha tebranishda sezilarli kamayishini ko'rsatadi.
+
+### Hayotiy misol
+Radio qabul qilgich aynan ingichka cho'qqi tufayli yonma-yon stansiyalarni ajratadi. Metall qidirgichda ham kontur ishlaydi: yaqin turgan tanga uning chastotasini siljitadi va asbob chiyillaydi.`,
+      formulas: [
+        { latex: 'u = U_0 e^{-\\frac{R t}{2L}} \\cos \\omega t', label: "So'nuvchi tebranish" },
+        { latex: 'I_0 = \\frac{U_0}{\\sqrt{R^2 + (\\omega L - \\frac{1}{\\omega C})^2}}', label: 'Majburiy tok amplitudasi' },
+        { latex: 'Q = \\frac{1}{R} \\sqrt{\\frac{L}{C}}', label: 'Konturning aslligi' },
+      ],
+      sim: {
+        demoType: 'wave',
+        accent: ACCENT,
+        formula: 'u = U_0 e^{-\\frac{R t}{2L}} \\cos \\omega t',
+        paramA: { key: 'R', label: 'Kontur qarshiligi R', unit: 'Ω', min: 1, max: 200, step: 1, value: 20 },
+        paramB: { key: 'f', label: 'Generator chastotasi ν', unit: 'Hz', min: 50, max: 600, step: 2, value: 200 },
+      },
+    },
+    {
+      code: '11.53',
+      slug: 'elektromagnit-tolqinlar-shkalasi',
+      order: 53,
+      titleUz: "Elektromagnit to'lqinlar shkalasi",
+      titleEn: 'Electromagnetic Spectrum',
+      difficulty: 'OSON',
+      summary: "Gamma nurdan radioto'lqingacha bitta ko'rsatkich bilan yuring. Ko'zimiz bu ulkan shkaladan bor-yo'g'i bir tilimchani ko'radi.",
+      keywords: ["elektromagnit to'lqinlar shkalasi", "radioto'lqin", 'infraqizil', 'ultrabinafsha', 'rentgen', 'gamma', "ko'rinadigan yorug'lik", 'electromagnetic spectrum'],
+      theory: `Radioto'lqin, issiqlik nuri, yorug'lik, rentgen va gamma nurlar — bularning hammasi **bitta hodisa**: vakuumda bir xil tezlikda, 300 000 km/s bilan tarqaladigan elektromagnit to'lqin. Farqi faqat **to'lqin uzunligida**.
+
+Uzunlik kamaygan sari chastota va foton energiyasi ortadi. Radio fotoni juda zaif, u tanamizdan sezilmay o'tadi. Ultrabinafsha foton teridagi molekulani buza oladi, rentgen va gamma esa atomni ionlaydi, shuning uchun ulardan himoyalanish kerak.
+
+Har qanday jism o'zi ham nurlanadi. **Vin qonuni**: jism qancha issiq bo'lsa, nurlanishining cho'qqisi shuncha qisqa to'lqinga siljiydi. Quyosh (5800 K) eng kuchli yashil atrofida, odam tanasi (310 K) esa 9 μm da, ya'ni infraqizil sohada nurlanadi.
+
+### Hayotiy misol
+Kundalik hayotda shkalani to'liq ishlatamiz: Wi-Fi va mikroto'lqinli pech — 12 cm, teplovizor — infraqizil, qalbaki pulni tekshirgich — ultrabinafsha, suyak surati — rentgen.`,
+      formulas: [
+        { latex: '\\nu = \\frac{c}{\\lambda}', label: "Chastota va to'lqin uzunligi" },
+        { latex: 'E = h \\nu', label: 'Foton energiyasi' },
+        { latex: '\\lambda_m = \\frac{b}{T}', label: 'Vin qonuni' },
+      ],
+      sim: {
+        demoType: 'wave',
+        accent: ACCENT,
+        formula: '\\nu = \\frac{c}{\\lambda}',
+        paramA: { key: 'x', label: "To'lqin uzunligi 10^x m", unit: '', min: -14, max: 4, step: 0.05, value: 0 },
+        paramB: { key: 'y', label: 'Jism temperaturasi 10^y K', unit: '', min: 0, max: 7, step: 0.05, value: 2.5 },
+      },
+    },
+    {
+      code: '11.54',
+      slug: 'radioaloqa',
+      order: 54,
+      titleUz: 'Radioaloqa',
+      titleEn: 'Radio Communication',
+      difficulty: 'ORTA',
+      summary: "Radio dastagini burang va stansiyani toping. Ovoz yuqori chastotali to'lqin «yelkasida» keladi, qabul qilgich uni ajratib oladi.",
+      keywords: ['radioaloqa', 'modulyatsiya', 'antenna', 'qabul qilgich', 'radiostansiya', 'eltuvchi chastota', 'popov', 'radio communication'],
+      theory: `Tovush chastotasidagi tok antennadan deyarli nurlanmaydi: to'lqin yaxshi tarqalishi uchun chastota **yuqori** bo'lishi kerak. Shuning uchun uzatkich yuqori chastotali **eltuvchi** to'lqin yaratadi va uning amplitudasini ovozga mos o'zgartiradi. Bu **modulyatsiya**.
+
+Antenna atrofida bir vaqtda o'nlab stansiyalarning to'lqini bor. Qabul qilgich tebranish konturini kerakli chastotaga sozlaydi: rezonans tufayli faqat shu stansiya kuchayadi. Keyin detektor eltuvchini kesib tashlaydi va ovozning o'zi karnayga boradi (**demodulyatsiya**).
+
+1895-yilda Aleksandr Popov o'zining radioqabul qilgichini ko'rsatdi, bir necha yildan keyin Markoni signalni okean orqali yubordi.
+
+### Hayotiy misol
+Bugun ham g'oya o'sha: telefon, Wi-Fi, Bluetooth va sun'iy yo'ldosh aloqasi ma'lumotni to'lqinning amplitudasi, chastotasi yoki fazasiga yozadi. Samolyotda «parvoz rejimi»ni yoqish so'ralishi ham bu to'lqinlar bortdagi aloqaga xalaqit bermasligi uchun.`,
+      formulas: [
+        { latex: '\\nu = \\frac{1}{2 \\pi \\sqrt{L C}}', label: 'Qabul konturini sozlash' },
+        { latex: '\\lambda = \\frac{c}{\\nu}', label: "To'lqin uzunligi" },
+        { latex: 'u = U_0 (1 + m \\sin \\Omega t) \\sin \\omega t', label: 'Amplituda modulyatsiyasi' },
+      ],
+      sim: {
+        demoType: 'wave',
+        accent: ACCENT,
+        formula: '\\nu = \\frac{1}{2 \\pi \\sqrt{L C}}',
+        paramA: { key: 'f', label: 'Qabul chastotasi ν', unit: 'kHz', min: 500, max: 1500, step: 5, value: 750 },
+        paramB: { key: 'D', label: 'Stansiyagacha masofa D', unit: 'km', min: 1, max: 200, step: 1, value: 20 },
+      },
+    },
   ],
 };

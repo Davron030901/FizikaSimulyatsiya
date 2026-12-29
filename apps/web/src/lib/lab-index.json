@@ -960,6 +960,101 @@
     "section": "elektr-va-magnetizm"
   },
   {
+    "slug": "zaryadning-saqlanish-qonuni",
+    "title": "Elektr zaryadining saqlanish qonuni",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "tok-zichligi",
+    "title": "Tok zichligi",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "solishtirma-qarshilik",
+    "title": "Solishtirma qarshilik",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "aralash-ulash",
+    "title": "Aralash ulash",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "qisqa-tutashuv",
+    "title": "Qisqa tutashuv",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "metallar-qarshiligi-otaotkazuvchanlik",
+    "title": "Metallar qarshiligi. O'ta o'tkazuvchanlik",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "gazlarda-tok-razryad",
+    "title": "Gazlarda elektr toki. Razryad",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "termoelektron-emissiya",
+    "title": "Termoelektron emissiya",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "magnit-oqim",
+    "title": "Magnit oqim",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "dia-para-ferromagnitlar",
+    "title": "Dia-, para- va ferromagnitlar",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "lens-qoidasi",
+    "title": "Lens qoidasi",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "induktivlik",
+    "title": "Induktivlik va magnit maydon energiyasi",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "aktiv-induktiv-sigim-qarshilik",
+    "title": "Aktiv, induktiv va sig'im qarshilik",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "tola-qarshilik-impedans",
+    "title": "To'la qarshilik (impedans)",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "elektr-energiyasini-uzatish",
+    "title": "Elektr energiyasini uzatish",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "tebranish-konturi",
+    "title": "Tebranish konturi",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "sonuvchi-majburiy-elektromagnit-tebranish",
+    "title": "So'nuvchi va majburiy elektromagnit tebranishlar",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "elektromagnit-tolqinlar-shkalasi",
+    "title": "Elektromagnit to'lqinlar shkalasi",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "radioaloqa",
+    "title": "Radioaloqa",
+    "section": "elektr-va-magnetizm"
+  },
+  {
     "slug": "yoruglikning-togri-chiziqli-tarqalishi",
     "title": "Yorug'likning to'g'ri chiziqli tarqalishi",
     "section": "optika"

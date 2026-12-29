@@ -43,7 +43,7 @@ test('Typing a number key by key leaves the field alone and reaches the model',(
   type('');type('abc');assert.equal(field.value,dec(inside),where+' keeps the last number');
   const press=key=>field.events.keydown({key,target:field,preventDefault(){}});press('ArrowDown');const down=num(field.value);assert.ok(down<Number(inside)&&Number(inside)-down<=p.step*1.5+1e-9,where+' arrow down');press('ArrowUp');assert.ok(Math.abs(num(field.value)-Number(inside))<=p.step/2+1e-9,where+' arrow up');}}
 });
-test('Catalog search, section and favorite filters',()=>{const {el}=boot('');assert.equal((el('cards').innerHTML.match(/class="topic-card/g)||[]).length,237);el('search').value='xyz-no-match';el('search').events.input();assert.equal(el('empty').hidden,false);el('search').value='';el('section-select').value=catalog[0].slug;el('section-select').events.change();assert.equal((el('cards').innerHTML.match(/class="topic-card/g)||[]).length,catalog[0].topics.length);});
+test('Catalog search, section and favorite filters',()=>{const {el}=boot('');assert.equal((el('cards').innerHTML.match(/class="topic-card/g)||[]).length,256);el('search').value='xyz-no-match';el('search').events.input();assert.equal(el('empty').hidden,false);el('search').value='';el('section-select').value=catalog[0].slug;el('section-select').events.change();assert.equal((el('cards').innerHTML.match(/class="topic-card/g)||[]).length,catalog[0].topics.length);});
 
 // Sekin internetda skriptlar kelguncha sahifaning o'zidagi matn ko'rinib turadi: u app.js yozadigan matnning o'zi bo'lishi kerak.
 test('Every topic page shows its own heading, neighbours and buttons before the scripts arrive',()=>{
@@ -60,7 +60,7 @@ test('Every LaTeX formula of the topics is drawn without leftovers',()=>{
  const {PhysicsTex:tex}=boot('').context,shown=latex=>tex(latex).replace(/<svg.*?<\/svg>/g,'').replace(/<[^>]+>/g,'').replace(/\s+/g,' ');let n=0;
  for(const topic of catalog.flatMap(s=>s.topics))for(const {latex} of topic.formulas){const html=tex(latex),where=topic.code+': '+latex;n++;assert.ok(shown(latex).trim(),where);assert.doesNotMatch(html,/<mark>|undefined/,where);assert.doesNotMatch(shown(latex),/[\\{}^_]/,where);
   assert.equal((html.match(/<(span|sub|sup)\b/g)||[]).length,(html.match(/<\/(span|sub|sup)>/g)||[]).length,where+' unclosed tag');}
- assert.ok(n>=237*3,'formulas read: '+n);
+ assert.ok(n>=256*3,'formulas read: '+n);
  for(const [latex,text] of [['F \\sim \\frac{1}{r^2}','F ~ 1r2'],['\\Gamma = \\frac{f}{d}','Γ = fd'],['\\dot{\\theta}','θ'],['6{,}67\\ \\text{N}\\cdot\\text{m}^2','6,67 N·m2'],['-273{,}15\\,^\\circ\\text{C}','−273,15 °C'],['\\Delta = m\\lambda','Δ = mλ'],['\\Delta T','ΔT'],['0, \\pm 1','0, ±1'],['a \\pm b','a ± b'],['a\' = \\sin \\alpha','a′ = sinα']])assert.equal(shown(latex),text,latex);
  assert.match(tex('^{A}_{Z}X'),/class="nuclide"><sup>A<\/sup><sub>Z<\/sub><\/span>X$/);assert.match(tex('\\sqrt{\\frac{k}{m}}'),/class="root"><svg.*<\/svg><span class="frac"><span>k<\/span><span>m<\/span><\/span><\/span>$/);
  assert.match(tex('\\frac{1}{2} x^{\\notacommand}'),/<mark>\\notacommand<\/mark>/);
@@ -80,5 +80,5 @@ test('Search finds topics in three languages, in Uzbek Cyrillic, with typos and 
  for(const [q,slug,place=1] of [['mayatnik','matematik-mayatnik',3],['маятник','matematik-mayatnik',4],['pendulum','matematik-mayatnik',4],['Кинетическая энергия','kinetik-energiya'],['kinetic energy','kinetik-energiya'],['yorug\'likning sinishi','yoruglikning-sinishi'],['yoruglik sinishi','yoruglikning-sinishi'],['ёруғлик синиши','yoruglikning-sinishi'],['қора туйнук','qora-tuynuk'],['black hole','qora-tuynuk'],['чёрная дыра','qora-tuynuk'],['черная дыра','qora-tuynuk'],['лазер','lazer'],['fotoefekt','fotoeffekt'],['pendulm','matematik-mayatnik',3],['закон ома','om-qonuni'],['Ohm','om-qonuni'],['13.9','yarim-yemirilish-davri'],['линзы','linzalar',2]]){const found=slugs(q),i=found.indexOf(slug);assert.ok(i>=0&&i<place,q+' → '+found.slice(0,4));}
  for(const t of topics)for(const q of [t.titleUz,t.titleEn,context.PHYSICS_SEARCH.topics[t.code][0]]){const first=slugs(q).slice(0,3);assert.ok(first.includes(t.slug),t.code+' '+q+' → '+first);}
  for(const q of ['xyz-no-match','qwertyuiop','щщщщ'])assert.equal(slugs(q).length,0,q);
- assert.equal(slugs('').length,237);
+ assert.equal(slugs('').length,256);
 });

@@ -1929,6 +1929,196 @@ Why does a lamp connected through a coil light up late, and why don't both lamps
 self-induction, inductance, coil, time constant, magnetic energy
 EMF of self-induction | Current after the switch is closed | Time constant | Magnetic field energy
 Inductance of the coil L | Resistance of each branch R
+@11.36
+Закон сохранения электрического заряда
+Коснитесь заряженным шаром другого: заряд перераспределится, но сумма не изменится ни на один электрон.
+сохранение заряда, электрический заряд, электрон, металлический шар, замкнутая система
+В замкнутой системе заряд сохраняется | При касании одинаковых шаров | Заряд кратен элементарному
+Заряд левого шара q₁ | Заряд правого шара q₂
+Touch one charged ball to another: the charge is shared anew, yet the total does not change by a single electron.
+conservation of charge, electric charge, electron, metal sphere, closed system
+Charge is conserved in a closed system | When equal balls touch | Charge comes in whole elementary charges
+Charge of the left ball q₁ | Charge of the right ball q₂
+@11.37
+Плотность тока
+Загляните внутрь провода: тот же ток в тонком проводе гонит электроны быстрее и нагревает его.
+плотность тока, сечение провода, свободный электрон, дрейфовая скорость, медный провод
+Плотность тока | Через скорость электронов | Закон Ома в дифференциальной форме
+Сила тока I | Площадь сечения S
+Look inside a wire: the same current drives electrons faster through a thin wire and heats it up.
+current density, cross-section, free electron, drift velocity, copper wire
+Current density | In terms of electron speed | Differential form of Ohm's law
+Current I | Cross-section S
+@11.38
+Удельное сопротивление
+Двигайте контакт по проводу: чем он длиннее, тем больше сопротивление и тусклее лампочка. А с медным проводом этого почти не заметно.
+удельное сопротивление, сопротивление провода, длина, сечение, нихром, медь, реостат
+Сопротивление провода | Удельное сопротивление | Ток в цепи
+Длина провода l | Провод: 1 — медь, 2 — алюминий, 3 — железо, 4 — нихром, 5 — графит
+Slide the contact along the wire: the longer it is, the greater the resistance and the dimmer the bulb. With copper you hardly notice it.
+resistivity, resistance of a wire, length, cross-section, nichrome, copper, rheostat
+Resistance of a wire | Resistivity | Current in the circuit
+Length of the wire l | Wire: 1 — copper, 2 — aluminium, 3 — iron, 4 — nichrome, 5 — graphite
+@11.39
+Смешанное соединение
+Одна лампа последовательно, две параллельно. Измените сопротивление одной, и яркость изменится у всех трёх.
+смешанное соединение, последовательное, параллельное, общее сопротивление, электрическая цепь, лампочка
+Общее сопротивление | Ток делится в узле | Сумма напряжений
+Сопротивление R₂ | Сопротивление R₃
+One bulb in series, two in parallel. Change the resistance of one and all three change their brightness.
+series-parallel circuit, series, parallel, total resistance, electric circuit, bulb
+Total resistance | The current splits at the node | The voltages add up
+Resistance R₂ | Resistance R₃
+@11.40
+Короткое замыкание
+Бросьте металлический ключ на два провода: ток подскочит до сотен ампер, и предохранитель вмиг сгорит, спасая дом.
+короткое замыкание, предохранитель, автомат, перегрузка, электробезопасность, розетка
+Ток короткого замыкания | Ток, который берут приборы | Теплота, выделяемая в проводе
+Включено приборов n | Состояние: 0 — исправно, 1 — замыкание
+Drop a metal key across two wires: the current leaps to hundreds of amperes and the fuse burns out at once, saving the house.
+short circuit, fuse, circuit breaker, overload, electrical safety, socket
+Short-circuit current | Current drawn by the appliances | Heat released in the wire
+Appliances on n | State: 0 — normal, 1 — short
+@11.41
+Сопротивление металлов. Сверхпроводимость
+Охладите металл до температуры жидкого гелия: сопротивление свинца вдруг падает до нуля, и магнит повисает над ним.
+сверхпроводимость, сопротивление металла, критическая температура, эффект мейснера, жидкий гелий, левитация
+Зависимость сопротивления от температуры | Для удельного сопротивления | Сверхпроводящее состояние
+Температура T | Металл: 1 — медь, 2 — свинец, 3 — ртуть, 4 — ниобий
+Cool a metal down to liquid helium: the resistance of lead suddenly drops to zero and a magnet floats above it.
+superconductivity, resistance of metals, critical temperature, meissner effect, liquid helium, levitation
+Resistance versus temperature | For the resistivity | Superconducting state
+Temperature T | Metal: 1 — copper, 2 — lead, 3 — mercury, 4 — niobium
+@11.42
+Ток в газах. Разряд
+Откачайте воздух из трубки: вместо искры засветится вся трубка. Верните давление — и сверкнёт молния.
+газовый разряд, ионизация, искра, молния, тлеющий разряд, неоновая лампа, плазма
+Закон Пашена | Поле между электродами | Условие ударной ионизации
+Напряжение U | Давление газа 10^x Па
+Pump the air out of the tube: instead of a spark the whole tube glows violet. Let the pressure back in and lightning strikes.
+gas discharge, ionisation, spark, lightning, glow discharge, neon lamp, plasma
+Paschen's law | Field between the electrodes | Condition for impact ionisation
+Voltage U | Gas pressure 10^x Pa
+@11.43
+Термоэлектронная эмиссия
+Раскалите вольфрамовую нить: электроны «испаряются» с неё. Подайте напряжение на анод, и через вакуум потечёт ток.
+термоэлектронная эмиссия, вакуумный диод, катод, анод, работа выхода, ток насыщения, электронная лампа
+Закон Ричардсона: ток насыщения | При малом напряжении (закон «трёх вторых») | Энергия электрона у анода
+Температура катода T | Анодное напряжение U
+Heat a tungsten filament: electrons "evaporate" from it. Put a voltage on the anode and a current flows through the vacuum.
+thermionic emission, vacuum diode, cathode, anode, work function, saturation current, vacuum tube
+Richardson's law: saturation current | At low voltage (three-halves law) | Energy of an electron at the anode
+Cathode temperature T | Anode voltage U
+@11.44
+Магнитный поток
+Поворачивайте рамку в поле и считайте, сколько линий проходит сквозь неё: именно это и измеряет магнитный поток.
+магнитный поток, вебер, рамка, нормаль, магнитная индукция, силовые линии
+Магнитный поток | При изменении потока возникает ЭДС | Когда рамка перпендикулярна полю
+Угол между нормалью и полем α | Магнитная индукция B
+Turn a frame in the field and count the lines that pass through it: that is what magnetic flux measures.
+magnetic flux, weber, loop, normal, magnetic field, field lines
+Magnetic flux | A changing flux induces an EMF | When the loop faces the field
+Angle between the normal and the field α | Magnetic field B
+@11.45
+Диа-, пара- и ферромагнетики
+Висмут убегает от магнита, алюминий едва притягивается, а железо прилипает. Нагрейте железо до 770 °C, и оно тоже «забудет» о магните.
+диамагнетик, парамагнетик, ферромагнетик, домен, точка кюри, магнитная проницаемость, железо
+Поле внутри вещества | Магнитная проницаемость | Выше точки Кюри
+Напряжённость магнитного поля H | Вещество: 1 — висмут, 2 — медь, 3 — алюминий, 4 — железо
+Bismuth shies away from a magnet, aluminium is barely attracted and iron clings to it. Heat the iron to 770 °C and it "forgets" the magnet too.
+diamagnet, paramagnet, ferromagnet, magnetic domain, curie point, permeability, iron
+Field inside the material | Relative permeability | Above the Curie point
+Magnetic field strength H | Material: 1 — bismuth, 2 — copper, 3 — aluminium, 4 — iron
+@11.46
+Правило Ленца
+Бросьте магнит в медную трубку: он плывёт вниз медленно, хотя не касается стенок. Вихревые токи противятся любому движению.
+правило ленца, вихревые токи, медная трубка, индукционный ток, торможение, магнит
+Знак минус — правило Ленца | Когда скорость падения установилась | Энергия превращается в тепло
+Толщина стенки трубки w | Трубка: 1 — пластик, 2 — алюминий, 3 — медь
+Drop a magnet into a copper tube: it floats down slowly though it never touches the wall. Eddy currents oppose every movement.
+lenz's law, eddy currents, copper tube, induced current, braking, magnet
+The minus sign is Lenz's law | When the falling speed has settled | Energy turns into heat
+Wall thickness w | Tube: 1 — plastic, 2 — aluminium, 3 — copper
+@11.47
+Индуктивность и энергия магнитного поля
+Вдвиньте в катушку стальной сердечник: витки и ток те же, а индуктивность и энергия поля вырастают в 200 раз.
+индуктивность, генри, катушка, сердечник, энергия магнитного поля, соленоид
+Энергия магнитного поля | Индуктивность соленоида | Поток пропорционален току
+Число витков N | Сила тока I
+Slide a steel core into the coil: same turns, same current, yet the inductance and the field energy grow 200 times.
+inductance, henry, coil, core, magnetic field energy, solenoid
+Energy of the magnetic field | Inductance of a solenoid | Flux is proportional to current
+Number of turns N | Current I
+@11.48
+Активное, индуктивное и ёмкостное сопротивление
+Три лампы на одном генераторе. Поднимите частоту: лампа с катушкой гаснет, с конденсатором разгорается, а с резистором не меняется.
+активное сопротивление, индуктивное сопротивление, ёмкостное сопротивление, переменный ток, частота, фаза
+Индуктивное сопротивление | Ёмкостное сопротивление | Ток в ветви
+Частота ν | Ёмкость C
+Three bulbs on one generator. Raise the frequency: the one with the coil fades, the one with the capacitor lights up, and the one with the resistor does not care.
+resistance, inductive reactance, capacitive reactance, alternating current, frequency, phase
+Inductive reactance | Capacitive reactance | Current in a branch
+Frequency ν | Capacitance C
+@11.49
+Полное сопротивление (импеданс)
+Тяните три стрелки сами: R вбок, X_L вверх, X_C вниз. Вместе они рисуют полное сопротивление.
+импеданс, полное сопротивление, векторная диаграмма, сдвиг фаз, резонанс, переменный ток
+Полное сопротивление | Сдвиг фаз | Активная мощность
+Активное сопротивление R | Индуктивное сопротивление X_L
+Pull three arrows yourself: R sideways, X_L up, X_C down. Together they draw the impedance.
+impedance, phasor diagram, phase shift, resonance, alternating current, total opposition
+Impedance | Phase shift | Real power
+Resistance R | Inductive reactance X_L
+@11.50
+Передача электроэнергии
+Отправьте в город 100 МВт. При 35 кВ провода раскаляются и свет гаснет, а при 220 кВ доходит почти всё.
+линия электропередачи, высокое напряжение, потери энергии, трансформатор, электростанция
+Доля потерь | Мощность, теряемая в проводах | Ток в линии
+Напряжение линии U | Мощность станции P
+Send 100 MW to the city. At 35 kV the wires glow and the lights go out; at 220 kV nearly all of it arrives.
+power line, high voltage, energy losses, transformer, power station
+Share of losses | Power lost in the wires | Current in the line
+Line voltage U | Station power P
+@11.51
+Колебательный контур
+Энергия перебегает из конденсатора в катушку и обратно. Пружинный маятник рядом повторяет тот же танец.
+колебательный контур, формула томсона, конденсатор, катушка, электромагнитные колебания, период, частота
+Формула Томсона | Энергия сохраняется | Наибольший ток
+Индуктивность L | Ёмкость C
+Energy leaps from the capacitor to the coil and back again. The spring pendulum beside it dances the same dance.
+lc circuit, thomson formula, capacitor, coil, electromagnetic oscillation, period, frequency
+Thomson's formula | Energy is conserved | Greatest current
+Inductance L | Capacitance C
+@11.52
+Затухающие и вынужденные электромагнитные колебания
+Сопротивление гасит колебания контура. Подключите генератор, найдите точную частоту, и лампочка вспыхнет.
+затухающие колебания, вынужденные колебания, резонанс, добротность, контур, генератор, осциллограф
+Затухающее колебание | Амплитуда вынужденного тока | Добротность контура
+Сопротивление контура R | Частота генератора ν
+Resistance silences the circuit. Connect a generator, find the exact frequency and the bulb flares up.
+damped oscillation, driven oscillation, resonance, quality factor, circuit, generator, oscilloscope
+Damped oscillation | Amplitude of the driven current | Quality factor of the circuit
+Resistance of the circuit R | Generator frequency ν
+@11.53
+Шкала электромагнитных волн
+Пройдите одним движением от гамма-лучей до радиоволн. Наш глаз видит из этой огромной шкалы лишь тонкую полоску.
+шкала электромагнитных волн, радиоволны, инфракрасное излучение, ультрафиолет, рентген, гамма-лучи, видимый свет
+Частота и длина волны | Энергия фотона | Закон Вина
+Длина волны 10^x м | Температура тела 10^y К
+Travel from gamma rays to radio waves with one pointer. Our eyes see only a thin slice of this vast scale.
+electromagnetic spectrum, radio waves, infrared, ultraviolet, x-rays, gamma rays, visible light
+Frequency and wavelength | Photon energy | Wien's law
+Wavelength 10^x m | Body temperature 10^y K
+@11.54
+Радиосвязь
+Крутите ручку радио и найдите станцию. Голос едет «на плечах» высокочастотной волны, а приёмник его снимает.
+радиосвязь, модуляция, антенна, приёмник, радиостанция, несущая частота, попов
+Настройка приёмного контура | Длина волны | Амплитудная модуляция
+Частота приёма ν | Расстояние до станции D
+Turn the radio knob and find a station. The voice rides on the back of a high-frequency wave and the receiver takes it off.
+radio communication, modulation, antenna, receiver, radio station, carrier frequency, popov
+Tuning the receiving circuit | Wavelength | Amplitude modulation
+Receiving frequency ν | Distance to the station D
 @@12¦Оптика¦Отражение и преломление света, зеркала, линзы и волновые свойства.¦Reflection and refraction of light, mirrors, lenses and wave properties.
 @12.1
 Прямолинейное распространение света
