@@ -146,6 +146,17 @@ test('Every topic has two missions that are not solved at the start and can be s
 test('Every topic asks its own question with three different answers, the right one first in the source',()=>{
  const seen=new Set();for(const topic of topics){const q=PhysicsGame.plan(topic,models[topic.code],parameters(topic)).tasks[2].quiz;assert.ok(globalThis.PHYSICS_PLAY[topic.code].quiz,topic.code+' has no question');assert.equal(new Set(q.options).size,3,topic.code);assert.equal(q.right,0);assert.ok(!seen.has(q.text),topic.code+' repeats a question');seen.add(q.text);assert.ok(q.text.endsWith('?'),topic.code);}
 });
+// O'yinning o'zi: qiymat to'g'ri bo'lib, qo'l qo'yib yuborilgach yulduz beriladi va saqlanadi.
+test('Playing a topic: missions are won with the real model output, the question closes it, stars are saved',()=>{
+ const store=new Map();globalThis.localStorage={getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,v)};
+ for(const topic of topics){const model=models[topic.code],params=parameters(topic),won=[];let view=null,missed=0;const game=PhysicsGame.start(topic,model,params,{draw:q=>{view=q;},won:(i,n)=>won.push([i,n]),miss:()=>missed++});game.view();
+  for(const [i,task] of game.plan.tasks.slice(0,2).entries()){const {p}=solve(topic,task.rules),T=model.duration(p),times=model.once?[T]:model.dynamic?[0,.25,.5,.75,.99].map(u=>u*T):[0];assert.equal(game.current,i,topic.code);assert.equal(view.text,task.text);
+   const run=held=>{for(const t of times)for(let k=0;k<12;k++)game.step(.1,p,model.evaluate(p,t).metrics,t,T,held);};run(true);assert.equal(won.length,i,topic.code+' won while still holding the object');
+   if(model.once){for(let k=0;k<12;k++)game.step(.1,p,model.evaluate(p,T*.5).metrics,T*.5,T,false);assert.equal(won.length,i,topic.code+' won before the run ended');}
+   run(false);assert.deepEqual(won.at(-1),[i,i+1],topic.code+' mission '+(i+1)+' is not won');for(let k=0;k<25;k++)game.step(.1,p,model.evaluate(p,0).metrics,0,T,true);}
+  assert.equal(view.options.length,3,topic.code);game.answer(1);assert.equal(missed,1);assert.equal(view.wrong,true);game.answer(0);assert.deepEqual(won.at(-1),[2,3]);assert.equal(PhysicsGame.stars(topic.slug),7);}
+ assert.equal(PhysicsGame.total(),188*3);assert.equal(PhysicsGame.level(PhysicsGame.total()).name,'Akademik');delete globalThis.localStorage;
+});
 test('Mission rules: tolerance, comparison and parameter names',()=>{
  const {rule,passes}=PhysicsGame,ok=(text,m,p={})=>passes(rule(text),m,p);
  assert.ok(ok('0~60±2',[61.9]));assert.ok(!ok('0~60±2',[62.1]));assert.ok(ok('0~-2.25e-5±1e-6',[-2.2e-5]));assert.ok(ok('0>5 & theta<45',[6],{theta:44}));assert.ok(!ok('0>5 & theta<45',[6],{theta:45}));assert.ok(ok('T=300',[],{T:300}));assert.ok(!ok('0>5',[null]));assert.throws(()=>rule('0 ga teng'));

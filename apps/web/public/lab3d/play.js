@@ -94,7 +94,7 @@ T('7.10','Boshlash',['Oyni yaqinlashtirib, suv ko‘tarilishini *8 marta* kuchay
 T('7.11','Kuzatish',['Davri *1,88 yil* bo‘lgan qizil sayyorani toping','1~1.88±0.03'],['Eng sekin sayyorani toping: *6 km/s* dan sekin','2<6']);
 T('7.12','Kuzatish',['*Halqasimon* tutilish: Oy diski 31′ dan kichik ko‘rinsin','2<31 & beta<0.3'],['Tutilish *bo‘lmasin*: Oy soya o‘qidan *10 ming km* dan uzoq o‘tsin','0>10']);
 T('7.13','Uchirish',['*Veneraga* (0,72 a.b.) uching','r2~0.72±0.02 & r1~1±0.02'],['*Yupiterga* uching: sayohat *1000 kun* atrofida','0~997±20 & r1~1±0.02']);
-T('7.14','Qo‘yib yuborish',['Sistemani parchalang: eng uzoq ikki jism orasi *4* dan oshsin','2>4'],['«Sakkiz» raqsini buzmasdan massani o‘zgartiring: orasi *2,5* dan oshmasin','m3>1.005 & 2<2.5']);
+T('7.14','Qo‘yib yuborish',['Sistemani parchalang: eng uzoq ikki jism orasi *4* dan oshsin','2>4',{hint:'Uchinchi jismni 10–20 % yengillashtirib ko‘ring'}],['«Sakkiz» raqsini buzmasdan massani o‘zgartiring: orasi *2,5* dan oshmasin','m3>1.005 & 2<2.5',{hint:'Massani atigi 1–3 % oshiring'}]);
 /* 8. Statika */
 T('8.1','Boshlash',['Ikki arqon *100 N* yukni ushlasin','0~100±2'],['Burchak *120°* dan katta bo‘lsa ham *50 N* yukni ushlang','alpha>120 & 0~50±2']);
 T('8.2','Boshlash',['Tayanch roppa-rosa *o‘rtada* (1 m) tursin','0~1±0.02 & F1>50'],['Tayanch reaksiyasi *200 N*, d₁ esa *0,5 m* bo‘lsin','2~200±3 & 0~0.5±0.02']);
@@ -119,7 +119,7 @@ T('9.9','Boshlash',['Tor joyda suv *12 m/s* bilan oqsin','0~12±0.2'],['Bosimlar
 T('9.10','Boshlash',['Suv teshikdan *10 m/s* bilan otilsin','0~10±0.15'],['Sekundiga *5 litr* suv oqib chiqsin','1~5±0.15']);
 T('9.11','Tashlash',['Quyuq moyda (η > 1) ham shar *0,1 m/s* dan tez tushsin','eta>1 & 0>0.1'],['Shar *1 cm/s* tezlikda tushsin','0~0.01±0.0008']);
 T('9.12','Boshlash',['Oqimni *laminar* qiling: Re < 2300','0<2300'],['Quvurdan sekundiga *10 litr* suv o‘tsin','2~10±0.4']);
-T('9.13','Cho‘zish',['*Suv* pardasi (σ = 73) *10 mN* bilan tortsin','0~10±0.3 & sigma~73±1'],['Parda *1 g* yukni ushlab tursin','1~1±0.03']);
+T('9.13','Cho‘zish',['*Suv* pardasi (σ = 73) *10 mN* bilan tortsin','sigma~73±1 & 0~10±0.5'],['Suyuqlikni almashtirib, pardaga *5 g* yuk osing','1~5±0.2',{hint:'Simobning sirt tarangligi juda katta'}]);
 T('9.14','Boshlash',['Suyuqlik naychada *10 cm* ga ko‘tarilsin','0~100±3'],['*Simob* kabi: sath *5 mm* dan ko‘p pasaysin','0<-5']);
 T('9.15','Tashlash',['Kichik shar *5 mm/s* bilan tushsin','0~5±0.2'],['Katta shar *100 mm/s* dan tezlashsin','1>100']);
 T('9.16','Uchirish',['*5 t* li samolyotni havoda ushlang','2~5000±120'],['*40 m/s* dan oshmay, *1500 kg* dan ko‘p yuk ko‘taring','v<40.5 & 2>1500']);

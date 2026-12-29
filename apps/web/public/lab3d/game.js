@@ -25,9 +25,18 @@ function quiz(model,params,own){
 }
 /** Mavzuning uchta yulduzi: ikkita topshiriq va bitta savol. */
 function plan(topic,model,params){const d=PLAY[topic.code]||{};return {go:d.go||'Boshlash',tasks:[...(d.tasks||[]).map(([text,cond,o={}])=>({text,rules:rule(cond),aim:o.aim||null,hint:o.hint||''})),{quiz:quiz(model,params,d.quiz)}]};}
+/** Maslahat: hozirgi qiymatlardan topshiriqqa eng ko'p yaqinlashtiradigan bitta o'zgarish. */
+function advice(task,model,params,p){
+ const label=q=>`«${q.label}»`,num=x=>String(+x.toPrecision(4)).replace('.',',');if(task.hint)return task.hint+'.';
+ for(const r of task.rules)if(r.metric===null&&!passes([r],[],p)){const q=params.find(x=>x.key===r.name),u=q.unit?' '+q.unit:'';return r.op==='>'?`${label(q)} ni ${num(r.x)}${u} dan oshiring.`:r.op==='<'?`${label(q)} ni ${num(r.x)}${u} dan kamaytiring.`:`${label(q)} ni ${num(r.x)}${u} ga keltiring.`;}
+ const own=task.rules.filter(r=>r.metric===null),goal=task.rules.filter(r=>r.metric!==null),far=v=>{const T=model.duration(v),times=model.once?[T]:model.dynamic?[0,T*.25,T*.5,T*.75]:[0];return Math.min(...times.map(t=>{const m=model.evaluate(v,t).metrics;return goal.reduce((n,r)=>{const x=m[r.metric].value;if(x===null||!Number.isFinite(x))return n+2;const d=r.op==='~'||r.op==='='?Math.max(0,Math.abs(x-r.x)-r.tol*(r.op==='~')):r.op==='>'?Math.max(0,r.x-x):Math.max(0,x-r.x);return n+d/(d+(Math.abs(r.x)||1));},0);}));};
+ const now=far(p);let best=now-1e-9,text='';if(now<=0)return 'Qiymat to‘g‘ri. Tajribani oxirigacha o‘tkazing.';
+ for(const q of params)for(const k of [-.35,-.12,-.03,.03,.12,.35]){let v=Math.min(q.max,Math.max(q.min,p[q.key]+k*(q.max-q.min)));if(model.integer.includes(q.key))v=Math.round(v)===p[q.key]?p[q.key]+Math.sign(k):Math.round(v);const o={...p,[q.key]:v};if(v===p[q.key]||v<q.min||v>q.max||!passes(own,[],o))continue;const d=far(o);if(d<best){best=d;text=`${label(q)} ni ${k>0?'oshiring':'kamaytiring'}.`;}}
+ return text||'Ikkita kattalikni birga o‘zgartirib ko‘ring.';
+}
 /** Kunlik topshiriq: hamma foydalanuvchida bir xil mavzu. */
 const today=(n,d=new Date())=>{let x=Math.floor((d.getTime()-d.getTimezoneOffset()*6e4)/864e5)+7;x=(x*2654435761)>>>0;return (x>>>3)%n;};
-globalThis.PhysicsGame={rule,passes,moment,quiz,plan,count,today,LEVELS,load,
+globalThis.PhysicsGame={rule,passes,moment,quiz,plan,advice,count,today,LEVELS,load,
  stars:slug=>load()[slug]||0,
  total(){return Object.values(load()).reduce((n,x)=>n+count(x|0),0);},
  level(n){let i=0;while(i+1<LEVELS.length&&n>=LEVELS[i+1][0])i++;const a=LEVELS[i][0],b=LEVELS[i+1]?LEVELS[i+1][0]:a;return {i:i+1,name:LEVELS[i][1],next:b,u:b>a?(n-a)/(b-a):1};},
@@ -36,14 +45,14 @@ globalThis.PhysicsGame={rule,passes,moment,quiz,plan,count,today,LEVELS,load,
   const P=plan(topic,model,params);let mask=load()[topic.slug]|0,cur=0,calm=0,seen='',busy=0,wrong=false,order=null;const first=()=>{for(let i=0;i<P.tasks.length;i++)if(!(mask>>i&1))return i;return -1;};cur=first();
   const view=()=>{const all=P.tasks.length,q=cur>=0?P.tasks[cur]:null;ui.draw({stars:P.tasks.map((_,i)=>!!(mask>>i&1)),n:cur,all,text:q?q.quiz?q.quiz.text:q.text:'',hint:q&&q.hint,rules:q&&q.rules,options:q&&q.quiz?(order=order||q.quiz.options.map((o,i)=>[o,i]).sort((a,b)=>q.quiz.shuffle?((a[1]*7+topic.code.length*3+P.tasks[0].text?.length||0)%3)-((b[1]*7+topic.code.length*3+P.tasks[0].text?.length||0)%3):0)):null,wrong,done:cur<0,just:busy>0});};
   const win=()=>{mask|=1<<cur;const all=load();all[topic.slug]=mask;save(all);busy=1.9;wrong=false;order=null;ui.won(cur,count(mask),P.tasks.length);view();};
-  const api={plan:P,view,get aim(){return cur>=0&&P.tasks[cur].aim||null;},get current(){return cur;},
+  const api={plan:P,view,help:p=>{const q=cur>=0?P.tasks[cur]:null;return q&&q.rules?advice(q,model,params,p):'';},get aim(){return cur>=0&&P.tasks[cur].aim||null;},get current(){return cur;},
    /** Boshqa topshiriqqa o'tish (yulduzcha bosilganda). */
    open(i){if(i<0||i>=P.tasks.length)return;cur=i;order=null;wrong=false;busy=0;view();ui.aim&&ui.aim();},
    answer(i){const q=cur>=0&&P.tasks[cur].quiz;if(!q||busy>0)return;if(i===q.right)win();else{wrong=true;ui.miss&&ui.miss();view();}},
-   /** Har kadrda: values, metrics, vaqt, qo'l bandligi. */
+   /** Har kadrda: o'tgan vaqt, parametrlar, modelning ko'rsatkichlari ({label,value,unit}), tajriba vaqti va qo'l bandligi. */
    step(dt,p,m,t,T,held){
     if(busy>0){busy-=dt;if(busy<=0){cur=first();view();ui.aim&&ui.aim();}return;}
-    const q=cur>=0?P.tasks[cur]:null;if(!q||!q.rules||mask>>cur&1&&false)return;const ready=!held&&(!model.once||t>=T-1e-9);if(!ready){calm=0;return;}const key=JSON.stringify(p);if(key!==seen){seen=key;calm=0;}calm+=dt;if(calm<(model.once?.15:.55))return;if(passes(q.rules,m,p)&&!(mask>>cur&1))win();}
+    const q=cur>=0?P.tasks[cur]:null;if(!q||!q.rules)return;const ready=!held&&(!model.once||t>=T-1e-9);if(!ready){calm=0;return;}const key=JSON.stringify(p);if(key!==seen){seen=key;calm=0;}calm+=dt;if(calm<(model.once?.15:.55))return;if(!(mask>>cur&1)&&passes(q.rules,m.map(x=>x.value),p))win();}
   };
   return api;
  }};
