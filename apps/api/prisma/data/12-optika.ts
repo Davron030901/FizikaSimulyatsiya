@@ -616,5 +616,155 @@ Hovuz tubi sayoz ko'rinishining sababi ham shu: 2 m chuqurlik 1,5 m bo'lib tuyul
         },
       },
     },
+    {
+      code: '12.18',
+      slug: 'prizmada-ogish-burchagi',
+      order: 18,
+      titleUz: "Prizmada nurning og'ishi",
+      titleEn: 'Deviation of Light in a Prism',
+      difficulty: 'ORTA',
+      summary: "Lazerni buring va nur prizmada qanchaga og'ishini kuzating. Bitta burchakda og'ish eng kichik bo'ladi: nur prizmadan simmetrik o'tadi.",
+      keywords: ['prizma', "og'ish burchagi", 'sindirish burchagi', 'sinish', "sindirish ko'rsatkichi", "to'la ichki qaytish", 'deviation of light in a prism'],
+      theory: `Prizmada nur **ikki marta** sinadi: kirishda va chiqishda. Har ikki safar u prizmaning asosi tomon og'adi. Umumiy burilish **og'ish burchagi** δ deyiladi va prizma burchagi A ga, sindirish ko'rsatkichi n ga hamda tushish burchagiga bog'liq.
+
+Tushish burchagini kichikdan kattaga o'zgartirsangiz, δ avval kamayadi, keyin yana ortadi. **Eng kichik og'ish** nur prizma ichida asosga parallel ketganda, ya'ni kirish va chiqish burchaklari teng bo'lganda kuzatiladi.
+
+Shu holatda δ₀ ni o'lchab, shishaning sindirish ko'rsatkichini juda aniq topish mumkin. Ichkaridagi nur ikkinchi yoqqa katta burchakda tushsa, umuman chiqmaydi: **to'la ichki qaytish** ro'y beradi.
+
+### Hayotiy misol
+Durbin ichida aynan shunday prizmalar bor: ular yorug'likni ko'zgudan ham yaxshi qaytaradi va durbinni kalta qiladi. Fotoapparatdagi ko'rish oynasi ham prizma orqali ishlaydi.`,
+      formulas: [
+        { latex: '\\delta = \\alpha_1 + \\alpha_2 - A', label: "Og'ish burchagi" },
+        { latex: 'n = \\frac{\\sin \\frac{A + \\delta_0}{2}}{\\sin \\frac{A}{2}}', label: "Eng kichik og'ish bo'yicha n" },
+        { latex: '\\delta \\approx (n - 1) A', label: 'Ingichka prizma uchun' },
+      ],
+      sim: {
+        demoType: 'ray',
+        accent: ACCENT,
+        formula: '\\delta = \\alpha_1 + \\alpha_2 - A',
+        paramA: { key: 'A', label: 'Prizma burchagi A', unit: '°', min: 10, max: 70, step: 1, value: 60 },
+        paramB: { key: 'i', label: 'Tushish burchagi α₁', unit: '°', min: 0, max: 85, step: 1, value: 60 },
+      },
+    },
+    {
+      code: '12.19',
+      slug: 'lupa',
+      order: 19,
+      titleUz: 'Lupa',
+      titleEn: 'Magnifying Glass',
+      difficulty: 'OSON',
+      summary: "Chumolini linzaga yaqinlashtiring va ko'z nimani ko'rishini kuzating. Fokusdan o'tib ketsangiz, tasvir birdan teskari ag'dariladi.",
+      keywords: ['lupa', 'kattalashtirish', 'fokus masofasi', 'mavhum tasvir', "yig'uvchi linza", 'dioptriya', 'magnifying glass'],
+      theory: `Buyumni kattaroq ko'rish uchun uni ko'zga yaqinlashtiramiz, lekin 25 cm dan yaqinda ko'z zo'riqadi. **Lupa** — kichik fokusli yig'uvchi linza — aynan shu yerda yordam beradi.
+
+Buyum linza va fokus orasiga qo'yilsa, nurlar linzadan keyin ham yoyilib ketadi. Ko'z ularni orqaga davom ettirib, **mavhum, to'g'ri va kattalashgan** tasvirni ko'radi. Buyum fokusga yaqinlashgani sari tasvir kattalashadi va uzoqlashadi, aynan fokusda esa cheksizlikka ketadi: ko'z bunday tasvirga zo'riqmay qaraydi.
+
+Fokusdan narida tasvir haqiqiy va **teskari** bo'lib qoladi. Lupaning kattalashtirishi odatda 25/F deb yoziladi: fokus 5 cm bo'lsa, 5×.
+
+### Hayotiy misol
+Soatsoz, zargar va buvingizning gazeta o'qiydigan oynasi — hammasi shu. Lupa quyosh nurini ham fokusga yig'adi, shuning uchun uni derazada qoldirmang: qog'oz yonib ketishi mumkin.`,
+      formulas: [
+        { latex: 'G = \\frac{F}{F - a}', label: 'Tasvir kattalashishi' },
+        { latex: 'G_0 = \\frac{25}{F}', label: 'Lupaning kattalashtirishi (F — cm)' },
+        { latex: 'D = \\frac{1}{F}', label: 'Optik kuch' },
+      ],
+      sim: {
+        demoType: 'ray',
+        accent: ACCENT,
+        formula: 'G = \\frac{F}{F - a}',
+        paramA: { key: 'F', label: 'Fokus masofasi F', unit: 'cm', min: 2, max: 25, step: 0.5, value: 10 },
+        paramB: { key: 'a', label: 'Buyumgacha masofa a', unit: 'cm', min: 0.5, max: 20, step: 0.5, value: 4 },
+      },
+    },
+    {
+      code: '12.20',
+      slug: 'fotoapparat',
+      order: 20,
+      titleUz: 'Fotoapparat',
+      titleEn: 'The Camera',
+      difficulty: 'ORTA',
+      summary: "Fokusni odamga to'g'rilang, diafragmani oching va orqa fonni xiralashtiring: professional portret siri shu uch g'ildirakchada.",
+      keywords: ['fotoapparat', 'obyektiv', 'diafragma', 'fokus', 'matritsa', 'tiniqlik chuqurligi', 'portret', 'the camera'],
+      theory: `Fotoapparat ham ko'zga o'xshaydi: **obyektiv** haqiqiy, teskari va kichraygan tasvirni yorug'likka sezgir **matritsaga** tushiradi. Obyektivni oldinga-orqaga surib, kerakli masofa tiniqlashtiriladi.
+
+Boshqa masofadagi nuqta matritsada nuqta emas, kichik dog' bo'lib chiqadi. Dog' 0,03 mm dan kichik bo'lsa, ko'z uni sezmaydi: bunday masofalar oralig'i **tiniqlik chuqurligi** deyiladi.
+
+**Diafragma** — obyektivdagi teshik. Uni yopsangiz (N katta), dog'lar kichrayadi va hamma narsa tiniq chiqadi, lekin yorug'lik kamayadi. N ni 2 marta oshirsangiz, matritsaga 4 marta kam yorug'lik tushadi. Uzun fokusli obyektiv esa odamni yaqinlashtiradi va fonni kuchli xiralashtiradi.
+
+### Hayotiy misol
+Telefonning kamerasi juda kichik, shuning uchun unda deyarli hamma narsa tiniq. «Portret» rejimida fonni optika emas, dastur xiralashtiradi: soch atrofiga diqqat bilan qarasangiz, xatosini ko'rasiz.`,
+      formulas: [
+        { latex: '\\frac{1}{F} = \\frac{1}{s} + \\frac{1}{f}', label: 'Linza formulasi' },
+        { latex: 'H = \\frac{h F}{d - F}', label: "Tasvir o'lchami" },
+        { latex: 'N = \\frac{F}{D}', label: 'Diafragma soni' },
+      ],
+      sim: {
+        demoType: 'ray',
+        accent: ACCENT,
+        formula: '\\frac{1}{F} = \\frac{1}{s} + \\frac{1}{f}',
+        paramA: { key: 'F', label: 'Obyektiv fokusi F', unit: 'mm', min: 10, max: 200, step: 5, value: 50 },
+        paramB: { key: 'd', label: 'Odamgacha masofa d', unit: 'm', min: 0.5, max: 20, step: 0.1, value: 3 },
+      },
+    },
+    {
+      code: '12.21',
+      slug: 'bryuster-qonuni',
+      order: 21,
+      titleUz: 'Bryuster qonuni',
+      titleEn: "Brewster's Law",
+      difficulty: 'QIYIN',
+      summary: "Yaltirashning siri: shishadan qaytgan nur bitta burchakda butunlay qutblanadi. Polaroidni buring va yaltirash yo'qoladi.",
+      keywords: ['bryuster burchagi', 'qutblanish', 'polaroid', 'qaytish', 'yaltirash', 'frenel formulalari', "brewster's law"],
+      theory: `Tabiiy yorug'likda tebranishlar har tomonga yo'nalgan. Ularni ikki turga ajratish mumkin: tushish tekisligida yotganlar va unga tik bo'lganlar. Sirt bu ikkisini **turlicha qaytaradi**.
+
+Bir burchakda tushish tekisligidagi tebranish umuman qaytmaydi va qaytgan nur **to'liq qutblangan** bo'ladi. Bu **Bryuster burchagi**: tg α = n. Shisha uchun u 56°, suv uchun 53°. Aynan shu holatda qaytgan va singan nurlar bir-biriga tik.
+
+Bunday nur yo'liga polaroid qo'yib, uni 90° ga bursangiz, yorug'lik butunlay yo'qoladi.
+
+### Hayotiy misol
+Baliqchi va haydovchilarning polaroid ko'zoynagi shu qonunga tayanadi: suv yoki ho'l yo'ldan qaytgan yaltirash gorizontal qutblangan, ko'zoynak esa faqat vertikal tebranishni o'tkazadi va suv ostidagi baliq ko'rinadi. Fotograflar vitrinani ham shunday suratga oladi.`,
+      formulas: [
+        { latex: '\\tan \\alpha_B = n', label: 'Bryuster qonuni' },
+        { latex: '\\alpha_B + \\beta = 90°', label: 'Qaytgan va singan nur orasi 90°' },
+        { latex: 'I = I_0 \\cos^2 \\theta', label: 'Malyus qonuni' },
+      ],
+      sim: {
+        demoType: 'ray',
+        accent: ACCENT,
+        formula: '\\tan \\alpha_B = n',
+        paramA: { key: 'i', label: 'Tushish burchagi α', unit: '°', min: 0, max: 89, step: 1, value: 30 },
+        paramB: { key: 'n', label: "Sindirish ko'rsatkichi n", unit: '', min: 1.3, max: 2.4, step: 0.01, value: 1.5 },
+      },
+    },
+    {
+      code: '12.22',
+      slug: 'yupqa-pardalar',
+      order: 22,
+      titleUz: 'Yupqa pardalar',
+      titleEn: 'Thin Films',
+      difficulty: 'QIYIN',
+      summary: "Sovun pufagi nega kamalakdek tovlanadi? Pardani nanometrlab qalinlashtiring va uning rangi qanday almashishini ko'ring.",
+      keywords: ['yupqa parda', 'sovun pufagi', 'interferensiya', "optik yo'l farqi", 'yoritilgan optika', 'qoplama', 'thin films'],
+      theory: `Sovun pufagining devori soch tolasidan yuz marta yupqa. Yorug'lik uning **ikki sirtidan** qaytadi: tashqi va ichki. Ikkinchi nur parda ichida ortiqcha yo'l bosadi, shuning uchun ikkala nur uchrashganda biri boshqasini kuchaytiradi yoki so'ndiradi.
+
+Qaysi rang kuchayishi pardaning qalinligiga bog'liq. Pufak devori hamma joyda bir xil emas va oqib turadi, shu sababli ranglar suzib yuradi. Parda juda yupqalashganda esa pufak **qorayadi**: tashqi sirtdan qaytishda yo'qolgan yarim to'lqin tufayli hamma ranglar so'nadi. Bu — hozir yoriladi degani.
+
+Linzaga qalinligi λ/4n bo'lgan parda qoplansa, qaytgan nurlar bir-birini so'ndiradi va deyarli hamma yorug'lik ichkariga o'tadi: bu **yoritilgan optika**.
+
+### Hayotiy misol
+Ko'zoynak va telefon kamerasidagi binafsha yoki yashil tovlanish aynan shu qoplama. Yo'ldagi ko'lmakda suzgan yonilg'i dog'i ham shu sababdan kamalakdek ko'rinadi.`,
+      formulas: [
+        { latex: '\\Delta = 2 d n \\cos \\beta + \\frac{\\lambda}{2}', label: "Pufakda yo'l farqi" },
+        { latex: '\\Delta = m \\lambda', label: 'Eng yorqin qaytish' },
+        { latex: 'd = \\frac{\\lambda}{4 n}', label: 'Nurni qaytarmaydigan qoplama' },
+      ],
+      sim: {
+        demoType: 'wave',
+        accent: ACCENT,
+        formula: '\\Delta = 2 d n \\cos \\beta + \\frac{\\lambda}{2}',
+        paramA: { key: 'd', label: 'Parda qalinligi d', unit: 'nm', min: 20, max: 1000, step: 5, value: 350 },
+        paramB: { key: 'n', label: "Pardaning sindirish ko'rsatkichi n", unit: '', min: 1.2, max: 2, step: 0.01, value: 1.33 },
+      },
+    },
   ],
 };

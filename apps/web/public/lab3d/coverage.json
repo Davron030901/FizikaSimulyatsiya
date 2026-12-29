@@ -564,6 +564,41 @@
         "title": "Zarba to'lqini",
         "scene": "wavefronts",
         "formula": "M = v/c; sinα = 1/M"
+      },
+      {
+        "code": "6.19",
+        "slug": "faza-va-siklik-chastota",
+        "title": "Faza va siklik chastota",
+        "scene": "phaseCircle",
+        "formula": "x = A·cos(ωt + φ₀); ω = 2πν"
+      },
+      {
+        "code": "6.20",
+        "slug": "tebranishda-energiya",
+        "title": "Tebranishda energiyaning aylanishi",
+        "scene": "oscEnergy",
+        "formula": "E = kA²/2 = mv²/2 + kx²/2"
+      },
+      {
+        "code": "6.21",
+        "slug": "tovush-qattiqligi",
+        "title": "Tovush intensivligi va qattiqligi",
+        "scene": "loudness",
+        "formula": "I = P/(4πr²); L = 10·lg(I/I₀)"
+      },
+      {
+        "code": "6.22",
+        "slug": "infratovush-va-ultratovush",
+        "title": "Infratovush va ultratovush",
+        "scene": "ultraSonar",
+        "formula": "λ = v/ν; d = v·t/2"
+      },
+      {
+        "code": "6.23",
+        "slug": "tolqin-difraksiyasi",
+        "title": "To'lqin difraksiyasi",
+        "scene": "waveSlit",
+        "formula": "b·sin α = λ — birinchi so‘nish"
       }
     ]
   },
@@ -1664,6 +1699,41 @@
         "title": "Tuyulma qalinlik va sindirish ko'rsatkichi",
         "scene": "apparentDepth",
         "formula": "n = d/h; Δ = d − h"
+      },
+      {
+        "code": "12.18",
+        "slug": "prizmada-ogish-burchagi",
+        "title": "Prizmada nurning og'ishi",
+        "scene": "prismAngle",
+        "formula": "δ = α₁ + α₂ − A; sin α₁ = n·sin β₁"
+      },
+      {
+        "code": "12.19",
+        "slug": "lupa",
+        "title": "Lupa",
+        "scene": "loupe",
+        "formula": "G = F/(F − a); G₀ = 25 cm/F"
+      },
+      {
+        "code": "12.20",
+        "slug": "fotoapparat",
+        "title": "Fotoapparat",
+        "scene": "camera",
+        "formula": "1/F = 1/s + 1/f; H = h·F/(d − F)"
+      },
+      {
+        "code": "12.21",
+        "slug": "bryuster-qonuni",
+        "title": "Bryuster qonuni",
+        "scene": "brewster",
+        "formula": "tg α_B = n; α_B + β = 90°"
+      },
+      {
+        "code": "12.22",
+        "slug": "yupqa-pardalar",
+        "title": "Yupqa pardalar",
+        "scene": "thinFilm",
+        "formula": "Δ = 2d·n·cos β + λ/2 = mλ — yorqin"
       }
     ]
   },

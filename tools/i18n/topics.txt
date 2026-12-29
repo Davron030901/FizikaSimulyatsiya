@@ -764,6 +764,56 @@ A body flying faster than sound trails a cone-shaped shock wave.
 shock wave, Mach number, Mach cone, supersonic, sonic boom
 Mach number | Half-angle of the Mach cone | Speed of sound in air (T in °C)
 Aircraft speed v | Air temperature
+@6.19
+Фаза и циклическая частота
+Два шара бегут по окружности, а их тени колеблются вверх-вниз. Сдвиньте один вперёд и увидите, что такое фаза.
+фаза, начальная фаза, циклическая частота, гармоническое колебание, сдвиг фаз, период
+Гармоническое колебание | Циклическая частота | Сдвиг во времени, соответствующий фазе
+Частота ν | Начальная фаза φ₀
+Two balls run round a circle while their shadows bob up and down. Push one ahead of the other and see what phase means.
+phase, initial phase, angular frequency, harmonic oscillation, phase shift, period
+Harmonic oscillation | Angular frequency | Time shift for a given phase
+Frequency ν | Initial phase φ₀
+@6.20
+Превращение энергии при колебаниях
+Шар бегает в ложбине: у края вся энергия потенциальная, на дне — кинетическая. А сумма всегда на одном уровне.
+энергия колебаний, потенциальная энергия, кинетическая энергия, пружина, амплитуда, сохранение энергии
+Полная энергия | Сохранение энергии | Наибольшая скорость
+Жёсткость пружины k | Амплитуда A
+A ball runs in a hollow: at the edge all the energy is potential, at the bottom kinetic. The sum always stays level.
+energy of oscillation, potential energy, kinetic energy, spring, amplitude, conservation of energy
+Total energy | Conservation of energy | Greatest speed
+Spring stiffness k | Amplitude A
+@6.21
+Интенсивность и громкость звука
+Уводите человека от динамика и следите за шкалой децибел: от шёпота до реактивного самолёта разница в триллион раз.
+громкость звука, децибел, интенсивность, порог слышимости, болевой порог, шум
+Интенсивность звука | Уровень звука, дБ | Порог слышимости, Вт/м²
+Мощность динамика 10^x Вт | Расстояние r
+Walk the person away from the speaker and watch the decibel scale: from a whisper to a jet the difference is a trillion times.
+loudness, decibel, sound intensity, hearing threshold, pain threshold, noise
+Sound intensity | Sound level, dB | Hearing threshold, W/m²
+Speaker power 10^x W | Distance r
+@6.22
+Инфразвук и ультразвук
+Корабль посылает звук в воду и ловит эхо. Поднимайте частоту: волна короче и видит даже мелкую рыбу, но далеко уже не доходит.
+ультразвук, инфразвук, эхолокация, гидролокатор, УЗИ, дельфин, летучая мышь
+Расстояние по эху | Длина волны | Звук, слышимый человеком, Гц
+Частота 10^x Гц | Глубина до рыбы d
+A ship sends sound into the water and catches the echo. Raise the frequency: the shorter wave sees even small fish but no longer travels far.
+ultrasound, infrasound, echolocation, sonar, medical scan, dolphin, bat
+Distance from the echo | Wavelength | Sound heard by humans, Hz
+Frequency 10^x Hz | Depth of the fish d
+@6.23
+Дифракция волн
+Пропустите волну на воде через щель. Через широкую она идёт прямо, а за узкой расходится веером во все стороны.
+дифракция, щель, принцип гюйгенса, волны на воде, длина волны, препятствие
+Направление первого минимума | Скорость волны | Условие полного расхождения
+Длина волны λ | Ширина щели b
+Send a water wave through a gap. Through a wide gap it runs straight on; behind a narrow one it fans out in all directions.
+diffraction, gap, huygens principle, water waves, wavelength, obstacle
+Direction of the first minimum | Wave speed | Condition for full spreading
+Wavelength λ | Gap width b
 @@7¦Гравитация¦Закон всемирного тяготения, гравитационное поле, космические скорости и законы Кеплера.¦The law of universal gravitation, gravitational fields, cosmic velocities and Kepler's laws.
 @7.1
 Закон всемирного тяготения
@@ -2290,6 +2340,56 @@ Why a line under glass seems raised, and how a microscope measures the refractiv
 apparent depth, refractive index, microscope, glass plate, refraction
 Refractive index | Apparent rise of the line | Law of refraction
 Thickness of the plate d | Refractive index n
+@12.18
+Отклонение луча в призме
+Поворачивайте лазер и следите, насколько призма отклоняет луч. При одном угле отклонение наименьшее: луч идёт симметрично.
+призма, угол отклонения, преломляющий угол, преломление, показатель преломления, полное внутреннее отражение
+Угол отклонения | n по наименьшему отклонению | Для тонкой призмы
+Угол призмы A | Угол падения α₁
+Turn the laser and watch how far the prism bends the beam. At one angle the deviation is least: the beam passes symmetrically.
+prism, deviation angle, apex angle, refraction, refractive index, total internal reflection
+Deviation angle | n from the least deviation | For a thin prism
+Prism angle A | Angle of incidence α₁
+@12.19
+Лупа
+Подвигайте муравья к линзе и смотрите, что видит глаз. Перейдёте фокус, и изображение вдруг перевернётся.
+лупа, увеличение, фокусное расстояние, мнимое изображение, собирающая линза, диоптрия
+Увеличение изображения | Увеличение лупы (F в см) | Оптическая сила
+Фокусное расстояние F | Расстояние до предмета a
+Move the ant towards the lens and see what the eye sees. Cross the focus and the image suddenly flips over.
+magnifying glass, magnification, focal length, virtual image, converging lens, dioptre
+Magnification of the image | Power of a magnifier (F in cm) | Optical power
+Focal length F | Distance to the object a
+@12.20
+Фотоаппарат
+Наведите фокус на человека, откройте диафрагму и размойте фон: секрет портрета в этих трёх кольцах.
+фотоаппарат, объектив, диафрагма, фокус, матрица, глубина резкости, портрет
+Формула линзы | Размер изображения | Диафрагменное число
+Фокусное расстояние объектива F | Расстояние до человека d
+Focus on the person, open the aperture and blur the background: the secret of a portrait lies in these three rings.
+camera, lens, aperture, focus, sensor, depth of field, portrait
+Lens equation | Size of the image | f-number
+Focal length F | Distance to the person d
+@12.21
+Закон Брюстера
+Секрет бликов: под одним углом отражённый от стекла луч полностью поляризован. Поверните поляроид, и блик исчезнет.
+угол брюстера, поляризация, поляроид, отражение, блик, формулы френеля
+Закон Брюстера | Между отражённым и преломлённым лучами 90° | Закон Малюса
+Угол падения α | Показатель преломления n
+The secret of glare: at one angle the light reflected from glass is fully polarised. Turn the polaroid and the glare vanishes.
+brewster angle, polarisation, polaroid, reflection, glare, fresnel equations
+Brewster's law | Reflected and refracted rays are at 90° | Malus's law
+Angle of incidence α | Refractive index n
+@12.22
+Тонкие плёнки
+Почему мыльный пузырь переливается всеми цветами? Меняйте толщину плёнки на нанометры и следите за её цветом.
+тонкая плёнка, мыльный пузырь, интерференция, оптическая разность хода, просветление оптики, покрытие
+Разность хода в пузыре | Наибольшее отражение | Просветляющее покрытие
+Толщина плёнки d | Показатель преломления плёнки n
+Why does a soap bubble shimmer like a rainbow? Change the film by nanometres and watch its colour turn.
+thin film, soap bubble, interference, optical path difference, anti-reflective coating, coating
+Path difference in a bubble | Brightest reflection | Anti-reflective coating
+Film thickness d | Refractive index of the film n
 @@13¦Атомная и ядерная физика¦Фотоэффект, кванты, модель Бора, радиоактивность и ядерные реакции.¦The photoelectric effect, quanta, the Bohr model, radioactivity and nuclear reactions.
 @13.1
 Кванты света

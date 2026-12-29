@@ -380,6 +380,31 @@
     "section": "tebranish-tolqinlar"
   },
   {
+    "slug": "faza-va-siklik-chastota",
+    "title": "Faza va siklik chastota",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "tebranishda-energiya",
+    "title": "Tebranishda energiyaning aylanishi",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "tovush-qattiqligi",
+    "title": "Tovush intensivligi va qattiqligi",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "infratovush-va-ultratovush",
+    "title": "Infratovush va ultratovush",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "tolqin-difraksiyasi",
+    "title": "To'lqin difraksiyasi",
+    "section": "tebranish-tolqinlar"
+  },
+  {
     "slug": "umumiy-gravitatsiya-qonuni",
     "title": "Umumiy gravitatsiya qonuni",
     "section": "gravitatsiya"
@@ -1137,6 +1162,31 @@
   {
     "slug": "tuyulma-qalinlik",
     "title": "Tuyulma qalinlik va sindirish ko'rsatkichi",
+    "section": "optika"
+  },
+  {
+    "slug": "prizmada-ogish-burchagi",
+    "title": "Prizmada nurning og'ishi",
+    "section": "optika"
+  },
+  {
+    "slug": "lupa",
+    "title": "Lupa",
+    "section": "optika"
+  },
+  {
+    "slug": "fotoapparat",
+    "title": "Fotoapparat",
+    "section": "optika"
+  },
+  {
+    "slug": "bryuster-qonuni",
+    "title": "Bryuster qonuni",
+    "section": "optika"
+  },
+  {
+    "slug": "yupqa-pardalar",
+    "title": "Yupqa pardalar",
     "section": "optika"
   },
   {

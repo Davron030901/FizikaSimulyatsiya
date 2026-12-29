@@ -712,5 +712,155 @@ Qamchi uchi tovushdan tez harakatlangani uchun qarsillaydi — bu kichik zarba t
         paramB: { key: 'T', label: 'Havo temperaturasi', unit: '°C', min: -60, max: 40, step: 1, value: -50 },
       },
     },
+    {
+      code: '6.19',
+      slug: 'faza-va-siklik-chastota',
+      order: 19,
+      titleUz: 'Faza va siklik chastota',
+      titleEn: 'Phase and Angular Frequency',
+      difficulty: 'ORTA',
+      summary: "Ikki shar aylanada yugurmoqda, soyalari esa yuqoriga-pastga tebranadi. Birini boshqasidan oldinga suring va faza nima ekanini ko'ring.",
+      keywords: ['faza', "boshlang'ich faza", 'siklik chastota', 'garmonik tebranish', 'faza siljishi', 'davr', 'phase and angular frequency'],
+      theory: `Aylana bo'ylab tekis harakatlanayotgan nuqtaning soyasi to'g'ri chiziqda **garmonik tebranadi**. Shuning uchun tebranishni aylana yordamida tasvirlash qulay: bir marta aylanish — bitta tebranish.
+
+**Siklik chastota** ω nuqta bir sekundda necha radianga burilishini ko'rsatadi. Bitta aylanish 2π radian, shuning uchun ω = 2πν. Chastota 1 Hz bo'lsa, ω = 6,28 rad/s.
+
+Kosinus ichidagi ωt + φ₀ ifoda **faza** deyiladi: u tebranish hozir qaysi bosqichda ekanini aytadi. φ₀ — boshlang'ich faza, ya'ni t = 0 dagi holat. Ikki tebranish fazasi 180° ga farq qilsa, ular doim bir-biriga qarama-qarshi harakat qiladi, 360° ga farq qilsa, farqi umuman sezilmaydi.
+
+### Hayotiy misol
+Shovqinni yo'qotuvchi quloqchin aynan shunga asoslangan: mikrofon tashqi shovqinni eshitadi, karnay esa fazasi 180° ga siljigan tovush chiqaradi va ikkalasi bir-birini so'ndiradi.`,
+      formulas: [
+        { latex: 'x = A \\cos(\\omega t + \\varphi_0)', label: 'Garmonik tebranish' },
+        { latex: '\\omega = 2 \\pi \\nu = \\frac{2 \\pi}{T}', label: 'Siklik chastota' },
+        { latex: '\\Delta t = \\frac{\\varphi_0}{\\omega}', label: 'Fazaga mos vaqt siljishi' },
+      ],
+      sim: {
+        demoType: 'wave',
+        accent: ACCENT,
+        formula: 'x = A \\cos(\\omega t + \\varphi_0)',
+        paramA: { key: 'f', label: 'Chastota ν', unit: 'Hz', min: 0.1, max: 2, step: 0.05, value: 0.5 },
+        paramB: { key: 'a', label: "Boshlang'ich faza φ₀", unit: '°', min: 0, max: 360, step: 5, value: 60 },
+      },
+    },
+    {
+      code: '6.20',
+      slug: 'tebranishda-energiya',
+      order: 20,
+      titleUz: 'Tebranishda energiyaning aylanishi',
+      titleEn: 'Energy in Oscillation',
+      difficulty: 'OSON',
+      summary: "Shar chuqurda yugurmoqda: chetda butun energiya potensial, tubida esa kinetik. Yig'indisi doim bir xil balandlikda turadi.",
+      keywords: ['tebranish energiyasi', 'potensial energiya', 'kinetik energiya', 'prujina', 'amplituda', 'energiya saqlanishi', 'energy in oscillation'],
+      theory: `Prujinani tortib qo'yib yuborsak, unda to'plangan energiya harakatga aylana boshlaydi. Muvozanat nuqtasida prujina cho'zilmagan, shuning uchun u yerda hamma energiya **kinetik** va tezlik eng katta. Chetki nuqtada yuk bir lahza to'xtaydi: hamma energiya **potensial**.
+
+Yig'indi o'zgarmaydi va amplitudaning **kvadratiga** bog'liq: E = kA²/2. Amplituda 2 marta ortsa, energiya 4 marta ortadi.
+
+Bitta tebranish davomida energiya ikki marta kinetikka va ikki marta potensialga aylanadi. Shuning uchun energiyalar siljishdan **ikki marta tez** tebranadi. Ular o'rtada emas, A/√2 ≈ 0,7A siljishda tenglashadi.
+
+### Hayotiy misol
+Arg'imchoqni eslang: eng pastda shamol yuzingizga uradi, eng yuqorida bir zum to'xtaysiz. Har safar biroz turtib yuborish faqat ishqalanish yeb qo'ygan energiyani to'ldiradi.`,
+      formulas: [
+        { latex: 'E = \\frac{k A^2}{2}', label: "To'la energiya" },
+        { latex: '\\frac{m v^2}{2} + \\frac{k x^2}{2} = const', label: 'Energiyaning saqlanishi' },
+        { latex: 'v_0 = A \\sqrt{\\frac{k}{m}}', label: 'Eng katta tezlik' },
+      ],
+      sim: {
+        demoType: 'motion',
+        accent: ACCENT,
+        formula: 'E = \\frac{k A^2}{2}',
+        paramA: { key: 'k', label: 'Prujina bikrligi k', unit: 'N/m', min: 10, max: 200, step: 5, value: 50 },
+        paramB: { key: 'A', label: 'Amplituda A', unit: 'cm', min: 2, max: 30, step: 1, value: 10 },
+      },
+    },
+    {
+      code: '6.21',
+      slug: 'tovush-qattiqligi',
+      order: 21,
+      titleUz: 'Tovush intensivligi va qattiqligi',
+      titleEn: 'Sound Intensity and Loudness',
+      difficulty: 'OSON',
+      summary: 'Odamni karnaydan uzoqlashtiring va detsibel shkalasini kuzating: shivirlashdan reaktiv samolyotgacha bir trillion marta farq bor.',
+      keywords: ['tovush qattiqligi', 'detsibel', 'intensivlik', 'eshitish chegarasi', "og'riq chegarasi", 'shovqin', 'sound intensity and loudness'],
+      theory: `**Intensivlik** — tovush to'lqini har sekundda 1 m² yuzadan olib o'tadigan energiya. Tovush sharsimon tarqaladi, shuning uchun masofa 2 marta ortsa, intensivlik 4 marta kamayadi.
+
+Quloq juda keng oraliqni sezadi: eng zaif tovush 10⁻¹² W/m², og'riqli tovush esa 1 W/m² atrofida. Bunday sonlar noqulay, shu sababli logarifmik **detsibel** shkalasi ishlatiladi. Intensivlik 10 marta ortsa, daraja 10 dB ga ko'tariladi, 100 marta ortsa — 20 dB ga.
+
+Shuning uchun o'nta bir xil karnay bittasidan 10 marta emas, atigi 10 dB baland. Odamga esa bu taxminan 2 marta qattiqroqdek tuyuladi.
+
+### Hayotiy misol
+85 dB dan baland tovushni uzoq eshitish quloqqa zarar qiladi. Quloqchindagi musiqani yoningizdagi odam ham eshitayotgan bo'lsa, ovozni pasaytirish vaqti kelgan: yo'qolgan eshitish qobiliyati qaytmaydi.`,
+      formulas: [
+        { latex: 'I = \\frac{P}{4 \\pi r^2}', label: 'Tovush intensivligi' },
+        { latex: 'L = 10 \\log_{10} \\frac{I}{I_0}', label: 'Tovush darajasi, dB' },
+        { latex: 'I_0 = 10^{-12}', label: 'Eshitish chegarasi, W/m²' },
+      ],
+      sim: {
+        demoType: 'wave',
+        accent: ACCENT,
+        formula: 'I = \\frac{P}{4 \\pi r^2}',
+        paramA: { key: 'x', label: 'Karnay quvvati 10^x W', unit: '', min: -6, max: 2, step: 0.1, value: -3 },
+        paramB: { key: 'r', label: 'Masofa r', unit: 'm', min: 1, max: 100, step: 1, value: 5 },
+      },
+    },
+    {
+      code: '6.22',
+      slug: 'infratovush-va-ultratovush',
+      order: 22,
+      titleUz: 'Infratovush va ultratovush',
+      titleEn: 'Infrasound and Ultrasound',
+      difficulty: 'ORTA',
+      summary: "Kema suvga tovush yuboradi va aks sadosini tutadi. Chastotani oshiring: to'lqin qisqarib, mayda baliqni ham ko'radi, lekin uzoqqa yetolmay qoladi.",
+      keywords: ['ultratovush', 'infratovush', 'exolokatsiya', 'gidrolokator', 'UTT', 'delfin', "ko'rshapalak", 'infrasound and ultrasound'],
+      theory: `Odam 20 Hz dan 20 000 Hz gacha bo'lgan tovushni eshitadi. Undan pasti **infratovush**, yuqorisi **ultratovush**. Bular ham oddiy tovush to'lqini, faqat qulog'imiz ularni sezmaydi.
+
+Ultratovushning to'lqini qisqa, shuning uchun u tor dasta bo'lib tarqaladi va **mayda narsalardan** ham qaytadi: to'lqin undan uzun bo'lsa, jismni «aylanib o'tadi». Lekin yutilish chastota kvadratiga proporsional: juda yuqori chastotali tovush suvda ham tez so'nadi. Infratovush esa minglab kilometrga yetib boradi.
+
+Impuls yuborib, aks sado vaqtini o'lchasak, masofani topamiz. Ko'rshapalak va delfin aynan shunday ov qiladi, bu **exolokatsiya**.
+
+### Hayotiy misol
+Shifokor ultratovush yordamida bolani tug'ilmasdan oldin ko'radi. Fillar bir-biri bilan infratovushda bir necha kilometrdan «gaplashadi», zilzila va vulqonni ham infratovush oldindan sezdiradi.`,
+      formulas: [
+        { latex: 'd = \\frac{v t}{2}', label: "Aks sado bo'yicha masofa" },
+        { latex: '\\lambda = \\frac{v}{\\nu}', label: "To'lqin uzunligi" },
+        { latex: '20 \\le \\nu \\le 20000', label: 'Odam eshitadigan tovush, Hz' },
+      ],
+      sim: {
+        demoType: 'wave',
+        accent: ACCENT,
+        formula: 'd = \\frac{v t}{2}',
+        paramA: { key: 'x', label: 'Chastota 10^x Hz', unit: '', min: 0, max: 7, step: 0.05, value: 3 },
+        paramB: { key: 'd', label: 'Baliqqacha chuqurlik d', unit: 'm', min: 1, max: 200, step: 1, value: 40 },
+      },
+    },
+    {
+      code: '6.23',
+      slug: 'tolqin-difraksiyasi',
+      order: 23,
+      titleUz: "To'lqin difraksiyasi",
+      titleEn: 'Diffraction of Waves',
+      difficulty: 'ORTA',
+      summary: "Suv to'lqinini tirqishdan o'tkazing. Tirqish keng bo'lsa, to'lqin to'g'ri ketadi, torayganda esa yelpig'ichdek har tomonga yoyiladi.",
+      keywords: ['difraksiya', 'tirqish', 'gyuygens prinsipi', "suv to'lqini", "to'lqin uzunligi", "to'siq", 'diffraction of waves'],
+      theory: `To'lqin to'siqqa duch kelganda uning chetidan **egilib o'tadi**. Bu hodisa **difraksiya**. Gyuygens prinsipiga ko'ra, tirqishga yetib kelgan to'lqinning har bir nuqtasi yangi kichik to'lqin manbai bo'ladi, ularning yig'indisi esa keyingi manzarani beradi.
+
+Hammasini **b/λ nisbat** hal qiladi. Tirqish to'lqindan ancha keng bo'lsa, to'lqin deyarli to'g'ri ketadi va orqada «soya» qoladi. Tirqish to'lqin uzunligiga yaqinlashsa, dasta tobora kengroq yoyiladi. b ≤ λ bo'lganda tirqish oddiy nuqtaviy manbadek ishlaydi.
+
+Difraksiya har qanday to'lqinda bor: suvda, tovushda, yorug'likda va hatto elektronlarda.
+
+### Hayotiy misol
+Ko'cha muyulishidagi odamni ko'rmaysiz, lekin ovozini eshitasiz: tovush to'lqini 1 m atrofida va binoni bemalol aylanib o'tadi, yorug'lik to'lqini esa millimetrning mingdan biridan ham qisqa. Portdagi to'lqinqaytargichlarning kirish joyi ham shu hisob bilan quriladi.`,
+      formulas: [
+        { latex: 'b \\sin \\alpha = \\lambda', label: "Birinchi so'nish yo'nalishi" },
+        { latex: 'v = \\lambda \\nu', label: "To'lqin tezligi" },
+        { latex: 'b \\le \\lambda', label: "To'liq yoyilish sharti" },
+      ],
+      sim: {
+        demoType: 'wave',
+        accent: ACCENT,
+        formula: 'b \\sin \\alpha = \\lambda',
+        paramA: { key: 'L', label: "To'lqin uzunligi λ", unit: 'cm', min: 1, max: 5, step: 0.25, value: 1.5 },
+        paramB: { key: 'b', label: 'Tirqish kengligi b', unit: 'cm', min: 1, max: 15, step: 0.5, value: 9 },
+      },
+    },
   ],
 };

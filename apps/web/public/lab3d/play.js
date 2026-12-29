@@ -88,6 +88,11 @@ T('6.15','Baqirish',['Sado roppa-rosa *2 s* da qaytsin','0~2±0.04'],['Qishda (*
 T('6.16','Chalish',['Kamerton kabi *sof ton* hosil qiling','a2=0 & a3=0'],['To‘lqin uzunligi *2 m* bo‘lsin','1~2±0.07']);
 T('6.17','Yo‘lga chiqish',['Yaqinlashayotgan mashina *500 Hz* eshitilsin','0~500±8'],['Oldida *660 Hz*, orqasida *330 Hz* eshitilsin','0~660±12 & 1~330±8']);
 T('6.18','Uchirish',['Samolyot *2 Max* bilan uchsin','0~2±0.04'],['Max konusining yarim burchagi *45°* bo‘lsin','1~45±1']);
+T('6.19','Fazani boshqarish',['Sharlarni *qarama-qarshi* tebrating: φ₀ = 180°, davr esa *1 s* dan uzun','a=180 & 1>1'],['Siklik chastota *2π* ≈ 6,28 rad/s bo‘lsin, vaqt siljishi esa *0,25 s*','0~6.283±0.02 & 3~0.25±0.002']);
+T('6.20','Energiyani sozlash',['To‘la energiya roppa-rosa *1 J* bo‘lsin, bikrlik esa *50 N/m* da qolsin','0~1000±20 & k=50'],['Amplituda *10 cm* dan oshmasin, eng katta tezlik esa *2 m/s* dan katta bo‘lsin','1>2 & A<11']);
+T('6.21','Ovozni o‘lchash',['Suhbat ovozi: *60 dB* bo‘lsin, odam esa *10 m* dan uzoqda tursin','1~60±0.5 & r>10'],['*10 ta* karnay bilan ham *55 dB* dan oshirmang, masofa *30 m* gacha','n=10 & 1<55 & r<31']);
+T('6.22','Baliq qidirish',['*100 m* dan chuqurdagi mayda baliqni ko‘ring: λ *1 cm* dan qisqa, yutilish *5 dB* dan kam','1<0.01 & 3<5 & d>100'],['*Infratovush* yuboring, aks sado *0,2 s* dan kech qaytsin','0<20 & 2>0.2']);
+T('6.23','To‘lqinni yoyish',['Dasta roppa-rosa *30°* ga yoyilsin (b = 2λ)','1~30±0.5'],['To‘lqin *hamma tomonga* yoyilsin, tirqish esa *3 cm* dan tor bo‘lmasin','0<1.01 & b>2.9']);
 /* 7. Gravitatsiya */
 T('7.1','Boshlash',['Yer va Oy orasidagi haqiqiy kuch: *2·10²⁰ N*','0~2e20±1e19'],['Ikkinchi jism *9,8 m/s²* tezlanish olsin','2~9.8±0.3']);
 T('7.2','Boshlash',['*Mars* sirtidagi maydonni hosil qiling: *3,7 m/s²*','0~3.7±0.1'],['Maydon Yerdagidan *4 marta* kuchsiz bo‘lsin','1~0.25±0.01']);
@@ -246,6 +251,11 @@ T('12.14','Boshlash',['Birinchi tartib *20°* da chiqsin','1~20±0.6'],['Spektrn
 T('12.15','Boshlash',['Beshinchi qorong‘i halqa radiusi *5 mm* bo‘lsin','1~5±0.1'],['Birinchi halqani *1 mm* dan kichik qiling','0<1']);
 T('12.16','Boshlash',['Kitobga me’yordagi *300 lx* yorug‘lik tushsin','0~300±8'],['Lampa *2 m* dan uzoqda tursa ham yoritilganlik *20 lx* dan oshsin','r>2 & 0>20']);
 T('12.17','Boshlash',['Mikroskopni *pastki chiziqqa* fokuslang: xiralik 2 % dan kam bo‘lsin','2<2',{hint:'Tubusni sekin pastga tushiring'}],['*20 mm* dan qalin plastina *9 mm* dan yupqa bo‘lib ko‘rinsin','d>20 & 0<9',{hint:'Olmosni sinab ko‘ring'}]);
+T('12.18','Eng kichik og‘ish',['*Eng kichik og‘ishni* toping: nur prizmadan simmetrik o‘tsin','3<0.05 & 0>1'],['Nurni roppa-rosa *30°* ga buring, prizma burchagi esa *50°* dan kichik bo‘lsin','0~30±0.4 & A<50']);
+T('12.19','Chumolini kattalashtirish',['Chumolini *4 marta* katta ko‘ring, linza fokusi *10 cm* da qolsin','0~4±0.05 & F=10'],['Kuchli *10×* lupa yasang va buyumni *2 marta* dan ko‘proq kattalashtiring','1>9.9 & 0>2']);
+T('12.20','Portret olish',['Odamni *tiniq* oling: xiralik dog‘i *0,02 mm* dan kichik, diafragma *f/3* dan ochiq','1<0.02 & N<3 & d>2.5'],['Fonni *xiralashtiring*: tiniq soha *0,3 m* dan yupqa, odam tiniq, fokus esa *80 mm* dan uzun','2<0.3 & 1<0.02 & F>80']);
+T('12.21','Yaltirashni yo‘qotish',['Shishada (*n = 1,5*) qaytgan nurni *to‘liq qutblang*','2>99.9 & n=1.5'],['*Suv* yaltirashini so‘ndiring (n = *1,33*): polaroiddan *0,02 %* dan kam yorug‘lik o‘tsin','3<0.02 & n=1.33']);
+T('12.22','Rangni tanlash',['Sovun pufagini *yashil* qiling: eng yorqin rang *500–560 nm*','1>500 & 1<560 & s=1'],['*Linza qoplamasi* yashil nurni deyarli *qaytarmasin*: 1 % dan kam','s=2 & 2<1']);
 /* 13. Atom va yadro fizikasi */
 T('13.1','Boshlash',['*Ko‘k* foton oling: *2,75 eV*','0~2.75±0.06'],['Ultrabinafsha (*6 eV* dan katta) nur *50 mW* dan kuchli bo‘lsin','0>6 & 2>0.05']);
 T('13.2','Boshlash',['*Ruxdan* (A = 4,3 eV) elektron urib chiqaring','A=4.3 & 1>0.01'],['Elektronlar *2 eV* energiya bilan uchsin','1~2±0.1']);
@@ -354,6 +364,11 @@ Q('6.15','Kichik xonada nega aks sado eshitilmaydi?','Tovush juda tez qaytib kel
 Q('6.16','Skripka va pianino bir xil notada nega boshqacha eshitiladi?','Qo‘shimcha garmonikalari har xil','Tovush tezligi har xil','Asosiy chastotasi har xil');
 Q('6.17','Tez yordam mashinasi yoningizdan o‘tib ketdi. Sirena ohangi qanday o‘zgaradi?','Pasayadi','Balandlashadi','O‘zgarmaydi');
 Q('6.18','Samolyot tovushdan tez uchyapti. Gumburlashni qachon eshitasiz?','U ustingizdan o‘tib ketgach','U yetib kelmasdan oldin','Hech qachon');
+Q('6.19','Tebranish chastotasi 2 Hz. Siklik chastota nechaga teng?','4π rad/s','2 rad/s','π rad/s');
+Q('6.20','Amplituda 3 marta oshirildi. Tebranish energiyasi necha marta ortadi?','9 marta','3 marta','6 marta');
+Q('6.21','Tovush intensivligi 100 marta ortsa, daraja necha detsibelga ko‘tariladi?','20 dB','100 dB','2 dB');
+Q('6.22','Aks sado 2 s dan keyin qaytdi, suvda tovush tezligi 1500 m/s. Chuqurlik qancha?','1500 m','3000 m','750 m');
+Q('6.23','Qaysi holatda difraksiya eng kuchli bo‘ladi?','Tirqish to‘lqin uzunligiga yaqin bo‘lganda','Tirqish to‘lqindan ancha keng bo‘lganda','To‘siq umuman bo‘lmaganda');
 Q('7.1','Yer Oyni tortib turadi. Oy Yerni qanday kuch bilan tortadi?','Xuddi shunday kuch bilan','81 marta kichik kuch bilan','Umuman tortmaydi');
 Q('7.2','Yer markazidan 2 marta uzoqlashsangiz, g qanday o‘zgaradi?','4 marta kamayadi','2 marta kamayadi','Nolga tushadi');
 Q('7.3','Tortishish potensial energiyasi nega manfiy?','U cheksiz uzoqda nol deb olingan','Energiya yo‘qolib ketgan','Yerning zaryadi manfiy');
@@ -506,6 +521,11 @@ Q('12.14','Difraksion panjarada qaysi rang ko‘proq og‘adi?','Qizil','Binafsh
 Q('12.15','Nyuton halqalarining markazi nega qorong‘i?','Qaytishda yarim to‘lqin yo‘qoladi','U yerga nur yetmaydi','Linza u yerda qalin');
 Q('12.16','Lampa kitobdan ikki marta uzoqlashtirildi. Yoritilganlik qanday o‘zgaradi?','To‘rt marta kamayadi','Ikki marta kamayadi','O‘zgarmaydi');
 Q('12.17','Chuqurligi 3 m bo‘lgan hovuz tubi (n = 1,33) tepadan qaraganda qayerda ko‘rinadi?','Yaqinroq, taxminan 2,3 m da','Uzoqroq, taxminan 4 m da','Aynan 3 m da');
+Q('12.18','Nur prizmadan o‘tganda qaysi tomonga og‘adi?','Asosi tomonga','Uchi tomonga','Og‘maydi');
+Q('12.19','Lupada to‘g‘ri va kattalashgan tasvir ko‘rish uchun buyumni qayerga qo‘yish kerak?','Linza va fokus orasiga','Fokusdan ancha uzoqqa','Ikki fokus masofasiga');
+Q('12.20','Fonni xiralashtirish uchun diafragmani nima qilish kerak?','Ochish (N ni kamaytirish)','Yopish (N ni oshirish)','Diafragma ta’sir qilmaydi');
+Q('12.21','Bryuster burchagida qaytgan va singan nurlar orasidagi burchak qancha?','90°','45°','180°');
+Q('12.22','Sovun pufagidagi ranglar qaysi hodisa tufayli paydo bo‘ladi?','Interferensiya','Dispersiya','Sochilish');
 Q('13.1','Qaysi fotonning energiyasi katta?','Binafsha','Yashil','Qizil');
 Q('13.2','Kuchsiz binafsha nur elektron urib chiqardi, kuchli qizil nur esa yo‘q. Nega?','Bitta qizil fotonning energiyasi yetmaydi','Qizil nur sekinroq uchadi','Qizil nurda foton yo‘q');
 Q('13.3','Elektron yuqori orbitadan pastiga tushsa nima bo‘ladi?','Foton chiqadi','Foton yutiladi','Elektron yo‘qoladi');

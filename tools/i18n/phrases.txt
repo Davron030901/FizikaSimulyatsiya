@@ -2676,3 +2676,139 @@ Uzatish kuchlanishi U¦Напряжение линии U¦Line voltage U
 Stansiya quvvati P¦Мощность станции P¦Station power P
 Induktiv qarshilik¦Индуктивное сопротивление¦Inductive reactance
 Sig‘im qarshiligi¦Ёмкостное сопротивление¦Capacitive reactance
+Fazani boshqarish¦Управлять фазой¦Control the phase
+Ikkala shar bir xil chastota va amplituda bilan garmonik tebranadi, faqat boshlang‘ich fazasi farq qiladi. So‘nish yo‘q.¦Оба шара колеблются гармонически с одинаковыми частотой и амплитудой, различаются только начальные фазы. Затухания нет.¦Both balls oscillate harmonically with the same frequency and amplitude; only their initial phases differ. There is no damping.
+Siklik chastota ω¦Циклическая частота ω¦Angular frequency ω
+Eng katta tezlik ωA¦Наибольшая скорость ωA¦Greatest speed ωA
+Vaqt bo‘yicha siljish Δt¦Сдвиг во времени Δt¦Time shift Δt
+Boshlang‘ich faza φ₀¦Начальная фаза φ₀¦Initial phase φ₀
+Ikki tebranish¦Два колебания¦Two oscillations
+belgini torting: amplituda A¦тяните метку: амплитуда A¦pull the marker: amplitude A
+sharni aylantiring: vaqt¦вращайте шар: время¦turn the ball: time
+Energiyani sozlash¦Настроить энергию¦Tune the energy
+Prujina vaznsiz, ishqalanish yo‘q, shuning uchun to‘la energiya o‘zgarmaydi.¦Пружина невесома, трения нет, поэтому полная энергия не меняется.¦The spring is massless and there is no friction, so the total energy does not change.
+To‘la energiya E¦Полная энергия E¦Total energy E
+Eng katta tezlik v₀¦Наибольшая скорость v₀¦Greatest speed v₀
+Eₖ = Eₚ bo‘ladigan siljish¦Смещение, где Eₖ = Eₚ¦Displacement where Eₖ = Eₚ
+aravachani suring: vaqt¦двигайте тележку: время¦move the cart: time
+Ovozni o‘lchash¦Измерить звук¦Measure the sound
+Tovush har tomonga bir tekis tarqaladi, aks sado va havoda yutilish yo‘q. Eshitish chegarasi I₀ = 10⁻¹² W/m².¦Звук расходится равномерно во все стороны, эха и поглощения в воздухе нет. Порог слышимости I₀ = 10⁻¹² Вт/м².¦Sound spreads evenly in all directions with no echo and no absorption in air. The hearing threshold is I₀ = 10⁻¹² W/m².
+Tovush 120 dB dan baland: og‘riq beradi va eshitish qobiliyatini buzadi.¦Звук громче 120 дБ: он вызывает боль и разрушает слух.¦The sound is above 120 dB: it hurts and damages hearing.
+Tovush intensivligi I¦Интенсивность звука I¦Sound intensity I
+Tovush qattiqligi darajasi L¦Уровень громкости звука L¦Sound level L
+Bosim tebranishi amplitudasi¦Амплитуда колебаний давления¦Pressure amplitude
+Eshitish chegarasidan necha marta kuchli¦Во сколько раз сильнее порога слышимости¦Times above the hearing threshold
+Bir xil karnaylar soni n¦Число одинаковых динамиков n¦Number of equal speakers n
+Karnay quvvati 10^x W¦Мощность динамика 10^x Вт¦Speaker power 10^x W
+Karnaylar soni n¦Число динамиков n¦Speakers n
+Masofa r¦Расстояние r¦Distance r
+shivirlash¦шёпот¦whisper
+suhbat¦разговор¦conversation
+gavjum ko‘cha¦шумная улица¦busy street
+konsert¦концерт¦concert
+reaktiv samolyot¦реактивный самолёт¦jet plane
+odamni suring: masofa r¦двигайте человека: расстояние r¦move the person: distance r
+Baliq qidirish¦Искать рыбу¦Look for fish
+Suvda tovush tezligi 1500 m/s. Yutilish chuchuk suv uchun olingan va chastota kvadratiga proporsional. Impuls harakati sekinlashtirib ko‘rsatilgan.¦Скорость звука в воде 1500 м/с. Поглощение взято для пресной воды и пропорционально квадрату частоты. Движение импульса показано замедленно.¦Sound travels at 1500 m/s in water. The absorption is for fresh water and grows as the square of the frequency. The pulse is shown in slow motion.
+Suvdagi to‘lqin uzunligi λ¦Длина волны в воде λ¦Wavelength in water λ
+Aks sado vaqti¦Время эха¦Echo time
+Yo‘lda yutilishi¦Поглощение в пути¦Absorption on the way
+infratovush¦инфразвук¦infrasound
+eshitiladigan tovush¦слышимый звук¦audible sound
+ultratovush¦ультразвук¦ultrasound
+eshitadi:¦слышат:¦can hear it:
+fil¦слон¦elephant
+it¦собака¦dog
+ko‘rshapalak¦летучая мышь¦bat
+delfin¦дельфин¦dolphin
+Chastota 10^x Hz¦Частота 10^x Гц¦Frequency 10^x Hz
+Baliqqacha chuqurlik d¦Глубина до рыбы d¦Depth of the fish d
+aks sado: {} s¦эхо: {} с¦echo: {} s
+aks sado yetib kelmadi¦эхо не вернулось¦no echo came back
+baliqlarni suring: chuqurlik d¦двигайте рыб: глубина d¦move the fish: depth d
+To‘lqinni yoyish¦Рассеять волну¦Spread the wave
+b·sin α = λ — birinchi so‘nish¦b·sin α = λ — первый минимум¦b·sin α = λ — first minimum
+Suv to‘lqini 25 cm/s tezlikda tarqaladi. Tirqish ortidagi manzara Gyuygens prinsipi bo‘yicha hisoblanadi: tirqishning har bir nuqtasi yangi to‘lqin manbai.¦Волна на воде бежит со скоростью 25 см/с. Картина за щелью рассчитана по принципу Гюйгенса: каждая точка щели — источник новой волны.¦The water wave travels at 25 cm/s. The pattern behind the gap follows Huygens' principle: every point of the gap is a source of a new wave.
+Tirqish to‘lqindan necha marta keng b/λ¦Во сколько раз щель шире волны b/λ¦Gap width over wavelength b/λ
+Yoyilish burchagi α¦Угол расхождения α¦Spreading angle α
+20 cm masofada dasta kengligi¦Ширина пучка на расстоянии 20 см¦Width of the beam 20 cm away
+Tirqish kengligi b¦Ширина щели b¦Gap width b
+to‘lqin hamma tomonga yoyildi¦волна разошлась во все стороны¦the wave spread in all directions
+devorni suring: tirqish kengligi b¦двигайте стенку: ширина щели b¦move the wall: gap width b
+Eng kichik og‘ish¦Наименьшее отклонение¦Least deviation
+Nur bir rangli, prizma havoda. β₁ + β₂ = A. Eng kichik og‘ish nur prizmadan simmetrik o‘tganda bo‘ladi.¦Луч одного цвета, призма в воздухе. β₁ + β₂ = A. Отклонение наименьшее, когда луч проходит призму симметрично.¦The beam has one colour and the prism is in air. β₁ + β₂ = A. The deviation is least when the beam passes symmetrically.
+Og‘ish burchagi δ¦Угол отклонения δ¦Deviation angle δ
+Chiqish burchagi α₂¦Угол выхода α₂¦Angle of exit α₂
+Eng kichik og‘ish δ₀¦Наименьшее отклонение δ₀¦Least deviation δ₀
+Eng kichigidan farqi¦Отличие от наименьшего¦Excess over the least
+Sindirish ko‘rsatkichi n¦Показатель преломления n¦Refractive index n
+Prizma burchagi A¦Угол призмы A¦Prism angle A
+Tushish burchagi α₁¦Угол падения α₁¦Angle of incidence α₁
+to‘la ichki qaytish¦полное внутреннее отражение¦total internal reflection
+eng kichik og‘ish: nur simmetrik¦наименьшее отклонение: луч симметричен¦least deviation: the beam is symmetrical
+lazerni burang: tushish burchagi α₁¦поверните лазер: угол падения α₁¦turn the laser: angle of incidence α₁
+prizma qirrasini torting: burchak A¦тяните ребро призмы: угол A¦pull the edge of the prism: angle A
+Chumolini kattalashtirish¦Увеличить муравья¦Enlarge the ant
+Linza yupqa. Ko‘z linzaga juda yaqin turadi, eng yaxshi ko‘rish masofasi 25 cm.¦Линза тонкая. Глаз находится вплотную к линзе, расстояние наилучшего зрения 25 см.¦The lens is thin. The eye is right behind it and the near point is 25 cm.
+Buyum fokusdan uzoqda: lupa endi teskari tasvir beradi.¦Предмет дальше фокуса: лупа теперь даёт перевёрнутое изображение.¦The object is beyond the focus: the magnifier now gives an inverted image.
+Tasvir kattaligi G (minus — teskari)¦Увеличение G (минус — перевёрнуто)¦Magnification G (minus means inverted)
+Lupaning kattalashtirishi 25/F¦Увеличение лупы 25/F¦Power of the magnifier 25/F
+Tasvirgacha masofa¦Расстояние до изображения¦Distance to the image
+Linzaning optik kuchi¦Оптическая сила линзы¦Optical power of the lens
+Buyumgacha masofa a¦Расстояние до предмета a¦Distance to the object a
+ko‘z ko‘radigan manzara¦что видит глаз¦what the eye sees
+teskari tasvir: {}×¦перевёрнуто: {}×¦inverted: {}×
+{}× kattalashdi¦увеличено в {} раз¦magnified {}×
+mavhum tasvir¦мнимое изображение¦virtual image
+chumolini suring: masofa a¦двигайте муравья: расстояние a¦move the ant: distance a
+linza gardishini torting: fokus F¦тяните оправу линзы: фокус F¦pull the rim of the lens: focus F
+Portret olish¦Снять портрет¦Take a portrait
+Matritsa 24 × 36 mm. Kadrda bo‘yi 1,7 m odam. Xiralik dog‘i 0,03 mm dan kichik bo‘lsa, surat tiniq ko‘rinadi.¦Матрица 24 × 36 мм. В кадре человек ростом 1,7 м. Если пятно размытия меньше 0,03 мм, снимок кажется резким.¦The sensor is 24 × 36 mm. The person in the frame is 1.7 m tall. If the blur spot is below 0.03 mm the picture looks sharp.
+Odamning matritsadagi bo‘yi¦Рост человека на матрице¦Height of the person on the sensor
+Xiralik dog‘i¦Пятно размытия¦Blur spot
+Tiniq soha chuqurligi¦Глубина резкости¦Depth of field
+Matritsaga tushgan yorug‘lik (f/1,4 da 100 %)¦Свет на матрице (100 % при f/1,4)¦Light on the sensor (100% at f/1.4)
+Fokus sozlangan masofa s¦Расстояние наводки s¦Focus distance s
+Diafragma soni N¦Диафрагменное число N¦f-number N
+Obyektiv fokusi F¦Фокус объектива F¦Focal length F
+Diafragma N¦Диафрагма N¦Aperture N
+Fokus masofasi s¦Наводка s¦Focus at s
+Odamgacha d¦До человека d¦To the person d
+tiniq soha¦зона резкости¦sharp zone
+surat tiniq¦снимок резкий¦the picture is sharp
+surat xira¦снимок размыт¦the picture is blurred
+odamni suring: masofa d¦двигайте человека: расстояние d¦move the person: distance d
+yashil ramkani suring: fokus masofasi s¦двигайте зелёную рамку: наводка s¦move the green frame: focus at s
+Yaltirashni yo‘qotish¦Убрать блик¦Kill the glare
+tg α_B = n; α_B + β = 90°¦tg α_Б = n; α_Б + β = 90°¦tan α_B = n; α_B + β = 90°
+Yorug‘lik havodan shaffof moddaga tushadi va tabiiy, ya’ni qutblanmagan. Qaytish ulushlari Frenel formulalaridan topilgan.¦Свет падает из воздуха на прозрачное вещество и он естественный, то есть неполяризованный. Доли отражения найдены по формулам Френеля.¦Light falls from air on a transparent material and is natural, that is unpolarised. The reflected shares come from the Fresnel equations.
+Tushish tekisligidagi tebranish qaytishi¦Отражение колебаний в плоскости падения¦Reflection of vibrations in the plane of incidence
+Bryuster burchagi α_B¦Угол Брюстера α_Б¦Brewster's angle α_B
+Qaytgan nurning qutblanish darajasi¦Степень поляризации отражённого луча¦Degree of polarisation of the reflected ray
+Polaroiddan o‘tgan yorug‘lik¦Свет, прошедший через поляроид¦Light passed by the polaroid
+Polaroid burilishi θ¦Поворот поляроида θ¦Turn of the polaroid θ
+│ tushish tekisligida¦│ в плоскости падения¦│ in the plane of incidence
+● unga tik¦● перпендикулярно ей¦● perpendicular to it
+Bryuster burchagi: nurlar orasi 90°¦угол Брюстера: между лучами 90°¦Brewster's angle: 90° between the rays
+qaytdi: {} %¦отразилось: {} %¦reflected: {} %
+o‘tdi: {} %¦прошло: {} %¦passed: {} %
+nurni burang: tushish burchagi α¦поверните луч: угол падения α¦turn the beam: angle of incidence α
+polaroidni burang: θ¦поверните поляроид: θ¦turn the polaroid: θ
+Rangni tanlash¦Подобрать цвет¦Choose the colour
+Δ = 2d·n·cos β + λ/2 = mλ — yorqin¦Δ = 2d·n·cos β + λ/2 = mλ — ярко¦Δ = 2d·n·cos β + λ/2 = mλ — bright
+Oq yorug‘lik. Sovun pufagida nur yuqori sirtdan qaytganda yarim to‘lqin yo‘qotadi. Linza qoplamasida (shisha n = 1,52) ikkala qaytishda ham yo‘qotadi, shuning uchun yarim to‘lqin hisobdan chiqadi.¦Свет белый. В мыльном пузыре луч теряет полволны при отражении от верхней поверхности. В покрытии линзы (стекло n = 1,52) полволны теряется при обоих отражениях, поэтому в расчёт она не входит.¦The light is white. In a soap bubble a ray loses half a wave on reflection from the upper surface. In a lens coating (glass n = 1.52) it is lost at both reflections, so it drops out of the sum.
+Yo‘l farqi 2dn·cos β¦Разность хода 2dn·cos β¦Path difference 2dn·cos β
+Eng yorqin qaytgan rang λ¦Самый яркий отражённый цвет λ¦Brightest reflected colour λ
+Yashil nur (550 nm) qaytishi¦Отражение зелёного света (550 нм)¦Reflection of green light (550 nm)
+Pardaga sig‘adigan to‘lqinlar (550 nm)¦Волн укладывается в плёнке (550 нм)¦Waves that fit in the film (550 nm)
+Parda: 1 — sovun pufagi, 2 — linza qoplamasi¦Плёнка: 1 — мыльный пузырь, 2 — покрытие линзы¦Film: 1 — soap bubble, 2 — lens coating
+Qaytgan yorug‘lik¦Отражённый свет¦Reflected light
+Parda qalinligi d¦Толщина плёнки d¦Film thickness d
+pufak¦пузырь¦bubble
+qoplama¦покрытие¦coating
+ko‘rinadigan yorqin rang yo‘q¦яркого видимого цвета нет¦no bright visible colour
+eng yorqin: {} nm¦ярче всего: {} нм¦brightest: {} nm
+parda sirtini ko‘taring: qalinlik d¦поднимите поверхность плёнки: толщина d¦raise the surface of the film: thickness d
+Davr T¦Период T¦Period T
+Bikrlik k¦Жёсткость k¦Stiffness k
+I = P/(4πr²); L = 10·lg(I/I₀)¦I = P/(4πr²); L = 10·lg(I/I₀)¦I = P/(4πr²); L = 10·log(I/I₀)
