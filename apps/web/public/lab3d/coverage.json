@@ -2306,5 +2306,221 @@
         "formula": "S(u; v) = ΣΣ Bᵢ(u)·Bⱼ(v)·Pᵢⱼ"
       }
     ]
+  },
+  {
+    "section": "Algebra va analiz: yuqori",
+    "code": "17",
+    "topics": [
+      {
+        "code": "17.1",
+        "slug": "matritsa-almashtirishlari",
+        "title": "Matritsali almashtirishlar 3×3",
+        "scene": "uMatrix",
+        "formula": "M = S·R·K; x′ = M·x"
+      },
+      {
+        "code": "17.2",
+        "slug": "determinant-hajm",
+        "title": "Determinant va hajm koeffitsiyenti",
+        "scene": "uDet",
+        "formula": "det M = e·(a·d − b·c)"
+      },
+      {
+        "code": "17.3",
+        "slug": "xos-vektorlar",
+        "title": "Xos vektorlar va xos qiymatlar",
+        "scene": "uEigen",
+        "formula": "A·v = λ·v"
+      },
+      {
+        "code": "17.4",
+        "slug": "gram-shmidt",
+        "title": "Bazis almashtirish va Gram–Shmidt usuli",
+        "scene": "uGram",
+        "formula": "e₂ = a₂ − (a₂·e₁)e₁; e₃ = a₃ − (a₃·e₁)e₁ − (a₃·e₂)e₂"
+      },
+      {
+        "code": "17.5",
+        "slug": "svd-yoyilmasi",
+        "title": "SVD yoyilmasi: singulyar qiymatlar",
+        "scene": "uSvd",
+        "formula": "M = U·Σ·Vᵀ"
+      },
+      {
+        "code": "17.6",
+        "slug": "kvadratik-formalar",
+        "title": "Kvadratik formalar va kanonik ko'rinish",
+        "scene": "uQuadric",
+        "formula": "Q = a·x² + b·y² + c·z² + 2h·xy = 1"
+      },
+      {
+        "code": "17.7",
+        "slug": "urinma-tekislik",
+        "title": "Xususiy hosilalar va urinma tekislik",
+        "scene": "uTangent",
+        "formula": "z = f + f_x·(x − x₀) + f_y·(y − y₀)"
+      },
+      {
+        "code": "17.8",
+        "slug": "gradient-tik-yonalish",
+        "title": "Gradient: eng tik ko'tarilish yo'nalishi",
+        "scene": "uGrad",
+        "formula": "∇f = (f_x; f_y)"
+      },
+      {
+        "code": "17.9",
+        "slug": "yonalish-boyicha-hosila",
+        "title": "Yo'nalish bo'yicha hosila",
+        "scene": "uDirect",
+        "formula": "D_u f = |∇f|·cos α"
+      },
+      {
+        "code": "17.10",
+        "slug": "lagranj-kopaytuvchilari",
+        "title": "Shartli ekstremum: Lagranj ko'paytuvchilari",
+        "scene": "uLagrange",
+        "formula": "∇f = λ·∇g; g = x² + y² − R² = 0"
+      },
+      {
+        "code": "17.11",
+        "slug": "ikki-karrali-integral",
+        "title": "Ikki karrali integral: Riman yig'indilari",
+        "scene": "uRiemann",
+        "formula": "∬ f dA ≈ Σ f(xᵢ; yⱼ)·ΔA"
+      },
+      {
+        "code": "17.12",
+        "slug": "uch-karrali-integral",
+        "title": "Uch karrali integral: silindrik va sferik koordinatalar",
+        "scene": "uTriple",
+        "formula": "V = ∭ dV; dV = r·dr·dφ·dz; dV = r²·sin θ·dr·dφ·dθ"
+      },
+      {
+        "code": "17.13",
+        "slug": "sirt-integrali-oqim",
+        "title": "Sirt integrali va oqim",
+        "scene": "uFlux",
+        "formula": "Φ = ∬ v·n dS"
+      },
+      {
+        "code": "17.14",
+        "slug": "vektor-maydon-oqim-chiziqlari",
+        "title": "Vektor maydonlar va oqim chiziqlari",
+        "scene": "uStream",
+        "formula": "dr/dt = F(r)"
+      },
+      {
+        "code": "17.15",
+        "slug": "divergensiya",
+        "title": "Divergensiya: manba va yutilish",
+        "scene": "uDiv",
+        "formula": "div F = ∂P/∂x + ∂Q/∂y + ∂R/∂z"
+      },
+      {
+        "code": "17.16",
+        "slug": "rotor",
+        "title": "Rotor: uyurma va aylanish",
+        "scene": "uCurl",
+        "formula": "rot F = (0; 0; a + b); ω = (rot F)·n/2"
+      },
+      {
+        "code": "17.17",
+        "slug": "grin-stoks-gauss",
+        "title": "Grin, Stoks va Ostrogradskiy–Gauss teoremalari",
+        "scene": "uStokes",
+        "formula": "∮ F·dl = ∬ rot F·dS; ∯ F·dS = ∭ div F dV"
+      },
+      {
+        "code": "17.18",
+        "slug": "teylor-qatori",
+        "title": "Teylor qatori: sirtga yaqinlashish",
+        "scene": "uTaylor",
+        "formula": "f(r) ≈ Σ f⁽ᵏ⁾(0)·rᵏ/k!"
+      },
+      {
+        "code": "17.19",
+        "slug": "furye-spektr",
+        "title": "Furye qatori va spektr",
+        "scene": "uFourier",
+        "formula": "f(t) = Σ aₖ·sin(k·ω·t)"
+      },
+      {
+        "code": "17.20",
+        "slug": "riman-sferasi",
+        "title": "Riman sferasi: cheksizlik ham nuqta",
+        "scene": "uSphere",
+        "formula": "X = 2x/(1 + |z|²); Z = (|z|² − 1)/(|z|² + 1)"
+      },
+      {
+        "code": "17.21",
+        "slug": "konform-akslantirish",
+        "title": "Konform akslantirishlar",
+        "scene": "uConform",
+        "formula": "w = f(z); masshtab |f′(z)|; burilish arg f′(z)"
+      },
+      {
+        "code": "17.22",
+        "slug": "mandelbulb",
+        "title": "Mandelbulb va Jyulia to'plami",
+        "scene": "uBulb",
+        "formula": "q → qⁿ + c"
+      },
+      {
+        "code": "17.23",
+        "slug": "differensial-tenglama",
+        "title": "Yo'nalishlar maydoni va differensial tenglamalar",
+        "scene": "uOde",
+        "formula": "dy/dt = r·y·(1 − y/4) − h"
+      },
+      {
+        "code": "17.24",
+        "slug": "lotka-volterra",
+        "title": "Lotka–Volterra: yirtqich va o'lja",
+        "scene": "uLotka",
+        "formula": "x′ = a·x − x·y; y′ = −y + x·y"
+      },
+      {
+        "code": "17.25",
+        "slug": "lorens-attraktori",
+        "title": "Lorens attraktori va kapalak effekti",
+        "scene": "uLorenz",
+        "formula": "x′ = σ(y − x); y′ = x(ρ − z) − y; z′ = xy − 8z/3"
+      },
+      {
+        "code": "17.26",
+        "slug": "rossler-chua",
+        "title": "Rössler va Chua attraktorlari",
+        "scene": "uChaos",
+        "formula": "x′ = −y − z; y′ = x + 0,2y; z′ = 0,2 + z(x − c)"
+      },
+      {
+        "code": "17.27",
+        "slug": "issiqlik-tenglamasi",
+        "title": "Issiqlik o'tkazuvchanlik tenglamasi",
+        "scene": "uHeat",
+        "formula": "∂u/∂t = α·(∂²u/∂x² + ∂²u/∂y²)"
+      },
+      {
+        "code": "17.28",
+        "slug": "tolqin-tenglamasi",
+        "title": "To'lqin tenglamasi: membrana va xona",
+        "scene": "uWave2",
+        "formula": "∂²u/∂t² = c²·∇²u; u = sin(mπx)·sin(nπy)·cos(ωt)"
+      },
+      {
+        "code": "17.29",
+        "slug": "shredinger-orbitallari",
+        "title": "Shryodinger tenglamasi va orbitallar",
+        "scene": "uOrbital",
+        "formula": "Ĥψ = E·ψ; zichlik = |ψ(r)|²"
+      },
+      {
+        "code": "17.30",
+        "slug": "gamilton-fazo-portreti",
+        "title": "Gamilton tizimlari va fazo portreti",
+        "scene": "uHamilton",
+        "formula": "H = p²/2 − cos q; q′ = ∂H/∂p; p′ = −∂H/∂q"
+      }
+    ]
   }
 ]

@@ -3174,3 +3174,304 @@ Shape a car bonnet by pulling four points. This is exactly how designers create 
 bezier, spline, control point, computer graphics, smooth surface
 Bézier surface | Bernstein polynomial | The weights add up to one
 Height of point 1 | Height of point 2
+@@17¦Алгебра и анализ: высший уровень¦Матрицы, градиент и интегралы, векторные поля, ряды, фракталы, аттракторы и дифференциальные уравнения.¦Matrices, gradients and integrals, vector fields, series, fractals, attractors and differential equations.
+@17.1
+Матричные преобразования 3×3
+Девять чисел поворачивают, растягивают и перекашивают целый дом. Двигайте стрелки и смотрите, как меняется матрица.
+матрица, линейное преобразование, поворот, растяжение, сдвиг, определитель
+Новое положение точки | Столбцы — образы единичных векторов | Определитель произведения
+Угол поворота φ | Растяжение s
+Nine numbers turn, stretch and slant a whole house. Move the arrows and see how the matrix changes.
+matrix, linear transformation, rotation, stretch, shear, determinant
+New place of the point | The columns are the images of the unit vectors | Determinant of a product
+Rotation angle φ | Stretch s
+@17.2
+Определитель и коэффициент объёма
+Литровый куб растягивают на три вектора. Определитель говорит, во сколько раз стало больше жидкости.
+определитель, объём, параллелепипед, ориентация, обратная матрица
+Определитель этой матрицы | Во сколько раз меняется объём | Преобразования подряд
+Координата x вектора a | Координата x вектора b
+A one-litre cube is pulled onto three vectors. The determinant tells how many times more liquid it now holds.
+determinant, volume, parallelepiped, orientation, inverse matrix
+Determinant of this matrix | How the volume changes | One transformation after another
+x coordinate of vector a | x coordinate of vector b
+@17.3
+Собственные векторы и собственные значения
+Матрица поворачивает почти любую стрелку. Найдите направления, которые она не поворачивает: стрелка засияет.
+собственный вектор, собственное значение, симметричная матрица, главные оси
+Определение собственного вектора | Уравнение для собственных значений | Собственные значения этой матрицы
+Горизонтальный угол φ | Угол подъёма
+A matrix turns almost every arrow. Find the directions it does not turn: the arrow will shine.
+eigenvector, eigenvalue, symmetric matrix, principal axes
+Definition of an eigenvector | Equation for the eigenvalues | Eigenvalues of this matrix
+Horizontal angle φ | Climb angle
+@17.4
+Смена базиса и метод Грама–Шмидта
+Сделайте из трёх кривых палок три единичные и взаимно перпендикулярные: каждый раз вычитаем лишнюю тень.
+базис, ортогонализация, Грам–Шмидт, проекция, ортонормированный базис
+Вычитаем тень второй палки | Вычитаем две тени третьей палки | Приводим длину к 1
+Угол между a₁ и a₂ | Наклон a₃
+Turn three slanted sticks into three unit sticks at right angles: each time you subtract the unwanted shadow.
+basis, orthogonalisation, Gram–Schmidt, projection, orthonormal basis
+Subtracting the shadow of the second stick | Subtracting two shadows of the third stick | Making the length 1
+Angle between a₁ and a₂ | Tilt of a₃
+@17.5
+Сингулярное разложение (SVD)
+Любая матрица раскладывается на три шага: поворот, растяжение по осям, снова поворот. Проследите на мяче.
+SVD, сингулярное число, разложение матрицы, сжатие, число обусловленности
+Сингулярное разложение | Сингулярные числа | Коэффициент объёма
+Элемент матрицы a | Элемент матрицы b
+Every matrix splits into three steps: a turn, a stretch along the axes and another turn. Watch it on a ball.
+SVD, singular value, matrix decomposition, compression, condition number
+Singular value decomposition | Singular values | Volume factor
+Matrix element a | Matrix element b
+@17.6
+Квадратичные формы и канонический вид
+Крутите четыре ручки: эллипсоид разрывается и становится гиперболоидом. В главных осях смешанный член исчезает.
+квадратичная форма, главные оси, канонический вид, закон инерции, гиперболоид
+Квадратичная форма | Канонический вид | Поворот главных осей
+a при x² | b при y²
+Turn four knobs: the ellipsoid tears open into a hyperboloid. In the principal axes the mixed term is gone.
+quadratic form, principal axes, canonical form, law of inertia, hyperboloid
+Quadratic form | Canonical form | Rotation of the principal axes
+a in front of x² | b in front of y²
+@17.7
+Частные производные и касательная плоскость
+Положите доску на волнистый холм: она ляжет касательной плоскостью. Красная и зелёная линии — две частные производные.
+частная производная, касательная плоскость, линейное приближение, нормаль
+Частные производные | Касательная плоскость | Вектор нормали
+Координата x точки | Координата y точки
+Lay a board on the wavy hill: it rests as the tangent plane. The red and green lines are the two partial derivatives.
+partial derivative, tangent plane, linear approximation, normal
+Partial derivatives | Tangent plane | Normal vector
+x coordinate of the point | y coordinate of the point
+@17.8
+Градиент: направление самого крутого подъёма
+Альпинист в тумане чувствует только уклон под ногами и идёт по градиенту. На какую вершину он попадёт?
+градиент, наискорейший подъём, градиентный спуск, локальный максимум
+Вектор градиента | Наибольший уклон | Шаг подъёма
+Начальная точка x | Начальная точка y
+A climber in fog feels only the slope underfoot and follows the gradient. Which peak will they reach?
+gradient, steepest ascent, gradient descent, local maximum
+The gradient vector | The greatest slope | One step of the climb
+Starting point x | Starting point y
+@17.9
+Производная по направлению
+Из одной точки идут дороги во все стороны: крутая, ровная, вниз. Вращайте направление и измеряйте уклон.
+производная по направлению, градиент, единичный вектор, уклон, серпантин
+Производная по направлению | Через угол с градиентом | Наибольшее значение
+Направление движения φ | Место туриста x
+From one point paths go every way: a steep one, a level one, one downhill. Turn the direction and measure the slope.
+directional derivative, gradient, unit vector, slope, switchback
+Directional derivative | Through the angle with the gradient | The largest value
+Walking direction φ | Place of the hiker x
+@17.10
+Условный экстремум: множители Лагранжа
+Поезд не может сойти с рельсов. В самой высокой точке пути два градиента ложатся на одну прямую — это условие Лагранжа.
+условный экстремум, множитель Лагранжа, градиент, оптимизация, ограничение
+Условие Лагранжа | Ограничение: круговой путь | Наибольшее значение в этом примере
+Место поезда на пути φ | Радиус пути R
+The train cannot leave the rails. At the highest point of the track two gradients fall on one line: Lagrange's condition.
+constrained extremum, Lagrange multiplier, gradient, optimisation, constraint
+Lagrange's condition | Constraint: a circular track | The largest value in this example
+Place of the train φ | Track radius R
+@17.11
+Двойной интеграл: суммы Римана
+Заполните купол столбиками. Чем они тоньше, тем ближе сумма к точному объёму.
+двойной интеграл, сумма Римана, объём, предел, разбиение
+Интеграл — предел сумм | Площадь основания столбика | Точное значение
+Число делений n | Метод (1 — нижний, 2 — средний, 3 — верхний)
+Fill the dome with columns. The thinner they are, the closer the sum comes to the exact volume.
+double integral, Riemann sum, volume, limit, partition
+The integral is the limit of the sums | Base area of one column | Exact value
+Number of divisions n | Method (1 = lower, 2 = midpoint, 3 = upper)
+@17.12
+Тройной интеграл: цилиндрические и сферические координаты
+Отрежьте кусок сыра или арбуза. Углы и радиус дают объём и массу куска.
+тройной интеграл, цилиндрические координаты, сферические координаты, якобиан, масса
+Кусок цилиндра | Кусок шара | Масса
+Радиус r | Угол φ
+Cut a piece of cheese or watermelon. The angles and the radius give its volume and mass.
+triple integral, cylindrical coordinates, spherical coordinates, Jacobian, mass
+Piece of a cylinder | Piece of a ball | Mass
+Radius r | Angle φ
+@17.13
+Поверхностный интеграл и поток
+Опустите в реку рыбацкий сачок. Как ни вытягивай сеть, воды через неё проходит столько же — важен только обруч.
+поверхностный интеграл, поток, вектор нормали, скалярное произведение, расход воды
+Поток через поверхность | Для плоского обруча | Площадь ткани сачка
+Угол обруча α | Глубина сетки h
+Put a fishing net into the river. However deep the bag is, the same water passes through it: only the hoop matters.
+surface integral, flux, normal vector, dot product, flow rate
+Flux through a surface | For a flat hoop | Area of the net
+Hoop angle α | Depth of the net h
+@17.14
+Векторные поля и линии тока
+Бросьте лист на воду: он поплывёт по стрелкам. Сравните водоворот, источник, седло и обтекание столба.
+векторное поле, линия тока, вихрь, источник, седло, обтекание цилиндра
+В каждой точке свой вектор | Уравнение линии тока | Наибольшая скорость у цилиндра
+Начальный x листа | Начальный y листа
+Drop a leaf on the water: it follows the arrows. Compare a vortex, a source, a saddle and the flow past a pillar.
+vector field, streamline, vortex, source, saddle, flow past a cylinder
+One vector at every point | Equation of a streamline | Largest speed beside the cylinder
+Starting x of the leaf | Starting y of the leaf
+@17.15
+Дивергенция: источники и стоки
+Поместите в поток кубик желе. Раздуется он, сожмётся или только изменит форму — скажет дивергенция.
+дивергенция, источник, сток, поток, несжимаемая жидкость
+Дивергенция | Поток из единицы объёма | Как меняется объём куба
+Растяжение по x: a | Растяжение по y: b
+Put a jelly cube into the flow. Whether it swells, shrinks or only changes shape, the divergence tells.
+divergence, source, sink, flux, incompressible fluid
+Divergence | Flux out of a unit volume | How the volume of the cube changes
+Stretching along x: a | Stretching along y: b
+@17.16
+Ротор: вихрь и вращение
+Опустите в поток маленькое колесо с лопастями. Если оно крутится, у поля есть ротор.
+ротор, вихрь, угловая скорость, сдвиговое течение, вертушка
+Ротор | Составляющая по оси z | Угловая скорость колеса
+Скорость течения сверху a | Скорость течения справа b
+Lower a small paddle wheel into the flow. If it turns, the field has curl.
+curl, vorticity, angular velocity, shear flow, paddle wheel
+Curl | Component along the z axis | Angular velocity of the wheel
+Speed of the flow at the top: a | Speed of the flow at the right: b
+@17.17
+Теоремы Грина, Стокса и Остроградского–Гаусса
+Красный шарик обходит границу и копит сумму. В конце она в точности равна интегралу внутри.
+теорема Грина, теорема Стокса, теорема Гаусса, циркуляция, поток, граница
+Теорема Грина | Теорема Стокса | Теорема Остроградского–Гаусса
+Теорема (1 — Грин, 2 — Стокс, 3 — Гаусс) | Радиус границы r
+The red ball goes round the boundary and collects a sum. At the end it equals the integral over the inside exactly.
+Green's theorem, Stokes' theorem, Gauss's theorem, circulation, flux, boundary
+Green's theorem | Stokes' theorem | Gauss's theorem
+Theorem (1 = Green, 2 = Stokes, 3 = Gauss) | Radius of the boundary r
+@17.18
+Ряд Тейлора: приближение поверхности
+Приблизьте прозрачную поверхность обычным многочленом. Каждый новый член расширяет зелёный «верный» круг.
+ряд Тейлора, многочлен, производная, приближение, погрешность
+Ряд Тейлора | Для поверхности-колокола | Для косинуса
+Число членов n | Проверяемая точка x
+Approach the transparent surface with a plain polynomial. Each new term widens the green "correct" circle.
+Taylor series, polynomial, derivative, approximation, error
+Taylor series | For the bell surface | For the cosine
+Number of terms n | Point to check x
+@17.19
+Ряд Фурье и спектр
+Складывая чистые синусы, соберите прямоугольный или пилообразный звук. Каждую добавленную гармонику слышно.
+ряд Фурье, гармоника, спектр, тембр, синус, явление Гиббса
+Ряд Фурье | Амплитуды прямоугольной волны | Как найти амплитуду
+Число гармоник n | Форма волны
+Add pure sines to build a square or sawtooth sound. You can hear every harmonic you add.
+Fourier series, harmonic, spectrum, timbre, sine, Gibbs phenomenon
+Fourier series | Amplitudes of the square wave | Finding an amplitude
+Number of harmonics n | Shape of the wave
+@17.20
+Сфера Римана: бесконечность тоже точка
+Лампа на полюсе переносит каждое комплексное число на стеклянный шар. Чем число больше, тем ближе к северу.
+сфера Римана, комплексное число, стереографическая проекция, бесконечность, инверсия
+Горизонтальные координаты на сфере | Высота на сфере | На сфере эти действия имеют смысл
+Действительная часть x | Мнимая часть y
+A lamp at the pole carries every complex number onto a glass ball. The larger the number, the nearer to the north.
+Riemann sphere, complex number, stereographic projection, infinity, inversion
+Horizontal coordinates on the sphere | Height on the sphere | On the sphere these operations make sense
+Real part x | Imaginary part y
+@17.21
+Конформные отображения
+Растяните резиновую сетку комплексной функцией. Она изгибается, но линии везде пересекаются под 90°.
+конформное отображение, комплексная производная, функция Жуковского, профиль крыла, угол
+Производная: увеличение и поворот | Функция Жуковского | Углы сохраняются
+Номер функции | Этап отображения s
+Stretch a rubber grid with a complex function. It bends, yet the lines meet at 90° everywhere.
+conformal map, complex derivative, Joukowski function, wing profile, angle
+The derivative: magnify and turn | Joukowski function | Angles are kept
+Function number | Stage of the map s
+@17.22
+Мандельбульб и множество Жюлиа
+Одна короткая формула, повторяясь, создаёт тело с бесконечно мелким узором. Меняйте степень и число повторений.
+множество Мандельброта, мандельбульб, множество Жюлиа, фрактал, итерация
+Правило Мандельброта на плоскости | Степень в пространстве | Точка остаётся в множестве
+Степень n | Число итераций
+One short formula, repeated, builds a body with endlessly fine ornament. Change the power and the number of iterations.
+Mandelbrot set, Mandelbulb, Julia set, fractal, iteration
+The Mandelbrot rule in the plane | A power in space | The point stays in the set
+Power n | Number of iterations
+@17.23
+Поле направлений и дифференциальные уравнения
+Сколько рыбы будет в пруду? Маленькая стрелка в каждой точке указывает путь в будущее. Выловите лишнее — пруд опустеет.
+дифференциальное уравнение, поле направлений, логистический рост, равновесие, задача Коши
+Логистическое уравнение с выловом | Начальное условие | Наибольший безопасный вылов
+Начальное количество рыбы | Скорость размножения r
+How many fish will the pond hold? A small arrow at each point shows the way into the future. Catch too many and the pond is empty.
+differential equation, direction field, logistic growth, equilibrium, initial value problem
+Logistic equation with harvesting | Initial condition | Largest safe harvest
+Initial amount of fish | Growth rate r
+@17.24
+Лотка–Вольтерра: хищник и жертва
+Больше кроликов — больше лис; больше лис — меньше кроликов. Это показывает пружина, вытянутая вдоль оси времени.
+Лотка–Вольтерра, хищник, жертва, фазовый портрет, периодическое решение, экология
+Кролики | Лисы | Сохраняющаяся величина
+Кролики x (сотни) | Лисы y (сотни)
+More rabbits, more foxes; more foxes, fewer rabbits. The spring stretched along the time axis shows it.
+Lotka–Volterra, predator, prey, phase portrait, periodic solution, ecology
+Rabbits | Foxes | The conserved quantity
+Rabbits x (hundreds) | Foxes y (hundreds)
+@17.25
+Аттрактор Лоренца и эффект бабочки
+Две бабочки вылетают почти из одной точки. Через несколько секунд они уже в совсем разных местах.
+аттрактор Лоренца, хаос, эффект бабочки, погода, чувствительность
+Первое уравнение | Второе и третье уравнения | Рост различия (ρ = 28)
+Параметр ρ | Начальное различие ε
+Two butterflies take off from almost the same point. A few seconds later they are in quite different places.
+Lorenz attractor, chaos, butterfly effect, weather, sensitivity
+First equation | Second and third equations | Growth of the difference (ρ = 28)
+Parameter ρ | Initial difference ε
+@17.26
+Аттракторы Рёсслера и Чуа
+Увеличивайте параметр: одна петля делится на две, на четыре и переходит в хаос. Вторая система — настоящая электрическая цепь.
+аттрактор Рёсслера, цепь Чуа, удвоение периода, бифуркация, хаос
+Единственное произведение в системе Рёсслера | Цепь Чуа | Число Фейгенбаума
+Система (1 — Рёсслер, 2 — Чуа) | Параметр Рёсслера c
+Raise the parameter: one loop splits into two, into four and then turns into chaos. The second system is a real electric circuit.
+Rössler attractor, Chua circuit, period doubling, bifurcation, chaos
+The only product in the Rössler system | The Chua circuit | The Feigenbaum number
+System (1 = Rössler, 2 = Chua) | Rössler parameter c
+@17.27
+Уравнение теплопроводности
+Середину пластины нагрели. В меди пятно расходится мгновенно, в дереве остаётся на месте. Двигайте термометр.
+уравнение теплопроводности, диффузия, оператор Лапласа, температура, теплопроводность
+Уравнение теплопроводности | Решение для пятна | Расширение пятна
+Начальная температура | Материал (1 — медь, 2 — железо, 3 — дерево)
+The middle of a plate has been heated. In copper the spot spreads at once, in wood it stays put. Move the thermometer.
+heat equation, diffusion, Laplace operator, temperature, thermal conductivity
+The heat equation | Solution for the spot | Spreading of the spot
+Initial temperature | Material (1 = copper, 2 = iron, 3 = wood)
+@17.28
+Волновое уравнение: мембрана и комната
+Насыпьте на барабан песок: он соберётся на неподвижных линиях. А в комнате посмотрите, где воздух молчит.
+волновое уравнение, мембрана, стоячая волна, фигуры Хладни, собственное колебание
+Волновое уравнение | Собственное колебание мембраны | Частота
+Число полуволн по x: m | Число полуволн по y: n
+Sprinkle sand on a drum: it gathers on the lines that do not move. In the room see where the air is silent.
+wave equation, membrane, standing wave, Chladni figures, normal mode
+The wave equation | A normal mode of the membrane | Frequency
+Half-waves along x: m | Half-waves along y: n
+@17.29
+Уравнение Шрёдингера и орбитали
+Три целых числа задают форму электронного облака: шар, гантель или цветок с лепестками.
+уравнение Шрёдингера, орбиталь, облако вероятности, квантовые числа, сферические гармоники
+Уравнение Шрёдингера | Энергия водорода | Радиальная и угловая части
+Главное квантовое число n | Орбитальное квантовое число l
+Three whole numbers set the shape of the electron cloud: a ball, a dumbbell or a flower with petals.
+Schrödinger equation, orbital, probability cloud, quantum numbers, spherical harmonics
+The Schrödinger equation | Energy of hydrogen | Radial and angular parts
+Principal quantum number n | Orbital quantum number l
+@17.30
+Гамильтоновы системы и фазовый портрет
+Вся судьба маятника записана на одной линии поверхности энергии. Шарик всегда идёт на одной высоте.
+функция Гамильтона, фазовый портрет, сепаратриса, маятник, сохранение энергии
+Энергия маятника | Уравнения Гамильтона | Энергия сохраняется
+Начальный угол q | Начальный импульс p
+The whole fate of a pendulum is written on one line of the energy surface. The ball always moves at the same height.
+Hamiltonian, phase portrait, separatrix, pendulum, conservation of energy
+Energy of the pendulum | Hamilton's equations | Energy is conserved
+Initial angle q | Initial momentum p

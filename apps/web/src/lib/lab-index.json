@@ -1578,5 +1578,155 @@
     "slug": "bezye-splayn-sirtlar",
     "title": "Bezye va B-splayn sirtlari",
     "section": "algebra-orta"
+  },
+  {
+    "slug": "matritsa-almashtirishlari",
+    "title": "Matritsali almashtirishlar 3×3",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "determinant-hajm",
+    "title": "Determinant va hajm koeffitsiyenti",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "xos-vektorlar",
+    "title": "Xos vektorlar va xos qiymatlar",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "gram-shmidt",
+    "title": "Bazis almashtirish va Gram–Shmidt usuli",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "svd-yoyilmasi",
+    "title": "SVD yoyilmasi: singulyar qiymatlar",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "kvadratik-formalar",
+    "title": "Kvadratik formalar va kanonik ko'rinish",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "urinma-tekislik",
+    "title": "Xususiy hosilalar va urinma tekislik",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "gradient-tik-yonalish",
+    "title": "Gradient: eng tik ko'tarilish yo'nalishi",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "yonalish-boyicha-hosila",
+    "title": "Yo'nalish bo'yicha hosila",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "lagranj-kopaytuvchilari",
+    "title": "Shartli ekstremum: Lagranj ko'paytuvchilari",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "ikki-karrali-integral",
+    "title": "Ikki karrali integral: Riman yig'indilari",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "uch-karrali-integral",
+    "title": "Uch karrali integral: silindrik va sferik koordinatalar",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "sirt-integrali-oqim",
+    "title": "Sirt integrali va oqim",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "vektor-maydon-oqim-chiziqlari",
+    "title": "Vektor maydonlar va oqim chiziqlari",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "divergensiya",
+    "title": "Divergensiya: manba va yutilish",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "rotor",
+    "title": "Rotor: uyurma va aylanish",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "grin-stoks-gauss",
+    "title": "Grin, Stoks va Ostrogradskiy–Gauss teoremalari",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "teylor-qatori",
+    "title": "Teylor qatori: sirtga yaqinlashish",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "furye-spektr",
+    "title": "Furye qatori va spektr",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "riman-sferasi",
+    "title": "Riman sferasi: cheksizlik ham nuqta",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "konform-akslantirish",
+    "title": "Konform akslantirishlar",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "mandelbulb",
+    "title": "Mandelbulb va Jyulia to'plami",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "differensial-tenglama",
+    "title": "Yo'nalishlar maydoni va differensial tenglamalar",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "lotka-volterra",
+    "title": "Lotka–Volterra: yirtqich va o'lja",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "lorens-attraktori",
+    "title": "Lorens attraktori va kapalak effekti",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "rossler-chua",
+    "title": "Rössler va Chua attraktorlari",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "issiqlik-tenglamasi",
+    "title": "Issiqlik o'tkazuvchanlik tenglamasi",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "tolqin-tenglamasi",
+    "title": "To'lqin tenglamasi: membrana va xona",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "shredinger-orbitallari",
+    "title": "Shryodinger tenglamasi va orbitallar",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "gamilton-fazo-portreti",
+    "title": "Gamilton tizimlari va fazo portreti",
+    "section": "algebra-yuqori"
   }
 ]

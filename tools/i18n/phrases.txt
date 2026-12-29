@@ -3485,3 +3485,377 @@ sin kx + cos ky¦sin kx + cos ky¦sin kx + cos ky
 sin kr¦sin kr¦sin kr
 Nuqtalar soni N¦Число точек N¦Number of points N
 Urinish raqami¦Номер попытки¦Attempt number
+Uyni qayta quramiz¦Перестроить дом¦Rebuild the house
+Avval x bo‘yicha cho‘zish, keyin z o‘qi atrofida burish, oxirida siljitish. Matritsa ustunlari — birlik vektorlar borgan joylar.¦Сначала растяжение по x, потом поворот вокруг оси z, в конце сдвиг. Столбцы матрицы — образы единичных векторов.¦First a stretch along x, then a rotation about the z axis, then a shear. The columns are the images of the unit vectors.
+Determinant det M¦Определитель det M¦Determinant det M
+Matritsa izi (diagonal yig‘indisi)¦След матрицы (сумма диагонали)¦Trace of the matrix (sum of the diagonal)
+i va k tasvirlari orasidagi burchak¦Угол между образами i и k¦Angle between the images of i and k
+(1; 1; 1) nuqtaning yangi masofasi¦Новое расстояние точки (1; 1; 1)¦New distance of the point (1; 1; 1)
+Siljitish k¦Сдвиг k¦Shear k
+qizil uchni cho‘zing yoki aylantiring: cho‘zish s va burchak φ¦тяните или вращайте красный конец: растяжение s и угол φ¦pull or turn the red tip: stretch s and angle φ
+ko‘k uchni yon tomonga torting: siljitish k¦тяните синий конец вбок: сдвиг k¦pull the blue tip sideways: shear k
+Qutiga quyamiz¦Наполнить коробку¦Fill the box
+Birlik kub parallelepipedga aylanadi. Manfiy determinant — jism ko‘zgudagidek ag‘darilgan.¦Единичный куб превращается в параллелепипед. Отрицательный определитель — тело вывернуто, как в зеркале.¦The unit cube becomes a parallelepiped. A negative determinant means the body is flipped as in a mirror.
+Asos yuzi |ad − bc|¦Площадь основания |ad − bc|¦Base area |ad − bc|
+Hajm necha marta o‘zgardi¦Во сколько раз изменился объём¦Volume changed by a factor of
+Yo‘nalish (1 — saqlandi, −1 — ag‘darildi)¦Ориентация (1 — сохранилась, −1 — вывернута)¦Orientation (1 = kept, −1 = flipped)
+a vektorning y koordinatasi¦Координата y вектора a¦y coordinate of vector a
+b vektorning y koordinatasi¦Координата y вектора b¦y coordinate of vector b
+Balandlik e¦Высота e¦Height e
+qizil uchni taxta ustida suring: a va c¦двигайте красный конец по доске: a и c¦move the red tip over the board: a and c
+yashil uchni taxta ustida suring: b va d¦двигайте зелёный конец по доске: b и d¦move the green tip over the board: b and d
+ko‘k uchni ko‘taring: e balandlik¦поднимайте синий конец: высота e¦raise the blue tip: height e
+Burilmas strelka¦Стрелка без поворота¦The arrow that will not turn
+A matritsa simmetrik: A = (2, b, 0; b, 1, 0; 0, 0, 0,6). Shar uning ta’sirida ellipsoidga aylanadi.¦Матрица A симметрична: A = (2, b, 0; b, 1, 0; 0, 0, 0,6). Под её действием шар становится эллипсоидом.¦The matrix A is symmetric: A = (2, b, 0; b, 1, 0; 0, 0, 0.6). It turns the ball into an ellipsoid.
+v va A·v orasidagi burchak¦Угол между v и A·v¦Angle between v and A·v
+Uzayish |A·v|/|v|¦Растяжение |A·v|/|v|¦Stretch |A·v|/|v|
+Eng katta xos qiymat λ₁¦Наибольшее собственное значение λ₁¦Largest eigenvalue λ₁
+Ikkinchi xos qiymat λ₂¦Второе собственное значение λ₂¦Second eigenvalue λ₂
+Uchinchi xos qiymat λ₃¦Третье собственное значение λ₃¦Third eigenvalue λ₃
+Matritsa elementi b¦Элемент матрицы b¦Matrix element b
+sariq uchni har tomonga burang: v yo‘nalishi¦поворачивайте жёлтый конец: направление v¦turn the yellow tip any way: direction of v
+xos vektor! λ = {}¦собственный вектор! λ = {}¦eigenvector! λ = {}
+burchak {}°¦угол {}°¦angle {}°
+Tayoqlarni to‘g‘rilaymiz¦Выпрямить палки¦Straighten the sticks
+Uchta tayoq birin-ketin to‘g‘rilanadi: har biridan oldingilarining soyasi ayriladi, oxirida uzunligi 1 ga keltiriladi.¦Три палки выпрямляются по очереди: из каждой вычитается её тень на предыдущие, в конце длина приводится к 1.¦The three sticks are straightened in turn: the shadows on the earlier ones are subtracted, and at the end the length is made 1.
+1- va 2-tayoq orasidagi burchak¦Угол между 1-й и 2-й палками¦Angle between sticks 1 and 2
+3-tayoqning tekislikka burchagi¦Угол 3-й палки с плоскостью¦Angle of stick 3 with the plane
+Birinchi soya uzunligi (a₂·e₁)¦Длина первой тени (a₂·e₁)¦Length of the first shadow (a₂·e₁)
+Qutining hajmi |det|¦Объём коробки |det|¦Volume of the box |det|
+Bajarilgan qadam¦Выполнено шагов¦Steps done
+yashil tayoqni buring: a₁ va a₂ orasidagi burchak¦вращайте зелёную палку: угол между a₁ и a₂¦turn the green stick: angle between a₁ and a₂
+ko‘k tayoqni ko‘taring: a₃ qiyaligi¦поднимайте синюю палку: наклон a₃¦raise the blue stick: tilt of a₃
+tayoqlar qiya¦палки наклонены¦the sticks are slanted
+a₂ dan soyasini ayiramiz¦вычитаем тень из a₂¦subtract the shadow from a₂
+a₃ dan ikkita soyani ayiramiz¦вычитаем две тени из a₃¦subtract two shadows from a₃
+uzunlikni 1 ga keltiramiz¦приводим длину к 1¦make the length 1
+Uch qadam¦Три шага¦Three steps
+M = (a, b, 0; 0, 1, 0; 0, 0, 0,7). Har qanday matritsa — burish, cho‘zish va yana burish.¦M = (a, b, 0; 0, 1, 0; 0, 0, 0,7). Любая матрица — это поворот, растяжение и снова поворот.¦M = (a, b, 0; 0, 1, 0; 0, 0, 0.7). Every matrix is a turn, a stretch and a turn again.
+Eng katta singulyar qiymat σ₁¦Наибольшее сингулярное число σ₁¦Largest singular value σ₁
+O‘rta singulyar qiymat σ₂¦Среднее сингулярное число σ₂¦Middle singular value σ₂
+Eng kichik singulyar qiymat σ₃¦Наименьшее сингулярное число σ₃¦Smallest singular value σ₃
+Shartlilik soni σ₁/σ₃¦Число обусловленности σ₁/σ₃¦Condition number σ₁/σ₃
+Birinchi burish burchagi¦Угол первого поворота¦Angle of the first turn
+qizil uchni suring: a element¦двигайте красный конец: элемент a¦move the red tip: element a
+yashil uchni suring: b element¦двигайте зелёный конец: элемент b¦move the green tip: element b
+burish Vᵀ¦поворот Vᵀ¦turn Vᵀ
+cho‘zish Σ¦растяжение Σ¦stretch Σ
+burish U¦поворот U¦turn U
+boshlang‘ich shar¦исходный шар¦the ball at the start
+Sirt haykaltaroshi¦Скульптор поверхностей¦Surface sculptor
+Bosh o‘qlarda aralash had yo‘qoladi: Q = λ₁u² + λ₂v² + λ₃w².¦В главных осях смешанный член исчезает: Q = λ₁u² + λ₂v² + λ₃w².¦In the principal axes the mixed term disappears: Q = λ₁u² + λ₂v² + λ₃w².
+Kanonik koeffitsiyent λ₁¦Канонический коэффициент λ₁¦Canonical coefficient λ₁
+Kanonik koeffitsiyent λ₂¦Канонический коэффициент λ₂¦Canonical coefficient λ₂
+Kanonik koeffitsiyent λ₃¦Канонический коэффициент λ₃¦Canonical coefficient λ₃
+Musbat koeffitsiyentlar soni¦Число положительных коэффициентов¦Number of positive coefficients
+Bosh o‘qning burilish burchagi¦Угол поворота главной оси¦Rotation angle of the principal axis
+z² oldidagi c¦c при z²¦c in front of z²
+Aralash had h¦Смешанный член h¦Mixed term h
+x² oldida a¦a при x²¦a of x²
+y² oldida b¦b при y²¦b of y²
+z² oldida c¦c при z²¦c of z²
+xy oldida 2h: h¦h при 2xy¦h of 2xy
+elliptik silindr¦эллиптический цилиндр¦elliptic cylinder
+giperbolik silindr¦гиперболический цилиндр¦hyperbolic cylinder
+ikki parallel tekislik¦две параллельные плоскости¦two parallel planes
+bo‘sh to‘plam¦пустое множество¦empty set
+Taxtani qo‘yamiz¦Положить доску¦Lay the board
+f(x; y) = 2 + 1,2·sin x·cos y. Taxta — urinma tekislik.¦f(x; y) = 2 + 1,2·sin x·cos y. Доска — касательная плоскость.¦f(x; y) = 2 + 1.2·sin x·cos y. The board is the tangent plane.
+Xususiy hosila f_x¦Частная производная f_x¦Partial derivative f_x
+Xususiy hosila f_y¦Частная производная f_y¦Partial derivative f_y
+Urinma tekislikning qiyaligi¦Наклон касательной плоскости¦Tilt of the tangent plane
+0,5 qadamdagi tekislik xatosi¦Ошибка плоскости на шаге 0,5¦Error of the plane at a step of 0.5
+Tumandagi alpinist¦Альпинист в тумане¦A climber in fog
+Alpinist har qadamda gradient bo‘ylab, ya’ni eng tik yo‘nalishda yuradi. 1 birlik = 100 m.¦Альпинист на каждом шагу идёт по градиенту, то есть по самому крутому направлению. 1 единица = 100 м.¦At every step the climber follows the gradient, the steepest direction. 1 unit = 100 m.
+Gradient uzunligi |∇f|¦Длина градиента |∇f|¦Length of the gradient |∇f|
+Gradient yo‘nalishi¦Направление градиента¦Direction of the gradient
+Yetib boradigan cho‘qqi¦Вершина, куда он придёт¦Peak they will reach
+sariq sharchani suring: alpinist qayerdan boshlaydi¦двигайте жёлтый шарик: откуда начинает альпинист¦move the yellow ball: where the climber starts
+Yo‘l tanlaymiz¦Выбрать дорогу¦Choose a path
+f(x; y) = 3,6·e^(−x²/7 − y²/3,4). u — sayyoh yuradigan yo‘nalish, α — u va gradient orasidagi burchak.¦f(x; y) = 3,6·e^(−x²/7 − y²/3,4). u — направление туриста, α — угол между u и градиентом.¦f(x; y) = 3.6·e^(−x²/7 − y²/3.4). u is the hiker's direction, α the angle between u and the gradient.
+Yo‘nalish bo‘yicha hosila D_u f¦Производная по направлению D_u f¦Directional derivative D_u f
+u va gradient orasidagi burchak α¦Угол α между u и градиентом¦Angle α between u and the gradient
+Yo‘lning qiyaligi¦Уклон дороги¦Slope of the path
+sariq uchni aylantiring: yurish yo‘nalishi¦вращайте жёлтый конец: направление движения¦turn the yellow tip: walking direction
+qizil sharchani suring: sayyoh turgan joy¦двигайте красный шарик: где стоит турист¦move the red ball: where the hiker stands
+Izdagi eng baland nuqta¦Высшая точка пути¦The highest point of the track
+f(x; y) = 2,4 + 0,3xy. Poyezd faqat aylana iz bo‘ylab yura oladi.¦f(x; y) = 2,4 + 0,3xy. Поезд может ехать только по круговому пути.¦f(x; y) = 2.4 + 0.3xy. The train can move only along the circular track.
+Balandlik f¦Высота f¦Height f
+∇f va ∇g chiziqlari orasidagi burchak¦Угол между прямыми ∇f и ∇g¦Angle between the lines of ∇f and ∇g
+Aylanadagi eng katta f¦Наибольшее f на окружности¦Largest f on the circle
+Aylanadagi eng kichik f¦Наименьшее f на окружности¦Smallest f on the circle
+Ko‘paytuvchi λ¦Множитель λ¦Multiplier λ
+poyezdni iz bo‘ylab suring¦ведите поезд по рельсам¦move the train along the track
+qizil sharchani suring: aylana radiusi R¦двигайте красный шарик: радиус окружности R¦move the red ball: circle radius R
+shartli maksimum¦условный максимум¦constrained maximum
+shartli minimum¦условный минимум¦constrained minimum
+Qizil uch ikkala ishni ham bajaradi.¦Красный конец делает и то, и другое.¦The red tip does both jobs.
+Cho‘zish 1 bo‘lsa, hajm saqlanadi.¦При растяжении 1 объём сохраняется.¦With a stretch of 1 the volume is kept.
+Asos yuzini balandlikka ko‘paytiring.¦Умножьте площадь основания на высоту.¦Multiply the base area by the height.
+Qizil va yashil vektorlarni o‘rin almashtiring.¦Поменяйте местами красный и зелёный векторы.¦Swap the red and green vectors.
+Shar qaysi tomonga cho‘zilgan bo‘lsa, shu yoqqa buring.¦Поверните туда, куда вытянут шар.¦Turn it to where the ball is stretched.
+Shar qaysi tomondan qisilgan?¦С какой стороны шар сжат?¦From which side is the ball squeezed?
+Tik turgan tayoqning soyasi yo‘q.¦У перпендикулярной палки тени нет.¦A perpendicular stick casts no shadow.
+Vaqtni ishga tushiring va kuting.¦Запустите время и подождите.¦Start the time and wait.
+b ni nolga tenglang.¦Приравняйте b к нулю.¦Set b to zero.
+Sharni bir tomondan qattiq qising.¦Сильно сожмите шар с одной стороны.¦Squeeze the ball hard from one side.
+h = 0 va koeffitsiyentlardan bittasi manfiy.¦h = 0, и один из коэффициентов отрицательный.¦h = 0 and one of the coefficients is negative.
+a va b teng bo‘lsin.¦Пусть a и b будут равны.¦Make a and b equal.
+Tepalik cho‘qqisini yoki chuqurlik tubini qidiring.¦Ищите вершину холма или дно ямы.¦Look for a hilltop or the bottom of a hollow.
+x ni 1,6 atrofida ushlab, y ni suring.¦Держите x около 1,6 и двигайте y.¦Keep x near 1.6 and move y.
+Boshqa joydan boshlating va vaqtni yurgizing.¦Начните с другого места и запустите время.¦Start from another place and run the time.
+Pastdagi kichik tepalikni toping.¦Найдите маленький холм внизу.¦Find the small hill at the bottom.
+Gradientga tik yuring.¦Идите перпендикулярно градиенту.¦Walk perpendicular to the gradient.
+Sariq strelkani to‘q sariq strelka ustiga keltiring.¦Совместите жёлтую стрелку с оранжевой.¦Bring the yellow arrow over the orange one.
+Ikkala strelka bir chiziqqa tushsin.¦Обе стрелки должны лечь на одну прямую.¦Both arrows must fall on one line.
+Izni kattaroq qiling va boshqa tomonga yuring.¦Увеличьте путь и поезжайте в другую сторону.¦Make the track larger and go the other way.
+Balandlik¦Высота¦Height
+Ikkala burchakni ham 90° ga yaqinlashtiring.¦Приблизьте оба угла к 90°.¦Bring both angles close to 90°.
+Gumbazni to‘ldiramiz¦Заполнить купол¦Fill the dome
+Gumbaz: f = 4 − (x² + y²)/2, asosi 4×4 kvadrat. Aniq hajm 128/3.¦Купол: f = 4 − (x² + y²)/2, основание — квадрат 4×4. Точный объём 128/3.¦The dome: f = 4 − (x² + y²)/2 on a 4×4 square. The exact volume is 128/3.
+Ustunlar hajmi yig‘indisi¦Сумма объёмов столбиков¦Sum of the column volumes
+Aniq hajm (integral)¦Точный объём (интеграл)¦Exact volume (integral)
+Ustunlar soni n²¦Число столбиков n²¦Number of columns n²
+pastki¦нижний¦lower
+yuqori¦верхний¦upper
+Bo‘lak kesamiz¦Отрезать кусок¦Cut a piece
+Zichlik markazdan (silindrda — o‘qdan) masofaga teng: ρ = r.¦Плотность равна расстоянию от центра (в цилиндре — от оси): ρ = r.¦The density equals the distance from the centre (from the axis in the cylinder): ρ = r.
+Bo‘lak hajmi V¦Объём куска V¦Volume of the piece V
+Bo‘lak massasi m¦Масса куска m¦Mass of the piece m
+Butun jismning ulushi¦Доля целого тела¦Share of the whole body
+Chetdagi Yakobian (r yoki r²·sin θ)¦Якобиан на краю (r или r²·sin θ)¦Jacobian at the edge (r or r²·sin θ)
+Koordinatalar (1 — silindrik, 2 — sferik)¦Координаты (1 — цилиндрические, 2 — сферические)¦Coordinates (1 = cylindrical, 2 = spherical)
+Silindr balandligi h¦Высота цилиндра h¦Cylinder height h
+Sfera burchagi θ¦Угол сферы θ¦Angle θ of the sphere
+silindrik¦цилиндрические¦cylindrical
+sferik¦сферические¦spherical
+qizil sharchani suring: radius r¦двигайте красный шарик: радиус r¦move the red ball: radius r
+yashil sharchani aylantiring: φ burchak¦вращайте зелёный шарик: угол φ¦turn the green ball: angle φ
+ko‘k sharchani ko‘taring: h balandlik¦поднимайте синий шарик: высота h¦raise the blue ball: height h
+ko‘k sharchani suring: θ burchak¦двигайте синий шарик: угол θ¦move the blue ball: angle θ
+Daryoga to‘r solamiz¦Опустить сачок в реку¦Put the net into the river
+Suv zichligi o‘zgarmaydi, oqim bir tekis. To‘r og‘zi — radiusi 1 m bo‘lgan halqa.¦Плотность воды постоянна, течение равномерное. Вход в сачок — обруч радиусом 1 м.¦The density of the water is constant and the flow uniform. The mouth of the net is a hoop of radius 1 m.
+Oqim Φ¦Поток Φ¦Flux Φ
+To‘r matosining yuzi¦Площадь ткани сетки¦Area of the net cloth
+Halqa yuzi¦Площадь обруча¦Area of the hoop
+Oqimga ko‘ndalang yuz S·cos α¦Площадь поперёк течения S·cos α¦Area across the flow S·cos α
+sariq uchni aylantiring: halqa burchagi¦вращайте жёлтый конец: угол обруча¦turn the yellow tip: hoop angle
+to‘r tagini torting: chuqurlik h¦тяните дно сетки: глубина h¦pull the bottom of the net: depth h
+Bargni suzdiramiz¦Пустить лист по воде¦Float the leaf
+Barg har nuqtada maydon ko‘rsatgan tomonga, uning uzunligiga teng tezlikda suzadi.¦В каждой точке лист плывёт туда, куда показывает поле, со скоростью, равной длине стрелки.¦At each point the leaf moves where the field points, at a speed equal to the length of the arrow.
+Boshlang‘ich nuqtadagi tezlik¦Скорость в начальной точке¦Speed at the starting point
+Suzib o‘tilgan yo‘l¦Пройденный путь¦Distance travelled
+Maydon turi¦Вид поля¦Type of field
+girdob¦водоворот¦vortex
+manba¦источник¦source
+ustun yonidan¦обтекание столба¦past a pillar
+qizil sharchani suring: barg qayerdan suzadi¦двигайте красный шарик: откуда плывёт лист¦move the red ball: where the leaf starts
+Jele kubi¦Кубик желе¦Jelly cube
+Maydon F = (a·x; b·y; c·z). Kub ichidagi modda oqim bilan birga kengayadi yoki siqiladi.¦Поле F = (a·x; b·y; c·z). Вещество в кубе расширяется или сжимается вместе с потоком.¦The field is F = (a·x; b·y; c·z). The matter in the cube expands or shrinks with the flow.
+Divergensiya div F¦Дивергенция div F¦Divergence div F
+Birlik kubdan chiqayotgan oqim¦Поток из единичного куба¦Flux out of a unit cube
+z bo‘yicha cho‘zilish c¦Растяжение по z: c¦Stretching along z: c
+qizil sharchani suring: a, x bo‘yicha¦двигайте красный шарик: a, вдоль x¦move the red ball: a, along x
+yashil sharchani suring: b, y bo‘yicha¦двигайте зелёный шарик: b, вдоль y¦move the green ball: b, along y
+ko‘k sharchani suring: c, z bo‘yicha¦двигайте синий шарик: c, вдоль z¦move the blue ball: c, along z
+Parrakli g‘ildirak¦Колесо с лопастями¦Paddle wheel
+Maydon F = (−a·y; b·x; 0). Kichik g‘ildirak oqim bilan aylanadi, ishqalanish yo‘q.¦Поле F = (−a·y; b·x; 0). Маленькое колесо вращается потоком, трения нет.¦The field is F = (−a·y; b·x; 0). The flow turns the small wheel; there is no friction.
+Rotor rot F (z bo‘yicha)¦Ротор rot F (по z)¦Curl rot F (along z)
+G‘ildirak o‘qiga proyeksiyasi¦Проекция на ось колеса¦Projection on the wheel axis
+G‘ildirak burchak tezligi ω¦Угловая скорость колеса ω¦Angular velocity of the wheel ω
+Bir aylanish vaqti¦Время одного оборота¦Time of one turn
+G‘ildirak o‘qining qiyaligi¦Наклон оси колеса¦Tilt of the wheel axis
+qizil uchni suring: a tezlik (tepadagi oqim)¦двигайте красный конец: скорость a (течение сверху)¦move the red tip: speed a (flow at the top)
+yashil uchni suring: b tezlik (o‘ngdagi oqim)¦двигайте зелёный конец: скорость b (течение справа)¦move the green tip: speed b (flow at the right)
+sariq uchni og‘diring: g‘ildirak o‘qi¦наклоняйте жёлтый конец: ось колеса¦tilt the yellow tip: axis of the wheel
+Chegarani aylanamiz¦Обойти границу¦Go round the boundary
+Grin va Stoksda F = k(−y; x; 0), Gaussda F = k(x; y; z). Chegara bo‘ylab yig‘indi vaqt bilan to‘planadi.¦У Грина и Стокса F = k(−y; x; 0), у Гаусса F = k(x; y; z). Сумма по границе накапливается со временем.¦For Green and Stokes F = k(−y; x; 0), for Gauss F = k(x; y; z). The sum over the boundary builds up with time.
+Chegara bo‘ylab yig‘ilgani¦Накоплено по границе¦Collected over the boundary
+Ichkari bo‘yicha integral¦Интеграл по внутренности¦Integral over the inside
+Rotor yoki divergensiya¦Ротор или дивергенция¦Curl or divergence
+Ichki sirt yuzi yoki hajm¦Площадь поверхности или объём¦Surface area or volume
+Gumbaz balandligi h¦Высота купола h¦Dome height h
+Maydon kuchi k¦Сила поля k¦Field strength k
+Yig‘indi¦Сумма¦Sum
+Grin¦Грин¦Green
+Stoks¦Стокс¦Stokes
+Gauss¦Гаусс¦Gauss
+yashil sharchani suring: chegara radiusi r¦двигайте зелёный шарик: радиус границы r¦move the green ball: radius of the boundary r
+binafsha sharchani ko‘taring: gumbaz balandligi¦поднимайте фиолетовый шарик: высота купола¦raise the purple ball: dome height
+Ko‘phad quramiz¦Построить многочлен¦Build the polynomial
+1: f = 3·e^(−r²/2); 2: f = 1,5 + 1,5·cos(1,6r). Ko‘phad faqat markazdagi hosilalardan tuzilgan.¦1: f = 3·e^(−r²/2); 2: f = 1,5 + 1,5·cos(1,6r). Многочлен составлен только по производным в центре.¦1: f = 3·e^(−r²/2); 2: f = 1.5 + 1.5·cos(1.6r). The polynomial uses only the derivatives at the centre.
+Funksiya qiymati f(x)¦Значение функции f(x)¦Value of the function f(x)
+Ko‘phad qiymati T(x)¦Значение многочлена T(x)¦Value of the polynomial T(x)
+Xato |f − T|¦Ошибка |f − T|¦Error |f − T|
+Yaxshi yaqinlashgan doira radiusi¦Радиус круга хорошего приближения¦Radius of the well-approximated circle
+Funksiya (1 — qo‘ng‘iroq, 2 — kosinus)¦Функция (1 — колокол, 2 — косинус)¦Function (1 = bell, 2 = cosine)
+kosinus¦косинус¦cosine
+sariq sharchani suring: tekshiriladigan nuqta x¦двигайте жёлтый шарик: проверяемая точка x¦move the yellow ball: point to check x
+xato {}¦ошибка {}¦error {}
+Tovush yasaymiz¦Собрать звук¦Build a sound
+Tovush to‘lqini toza sinuslar yig‘indisidan tiklanadi. To‘rtburchak va uchburchak to‘lqinda faqat toq garmonikalar bor.¦Звуковая волна собирается из чистых синусов. У прямоугольной и треугольной волны только нечётные гармоники.¦The sound wave is built from pure sines. The square and triangle waves have odd harmonics only.
+O‘rtacha kvadratik xato¦Среднеквадратичная ошибка¦Root mean square error
+Yig‘indining eng baland nuqtasi¦Наивысшая точка суммы¦Highest point of the sum
+Eng yuqori garmonika chastotasi¦Частота высшей гармоники¦Frequency of the highest harmonic
+Eng yuqori garmonika amplitudasi¦Амплитуда высшей гармоники¦Amplitude of the highest harmonic
+Asosiy chastota¦Основная частота¦Fundamental frequency
+spektr¦спектр¦spectrum
+to‘rtburchak¦прямоугольная¦square
+arra¦пила¦sawtooth
+uchburchak¦треугольная¦triangle
+Sonni sharga tushiramiz¦Перенести число на шар¦Put a number on the ball
+Sfera radiusi 1, markazi koordinata boshida. Chiroq shimoliy qutbda turadi.¦Радиус сферы 1, центр в начале координат. Лампа стоит на северном полюсе.¦The sphere has radius 1 and its centre at the origin. The lamp is at the north pole.
+Modul |z|¦Модуль |z|¦Modulus |z|
+Sferadagi balandlik Z¦Высота на сфере Z¦Height on the sphere Z
+Shimoliy qutbgacha masofa¦Расстояние до северного полюса¦Distance to the north pole
+1/z sonining moduli¦Модуль числа 1/z¦Modulus of 1/z
+qizil sharchani shisha stol ustida suring: z soni¦двигайте красный шарик по стеклянному столу: число z¦move the red ball over the glass table: the number z
+Usulni ham almashtirib ko‘ring.¦Попробуйте сменить метод.¦Try another method.
+Ustunlar juda ko‘p bo‘lsin.¦Нужно очень много столбиков.¦You need a great many columns.
+φ yoki θ ni o‘zgartiring.¦Меняйте φ или θ.¦Change φ or θ.
+Massa radiusning kubiga bog‘liq.¦Масса зависит от куба радиуса.¦The mass depends on the cube of the radius.
+Halqa oqimga yon tomoni bilan tursin.¦Поставьте обруч ребром к течению.¦Set the hoop edge-on to the current.
+To‘rni chuqurlating, keyin tezlik va burchakni tanlang.¦Углубите сетку, потом подберите скорость и угол.¦Deepen the net, then choose the speed and angle.
+Markazdan uzoqlashing.¦Отойдите от центра.¦Move away from the centre.
+Ustunning yon tomoniga, devoriga yaqin qo‘ying.¦Поставьте сбоку от столба, у самой стенки.¦Put it at the side of the pillar, close to the wall.
+a + b + c = 0 bo‘lishi kerak.¦Нужно a + b + c = 0.¦You need a + b + c = 0.
+Uchala yo‘nalishda ham manfiy qiling va kuting.¦Сделайте все три отрицательными и подождите.¦Make all three negative and wait.
+b ni oshiring.¦Увеличьте b.¦Increase b.
+O‘qini suvga yotqizing.¦Положите ось на воду.¦Lay the axle on the water.
+Gumbaz balandligi natijaga ta’sir qilmaydi.¦Высота купола на ответ не влияет.¦The height of the dome does not affect the answer.
+Oqim r³ ga proporsional.¦Поток пропорционален r³.¦The flux is proportional to r³.
+Had qo‘shib boring.¦Добавляйте члены.¦Keep adding terms.
+Kosinusni ham sinab ko‘ring.¦Попробуйте и косинус.¦Try the cosine as well.
+Garmonika qo‘shing.¦Добавляйте гармоники.¦Add harmonics.
+Bunga oz garmonika yetadi.¦Здесь хватит немногих гармоник.¦A few harmonics are enough here.
+Ekvatorda |z| = 1.¦На экваторе |z| = 1.¦On the equator |z| = 1.
+Koordinata boshidan iloji boricha uzoqlashing.¦Уйдите как можно дальше от начала координат.¦Move as far from the origin as you can.
+Bo‘linishlar soni n¦Число делений n¦Number of divisions n
+o‘rta nuqta¦средняя точка¦midpoint
+Oqim tezligi v¦Скорость течения v¦Flow speed v
+qo‘ng‘iroqsimon¦колокол¦bell-shaped
+Hadlar soni n¦Число членов n¦Number of terms n
+Garmonikalar soni n¦Число гармоник n¦Number of harmonics n
+Rezina to‘r¦Резиновая сетка¦Rubber grid
+Akslantirish asta-sekin bajariladi: g = (1 − s)·z + s·f(z). Bu ham analitik funksiya.¦Отображение выполняется постепенно: g = (1 − s)·z + s·f(z). Это тоже аналитическая функция.¦The map is carried out gradually: g = (1 − s)·z + s·f(z). This too is an analytic function.
+w = f(z); masshtab |f′(z)|; burilish arg f′(z)¦w = f(z); масштаб |f′(z)|; поворот arg f′(z)¦w = f(z); scale |f′(z)|; turn arg f′(z)
+To‘r chiziqlari orasidagi burchak¦Угол между линиями сетки¦Angle between the grid lines
+Kattalashtirish |g′(z)|¦Увеличение |g′(z)|¦Magnification |g′(z)|
+Tasvir moduli |w|¦Модуль образа |w|¦Modulus of the image |w|
+z ning haqiqiy qismi x¦Действительная часть x числа z¦Real part x of z
+z ning mavhum qismi y¦Мнимая часть y числа z¦Imaginary part y of z
+sariq sharchani suring: z nuqta¦двигайте жёлтый шарик: точка z¦move the yellow ball: the point z
+binafsha sirpang‘ichni suring: akslantirishni bajaring¦двигайте фиолетовый бегунок: выполните отображение¦move the purple slider: carry out the map
+Fraktal yetishtiramiz¦Вырастить фрактал¦Grow a fractal
+Mandelbulbda c — nuqtaning o‘zi, Jyulia to‘plamida c = (c; 0,35; 0,2) o‘zgarmas. Rasm markazdan ko‘rinadigan sirtni beradi.¦У мандельбульба c — сама точка, у множества Жюлиа c = (c; 0,35; 0,2) постоянно. Показана поверхность, видимая из центра.¦In the Mandelbulb c is the point itself; in the Julia set c = (c; 0.35; 0.2) is constant. The picture shows the surface seen from the centre.
+Hajm (taxminan)¦Объём (приблизительно)¦Volume (approximate)
+Markazdan eng uzoq nuqta¦Самая дальняя от центра точка¦Point farthest from the centre
+O‘q atrofidagi bo‘rtmalar soni¦Число бугров вокруг оси¦Number of bumps around the axis
+To‘plam (1 — Mandelbulb, 2 — Jyulia)¦Множество (1 — мандельбульб, 2 — Жюлиа)¦Set (1 = Mandelbulb, 2 = Julia)
+Jyulia parametri c¦Параметр Жюлиа c¦Julia parameter c
+Daraja n¦Степень n¦Power n
+Takrorlashlar¦Итерации¦Iterations
+Takrorlashlar soni¦Число итераций¦Number of iterations
+Mandelbulb¦Мандельбульб¦Mandelbulb
+Jyulia¦Жюлиа¦Julia
+Baliq hovuzi¦Рыбный пруд¦Fish pond
+y — ko‘ldagi baliq, tonna. r — ko‘payish tezligi, h — yiliga ovlanadigan baliq. Hovuz ko‘pi bilan 4 tonna baliqni boqadi.¦y — рыба в пруду, тонн. r — скорость размножения, h — вылов в год. Пруд может прокормить не больше 4 тонн рыбы.¦y is the fish in the pond in tonnes, r the growth rate, h the yearly catch. The pond can feed at most 4 tonnes of fish.
+Baliq miqdori y¦Количество рыбы y¦Amount of fish y
+Hozirgi o‘zgarish tezligi dy/dt¦Скорость изменения сейчас dy/dt¦Rate of change now dy/dt
+Turg‘un muvozanat¦Устойчивое равновесие¦Stable equilibrium
+Boshlang‘ich tezlik dy/dt¦Начальная скорость dy/dt¦Initial rate dy/dt
+Ovlash h¦Вылов h¦Catch h
+sariq sharchani suring: boshida qancha baliq bor¦двигайте жёлтый шарик: сколько рыбы вначале¦move the yellow ball: how many fish at the start
+yashil sharchani ko‘taring: ko‘payish tezligi r¦поднимайте зелёный шарик: скорость размножения r¦raise the green ball: growth rate r
+O‘tloqdagi muvozanat¦Равновесие на лугу¦Balance in the meadow
+x — quyonlar, y — tulkilar, yuzlab. Vaqt shartli birlikda, o‘t cheksiz, boshqa yirtqich yo‘q.¦x — кролики, y — лисы, в сотнях. Время в условных единицах, травы сколько угодно, других хищников нет.¦x are rabbits and y foxes, in hundreds. Time is in arbitrary units, grass is unlimited and there are no other predators.
+Quyonlar soni¦Число кроликов¦Number of rabbits
+Tulkilar soni¦Число лис¦Number of foxes
+Quyonlarning eng ko‘p soni¦Наибольшее число кроликов¦Largest number of rabbits
+Quyonlar sonining tebranishi¦Колебание числа кроликов¦Swing in the number of rabbits
+Quyonlarning ko‘payishi a¦Размножение кроликов a¦Growth of the rabbits a
+qizil sharchani suring: boshlang‘ich quyonlar va tulkilar¦двигайте красный шарик: сколько вначале кроликов и лис¦move the red ball: rabbits and foxes at the start
+yashil sharchani suring: quyonlarning ko‘payishi a¦двигайте зелёный шарик: размножение кроликов a¦move the green ball: growth of the rabbits a
+{} quyon, {} tulki¦кроликов {}, лис {}¦{} rabbits, {} foxes
+Ikki kapalak¦Две бабочки¦Two butterflies
+Ikki kapalak deyarli bir joydan uchadi: ikkinchisining x i faqat ε ga katta.¦Две бабочки вылетают почти из одного места: у второй x больше лишь на ε.¦Two butterflies start from almost the same place: the x of the second is larger by ε only.
+Kapalaklar orasidagi masofa¦Расстояние между бабочками¦Distance between the butterflies
+Birinchisining x koordinatasi¦Координата x первой¦x coordinate of the first
+Bir qanotdan ikkinchisiga o‘tishlar¦Переходов с крыла на крыло¦Crossings from wing to wing
+Boshlang‘ich farq ε¦Начальное различие ε¦Initial difference ε
+Parametr ρ¦Параметр ρ¦Parameter ρ
+Parametr σ¦Параметр σ¦Parameter σ
+kapalakni torting: vaqt¦тяните бабочку: время¦pull the butterfly: time
+masofa {}¦расстояние {}¦distance {}
+Tartibdan xaosga¦От порядка к хаосу¦From order to chaos
+Ikkinchi tizim — Chua elektr zanjiri: uning tenglamasida α sozlanadi. Halqalar o‘tish davri tugagach sanaladi.¦Вторая система — электрическая цепь Чуа: в её уравнении настраивают α. Петли считаются после переходного периода.¦The second system is Chua's electric circuit, tuned by α. The loops are counted after the initial stage has passed.
+Yopiq halqalar soni¦Число замкнутых петель¦Number of closed loops
+Bosib o‘tilgan aylanishlar¦Пройдено оборотов¦Turns made
+Hozirgi z¦Сейчас z¦z now
+z ning eng katta qiymati¦Наибольшее значение z¦Largest value of z
+Chua zanjiri parametri α¦Параметр цепи Чуа α¦Chua circuit parameter α
+Rössler¦Рёсслер¦Rössler
+Chua¦Чуа¦Chua
+Rössler c¦Рёсслер: c¦Rössler c
+Chua α¦Чуа: α¦Chua α
+Signal x(t)¦Сигнал x(t)¦Signal x(t)
+yorug‘ sharchani torting: vaqt¦тяните светящийся шарик: время¦pull the glowing ball: time
+muvozanat¦равновесие¦equilibrium
+xaos¦хаос¦chaos
+halqalar soni: {}¦число петель: {}¦loops: {}
+Issiq dog‘¦Горячее пятно¦Hot spot
+Plastina katta va havo bilan issiqlik almashmaydi. Xona 20 °C, qizigan dog‘ radiusi 2 cm.¦Пластина большая и не отдаёт тепло воздуху. В комнате 20 °C, радиус нагретого пятна 2 см.¦The plate is large and exchanges no heat with the air. The room is at 20 °C and the heated spot has a radius of 2 cm.
+Termometr ko‘rsatishi¦Показание термометра¦Thermometer reading
+Markaz temperaturasi¦Температура в центре¦Temperature at the centre
+Issiq dog‘ radiusi¦Радиус горячего пятна¦Radius of the hot spot
+Issiqlik o‘tkazish koeffitsiyenti α¦Коэффициент температуропроводности α¦Thermal diffusivity α
+Termometrgacha masofa x¦Расстояние до термометра x¦Distance to the thermometer x
+Boshlang‘ich temperatura¦Начальная температура¦Initial temperature
+termometrni suring: masofa x¦двигайте термометр: расстояние x¦move the thermometer: distance x
+Qum shakllari¦Песочные фигуры¦Sand figures
+Membrana chetlari qotirilgan. Xonada uchinchi son l = 2. Asosiy ton membranada 110 Hz, xonada 50 Hz.¦Края мембраны закреплены. В комнате третье число l = 2. Основной тон мембраны 110 Гц, комнаты 50 Гц.¦The edges of the membrane are fixed. In the room the third number is l = 2. The fundamental is 110 Hz for the membrane and 50 Hz for the room.
+Tugun chiziqlari (tekisliklari) soni¦Число узловых линий (плоскостей)¦Number of nodal lines (planes)
+Asosiy tondan necha marta yuqori¦Во сколько раз выше основного тона¦Times higher than the fundamental
+Nima tebranadi (1 — membrana, 2 — xonadagi havo)¦Что колеблется (1 — мембрана, 2 — воздух в комнате)¦What vibrates (1 = membrane, 2 = air in the room)
+Son m¦Число m¦Number m
+Son n¦Число n¦Number n
+membrana¦мембрана¦membrane
+Elektron buluti¦Электронное облако¦Electron cloud
+Ĥψ = E·ψ; zichlik = |ψ(r)|²¦Ĥψ = E·ψ; плотность = |ψ(r)|²¦Ĥψ = E·ψ; density = |ψ(r)|²
+Vodorod atomi. Nuqtalar elektron topilishi mumkin bo‘lgan joylar, rangi — ψ ning ishorasi. Uzunlik birligi a₀ = 0,053 nm.¦Атом водорода. Точки — места, где можно найти электрон, цвет — знак ψ. Единица длины a₀ = 0,053 нм.¦The hydrogen atom. The dots are places where the electron may be found, the colour is the sign of ψ. The unit of length is a₀ = 0.053 nm.
+O‘rtacha masofa ⟨r⟩¦Среднее расстояние ⟨r⟩¦Mean distance ⟨r⟩
+Shar shaklidagi tugun sirtlar¦Шаровые узловые поверхности¦Spherical nodal surfaces
+Burchakli tugun sirtlar¦Угловые узловые поверхности¦Angular nodal surfaces
+Magnit soni m¦Магнитное число m¦Magnetic number m
+Bosh son n¦Главное число n¦Principal number n
+Orbital soni l¦Орбитальное число l¦Orbital number l
+Mayatnik taqdiri¦Судьба маятника¦Fate of the pendulum
+Mayatnik birlik uzunlikda, g = 1, ishqalanish yo‘q. q — burchak, p — impuls.¦Маятник единичной длины, g = 1, трения нет. q — угол, p — импульс.¦The pendulum has unit length, g = 1 and no friction. q is the angle and p the momentum.
+Energiya H¦Энергия H¦Energy H
+Hozirgi burchak q¦Угол q сейчас¦Angle q now
+Hozirgi impuls p¦Импульс p сейчас¦Momentum p now
+Harakat turi (0 — tebranadi, 1 — aylanadi)¦Вид движения (0 — качается, 1 — вращается)¦Type of motion (0 = swings, 1 = turns)
+sariq sharchani suring: boshlang‘ich burchak q va impuls p¦двигайте жёлтый шарик: начальные угол q и импульс p¦move the yellow ball: initial angle q and momentum p
+aylanadi¦вращается¦turns
+tebranadi¦качается¦swings
+Hosila 2z ga teng.¦Производная равна 2z.¦The derivative equals 2z.
+z² to‘liq bajarilganda markazga qarang.¦Полностью выполните z² и посмотрите на центр.¦Carry out z² fully and look at the centre.
+Bo‘rtmalar darajadan bitta kam.¦Бугров на один меньше, чем степень.¦There is one bump fewer than the power.
+c ni nolga yaqin oling.¦Возьмите c близко к нулю.¦Take c close to zero.
+Ko‘payish ovga teng bo‘lsin.¦Прирост должен равняться вылову.¦Growth must equal the catch.
+Ovni kuchaytirib, vaqtni yurgizing.¦Усильте лов и запустите время.¦Increase the catch and run the time.
+Yashil o‘q ustidan boshlang: x = 1, y = a.¦Начните на зелёной оси: x = 1, y = a.¦Start on the green axis: x = 1, y = a.
+Muvozanatdan iloji boricha uzoqdan boshlang.¦Начните как можно дальше от равновесия.¦Start as far from equilibrium as you can.
+ρ ni 13 dan kichik oling va vaqtni yurgizing.¦Возьмите ρ меньше 13 и запустите время.¦Take ρ below 13 and run the time.
+ρ katta bo‘lsin, oxirigacha kuzating.¦ρ побольше, и смотрите до конца.¦Use a large ρ and watch to the end.
+c ni kamaytiring.¦Уменьшите c.¦Reduce c.
+c ni sekin oshiring: 3 atrofida.¦Медленно увеличивайте c: около 3.¦Raise c slowly, to about 3.
+Qattiqroq qizdiring va vaqtni kuzating.¦Нагрейте сильнее и следите за временем.¦Heat it more and watch the time.
+Eng tez o‘tkazadigan materialni tanlang va kuting.¦Возьмите самый теплопроводный материал и подождите.¦Choose the best conductor and wait.
+Tugun chiziqlari: m + n − 2.¦Узловых линий m + n − 2.¦There are m + n − 2 nodal lines.
+m² + n² + 4 = 12 bo‘lsin.¦Пусть m² + n² + 4 = 12.¦Make m² + n² + 4 = 12.
+n = 2, l = 1.¦n = 2, l = 1.¦n = 2, l = 1.
+n eng katta, l esa nol bo‘lsin.¦n наибольшее, а l равно нулю.¦Take the largest n and l equal to zero.
+Impulsni oshiring.¦Увеличьте импульс.¦Increase the momentum.
+Oq chiziq ustiga qo‘ying.¦Поставьте на белую линию.¦Place it on the white line.
+Vodorod atomi. Nuqtalar elektron topilishi mumkin bo‘lgan joylar, rangi — ψ ning ishorasi.¦Атом водорода. Точки — места, где можно найти электрон, цвет — знак ψ.¦The hydrogen atom. The dots are places where the electron may be found, the colour is the sign of ψ.
