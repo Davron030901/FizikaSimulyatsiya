@@ -1,0 +1,1067 @@
+@@8¦Статика¦Условия равновесия, момент силы, центр тяжести, устойчивость и простые механизмы.¦Equilibrium conditions, torque, centre of gravity, stability and simple machines.
+@8.1
+Равновесие сходящихся сил
+Условие равновесия сил, пересекающихся в одной точке, и многоугольник сил.
+равновесие, многоугольник сил, проекция, сходящиеся силы
+Условие равновесия | По оси x | По оси y | Теорема Лами
+Сила F1 | Угол α
+Equilibrium of forces meeting at one point, and the force polygon.
+equilibrium, force polygon, projection, concurrent forces
+Equilibrium condition | Along the x axis | Along the y axis | Lami's theorem
+Force F1 | Angle α
+@8.2
+Равновесие параллельных сил
+Два условия равновесия параллельных сил и точка приложения равнодействующей.
+параллельные силы, равнодействующая, пара сил, момент
+Условие для сил | Условие для моментов | Равнодействующая | Отношение расстояний | Момент пары сил
+Сила F1 | Сила F2
+Two equilibrium conditions for parallel forces and where the resultant acts.
+parallel forces, resultant, force couple, moment
+Condition for forces | Condition for torques | Resultant force | Ratio of distances | Moment of a couple
+Force F1 | Force F2
+@8.3
+Момент силы
+Вращающее действие силы, плечо силы и правило правой руки.
+момент силы, плечо силы, вращение, векторное произведение
+Вектор момента | Скалярная запись | Через плечо силы | Единица
+Сила F | Угол θ
+The turning effect of a force, the lever arm and the right-hand rule.
+torque, moment, lever arm, turning, cross product
+Torque vector | Scalar form | Using the lever arm | Unit
+Force F | Angle θ
+@8.4
+Равновесие моментов
+Условие вращательного равновесия и выбор точки опоры.
+равновесие моментов, рычаг, точка опоры
+Вращательное равновесие | Развёрнутая запись | Для двух сил | Второе условие полного равновесия
+Сила F1 | Расстояние d1
+The condition for rotational equilibrium and choosing the pivot.
+rotational equilibrium, lever, pivot, fulcrum
+Rotational equilibrium | Expanded form | For two forces | Second condition for full equilibrium
+Force F1 | Distance d1
+@8.5
+Виды рычагов
+Три рода рычагов и выигрыш в силе.
+рычаг, выигрыш в силе, опора, простой механизм
+Правило рычага | Выигрыш в силе | Через расстояния | Коэффициент полезного действия
+Плечо силы | Плечо груза
+Three classes of lever and the idea of mechanical advantage.
+lever, mechanical advantage, fulcrum, simple machine
+Law of the lever | Mechanical advantage | Using distances | Efficiency
+Effort arm | Load arm
+@8.6
+Центр тяжести
+Точка приложения силы тяжести и способы её найти.
+центр тяжести, центр масс, точка равновесия, симметрия
+Координата x | Координата y | Векторная запись | Равнодействующая сил тяжести
+Первая масса | Вторая масса
+The point where gravity acts and ways to find it.
+centre of gravity, center of mass, balance point, symmetry
+x coordinate | y coordinate | Vector form | Total weight
+First mass | Second mass
+@8.7
+Условия устойчивости
+Устойчивое, неустойчивое и безразличное равновесие и условие опрокидывания.
+устойчивость, площадь опоры, опрокидывание, критический угол
+Устойчивое равновесие | Неустойчивое равновесие | Критический угол | Условие устойчивости
+Полуширина опоры | Высота центра тяжести
+Stable, unstable and neutral equilibrium, and when a body tips over.
+stability, base of support, tipping, critical angle
+Stable equilibrium | Unstable equilibrium | Critical angle | Stability condition
+Half-width of the base | Height of the centre
+@8.8
+Системы блоков
+Неподвижные и подвижные блоки и выигрыш в силе полиспаста.
+блок, полиспаст, выигрыш в силе, трос
+Неподвижный блок | Подвижный блок | Полиспаст (n ветвей) | Нужная сила | Длина троса
+Масса груза m | Число ветвей n
+Fixed and movable pulleys and the mechanical advantage of a block and tackle.
+pulley, block and tackle, mechanical advantage, rope
+Fixed pulley | Movable pulley | Block and tackle (n strands) | Force needed | Rope length
+Mass of the load m | Number of strands n
+@8.9
+Наклонная плоскость
+Составляющие силы тяжести и выигрыш в силе на наклонной плоскости.
+наклонная плоскость, составляющие, нормальная реакция, угол скольжения
+Скатывающая составляющая | Нормальная реакция | Угол скольжения | Выигрыш в силе | Ускорение
+Угол наклона θ | Масса m
+Components of gravity and the mechanical advantage of an incline.
+inclined plane, components, normal force, angle of sliding
+Component along the slope | Normal force | Angle of sliding | Mechanical advantage | Acceleration
+Incline angle θ | Mass m
+@8.10
+Винтовой механизм
+Винт как свёрнутая наклонная плоскость и его большой выигрыш в силе.
+винт, шаг винта, наклонная плоскость, домкрат, самоторможение
+Выигрыш в силе | Нужная сила | Вращающий момент | Угол подъёма винта
+Длина ручки r | Шаг винта p
+The screw as a wrapped-up incline with a large mechanical advantage.
+screw, pitch, spiral incline, jack, self-locking
+Mechanical advantage | Force needed | Turning torque | Lead angle
+Handle length r | Screw pitch p
+@@9¦Механика жидкостей¦Плотность, давление, законы Архимеда и Паскаля, уравнение Бернулли и виды течений.¦Density, pressure, Archimedes' and Pascal's laws, Bernoulli's equation and types of flow.
+@9.1
+Плотность и удельный вес
+Отношение массы к объёму и сравнение материалов.
+плотность, объём, масса, удельный вес
+Плотность | Масса | Удельный вес | Относительная плотность | Плотность воды
+Масса m | Объём V
+The ratio of mass to volume and how it compares materials.
+density, volume, mass, specific weight, specific gravity
+Density | Mass | Specific weight | Relative density | Density of water
+Mass m | Volume V
+@9.2
+Гидростатическое давление
+Давление столба жидкости и его зависимость от глубины.
+давление, глубина, атмосферное давление, манометр, паскаль
+Гидростатическое давление | Полное давление | Атмосферное давление | Определение давления
+Глубина h | Плотность ρ
+The pressure of a liquid column and how it depends on depth.
+pressure, depth, atmospheric pressure, manometer, pascal
+Hydrostatic pressure | Absolute pressure | Atmospheric pressure | Definition of pressure
+Depth h | Density ρ
+@9.3
+Закон Паскаля
+Давление передаётся в жидкости без изменения; гидравлический пресс.
+Паскаль, гидравлический пресс, передача давления, тормозная система
+Закон Паскаля | Выигрыш в силе | Отношение площадей | Сохранение объёма
+Сила на малом поршне | Отношение площадей
+Pressure is passed on unchanged through a liquid; the hydraulic press.
+Pascal, hydraulic press, pressure transmission, brake system
+Pascal's law | Force amplification | Mechanical advantage | Conservation of volume
+Force on the small piston | Ratio of areas
+@9.4
+Сообщающиеся сосуды
+В соединённых сосудах уровни жидкости выравниваются.
+сообщающиеся сосуды, уровень, уровень воды, гидростатическое равновесие
+Для одной жидкости | Для разных жидкостей | Равенство давлений | Отношение высот
+Первая жидкость ρ1 | Вторая жидкость ρ2
+Liquid levels even out in connected vessels.
+communicating vessels, connected vessels, level, hydrostatic equilibrium
+For the same liquid | For different liquids | Equal pressures | Ratio of heights
+First liquid ρ1 | Second liquid ρ2
+@9.5
+Закон Архимеда
+Выталкивающая сила, действующая на погружённое в жидкость тело.
+Архимед, выталкивающая сила, вытесненный объём, плавучесть
+Выталкивающая сила | Вес вытесненной жидкости | Кажущийся вес | Погружённый объём
+Погружённый объём V | Плотность жидкости ρ
+The buoyant force on a body immersed in a liquid.
+Archimedes, buoyant force, displaced volume, buoyancy
+Buoyant force | Weight of displaced liquid | Apparent weight | Submerged volume
+Submerged volume V | Liquid density ρ
+@9.6
+Условия плавания тел
+Поведение тела в жидкости по сравнению плотностей.
+плавание, погружение, сравнение плотностей, айсберг
+Условие плавания | Условие погружения | Безразличное плавание | Погружённая доля
+Плотность тела | Плотность жидкости
+Comparing densities tells what a body does in a liquid.
+floating, sinking, density comparison, neutral buoyancy, iceberg
+Floating condition | Sinking condition | Neutral buoyancy | Submerged fraction
+Density of the body | Density of the liquid
+@9.7
+Гидростатический парадокс
+Давление на дно не зависит от формы сосуда.
+парадокс, форма сосуда, давление на дно, столб воды
+Зависит только от высоты | Сила давления на дно | Сила не равна весу | Не зависит от объёма
+Высота h | Площадь дна S
+The pressure on the bottom does not depend on the shape of the vessel.
+paradox, vessel shape, bottom pressure, water column
+Depends only on height | Force on the bottom | The force is not the weight | Independent of volume
+Height h | Base area S
+@9.8
+Уравнение Бернулли
+Закон сохранения энергии для текущей жидкости.
+Бернулли, течение, давление, сохранение энергии, подъёмная сила
+Уравнение Бернулли | Для горизонтальной трубы | Уравнение неразрывности | Динамическое давление
+Скорость течения v | Плотность ρ
+Conservation of energy for a flowing liquid.
+Bernoulli, flow, pressure, energy conservation, lift
+Bernoulli's equation | For a horizontal pipe | Continuity equation | Dynamic pressure
+Flow speed v | Density ρ
+@9.9
+Эффект Вентури
+В сужении трубы скорость растёт, а давление падает.
+Вентури, сужение трубы, неразрывность, измерение расхода
+Неразрывность | Разность давлений | Скорость в узкой части | Объёмный расход
+Скорость на входе v1 | Отношение сечений A1/A2
+Where a pipe narrows the speed rises and the pressure drops.
+Venturi, pipe narrowing, continuity, flow meter
+Continuity | Pressure difference | Speed in the narrow part | Volume flow rate
+Inlet speed v1 | Area ratio A1/A2
+@9.10
+Закон Торричелли
+Скорость жидкости, вытекающей из отверстия в сосуде.
+Торричелли, истечение, отверстие, свободное падение, струя
+Скорость истечения | Объёмный расход | Дальность струи | Не зависит от плотности
+Высота жидкости h | Площадь отверстия A
+The speed of a liquid flowing out of a hole in a vessel.
+Torricelli, outflow, hole, free fall, jet
+Outflow speed | Volume flow rate | Range of the jet | Independent of density
+Liquid height h | Hole area A
+@9.11
+Вязкость
+Внутреннее трение между слоями жидкости и закон Стокса.
+вязкость, внутреннее трение, Стокс, предельная скорость
+Закон вязкого трения Ньютона | Сила Стокса | Предельная скорость | Число Рейнольдса
+Вязкость η | Радиус шара r
+Internal friction between liquid layers, and Stokes' law.
+viscosity, internal friction, Stokes, terminal velocity
+Newton's law of viscosity | Stokes force | Terminal speed | Reynolds number
+Viscosity η | Ball radius r
+@9.12
+Ламинарное и турбулентное течение
+Два режима течения и разделяющее их число Рейнольдса.
+ламинарное, турбулентное, Рейнольдс, режим течения, вихрь
+Число Рейнольдса | Ламинарное течение | Турбулентное течение | Формула Пуазёйля
+Скорость течения v | Диаметр трубы D
+Two flow regimes and the Reynolds number that separates them.
+laminar, turbulent, Reynolds, flow regime, vortex
+Reynolds number | Laminar flow | Turbulent flow | Poiseuille's formula
+Flow speed v | Pipe diameter D
+@9.13
+Поверхностное натяжение
+Поверхность жидкости стремится сжаться, как натянутая плёнка.
+поверхностное натяжение, мыльная плёнка, молекулярные силы, капля
+Сила двусторонней плёнки | Коэффициент поверхностного натяжения | Работа по увеличению поверхности | Избыточное давление в мыльном пузыре
+Поверхностное натяжение σ | Длина проволоки l
+A liquid surface tends to shrink like a stretched film.
+surface tension, soap film, molecular forces, drop
+Force of a two-sided film | Surface tension coefficient | Work to enlarge the surface | Excess pressure inside a soap bubble
+Surface tension σ | Wire length l
+@9.14
+Капиллярность
+В тонкой трубке жидкость поднимается или опускается в зависимости от смачивания.
+капилляр, смачивание, мениск, формула Жюрена
+Высота подъёма (Жюрен) | Поднимающая сила | Разность давлений под мениском
+Радиус трубки r | Краевой угол θ
+In a thin tube a liquid rises or drops depending on how it wets the wall.
+capillary, wetting, meniscus, Jurin's law
+Height of rise (Jurin) | Lifting force | Pressure difference under the meniscus
+Tube radius r | Contact angle θ
+@9.15
+Закон Стокса
+Скорость падения шара в вязкой жидкости пропорциональна квадрату радиуса.
+закон Стокса, скорость осаждения, вязкость, вискозиметр
+Сила Стокса | Установившаяся скорость падения | Измерение вязкости | Условие применимости
+Радиус малого шара r | Вязкость η
+In a viscous liquid the settling speed of a ball is proportional to its radius squared.
+Stokes' law, settling speed, viscosity, viscometer
+Stokes force | Steady settling speed | Measuring viscosity | Range of validity
+Small ball radius r | Viscosity η
+@9.16
+Подъёмная сила крыла
+Крыло отклоняет воздух вниз, а воздух толкает крыло вверх.
+подъёмная сила, угол атаки, крыло, срыв потока, самолёт
+Подъёмная сила | Коэффициент при малых углах (модель) | Уравнение Бернулли | Условие горизонтального полёта
+Скорость полёта v | Угол атаки α
+A wing turns air downwards, and the air pushes the wing up.
+lift, angle of attack, wing, stall, aerodynamic lift, aircraft
+Lift force | Coefficient at small angles (model) | Bernoulli's equation | Condition for level flight
+Flight speed v | Angle of attack α
+@@10¦Термодинамика¦Температура, идеальный газ, изопроцессы, внутренняя энергия и законы термодинамики.¦Temperature, ideal gas, isoprocesses, internal energy and the laws of thermodynamics.
+@10.1
+Температура и количество теплоты
+Температура — мера движения молекул, а теплота — передаваемая энергия.
+температура, теплота, Кельвин, Цельсий, теплоёмкость
+Кельвин и Цельсий | Количество теплоты | Удельная теплоёмкость | Абсолютный ноль
+Температура T | Количество вещества
+Temperature measures molecular motion; heat is energy being transferred.
+temperature, heat, Kelvin, Celsius, heat capacity
+Kelvin and Celsius | Amount of heat | Specific heat capacity | Absolute zero
+Temperature T | Amount of substance
+@10.2
+Уравнение состояния идеального газа
+Основное уравнение, связывающее давление, объём, температуру и количество вещества.
+идеальный газ, Менделеев-Клапейрон, давление, объём, универсальная газовая постоянная
+Уравнение состояния | Универсальная газовая постоянная | Количество вещества | Объединённый газовый закон
+Температура T | Объём V
+The basic equation linking pressure, volume, temperature and amount of substance.
+ideal gas, gas law, pressure, volume, universal gas constant
+Equation of state | Universal gas constant | Amount of substance | Combined gas law
+Temperature T | Volume V
+@10.3
+Изопроцессы
+Три газовых процесса, в которых один параметр остаётся постоянным.
+изотермический, изобарный, изохорный, Бойль-Мариотт, Шарль, Гей-Люссак
+Изотермический (T = const) | Изобарный (p = const) | Изохорный (V = const) | Работа при изобарном процессе
+Объём V | Температура T
+Three gas processes in which one parameter stays constant.
+isothermal, isobaric, isochoric, Boyle, Charles, Gay-Lussac
+Isothermal (T = const) | Isobaric (p = const) | Isochoric (V = const) | Work in an isobaric process
+Volume V | Temperature T
+@10.4
+Молекулярно-кинетическая теория
+Объяснение давления и температуры движением молекул.
+МКТ, средняя кинетическая энергия, постоянная Больцмана, скорость молекул
+Основное уравнение МКТ | Средняя кинетическая энергия | Постоянная Больцмана | Среднеквадратичная скорость
+Температура T | Концентрация
+Explaining pressure and temperature by the motion of molecules.
+kinetic theory, average kinetic energy, Boltzmann constant, molecular speed
+Basic equation of kinetic theory | Average kinetic energy | Boltzmann constant | Root-mean-square speed
+Temperature T | Concentration
+@10.5
+Внутренняя энергия
+Полная энергия молекул тела и способы её изменить.
+внутренняя энергия, работа, теплопередача, идеальный газ
+Одноатомный идеальный газ | Способы изменения | Для идеального газа не зависит от объёма | При изменении температуры
+Температура T | Количество вещества
+The total energy of a body's molecules and ways to change it.
+internal energy, work, heat transfer, ideal gas
+Monatomic ideal gas | Ways to change it | Independent of volume for an ideal gas | When temperature changes
+Temperature T | Amount of substance
+@10.6
+Первый закон термодинамики
+Закон сохранения энергии для теплоты, работы и внутренней энергии.
+первый закон, первое начало, теплота, работа, адиабатный, сохранение энергии
+Первый закон | Работа газа | Изохорный (A = 0) | Изотермический (ΔU = 0) | Адиабатный (Q = 0)
+Подведённая теплота Q | Изменение объёма
+Conservation of energy between heat, work and internal energy.
+first law, heat, work, adiabatic, energy conservation
+First law | Work done by the gas | Isochoric (A = 0) | Isothermal (ΔU = 0) | Adiabatic (Q = 0)
+Heat supplied Q | Change in volume
+@10.7
+Агрегатные переходы
+Плавление, отвердевание, испарение и конденсация, удельные теплоты.
+плавление, испарение, удельная теплота, фаза, кипение
+Теплота плавления | Теплота парообразования | Теплота нагревания | Для льда
+Масса m | Температура T
+Melting, freezing, evaporation and condensation, and their specific heats.
+melting, evaporation, latent heat, phase, boiling
+Heat of melting | Heat of vaporisation | Heat for warming | For ice
+Mass m | Temperature T
+@10.8
+Виды теплопередачи
+Теплопроводность, конвекция и излучение.
+теплопроводность, конвекция, излучение, термос, изоляция
+Теплопроводность | Закон Стефана–Больцмана | Постоянная Стефана–Больцмана | Поглощённое тепло
+Температура T | Площадь S
+Conduction, convection and radiation.
+conduction, convection, radiation, thermos, insulation
+Conduction | Stefan–Boltzmann law | Stefan–Boltzmann constant | Absorbed heat
+Temperature T | Area S
+@10.9
+Тепловой двигатель и КПД
+Машины, превращающие тепло в работу, и их эффективность.
+тепловой двигатель, КПД, нагреватель, холодильник, рабочее тело
+Коэффициент полезного действия | Совершённая работа | Развёрнутая запись | Всегда меньше единицы
+Теплота нагревателя | Отдано холодильнику
+Machines that turn heat into work, and how efficient they are.
+heat engine, efficiency, hot reservoir, cold reservoir, working substance
+Efficiency | Work done | Expanded form | Always less than one
+Heat from the hot reservoir | To the cold reservoir
+@10.10
+Цикл Карно
+Теоретически самый эффективный тепловой цикл и предел его КПД.
+Карно, идеальный цикл, наибольший КПД, адиабатный, изотермический
+КПД Карно | Другая запись | Теорема Карно | В идеальном цикле
+Нагреватель T₁ | Холодильник T₂
+The most efficient heat cycle in theory, and its efficiency limit.
+Carnot, ideal cycle, maximum efficiency, adiabatic, isothermal
+Carnot efficiency | Alternative form | Carnot's theorem | In an ideal cycle
+Hot reservoir T₁ | Cold reservoir T₂
+@10.11
+Второй закон термодинамики
+Направление процессов и понятие энтропии.
+второй закон, второе начало, энтропия, необратимый процесс, беспорядок
+Энтропия замкнутой системы | Изменение энтропии | Формула Больцмана | Следствие формулировки Кельвина
+Теплота Q | Температура T
+The direction of processes and the idea of entropy.
+second law, entropy, irreversible process, disorder
+Entropy of a closed system | Change in entropy | Boltzmann's formula | Consequence of Kelvin's statement
+Heat Q | Temperature T
+@10.12
+Влажность воздуха и испарение
+Абсолютная и относительная влажность, точка росы.
+влажность, точка росы, насыщенный пар, психрометр
+Относительная влажность | Через давление | Абсолютная влажность | Условие точки росы
+Температура T | Относительная влажность
+Absolute and relative humidity, and the dew point.
+humidity, dew point, saturated vapour, psychrometer
+Relative humidity | Using pressure | Absolute humidity | Dew point condition
+Temperature T | Relative humidity
+@10.13
+Броуновское движение
+Удары невидимых молекул беспорядочно толкают мелкую частицу.
+броуновское движение, Эйнштейн, молекулы, коэффициент диффузии
+Коэффициент диффузии (Эйнштейн–Стокс) | Среднеквадратичное смещение (в пространстве) | Средняя кинетическая энергия частицы
+Температура T | Радиус частицы r
+Hits from invisible molecules jostle a tiny particle at random.
+Brownian motion, Einstein, molecules, diffusion coefficient
+Diffusion coefficient (Einstein–Stokes) | Mean square displacement (in space) | Average kinetic energy of the particle
+Temperature T | Particle radius r
+@10.14
+Диффузия
+Частицы сами переходят туда, где их концентрация меньше.
+диффузия, концентрация, закон Фика, смешивание
+Закон Фика | Время смешивания | Смещение вдоль одной оси
+Коэффициент диффузии D | Длина сосуда L
+Particles spread by themselves from high to low concentration.
+diffusion, concentration, Fick's law, mixing
+Fick's law | Mixing time | Displacement along one axis
+Diffusion coefficient D | Vessel length L
+@10.15
+Распределение Максвелла
+Даже при одной температуре скорости молекул разные: как они распределены.
+распределение Максвелла, вероятная скорость, скорость молекул, средняя скорость
+Функция распределения | Наиболее вероятная скорость | Средняя скорость | Среднеквадратичная скорость
+Температура T | Молярная масса M
+Even at one temperature molecules have different speeds: how they are distributed.
+Maxwell distribution, most probable speed, molecular speed, mean speed
+Distribution function | Most probable speed | Mean speed | Root-mean-square speed
+Temperature T | Molar mass M
+@10.16
+Адиабатный процесс
+Без теплообмена сжатый газ нагревается, а расширяющийся остывает.
+адиабата, уравнение Пуассона, сжатие, дизель
+Уравнение Пуассона | Конечная температура | Работа газа | Показатель адиабаты
+Отношение объёмов V2/V1 | Показатель адиабаты γ
+Without heat exchange a compressed gas heats up and an expanding one cools.
+adiabatic, adiabat, Poisson equation, compression, diesel
+Poisson equation | Final temperature | Work done by the gas | Adiabatic index
+Volume ratio V2/V1 | Adiabatic index γ
+@10.17
+Реальный газ
+Уравнение Ван-дер-Ваальса учитывает объём и притяжение молекул.
+реальный газ, Ван-дер-Ваальс, критическая температура, сжижение
+Уравнение Ван-дер-Ваальса (1 моль) | Давление | Критическая температура | Коэффициент сжимаемости
+Температура T | Молярный объём V
+The van der Waals equation allows for the volume and attraction of molecules.
+real gas, van der Waals, critical temperature, liquefaction
+Van der Waals equation (1 mol) | Pressure | Critical temperature | Compressibility factor
+Temperature T | Molar volume V
+@10.18
+Тепловое расширение
+Нагретое тело удлиняется: рельсы, мосты и биметаллическая пластина.
+тепловое расширение, линейное расширение, биметалл, рельс
+Удлинение | Новая длина | Напряжение в зажатом теле | Объёмное расширение
+Изменение температуры ΔT | Коэффициент расширения α
+A heated body grows longer: rails, bridges and bimetallic strips.
+thermal expansion, linear expansion, bimetal, rail
+Elongation | New length | Stress in a clamped body | Volume expansion
+Temperature change ΔT | Expansion coefficient α
+@@11¦Электричество и магнетизм¦Заряды, электрическое поле, законы тока, магнитное поле и электромагнитная индукция.¦Charges, electric fields, current laws, magnetic fields and electromagnetic induction.
+@11.1
+Электрический заряд и закон Кулона
+Сила взаимодействия двух точечных зарядов.
+заряд, Кулон, закон Кулона, электризация, диэлектрик
+Закон Кулона | Постоянная Кулона | В среде | Дискретность заряда
+Заряд q | Расстояние r
+The force between two point charges.
+charge, Coulomb, Coulomb's law, electrification, dielectric
+Coulomb's law | Coulomb constant | In a medium | Charge is quantised
+Charge q | Distance r
+@11.2
+Электрическое поле
+Напряжённость поля, силовые линии и суперпозиция.
+электрическое поле, напряжённость, силовые линии, суперпозиция
+Определение напряжённости | Поле точечного заряда | Суперпозиция | Сила в поле
+Заряд q | Расстояние между зарядами
+Field strength, field lines and superposition.
+electric field, field strength, field lines, superposition
+Definition of field strength | Field of a point charge | Superposition | Force in a field
+Charge q | Distance between charges
+@11.3
+Потенциал и напряжение
+Энергетическая характеристика поля и напряжение между двумя точками.
+потенциал, напряжение, вольт, эквипотенциальный, работа поля
+Потенциал | Напряжение | Работа поля | В однородном поле
+Напряжение U | Расстояние d
+The energy description of a field and the voltage between two points.
+potential, voltage, volt, equipotential, work of the field
+Potential | Voltage | Work done by the field | In a uniform field
+Voltage U | Distance d
+@11.4
+Конденсаторы
+Ёмкость, плоский конденсатор и запасённая энергия.
+конденсатор, ёмкость, фарад, диэлектрик, накопление заряда
+Ёмкость | Плоский конденсатор | Запасённая энергия | Через заряд
+Ёмкость C | Напряжение U
+Capacitance, the parallel-plate capacitor and stored energy.
+capacitor, capacitance, farad, dielectric, storing charge
+Capacitance | Parallel-plate capacitor | Stored energy | Using charge
+Capacitance C | Voltage U
+@11.5
+Электрический ток и сила тока
+Упорядоченное движение зарядов и его измерение.
+ток, сила тока, ампер, заряд, проводник
+Сила тока | Прошедший заряд | Микроскопическая запись | Единица
+Заряд q | Время t
+The ordered motion of charges and how it is measured.
+current, electric current, ampere, charge, conductor
+Current | Charge passed | Microscopic form | Unit
+Charge q | Time t
+@11.6
+Закон Ома
+Основная связь силы тока, напряжения и сопротивления.
+закон Ома, сопротивление, ом, напряжение, вольт-амперная
+Закон Ома | Сопротивление проводника | Зависимость от температуры | Для полной цепи
+Напряжение U | Сопротивление R
+The basic link between current, voltage and resistance.
+Ohm's law, resistance, ohm, voltage, current-voltage
+Ohm's law | Resistance of a conductor | Dependence on temperature | For a complete circuit
+Voltage U | Resistance R
+@11.7
+Последовательное и параллельное соединение
+Способы соединения резисторов и общее сопротивление.
+последовательное, параллельное, общее сопротивление, цепь, распределение тока
+Последовательно | Параллельно | Ток при последовательном | Напряжение при параллельном
+Сопротивление R₁ | Сопротивление R₂
+Ways to connect resistors and the total resistance.
+series, parallel, total resistance, circuit, current division
+In series | In parallel | Current in series | Voltage in parallel
+Resistance R₁ | Resistance R₂
+@11.8
+Работа и мощность тока
+Превращение электрической энергии в работу и закон Джоуля–Ленца.
+мощность тока, Джоуль-Ленц, электроэнергия, киловатт-час
+Работа тока | Мощность | Другие записи | Закон Джоуля–Ленца
+Напряжение U | Сила тока I
+Turning electrical energy into work, and Joule's law.
+electric power, Joule heating, electrical energy, kilowatt-hour
+Work of the current | Power | Alternative forms | Joule's law
+Voltage U | Current I
+@11.9
+Магнитное поле
+Магнитное поле вокруг тока и вектор индукции.
+магнитное поле, индукция, тесла, правило буравчика, соленоид
+Поле прямого тока | Внутри соленоида | Магнитная постоянная | Магнитный поток
+Сила тока I | Расстояние r
+The magnetic field around a current and the induction vector.
+magnetic field, induction, tesla, corkscrew rule, solenoid
+Field of a straight current | Inside a solenoid | Magnetic constant | Magnetic flux
+Current I | Distance r
+@11.10
+Сила Ампера
+Сила, действующая на проводник с током в магнитном поле.
+сила Ампера, правило левой руки, электродвигатель, рамка
+Сила Ампера | Перпендикулярное положение | Момент, действующий на рамку | Если ток направлен вдоль поля
+Сила тока I | Угол α
+The force on a current-carrying wire in a magnetic field.
+Ampère force, left-hand rule, electric motor, current loop
+Ampère force | Perpendicular position | Torque on a loop | When the current is along the field
+Current I | Angle α
+@11.11
+Сила Лоренца
+Сила, действующая на движущийся заряд в магнитном поле.
+сила Лоренца, движение заряда, циклотрон, круговая траектория
+Сила Лоренца | Радиус окружности | Период обращения | Не совершает работы
+Скорость v | Индукция B
+The force on a charge moving in a magnetic field.
+Lorentz force, moving charge, cyclotron, circular path
+Lorentz force | Radius of the circle | Period of rotation | Does no work
+Speed v | Magnetic field B
+@11.12
+Электромагнитная индукция
+Возникновение тока при изменении магнитного потока и правило Ленца.
+индукция, Фарадей, правило Ленца, магнитный поток, генератор
+Закон Фарадея | Магнитный поток | В движущемся проводнике | В катушке из N витков
+Индукция B | Скорость v
+A changing magnetic flux produces a current; Lenz's rule.
+induction, Faraday, Lenz's rule, magnetic flux, generator
+Faraday's law | Magnetic flux | In a moving conductor | In a coil of N turns
+Magnetic field B | Speed v
+@11.13
+Электростатическая индукция
+Заряженная палочка, не касаясь, сдвигает электроны в металлическом шаре.
+электростатическая индукция, проводник, разделение зарядов, заземление
+Поле внутри проводника | Шар остаётся нейтральным | Притяжение нейтрального шара | Потенциал шара
+Заряд палочки Q | Расстояние до поверхности d
+A charged rod shifts the electrons in a metal ball without touching it.
+electrostatic induction, conductor, charge separation, grounding
+Field inside a conductor | The ball stays neutral | Attraction of a neutral ball | Potential of the ball
+Charge of the rod Q | Distance to the surface d
+@11.14
+Правила Кирхгофа
+Правила расчёта токов и напряжений в разветвлённой цепи.
+Кирхгоф, узел, контур, разветвлённая цепь
+Первое правило (узел) | Второе правило (контур) | Напряжение между узлами | Ток в ветви
+Первая ЭДС ε1 | Вторая ЭДС ε2
+Rules for finding currents and voltages in a branched circuit.
+Kirchhoff, node, loop, branched circuit
+First rule (node) | Second rule (loop) | Voltage between the nodes | Current in a branch
+First EMF ε1 | Second EMF ε2
+@11.15
+RC-цепь
+Конденсатор заряжается и разряжается через резистор по экспоненте.
+RC-цепь, постоянная времени, зарядка, разрядка
+Постоянная времени | Зарядка | Разрядка | Ток зарядки
+Сопротивление R | Ёмкость C
+A capacitor charges and discharges exponentially through a resistor.
+RC circuit, time constant, charging, discharging
+Time constant | Charging | Discharging | Charging current
+Resistance R | Capacitance C
+@11.16
+Переменный ток
+Напряжение меняется по синусу: амплитуда и действующее значение.
+переменный ток, действующее значение, частота, фаза
+Мгновенное напряжение | Действующее напряжение | Период | Средняя мощность
+Амплитуда напряжения Um | Частота ν
+The voltage follows a sine: peak and RMS values.
+alternating current, AC, RMS value, frequency, phase
+Instantaneous voltage | RMS voltage | Period | Average power
+Voltage amplitude Um | Frequency ν
+@11.17
+Резонанс в RLC-цепи
+Когда частота равна собственной, ток в цепи наибольший.
+резонанс, индуктивное сопротивление, ёмкостное сопротивление, импеданс
+Полное сопротивление | Сила тока | Резонансная частота (Томсон) | Сдвиг фаз
+Частота ν | Сопротивление R
+The current is greatest when the frequency equals the natural one.
+resonance, inductive reactance, capacitive reactance, impedance, RLC resonance
+Impedance | Current | Resonance frequency (Thomson) | Phase shift
+Frequency ν | Resistance R
+@11.18
+Трансформатор
+Повышает или понижает переменное напряжение в отношении числа витков.
+трансформатор, число витков, магнитный поток, напряжение
+Коэффициент трансформации | Мощность идеального трансформатора | ЭДС индукции | Потери в проводах
+Витки вторичной обмотки N2 | Первичное напряжение U1
+Raises or lowers an alternating voltage in the ratio of the turns.
+transformer, number of turns, magnetic flux, voltage
+Turns ratio | Power of an ideal transformer | Induced EMF | Losses in the wires
+Secondary turns N2 | Primary voltage U1
+@11.19
+Генератор и электродвигатель
+Одно устройство, две задачи: ток из вращения и вращение из тока.
+генератор, электродвигатель, индукция, рамка
+ЭДС генератора | Амплитуда ЭДС | Момент двигателя | Поток через рамку
+Магнитная индукция B | Частота вращения ν
+One device, two jobs: current from rotation and rotation from current.
+generator, electric motor, induction, loop
+Generator EMF | EMF amplitude | Motor torque | Flux through the loop
+Magnetic field B | Rotation frequency ν
+@11.20
+Электромагнитные волны
+Электрическое и магнитное поля порождают друг друга и бегут со скоростью света.
+электромагнитная волна, Максвелл, Герц, радиоволна
+Скорость волны | Скорость в вакууме | Отношение полей | Средняя интенсивность
+Частота ν | Амплитуда электрического поля E0
+Electric and magnetic fields create each other and travel at the speed of light.
+electromagnetic wave, Maxwell, Hertz, radio wave
+Wave speed | Speed in vacuum | Ratio of the fields | Average intensity
+Frequency ν | Electric field amplitude E0
+@11.21
+Диод и транзистор
+p-n-переход пропускает ток в одну сторону, а транзистор малым током управляет большим.
+полупроводник, p-n-переход, диод, транзистор
+Вольт-амперная характеристика диода | Ток коллектора | Ток эмиттера
+Напряжение на диоде U | Ток базы Ib
+A p–n junction passes current one way; a transistor controls a large current with a small one.
+semiconductor, p-n junction, diode, transistor
+Current–voltage curve of a diode | Collector current | Emitter current
+Diode voltage U | Base current Ib
+@11.22
+Электролиз
+Чем больше заряд прошёл через раствор, тем больше вещества выделится на электроде.
+электролиз, закон Фарадея, ионы, катод, анод
+Первый закон Фарадея | Электрохимический эквивалент | Постоянная Фарадея | Прошедший заряд
+Сила тока I | Время электролиза
+The more charge passes through the solution, the more substance is deposited.
+electrolysis, Faraday's law, ions, cathode, anode
+Faraday's first law | Electrochemical equivalent | Faraday constant | Charge passed
+Current I | Electrolysis time
+@@12¦Оптика¦Отражение и преломление света, зеркала, линзы и волновые свойства.¦Reflection and refraction of light, mirrors, lenses and wave properties.
+@12.1
+Прямолинейное распространение света
+Понятие луча, образование тени и полутени.
+луч, тень, полутень, затмение, скорость света
+Скорость света | Скорость в среде | Размер тени | Время распространения
+Угол падения | Показатель преломления
+The idea of a ray, and how shadows and penumbras form.
+ray, shadow, penumbra, eclipse, speed of light
+Speed of light | Speed in a medium | Size of the shadow | Travel time
+Angle of incidence | Refractive index
+@12.2
+Закон отражения света
+Равенство углов падения и отражения; плоское зеркало.
+отражение, зеркало, угол падения, мнимое изображение
+Закон отражения | Расстояние в плоском зеркале | Размер изображения | Линейное увеличение
+Угол падения | Показатель преломления
+The angles of incidence and reflection are equal; the plane mirror.
+reflection, mirror, angle of incidence, virtual image
+Law of reflection | Distance in a plane mirror | Size of the image | Linear magnification
+Angle of incidence | Refractive index
+@12.3
+Закон преломления света
+Закон Снеллиуса и показатель преломления.
+преломление, Снеллиус, показатель преломления, оптическая плотность
+Закон Снеллиуса | Показатель преломления | Симметричная запись | Для воды
+Угол падения | Показатель преломления n₂
+Snell's law and the refractive index.
+refraction, Snell, refractive index, optical density
+Snell's law | Refractive index | Symmetric form | For water
+Angle of incidence | Refractive index n₂
+@12.4
+Полное внутреннее отражение
+Предельный угол и принцип работы оптоволокна.
+полное внутреннее отражение, предельный угол, оптоволокно, алмаз
+Предельный угол | Условие полного отражения | Необходимое условие | Для границы вода–воздух
+Угол падения | Показатель преломления
+The critical angle and how optical fibres work.
+total internal reflection, critical angle, optical fibre, diamond
+Critical angle | Condition for total reflection | Necessary condition | For water to air
+Angle of incidence | Refractive index
+@12.5
+Линзы
+Собирающие и рассеивающие линзы, фокусное расстояние и оптическая сила.
+линза, фокус, оптическая сила, диоптрия, собирающая, рассеивающая
+Оптическая сила | Диоптрия | Собирающая линза | Рассеивающая линза
+Угол луча | Материал линзы n
+Converging and diverging lenses, focal length and optical power.
+lens, focus, optical power, dioptre, converging, diverging
+Optical power | Dioptre | Converging lens | Diverging lens
+Ray angle | Lens material n
+@12.6
+Формула линзы и изображение
+Расстояния до предмета и изображения, увеличение, действительное и мнимое изображение.
+формула линзы, изображение, увеличение, действительное изображение, мнимое
+Формула линзы | Линейное увеличение | Через размеры | Уменьшенное действительное изображение | Увеличенное мнимое изображение
+Расстояние до предмета d | Фокусное расстояние F
+Object and image distances, magnification, real and virtual images.
+lens equation, image, magnification, real image, virtual image
+Lens equation | Linear magnification | Using sizes | Reduced real image | Enlarged virtual image
+Object distance d | Focal length F
+@12.7
+Дисперсия света
+Разложение белого света в спектр и радуга.
+дисперсия, спектр, призма, радуга, длина волны
+Дисперсия | Разница отклонений | Красная граница | Фиолетовая граница
+Угол падения | Призма n
+White light splitting into a spectrum, and the rainbow.
+dispersion, spectrum, prism, rainbow, wavelength
+Dispersion | Difference in deviation | Red limit | Violet limit
+Angle of incidence | Prism n
+@12.8
+Интерференция света
+Опыт Юнга, разность хода и цвета тонких плёнок.
+интерференция, Юнг, разность хода, когерентность, тонкая плёнка
+Условие максимума | Условие минимума | Расстояние между полосами | Разность хода
+Длина волны λ | Расстояние между щелями d
+Young's experiment, path difference and the colours of thin films.
+interference, Young, path difference, coherence, thin film
+Condition for a maximum | Condition for a minimum | Fringe spacing | Path difference
+Wavelength λ | Slit separation d
+@12.9
+Дифракция света
+Огибание светом края преграды и дифракционная решётка.
+дифракция, решётка, препятствие, Гюйгенс, спектр
+Формула решётки | Постоянная решётки | Порядок максимума | Определение длины волны
+Длина волны λ | Плотность решётки
+Light bending round the edge of an obstacle, and the diffraction grating.
+diffraction, grating, obstacle, Huygens, spectrum
+Grating equation | Grating constant | Order of the maximum | Finding the wavelength
+Wavelength λ | Grating density
+@12.10
+Поляризация света
+Доказательство поперечности волны, поляризатор и закон Малюса.
+поляризация, Малюс, поляризатор, поперечная волна
+Закон Малюса | После первого поляризатора | Полное гашение | Угол Брюстера
+Угол φ | Начальная интенсивность
+Proof that light is transverse, the polariser and Malus's law.
+polarisation, polarization, Malus, polariser, transverse wave
+Malus's law | After the first polariser | Complete blocking | Brewster angle
+Angle φ | Initial intensity
+@12.11
+Сферические зеркала
+Место, размер и вид изображения в вогнутом и выпуклом зеркале.
+вогнутое зеркало, выпуклое зеркало, фокус, изображение
+Формула зеркала | Фокусное расстояние | Увеличение | Для выпуклого зеркала
+Расстояние до предмета d | Радиус кривизны R
+Where the image is, how large and of what kind in concave and convex mirrors.
+concave mirror, convex mirror, focus, image, spherical mirror
+Mirror equation | Focal length | Magnification | For a convex mirror
+Object distance d | Radius of curvature R
+@12.12
+Глаз и очки
+При близорукости и дальнозоркости изображение не попадает на сетчатку, линза это исправляет.
+глаз, миопия, близорукость, дальнозоркость, диоптрия, очки
+Оптическая сила (диоптрии) | Формула линзы | Общая сила глаза и очков | Дальняя точка при близорукости
+Нужная коррекция (рецепт) | Сила надетых очков
+In short and long sight the image misses the retina; a lens corrects it.
+eye, myopia, hyperopia, dioptre, eyeglasses, short sight, long sight
+Optical power (dioptres) | Lens equation | Total power of eye and glasses | Far point in short sight
+Correction needed (prescription) | Power of the glasses worn
+@12.13
+Микроскоп и телескоп
+Приборы из двух линз: один увеличивает мелкое, другой — далёкое.
+микроскоп, телескоп, объектив, окуляр, увеличение
+Увеличение телескопа | Увеличение микроскопа | Длина телескопа | Расстояние наилучшего зрения
+Фокус объектива телескопа | Фокус окуляра (в обоих)
+Two-lens instruments: one enlarges small things, the other distant ones.
+microscope, telescope, objective, eyepiece, magnification
+Telescope magnification | Microscope magnification | Telescope length | Near point distance
+Focal length of the telescope objective | Focal length of the eyepiece (both)
+@12.14
+Дифракционная решётка
+Решётка с тысячами щелей чётко разделяет белый свет на цвета.
+дифракционная решётка, спектр, постоянная решётки, спектроскоп
+Условие главных максимумов | Постоянная решётки | Наибольший порядок (целая часть) | Разрешающая способность
+Число штрихов N | Длина волны λ
+A grating with thousands of slits splits white light sharply into colours.
+diffraction grating, spectrum, grating constant, spectroscope
+Condition for principal maxima | Grating constant | Highest order (integer part) | Resolving power
+Number of lines N | Wavelength λ
+@12.15
+Кольца Ньютона
+Интерференционные кольца в тонком слое воздуха между линзой и стеклом.
+кольца Ньютона, тонкая плёнка, интерференция, радиус кривизны
+Радиус тёмных колец | Радиус светлых колец | Толщина слоя воздуха | Измерение кривизны линзы
+Радиус кривизны линзы R | Длина волны λ
+Interference rings in the thin air layer between a lens and glass.
+Newton's rings, thin film, interference, radius of curvature
+Radius of dark rings | Radius of bright rings | Thickness of the air layer | Measuring the lens curvature
+Radius of curvature of the lens R | Wavelength λ
+@@13¦Атомная и ядерная физика¦Фотоэффект, кванты, модель Бора, радиоактивность и ядерные реакции.¦The photoelectric effect, quanta, the Bohr model, radioactivity and nuclear reactions.
+@13.1
+Кванты света
+Энергия фотона, постоянная Планка и двойственная природа света.
+фотон, квант, постоянная Планка, энергия, двойственная природа
+Энергия фотона | Постоянная Планка | Через длину волны | Импульс фотона
+Длина волны λ | Поток фотонов
+Photon energy, the Planck constant and the dual nature of light.
+photon, quantum, Planck constant, energy, wave-particle duality
+Photon energy | Planck constant | Using wavelength | Photon momentum
+Wavelength λ | Photon flux
+@13.2
+Фотоэффект
+Вылет электронов под действием света и уравнение Эйнштейна.
+фотоэффект, Эйнштейн, работа выхода, красная граница, фотоэлемент
+Уравнение Эйнштейна | Частота красной границы | Красная граница | Наибольшая кинетическая энергия
+Длина волны λ | Работа выхода A
+Light knocking electrons out, and Einstein's equation.
+photoelectric effect, Einstein, work function, threshold, photocell
+Einstein's equation | Threshold frequency | Threshold wavelength | Maximum kinetic energy
+Wavelength λ | Work function A
+@13.3
+Модель атома Бора
+Стационарные орбиты, энергетические уровни и квантовые скачки.
+Бор, модель атома, стационарная орбита, энергетический уровень, водород
+Второй постулат Бора | Уровни водорода | Условие квантования | Главное квантовое число
+Квантовое число n | Заряд ядра Z
+Stationary orbits, energy levels and quantum jumps.
+Bohr, atom model, stationary orbit, energy level, hydrogen
+Bohr's second postulate | Hydrogen levels | Quantisation condition | Principal quantum number
+Quantum number n | Nuclear charge Z
+@13.4
+Атомные спектры
+Спектры испускания и поглощения, спектральный анализ.
+спектр, спектральный анализ, Бальмер, поглощение, испускание
+Формула Бальмера–Ридберга | Постоянная Ридберга | Серия Бальмера | Энергия линии
+Верхний уровень n | Нижний уровень m
+Emission and absorption spectra, and spectral analysis.
+spectrum, spectral analysis, Balmer, absorption, emission
+Balmer–Rydberg formula | Rydberg constant | Balmer series | Energy of a line
+Upper level n | Lower level m
+@13.5
+Волны де Бройля
+Волновые свойства частиц и корпускулярно-волновой дуализм.
+де Бройль, дуализм, дифракция электронов, длина волны
+Длина волны де Бройля | Развёрнутая запись | Через энергию | Неопределённость Гейзенберга
+Скорость v | Масса (электрон)
+The wave properties of particles and wave–particle duality.
+de Broglie, duality, electron diffraction, wavelength
+De Broglie wavelength | Expanded form | Using energy | Heisenberg uncertainty
+Speed v | Mass (electron)
+@13.6
+Строение атомного ядра
+Протоны, нейтроны, изотопы и ядерные силы.
+ядро, протон, нейтрон, изотоп, ядерные силы, нуклон
+Массовое число | Обозначение ядра | Радиус ядра | Постоянная
+Протоны Z | Нейтроны N
+Protons, neutrons, isotopes and nuclear forces.
+nucleus, proton, neutron, isotope, nuclear forces, nucleon
+Mass number | Notation of a nucleus | Radius of the nucleus | Constant
+Protons Z | Neutrons N
+@13.7
+Энергия связи ядра
+Дефект массы и энергия связи на один нуклон.
+энергия связи, дефект массы, E=mc2, устойчивость ядра
+Дефект массы | Энергия связи | Энергия на нуклон | Максимум у железа
+Массовое число A | Дефект массы
+The mass defect and the binding energy per nucleon.
+binding energy, mass defect, E=mc2, nuclear stability
+Mass defect | Binding energy | Energy per nucleon | Maximum at iron
+Mass number A | Mass defect
+@13.8
+Радиоактивность
+Альфа-, бета- и гамма-излучение и правила смещения.
+радиоактивность, альфа, бета, гамма, распад, правило смещения
+Альфа-распад | Бета-распад | Гамма: A и Z не меняются | Активность
+Число ядер | Постоянная распада
+Alpha, beta and gamma radiation and the displacement rules.
+radioactivity, alpha, beta, gamma, decay, displacement rule
+Alpha decay | Beta decay | Gamma: A and Z do not change | Activity
+Number of nuclei | Decay constant
+@13.9
+Период полураспада
+Закон радиоактивного распада и определение возраста.
+период полураспада, закон распада, радиоуглерод, экспоненциальный
+Закон распада | Экспоненциальная запись | Период полураспада | Для углерода-14
+Период полураспада | Прошедшее время t
+The law of radioactive decay and dating.
+half-life, decay law, radiocarbon, exponential
+Decay law | Exponential form | Half-life | For carbon-14
+Half-life | Elapsed time t
+@13.10
+Ядерные реакции
+Деление, синтез и цепная реакция.
+ядерная реакция, деление, синтез, цепная реакция, реактор
+Сохранение заряда | Сохранение массового числа | Энергия реакции | Деление урана
+Коэффициент размножения | Начальное число ядер
+Fission, fusion and the chain reaction.
+nuclear reaction, fission, fusion, chain reaction, reactor
+Conservation of charge | Conservation of mass number | Reaction energy | Fission of uranium
+Multiplication factor | Initial nuclei
+@13.11
+Излучение чёрного тела
+Цвет и мощность излучения нагретого тела зависят только от температуры.
+чёрное тело, Планк, закон Вина, Стефан-Больцман
+Закон смещения Вина | Закон Стефана–Больцмана | Энергия кванта | Формула Планка
+Температура T | Излучающая площадь S
+The colour and power radiated by a hot body depend only on temperature.
+black body, Planck, Wien's law, Stefan-Boltzmann
+Wien's displacement law | Stefan–Boltzmann law | Energy of a quantum | Planck's formula
+Temperature T | Radiating area S
+@13.12
+Эффект Комптона
+Рентгеновский фотон, ударяя электрон, отдаёт часть энергии, и его длина волны растёт.
+Комптон, импульс фотона, рассеяние, рентген
+Изменение длины волны | Комптоновская длина волны | Импульс фотона | Энергия, полученная электроном
+Начальная длина волны λ | Угол рассеяния θ
+An X-ray photon hits an electron, gives up some energy and its wavelength grows.
+Compton, photon momentum, scattering, X-ray, Compton scattering
+Change in wavelength | Compton wavelength | Photon momentum | Energy gained by the electron
+Initial wavelength λ | Scattering angle θ
+@13.13
+Туннельный эффект
+Частица может пройти сквозь тонкий барьер, даже если энергии не хватает.
+туннельный эффект, потенциальный барьер, волновая функция, вероятность
+Вероятность прохождения (толстый барьер) | Коэффициент затухания | Точная формула (E < U) | Сумма отражения и прохождения
+Энергия частицы E | Высота барьера U
+A particle can pass a thin barrier even without enough energy.
+tunnelling, tunneling, potential barrier, wave function, probability
+Transmission probability (thick barrier) | Decay coefficient | Exact formula (E < U) | Sum of reflection and transmission
+Particle energy E | Barrier height U
+@13.14
+Принцип неопределённости
+Чем точнее известно место частицы, тем неопределённее её импульс.
+Гейзенберг, неопределённость, волновой пакет, импульс
+Соотношение Гейзенберга | Наименьшая неопределённость импульса | Для энергии и времени | Приведённая постоянная Планка
+Неопределённость координаты Δx | Масса частицы (в массах электрона)
+The more precisely a particle's place is known, the less certain its momentum.
+Heisenberg, uncertainty, wave packet, momentum
+Heisenberg relation | Smallest momentum uncertainty | For energy and time | Reduced Planck constant
+Position uncertainty Δx | Particle mass (in electron masses)
+@13.15
+Опыт Резерфорда
+Рассеяние альфа-частиц показало, что в атоме есть крошечное тяжёлое ядро.
+Резерфорд, альфа-частица, ядро, рассеяние, золотая фольга
+Угол рассеяния | Наименьшее расстояние (лобовой удар) | Формула Резерфорда
+Энергия альфа-частицы E | Заряд ядра мишени Z
+Scattered alpha particles revealed a tiny, heavy nucleus in the atom.
+Rutherford, alpha particle, nucleus, scattering, gold foil
+Scattering angle | Closest distance (head-on) | Rutherford formula
+Alpha particle energy E | Target nuclear charge Z
+@13.16
+Лазер
+Вынужденное излучение копирует фотоны: луч одного цвета и одного направления.
+лазер, вынужденное излучение, инверсия, резонатор
+Энергия фотона | Условие инверсии | Выходная мощность (выше порога) | Число фотонов в секунду
+Мощность накачки | Длина волны λ
+Stimulated emission copies photons: a beam of one colour and one direction.
+laser, stimulated emission, inversion, resonator
+Photon energy | Inversion condition | Output power (above threshold) | Photons per second
+Pump power | Wavelength λ
+@13.17
+Рентгеновские лучи
+Быстрые электроны, ударяясь о металлический анод, дают коротковолновое излучение.
+рентген, тормозное излучение, характеристическое излучение, анод
+Коротковолновая граница | Закон Мозли | Энергия электрона | Поглощение в веществе
+Анодное напряжение U | Материал анода Z
+Fast electrons hitting a metal anode give short-wave radiation.
+X-rays, X-ray, bremsstrahlung, characteristic radiation, anode
+Short-wavelength limit | Moseley's law | Electron energy | Absorption in matter
+Anode voltage U | Anode material Z
+@13.18
+Цепная реакция и реактор
+Управляющие стержни поглощают нейтроны и удерживают мощность реактора.
+ядерный реактор, критическое состояние, управляющий стержень, замедлитель
+Коэффициент размножения | Число нейтронов | Время удвоения | Пример деления
+Доля введённых стержней | Обогащение топлива
+Control rods absorb neutrons and hold the reactor's power steady.
+nuclear reactor, critical state, control rod, moderator, chain reaction
+Multiplication factor | Number of neutrons | Doubling time | An example of fission
+Inserted fraction of the rods | Fuel enrichment
+@13.19
+Термоядерный синтез
+При слиянии лёгких ядер выделяется огромная энергия: Солнце и токамак.
+термоядерный, дейтерий, тритий, плазма, токамак, синтез
+Реакция D–T | Критерий Лоусона | Мощность синтеза (1 м³) | Выделившаяся энергия
+Температура плазмы T | Плотность плазмы n
+Fusing light nuclei releases enormous energy: the Sun and the tokamak.
+fusion, thermonuclear, deuterium, tritium, plasma, tokamak
+D–T reaction | Lawson criterion | Fusion power (1 m³) | Energy released
+Plasma temperature T | Plasma density n
+@13.20
+Циклотрон
+Магнитное поле вращает частицу, а электрическое разгоняет её каждые пол-оборота.
+циклотрон, ускоритель, дуант, магнитное поле
+Циклотронная частота | Радиус орбиты | Наибольшая энергия | Число полных оборотов
+Магнитная индукция B | Напряжение на дуантах U
+A magnetic field turns the particle and an electric field speeds it up every half turn.
+cyclotron, accelerator, dee, magnetic field
+Cyclotron frequency | Orbit radius | Maximum energy | Number of full turns
+Magnetic field B | Dee voltage U
+@@14¦Относительность и космология¦Замедление времени, сокращение длины, масса и энергия, чёрные дыры, расширение Вселенной.¦Time dilation, length contraction, mass and energy, black holes and the expanding Universe.
+@14.1
+Замедление времени
+Движущиеся часы идут медленнее: объяснение на световых часах.
+специальная теория относительности, фактор Лоренца, световые часы, парадокс близнецов
+Замедление времени | Фактор Лоренца | Треугольник световых часов
+Скорость v/c | Время на корабле t0
+A moving clock runs slow, explained with a light clock.
+special relativity, Lorentz factor, light clock, twin paradox, time dilation
+Time dilation | Lorentz factor | Triangle of the light clock
+Speed v/c | Time on the ship t0
+@14.2
+Сокращение длины
+Длина движущегося тела сокращается вдоль движения.
+сокращение длины, Лоренц, собственная длина, релятивистский
+Сокращение длины | Через фактор Лоренца | Поперечный размер не меняется
+Скорость v/c | Собственная длина l0
+A moving body gets shorter along its direction of motion.
+length contraction, Lorentz, proper length, relativistic
+Length contraction | Using the Lorentz factor | Transverse size does not change
+Speed v/c | Proper length l0
+@14.3
+Связь массы и энергии
+E = mc²: даже в покоящемся теле скрыта огромная энергия.
+энергия покоя, Эйнштейн, E=mc2, дефект массы
+Энергия покоя | Полная энергия | Кинетическая энергия | Связь энергии и импульса
+Масса m | Скорость v/c
+E = mc²: even a body at rest holds enormous energy.
+rest energy, Einstein, E=mc2, mass defect, mass-energy
+Rest energy | Total energy | Kinetic energy | Relation of energy and momentum
+Mass m | Speed v/c
+@14.4
+Чёрная дыра
+Притяжение так сильно, что из-под горизонта событий не выходит даже свет.
+чёрная дыра, радиус Шварцшильда, горизонт событий, аккреционный диск
+Радиус Шварцшильда | Гравитационное замедление времени | Ближайшая устойчивая круговая орбита | Фотонная сфера
+Масса M | Расстояние до часов r/rs
+Gravity so strong that not even light can leave the event horizon.
+black hole, Schwarzschild radius, event horizon, accretion disk
+Schwarzschild radius | Gravitational time dilation | Innermost stable circular orbit | Photon sphere
+Mass M | Distance to the clock r/rs
+@14.5
+Расширение Вселенной
+Чем дальше галактика, тем быстрее она удаляется: закон Хаббла.
+закон Хаббла, красное смещение, Большой взрыв, галактика
+Закон Хаббла | Оценка возраста Вселенной | Красное смещение (при малой v)
+Расстояние до галактики d | Постоянная Хаббла H0
+The farther a galaxy is, the faster it recedes: Hubble's law.
+Hubble's law, redshift, Big Bang, galaxy
+Hubble's law | Estimating the age of the Universe | Redshift (for small v)
+Distance to the galaxy d | Hubble constant H0

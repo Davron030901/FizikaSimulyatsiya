@@ -1,0 +1,53 @@
+Yo‘lga chiqish¦Поехали¦Drive
+Aylantirish¦Вращать¦Spin
+Otish¦Выстрелить¦Launch
+Uchirish¦Запустить¦Fly
+Haydash¦Ехать¦Drive
+Qo‘yib yuborish¦Отпустить¦Release
+Boshlash¦Начать¦Start
+Dumalatish¦Катить¦Roll
+Turtish¦Толкнуть¦Push
+Tortish¦Тянуть¦Pull
+Itarishish¦Оттолкнуться¦Push off
+Tormozlash¦Тормозить¦Brake
+Liftni yurgizish¦Пустить лифт¦Run the lift
+Sakrash¦Прыгнуть¦Jump
+Ko‘tarish¦Поднять¦Lift
+Tashlash¦Бросить¦Drop
+Zarba¦Удар¦Kick
+Zarba berish¦Ударить¦Strike
+Aylanish¦Вращаться¦Spin
+Tebratish¦Раскачать¦Shake
+To‘lqin yuborish¦Пустить волну¦Send a wave
+Torni chertish¦Дёрнуть струну¦Pluck
+Chizish¦Рисовать¦Draw
+Baqirish¦Крикнуть¦Shout
+Chalish¦Играть¦Play
+Kuzatish¦Наблюдать¦Watch
+Sirpantirish¦Пустить¦Slide
+Burash¦Крутить¦Turn
+Bosish¦Нажать¦Press
+Cho‘zish¦Растянуть¦Stretch
+To‘siqni olish¦Убрать перегородку¦Remove the wall
+Siqish¦Сжать¦Compress
+Tokni ulash¦Включить ток¦Switch on
+Harakatlantirish¦Двигать¦Move
+Zaryadlash¦Зарядить¦Charge
+Nur yuborish¦Пустить луч¦Send light
+Birlashtirish¦Соединить¦Fuse
+Qopqoqni ochish¦Открыть крышку¦Open the lid
+Tekshirish¦Проверить¦Test
+Neytron yuborish¦Пустить нейтрон¦Send a neutron
+Ishga tushirish¦Запустить¦Start up
+Tezlatish¦Разогнать¦Accelerate
+Yo‘lni ichkariga qiyalating¦Наклоните дорогу внутрь¦Bank the road inwards
+Halqani tanlang¦Выберите обруч¦Choose the hoop
+Uchinchi jismni 10–20 % yengillashtirib ko‘ring¦Попробуйте облегчить третье тело на 10–20 %¦Try making the third body 10–20 % lighter
+Massani atigi 1–3 % oshiring¦Увеличьте массу всего на 1–3 %¦Increase the mass by only 1–3 %
+Simobni sinab ko‘ring¦Попробуйте ртуть¦Try mercury
+Simobning sirt tarangligi juda katta¦У ртути очень большое поверхностное натяжение¦Mercury has a very high surface tension
+Gazni siqing¦Сожмите газ¦Compress the gas
+Issiqlik yuqori temperaturada o‘tsin¦Передавайте тепло при высокой температуре¦Transfer the heat at a high temperature
+Siyrak va issiq gaz ideal gazga yaqin¦Разреженный горячий газ близок к идеальному¦A thin, hot gas is close to ideal
+Kengayish koeffitsiyenti kichik qotishmani tanlang¦Выберите сплав с малым коэффициентом расширения¦Choose an alloy with a small expansion coefficient
+Tayoqchani manfiy zaryadlang¦Зарядите палочку отрицательно¦Charge the rod negatively

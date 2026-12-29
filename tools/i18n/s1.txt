@@ -1,0 +1,463 @@
+10¦Физика¦Physics
+11¦Периодическая таблица Д. И. Менделеева¦Mendeleev's periodic table
+12¦Физические постоянные¦Physical constants
+41¦Марс¦Mars
+43¦Земля¦Earth
+45¦Юпитер¦Jupiter
+46¦поверните ручку: {}{}¦turn the knob: {}{}
+51¦СТАРТ¦START
+52¦ФИНИШ¦FINISH
+53¦Ускорение (газ и тормоз)¦Acceleration (gas and brake)
+54¦Время в пути¦Driving time
+55¦потяните зелёную стрелку: начальная скорость¦drag the green arrow: initial speed
+56¦потяните зелёную стрелку: скорость¦drag the green arrow: speed
+57¦потяните жёлтую стрелку: ускорение¦drag the yellow arrow: acceleration
+59¦нажмите на машину: она поедет¦tap the car: it sets off
+65¦раскрутите карусель рукой¦spin the merry-go-round by hand
+66¦потяните человека: расстояние от центра¦drag the person: distance from the centre
+68¦Угловое ускорение (мотор и тормоз)¦Angular acceleration (motor and brake)
+72¦потяните зелёную стрелку: скорость и угол¦drag the green arrow: speed and angle
+73¦потяните ствол: угол¦drag the barrel: angle
+74¦нажмите на мяч: выстрел¦tap the ball: it is launched
+78¦потяните стрелку машины A¦drag the arrow of car A
+79¦потяните стрелку машины B¦drag the arrow of car B
+80¦нажмите на машину A: вид изнутри¦tap car A: watch from inside it
+81¦нажмите на машину B: вид изнутри¦tap car B: watch from inside it
+82¦нажмите на человека: вид с земли¦tap the person: watch from the ground
+83¦Вы смотрите с земли¦You are watching from the ground
+84¦Из A: A стоит, движется дорога¦From A: A is at rest, the road moves
+85¦Из B: B стоит, движется дорога¦From B: B is at rest, the road moves
+86¦потяните стрелку {}: {}¦drag the {} arrow: {}
+89¦потяните машину: радиус поворота¦drag the car: turn radius
+90¦aₙ > g: шины визжат!¦aₙ > g: the tyres are screeching!
+93¦Идеальный лёд¦Ideal ice
+94¦Лёд¦Ice
+95¦Снег¦Snow
+96¦Песок¦Sand
+97¦потяните зелёную стрелку: скорость камня¦drag the green arrow: speed of the stone
+98¦потяните камень вверх: масса¦drag the stone up: mass
+99¦нажмите на человека: он толкнёт камень¦tap the person: they push the stone
+100¦В цель!¦On target!
+101¦Остановка: {} m¦Stopped: {} m
+102¦потяните красную стрелку: сила двигателя¦drag the red arrow: engine force
+103¦потяните гирю вверх: масса¦drag the weight up: mass
+104¦нажмите на тележку: двигатель включится¦tap the cart: the engine fires
+107¦двигайте ползунок: шероховатость поверхности μs¦move the slider: surface roughness μs
+108¦гладко¦smooth
+109¦шероховато¦rough
+110¦нажмите на лебёдку: трос натягивается постепенно¦tap the winch: the rope tightens slowly
+114¦потяните зелёную стрелку: скорость до торможения¦drag the green arrow: speed before braking
+116¦Мокрый асфальт¦Wet asphalt
+117¦Сухой асфальт¦Dry asphalt
+118¦Трение о дорогу μk¦Road friction μk
+119¦нажмите на машину: торможение¦tap the car: it brakes
+120¦Столкновение с преградой!¦Hit the obstacle!
+123¦потяните зелёного конькобежца вверх: его масса¦drag the green skater up: mass
+124¦потяните оранжевого конькобежца вверх: его масса¦drag the orange skater up: mass
+125¦нажмите на красную стрелку: они оттолкнутся¦tap the red arrow: they push off
+127¦тяните или сжимайте тележку: x¦pull or push the cart: x
+128¦потяните тележку и отпустите¦pull the cart and let go
+129¦Жёсткость пружины k¦Spring stiffness k
+132¦{}1-й этаж¦{}Floor 1
+133¦двигайте рычаг: ускорение лифта (вверх или вниз)¦move the lever: lift acceleration (up or down)
+134¦потяните человека вверх: его масса¦drag the person up: mass
+135¦нажмите на весы: лифт поедет¦tap the scale: the lift moves
+137¦потяните красную гирю вниз: F₁¦pull the red weight down: F₁
+138¦потяните синюю гирю вниз: F₂¦pull the blue weight down: F₂
+140¦двигайте синий блок по краю стола: угол¦move the blue pulley along the table edge: angle
+141¦F₁ и F₂ уравновесили друг друга¦F₁ and F₂ balance each other
+142¦потяните красную стрелку: сила и угол¦drag the red arrow: force and angle
+143¦двигайте дрон: угол троса¦move the drone: rope angle
+144¦нажмите на санки: дрон потянет их¦tap the sled: the drone tows it
+146¦Сила против движения: работа отрицательна¦Force against the motion: negative work
+147¦Сила перпендикулярна пути: работа равна нулю¦Force at right angles to the path: zero work
+148¦потяните груз вверх: масса¦drag the load up: mass
+149¦эта энергия подняла бы груз на {} m¦this energy could lift the load by {} m
+150¦поднимите груз и отпустите: кран поднимет его на эту высоту¦lift the load and let go: the crane raises it to that height
+151¦Масса груза m¦Load mass m
+152¦поднимите шар и отпустите: высота¦lift the ball and let go: height
+153¦Масса шара m¦Ball mass m
+154¦потяните красную стрелку: сила тяги¦drag the red arrow: driving force
+155¦{} л. с.¦{} hp
+156¦потяните зелёную стрелку: скорость и направление¦drag the green arrow: speed and direction
+157¦потяните шар вверх: масса¦drag the ball up: mass
+159¦отведите ногу назад и отпустите: сила удара F¦pull the leg back and let go: kick force F
+160¦потяните угол: сила и время действия¦drag the corner: force and duration
+161¦футбольный 0,4 кг¦football 0.4 kg
+162¦набивной 5 кг¦medicine ball 5 kg
+163¦боулинг 7 кг¦bowling ball 7 kg
+164¦камень 16 кг¦stone 16 kg
+165¦Масса мяча m¦Ball mass m
+166¦площадь = F·Δt = {} N·s¦area = F·Δt = {} N·s
+169¦сдвиньте правую тележку влево: пружина сожмётся, отпустите — нить сгорит¦push the right cart left: the spring is squeezed; let go and the string burns
+170¦потяните камень вверх: первая масса¦drag the stone up: first mass
+171¦потяните камень вверх: вторая масса¦drag the stone up: second mass
+172¦нажмите на спичку: она пережжёт нить¦tap the match: it burns the string
+176¦отведите рычаг влево и отпустите: скорость v₁¦pull the lever left and let go: speed v₁
+177¦потяните золотой груз вверх: первая масса¦drag the gold weight up: first mass
+178¦потяните золотой груз вверх: вторая масса¦drag the gold weight up: second mass
+179¦потяните первую зелёную стрелку: v₁¦drag the first green arrow: v₁
+180¦потяните вторую зелёную стрелку: v₂ (меняется и направление)¦drag the second green arrow: v₂ (the direction changes too)
+181¦потяните уголь вверх: первая масса¦drag the coal up: first mass
+182¦потяните уголь вверх: вторая масса¦drag the coal up: second mass
+183¦тепло = {} J¦heat = {} J
+185¦поднимите мяч и отпустите: высота h₀¦lift the ball and let go: height h₀
+186¦двигайте жёлтую метку: до какой высоты отскочит мяч (e)¦move the yellow mark: how high the ball bounces (e)
+187¦пластилин¦clay
+188¦дерево¦wood
+189¦мяч¦ball
+190¦попрыгунчик¦super ball
+191¦{}-й удар¦impact {}
+194¦отведите кий назад и отпустите: скорость v₁¦pull the cue back and let go: speed v₁
+195¦сдвиньте белый шар в сторону: угол удара θ¦move the white ball sideways: impact angle θ
+196¦шары разлетелись под углом 90°¦the balls scattered at 90°
+198¦раскрутите шар рукой: скорость v¦spin the ball by hand: speed v
+199¦двигайте жёлтое кольцо по проволоке: радиус r¦move the yellow ring along the wire: radius r
+200¦раскрутите ротор рукой: угловая скорость ω¦spin the rotor by hand: angular velocity ω
+201¦Радиус пробирки r¦Tube radius r
+202¦{} об/мин¦{} rpm
+204¦Обруч¦Hoop
+205¦Диск¦Disk
+206¦Шар¦Ball
+207¦потяните обруч вверх: радиус r (одинаков для трёх тел)¦drag the hoop up: radius r (same for all three)
+208¦нажмите на барьер: гонка начнётся¦tap the gate: the race starts
+209¦Масса каждого тела m¦Mass of each body m
+210¦{}-е место¦place {}
+213¦раскрутите колесо рукой: ω¦spin the wheel by hand: ω
+214¦лёгкий 0,5¦light 0.5
+215¦может поднять груз {} kg на 1 м¦could lift {} kg by 1 m
+217¦разведите или сведите руки: начальный I₁¦spread or fold the arms: initial I₁
+218¦раскрутите фигуриста: ω₁¦spin the skater: ω₁
+219¦двигайте зелёную метку: сюда придут руки на 2-й секунде (I₂)¦move the green mark: the arms reach it at 2 s (I₂)
+220¦руки складываются¦arms folding in
+221¦руки разводятся¦arms spreading out
+222¦вращается быстрее¦spinning faster
+223¦вращается медленнее¦spinning slower
+224¦быстро раскрутите ротор рукой: ω¦spin the rotor fast by hand: ω
+225¦потяните гирю вниз: момент силы M¦pull the weight down: torque M
+226¦лёгкий 0,02¦light 0.02
+228¦ПЕРИОД¦PERIOD
+229¦отведите шар в сторону и отпустите: угол отклонения¦pull the ball aside and let go: deflection angle
+230¦двигайте жёлтое кольцо вверх или вниз: длина нити l¦move the yellow ring up or down: string length l
+231¦отведите нижний конец доски в сторону и отпустите¦pull the lower end of the board aside and let go
+232¦двигайте центр масс: расстояние до оси d¦move the centre of mass: distance to the axis d
+233¦отодвиньте грузы от центра: момент инерции I¦move the weights away from the centre: moment of inertia I
+234¦Масса m¦Mass m
+235¦потяните груз вниз: масса m¦pull the load down: mass m
+237¦масло¦oil
+238¦мёд¦honey
+239¦Собственная частота ω₀¦Natural frequency ω₀
+240¦нажмите на груз: колебания начнутся заново¦tap the load: the oscillation restarts
+242¦раскрутите колесо мотора рукой: ωₑ¦spin the motor wheel by hand: ωₑ
+243¦Частота мотора ωₑ¦Motor frequency ωₑ
+244¦колебаний нет: вязкость велика¦no oscillation: too viscous
+246¦РЕЗОНАНС!¦RESONANCE!
+247¦раскрутите колесо рукой: частота тряски ωₑ¦spin the wheel by hand: shaking frequency ωₑ
+248¦Частота тряски ωₑ¦Shaking frequency ωₑ
+249¦Добротность Q¦Quality factor Q
+250¦резонанс: ω₀ = {} rad/s¦resonance: ω₀ = {} rad/s
+252¦потяните жёлтую стрелку: длина волны λ¦drag the yellow arrow: wavelength λ
+253¦Частота f¦Frequency f
+255¦поперечная волна¦transverse wave
+256¦продольная волна¦longitudinal wave
+257¦потяните жёлтую стрелку: амплитуда A¦drag the yellow arrow: amplitude A
+258¦потяните зелёную стрелку: длина волны λ¦drag the green arrow: wavelength λ
+259¦Разность фаз φ¦Phase difference φ
+260¦в центре: {}A¦at the centre: {}A
+261¦двигайте порожек: длина струны L¦move the bridge: string length L
+262¦Номер гармоники n¦Harmonic number n
+263¦поверните ручку: номер гармоники n (на сколько частей делится струна)¦turn the knob: harmonic number n (how many parts the string splits into)
+264¦нажмите на вибратор: струна зазвучит¦tap the vibrator: the string sounds
+265¦узлов: {}1,  пучностей: {}¦nodes: {}1,  antinodes: {}
+269¦ВАКУУМ¦VACUUM
+270¦поднимите шар и отпустите: высота¦lift the ball and let go: height
+271¦нажмите на электромагнит: оба упадут вместе¦tap the electromagnet: both fall together
+272¦поднимите площадку: высота броска¦raise the platform: launch height
+273¦нажмите на мяч: он полетит вверх¦tap the ball: it is thrown up
+275¦вращайте колесо рукой: период¦turn the wheel by hand: period
+276¦потяните зелёную кабину: радиус¦drag the green cabin: radius
+277¦нажмите на машину: она поедет¦tap the car: it sets off
+279¦раскрутите платформу: угловая скорость¦spin the platform: angular velocity
+280¦потяните зелёную стрелку: скорость шара¦drag the green arrow: ball speed
+281¦нажмите на шар: он покатится к человеку на краю¦tap the ball: it rolls towards the person on the edge
+282¦след на платформе¦trace on the platform
+283¦Шар не долетел до человека¦The ball missed the person
+284¦Поймал!¦Caught it!
+285¦потяните край парашюта: площадь¦drag the edge of the parachute: area
+286¦предел: {} m/s¦limit: {} m/s
+288¦двигайте рычаг вверх: ускорение лифта¦move the lever up: lift acceleration
+289¦потяните синюю гирю вверх: m₁¦drag the blue weight up: m₁
+290¦потяните вторую гирю вверх: m₂¦drag the second weight up: m₂
+291¦нажмите на блок: грузы отпустятся¦tap the pulley: the loads are released
+292¦потяните барьер вверх: наклон дороги¦drag the barrier up: road bank
+293¦Трение шин о дорогу μ¦Tyre-road friction μ
+294¦СНОСИТ НАРУЖУ¦SLIDING OUTWARDS
+295¦СПОЛЗАЕТ ВНУТРЬ¦SLIDING INWARDS
+296¦7,9 км/с: спутник Земли¦7.9 km/s: Earth satellite
+297¦11,2 км/с: уход от Земли¦11.2 km/s: leaving Earth
+298¦двигайте уровень топлива: отношение масс m₀/m¦move the fuel level: mass ratio m₀/m
+299¦потяните стрелку газа: скорость истечения u¦drag the gas arrow: exhaust speed u
+300¦нажмите на ракету: двигатель включится¦tap the rocket: the engine fires
+301¦топливо: {} %¦fuel: {} %
+302¦отведите крайний шар и отпустите: угол α¦pull the end ball aside and let go: angle α
+303¦шаров: {}¦balls: {}
+306¦ИСПЫТАТЕЛЬНЫЙ СТВОЛ¦TEST BARREL
+307¦отведите затвор назад и отпустите: скорость пули¦pull the bolt back and let go: bullet speed
+308¦потяните брусок вверх: масса M¦drag the block up: mass M
+309¦лёд: скользит¦ice: slides
+310¦поднимите красную ручку и отпустите: угол наклона θ¦raise the red handle and let go: slope angle θ
+311¦отодвиньте золотые грузы от оси: β (если груз на краю, катится медленно)¦move the gold weights off the axis: β (weights at the rim roll slowly)
+312¦шар¦ball
+313¦цилиндр¦cylinder
+314¦обруч¦hoop
+315¦ (шар)¦ (ball)
+316¦ (цилиндр)¦ (cylinder)
+317¦ (обруч)¦ (hoop)
+318¦катится¦rolls
+319¦потяните край диска: радиус R¦drag the edge of the disk: radius R
+320¦Радиус оси r¦Axle radius r
+321¦нажмите на колесо: отпустить¦tap the wheel: release it
+322¦нить разматывается¦string unwinding
+323¦нить наматывается¦string winding up
+326¦потяните жёлтое кольцо или второй шар вниз: длина маятников l¦pull the yellow ring or the second ball down: pendulum length l
+327¦очень мягкая¦very soft
+328¦мягкая¦soft
+329¦средняя¦medium
+330¦жёсткая¦stiff
+331¦нажмите на первый шар: опыт начнётся заново¦tap the first ball: the experiment restarts
+332¦отведите верхний шар и отпустите: θ₁¦pull the upper ball and let go: θ₁
+333¦отведите нижний шар и отпустите: θ₂¦pull the lower ball and let go: θ₂
+334¦оба маятника движутся вместе¦both pendulums move together
+335¦хаос: разошлись на {} m¦chaos: now {} m apart
+336¦маятник-тень: θ₁ + 0,1°¦shadow pendulum: θ₁ + 0.1°
+338¦Горизонтальная частота a¦Horizontal frequency a
+339¦Вертикальная частота b¦Vertical frequency b
+340¦окружность¦circle
+341¦прямая¦straight line
+342¦эллипс¦ellipse
+343¦отодвиньте человека от скалы и отпустите: он крикнет¦move the person away from the cliff and let go: they shout
+344¦двигайте метку термометра: температура воздуха¦move the thermometer mark: air temperature
+345¦нажмите на скалу: крик¦tap the cliff: shout
+346¦эхо слышно отдельно!¦the echo is heard separately!
+347¦эхо слилось со звуком¦the echo merged with the sound
+348¦звук уходит¦sound going out
+349¦эхо возвращается¦echo coming back
+350¦ЭЭЭЙ!¦HEEEY!
+351¦эээй...¦heeey...
+356¦Соль¦Sol
+357¦Ля¦La
+358¦нота {}: {} Hz¦note {}: {} Hz
+359¦потяните ползунок: доля 2-й гармоники (2ν)¦drag the slider: share of the 2nd harmonic (2ν)
+360¦потяните ползунок: доля 3-й гармоники (3ν)¦drag the slider: share of the 3rd harmonic (3ν)
+361¦Основная частота ν¦Fundamental frequency ν
+362¦сумма¦sum
+363¦нота {}¦note {}
+364¦потяните зелёную стрелку: скорость поезда v¦drag the green arrow: train speed v
+365¦Частота сигнала ν₀¦Signal frequency ν₀
+366¦нажмите на поезд: он проедет с гудком¦tap the train: it passes with its horn on
+367¦слышно: {} Hz¦heard: {} Hz
+368¦проезжает мимо¦passing by
+369¦приближается: звук выше¦approaching: higher pitch
+370¦удаляется: звук ниже¦receding: lower pitch
+374¦потяните зелёную стрелку: скорость самолёта v¦drag the green arrow: aircraft speed v
+375¦двигайте метку термометра: температура воздуха (меняется скорость звука)¦move the thermometer mark: air temperature (the speed of sound changes)
+376¦ГРОХОТ!¦BOOM!
+377¦звуковой барьер¦sound barrier
+378¦медленнее звука¦slower than sound
+382¦как Луна¦like the Moon
+383¦как Меркурий¦like Mercury
+384¦как Марс¦like Mars
+385¦как Венера¦like Venus
+386¦как Земля¦like Earth
+387¦Земля и Луна¦Earth and Moon
+388¦две Земли¦two Earths
+389¦Марс и мини-луна¦Mars and a tiny moon
+390¦двигайте вторую планету: расстояние r¦move the second planet: distance r
+391¦потяните зелёную ручку вверх: первая масса¦drag the green handle up: first mass
+392¦потяните жёлтую ручку вверх: вторая масса¦drag the yellow handle up: second mass
+393¦двигайте космонавта: расстояние от планеты r¦move the astronaut: distance from the planet r
+394¦потяните зелёную ручку вверх: масса планеты¦drag the green handle up: planet mass
+395¦планета: {}¦planet: {}
+396¦U = 0: бесконечно далеко¦U = 0: infinitely far away
+397¦Масса тела m¦Body mass m
+398¦двигайте спутник по стенке воронки: расстояние r¦move the satellite along the funnel wall: distance r
+399¦двигайте спутник: наружу — радиус R, вдоль орбиты — время¦move the satellite: outwards for radius R, along the orbit for time
+400¦потяните зелёную ручку: масса планеты¦drag the green handle: planet mass
+401¦нажмите на планету: спутник полетит или остановится¦tap the planet: the satellite flies or stops
+402¦Масса планеты M¦Planet mass M
+403¦потяните жёлтое кольцо: радиус планеты R¦drag the yellow ring: planet radius R
+404¦нажмите на ракету: старт со второй космической скоростью¦tap the rocket: launch at escape velocity
+405¦перигелий¦perihelion
+406¦афелий¦aphelion
+407¦второй фокус F₂¦second focus F₂
+409¦Меркурий¦Mercury
+410¦Нептун¦Neptune
+411¦орбита: {}¦orbit: {}
+412¦комета Энке¦Encke's comet
+413¦комета Галлея¦Halley's comet
+414¦двигайте жёлтую бусину: размер орбиты a¦move the yellow bead: orbit size a
+415¦двигайте второй фокус: эксцентриситет e¦move the second focus: eccentricity e
+416¦ведите планету по орбите: как меняются скорость и расстояние¦move the planet along its orbit: see how speed and distance change
+419¦Земля: 1 год¦Earth: 1 year
+420¦T, лет¦T, yr
+421¦Мер¦Mer
+422¦Юп¦Jup
+423¦Неп¦Nep
+424¦двигайте планету: наружу — размер орбиты a, вдоль орбиты — время¦move the planet: outwards for orbit size a, along the orbit for time
+425¦потяните зелёную ручку: масса звезды M¦drag the green handle: star mass M
+426¦нажмите на звезду: движение остановится или начнётся¦tap the star: the motion stops or starts
+427¦T = {} лет¦T = {} yr
+429¦Орбита под поверхностью: такого спутника не бывает¦The orbit is below the surface: no such satellite
+430¦станция¦station
+431¦двигайте спутник: наружу — период вращения T, вдоль орбиты — время¦move the satellite: outwards for rotation period T, along the orbit for time
+432¦нажмите на планету: вращение остановится или начнётся¦tap the planet: the rotation stops or starts
+434¦двигайте Луну: расстояние r¦move the Moon: distance r
+435¦потяните зелёную ручку: радиус планеты Δr¦drag the green handle: planet radius Δr
+436¦прилив¦high tide
+437¦отлив¦low tide
+439¦Венера¦Venus
+440¦Сатурн¦Saturn
+442¦Уран¦Uranus
+445¦Время наблюдения, лет¦Observation time, years
+446¦Номер планеты¦Planet number
+447¦{}: нажмите или двигайте по орбите¦{}: tap or move along the orbit
+449¦в телескоп¦through a telescope
+450¦двигайте Луну: вдоль орбиты — время, наружу — расстояние r¦move the Moon: along the orbit for time, outwards for distance r
+451¦поднимите жёлтую ручку: наклон орбиты β¦raise the yellow handle: orbit tilt β
+452¦Солнечное затмение: {}¦Solar eclipse: {}
+453¦Лунное затмение: {}¦Lunar eclipse: {}
+454¦новолуние: тень не попадает на Землю¦new moon: the shadow misses the Earth
+455¦полнолуние: Луна вне тени¦full moon: the Moon is outside the shadow
+456¦Диск Солнца¦Disk of the Sun
+457¦освещено {} % Луны¦{} % of the Moon is lit
+460¦двигайте синюю бусину: начальная орбита r₁¦move the blue bead: starting orbit r₁
+461¦двигайте жёлтую бусину: целевая орбита r₂¦move the yellow bead: target orbit r₂
+462¦нажмите на ракету: полёт начнётся¦tap the rocket: the flight begins
+463¦{}: нажмите, чтобы сделать целевой орбитой¦{}: tap to make it the target orbit
+464¦{} сут¦{} days
+466¦потяните жёлтую ручку вверх: масса третьего тела¦drag the yellow handle up: mass of the third body
+467¦нажмите на любое тело: движение начнётся или остановится¦tap any body: the motion starts or stops
+468¦{}: тело улетело¦{} flew away
+471¦яблоко¦apple
+472¦арбуз¦watermelon
+473¦ребёнок¦child
+474¦взрослый¦adult
+475¦пианино¦piano
+476¦автомобиль¦car
+477¦двигайте синий блок по рельсу: угол между тросами α¦move the blue pulley along the rail: angle between the ropes α
+478¦потяните боковую гирю вниз: сила F₁¦pull the side weight down: force F₁
+479¦груз 0 Н¦load 0 N
+481¦налейте воду в правое ведро (тяните вверх): F₂¦pour water into the right bucket (drag up): F₂
+482¦налейте воду в правое ведро (тяните вверх): F₁¦pour water into the right bucket (drag up): F₁
+483¦налейте воду в левое ведро (тяните вверх): F₂¦pour water into the left bucket (drag up): F₂
+484¦налейте воду в левое ведро (тяните вверх): F₁¦pour water into the left bucket (drag up): F₁
+485¦двигайте левый груз: вбок — расстояние d₁, вверх — вес F₁¦move the left load: sideways for distance d₁, up for weight F₁
+486¦двигайте правый груз по доске: расстояние d₂¦move the right load along the board: distance d₂
+488¦I род: лом¦Class I: crowbar
+489¦II род: тачка¦Class II: wheelbarrow
+490¦III род: удочка¦Class III: fishing rod
+492¦двигайте камень вдоль лома: плечо груза¦move the stone along the bar: load arm
+493¦двигайте человека вдоль лома: плечо силы¦move the person along the bar: effort arm
+494¦груз {} N¦load {} N
+495¦плечо груза {} m¦load arm {} m
+496¦плечо силы {} m¦effort arm {} m
+498¦потяните красную стрелку: сила и угол θ¦drag the red arrow: force and angle θ
+499¦отодвиньте красную ручку: длина рукоятки r¦move the red grip out: handle length r
+500¦плечо {} m¦arm {} m
+501¦плечо 0¦arm 0
+502¦гайка сорвалась: M ≥ 60 Н·м¦the nut is loose: M ≥ 60 N·m
+503¦гайка не двигается: M < 60 Н·м¦the nut will not move: M < 60 N·m
+505¦потяните синий камень вверх: масса m₂¦drag the blue stone up: mass m₂
+506¦потяните синий камень вверх: масса m₁¦drag the blue stone up: mass m₁
+507¦потяните красный камень вверх: масса m₂¦drag the red stone up: mass m₂
+508¦потяните красный камень вверх: масса m₁¦drag the red stone up: mass m₁
+509¦поднимите жёлтую ручку: платформа наклонится¦raise the yellow handle: the platform tilts
+510¦двигайте центр тяжести: высота h¦move the centre of gravity: height h
+511¦двигайте боковую стенку автобуса: половина ширины опоры d¦move the side of the bus: half the base width d
+512¦ИСПЫТАНИЕ¦TEST
+513¦УСТОЙЧИВО¦STABLE
+514¦ОПРОКИНУЛОСЬ¦TIPPED OVER
+515¦критический угол {}°¦critical angle {}°
+516¦Число ветвей троса n¦Number of rope strands n
+517¦потяните красное кольцо: груз поднимется¦pull the red ring: the load rises
+518¦потяните ящик вверх: масса m¦drag the crate up: mass m
+519¦ветвей: {}¦strands: {}
+520¦трос {} m¦rope {} m
+521¦поднимите жёлтый конец: угол наклона θ¦raise the yellow end: slope angle θ
+522¦потяните кусок льда вверх: масса m¦drag the block of ice up: mass m
+523¦нажмите на снег: лёд отпустится¦tap the snow pile: the ice is released
+524¦легковой автомобиль¦car
+525¦грузовик¦truck
+526¦грузовой вагон¦freight wagon
+527¦Шаг винта p¦Screw pitch p
+528¦вращайте красную ручку: груз поднимется; тяните дальше: длина ручки r¦turn the red handle: the load rises; pull it out: handle length r
+529¦поднимет: {} N ({})¦can lift: {} N ({})
+530¦поднято на {} mm¦raised by {} mm
+531¦бензин¦petrol
+532¦спирт¦alcohol
+533¦морская вода¦sea water
+534¦вода Мёртвого моря¦Dead Sea water
+535¦глицерин¦glycerine
+536¦серная кислота¦sulphuric acid
+537¦бром¦bromine
+538¦жидкость¦liquid
+539¦аэрогель¦aerogel
+541¦пластик¦plastic
+542¦потяните угол куба: объём V¦drag the corner of the cube: volume V
+543¦увеличьте куб воды: на обе чаши кладётся одинаковая масса m¦enlarge the water cube: both pans get the same mass m
+544¦вода: {} l¦water: {} L
+545¦плавает¦floats
+546¦тонет¦sinks
+547¦висит в воде¦hovers in water
+549¦атм¦atm
+550¦потяните водолаза вниз: глубина h¦pull the diver down: depth h
+551¦объём шарика {}%¦balloon volume {}%
+555¦нажмите на красную ручку: поршень опустится, большой поршень поднимется¦press the red handle: the piston goes down, the large piston rises
+556¦потяните красную стрелку: сила нажатия F₁¦drag the red arrow: pressing force F₁
+558¦расширьте большой поршень: отношение площадей A₂/A₁¦widen the large piston: area ratio A₂/A₁
+559¦поднимет: {}¦can lift: {}
+563¦двигайте уровень правого столба: плотность второй жидкости ρ₂¦move the level of the right column: density of the second liquid ρ₂
+564¦потяните левую жидкость: плотность ρ₁¦drag the left liquid: density ρ₁
+565¦уровень границы¦interface level
+567¦потяните угол тела: объём V¦drag the corner of the body: volume V
+568¦вытеснено: {} l¦displaced: {} L
+569¦{}, держит трос¦{}, held by the rope
+572¦нажмите или поднимите куб: плотность тела¦press or lift the cube: body density
+573¦нажмите на утку¦tap the duck
+574¦утонуло¦sunk
+575¦погружено {}%¦{}% submerged
+576¦расширяющийся¦widening
+577¦с узким горлом¦narrow-necked
+578¦потяните уровень воды: высота h¦drag the water level: height h
+579¦расширьте дно сосуда: площадь S¦widen the base of the vessel: area S
+580¦на дне P = {} kPa¦at the bottom P = {} kPa
+581¦поверните кран: скорость потока¦turn the tap: flow speed
+582¦сузьте или расширьте горло: A₁/A₂¦narrow or widen the throat: A₁/A₂
+585¦кавитация¦cavitation
+589¦поверните кран: площадь отверстия A¦turn the tap: hole area A
+590¦поднимите уточку: уровень воды h¦lift the duck: water level h
+592¦шампунь¦shampoo
+593¦потяните шар вбок: радиус r; ведите вниз: движение; нажмите: отпустить¦drag the ball sideways: radius r; down: motion; tap: release
+595¦поверните кран: скорость потока v¦turn the tap: flow speed v
+596¦потяните стенку трубы: диаметр D¦drag the pipe wall: diameter D
+597¦лопните пузырёк¦pop the bubble
+598¦мыльная вода¦soapy water
+599¦потяните проволоку вниз: плёнка растянется¦pull the wire down: the film stretches
+600¦двигайте боковую проволоку: длина l¦move the side wire: length l
+601¦вода, трубка с воском¦water, waxed tube
+602¦Краевой угол θ¦Contact angle θ
+603¦Плотность ρ¦Density ρ
+604¦потяните стенку трубки: радиус r¦drag the tube wall: radius r
+605¦керосин¦kerosene
+606¦красная кнопка: оба шара отпускаются вместе¦red button: both balls are released together
+607¦потяните малый шар вбок: радиус r¦drag the small ball sideways: radius r
+608¦потяните большой шар вбок: радиус 2r¦drag the large ball sideways: radius 2r
+609¦большой шар пришёл в 4 раза быстрее¦the large ball arrived 4 times faster
+610¦большой шар победил!¦the large ball won!
+611¦СРЫВ ПОТОКА¦FLOW SEPARATED
+612¦потяните красный шарик: угол атаки α¦drag the red ball: angle of attack α
+613¦потяните зелёную стрелку: скорость полёта v¦drag the green arrow: flight speed v
+614¦потяните конец крыла: площадь крыла S¦drag the wing tip: wing area S
+615¦низкое давление¦low pressure
+616¦высокое давление¦high pressure
+619¦двигайте столбик термометра: температура¦move the thermometer column: temperature

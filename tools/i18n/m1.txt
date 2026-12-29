@@ -1,0 +1,400 @@
+2¦Скорость на всём пути постоянна; тело считается материальной точкой.¦The speed stays constant all the way; the body is a point mass.
+3¦Пройденный путь¦Distance travelled
+4¦Конечное расстояние¦Final distance
+5¦Ускорение¦Acceleration
+6¦Постоянное ускорение, наблюдение 8 с. При отрицательном ускорении тело может остановиться и поехать назад.¦Constant acceleration, 8 s of observation. With negative acceleration the body may stop and move back.
+7¦Скорость¦Speed
+8¦Перемещение¦Displacement
+9¦Перемещение за 8 с¦Displacement in 8 s
+11¦Твёрдый диск, постоянная угловая скорость.¦Rigid disk, constant angular velocity.
+12¦Линейная скорость¦Linear speed
+13¦Угол поворота¦Rotation angle
+15¦Период вращения¦Rotation period
+16¦Частота вращения¦Rotation rate
+17¦об/мин¦rpm
+18¦Постоянное угловое ускорение, радиус 1 м.¦Constant angular acceleration, radius 1 m.
+19¦Угловая скорость¦Angular velocity
+21¦Тангенциальное ускорение¦Tangential acceleration
+22¦Нормальное ускорение¦Normal acceleration
+25¦Сопротивления воздуха нет, g=9,8 м/с², точки броска и падения на одной высоте.¦No air resistance, g=9.8 m/s², launch and landing at the same height.
+26¦Дальность полёта¦Range
+27¦Максимальная высота¦Maximum height
+28¦Время полёта¦Time of flight
+29¦Текущая высота¦Current height
+31¦Скорости намного меньше скорости света (сложение скоростей по Галилею). Дороги параллельны.¦Speeds are far below the speed of light (Galilean velocity addition). The roads are parallel.
+32¦Скорость A относительно B¦Velocity of A relative to B
+33¦Расстояние между ними¦Distance between them
+35¦Пространственный (3D) вектор. Компонента по оси z задана дополнительным параметром; при vz=0 получается плоская формула.¦A vector in space (3D). The z component is an extra parameter; with vz=0 the formula becomes the planar one.
+36¦Модуль скорости¦Speed (magnitude)
+37¦Модуль перемещения¦Displacement (magnitude)
+38¦Угол подъёма¦Climb angle
+39¦Компонента vz¦Component vz
+41¦Равномерное движение по окружности: тангенциальное ускорение равно нулю.¦Uniform circular motion: the tangential acceleration is zero.
+42¦В единицах g¦In units of g
+45¦μ=0 — равнодействующая равна нулю, скорость сохраняется. μ>0 — трение останавливает тело.¦μ=0: the net force is zero and the speed is kept. μ>0: friction stops the body.
+50¦Равнодействующая сила¦Net force
+51¦Начальная скорость v0¦Initial speed v0
+52¦Гладкая горизонтальная поверхность, тело стартует из состояния покоя, наблюдение 5 с.¦Smooth horizontal surface, the body starts from rest, 5 s of observation.
+56¦На льду два конькобежца 1 с отталкиваются друг от друга с силой 40 Н, затем скользят по инерции.¦On ice, two skaters push each other with 40 N for 1 s, then glide by inertia.
+57¦Первое ускорение¦First acceleration
+58¦Второе ускорение¦Second acceleration
+59¦Первая скорость¦First speed
+60¦Вторая скорость¦Second speed
+62¦Сила тяги равномерно растёт от нуля до 1,3·fs,max. После порога принято μk = 0,8μs.¦The pulling force grows evenly from zero to 1.3·fs,max. Beyond the threshold μk = 0.8μs is assumed.
+63¦СКОЛЬЗИТ¦SLIDING
+64¦ПОКОИТСЯ¦AT REST
+65¦Максимальное трение покоя¦Maximum static friction
+66¦Сила тяги¦Pulling force
+67¦Сила трения¦Friction force
+68¦Горизонтальная поверхность, только трение скольжения. Масса 1000 кг (тормозной путь от массы не зависит).¦Horizontal surface, kinetic friction only. Mass 1000 kg (the braking distance does not depend on mass).
+69¦Тормозной путь¦Stopping distance
+70¦Время остановки¦Stopping time
+72¦Предел линейной упругости; пружина невесома. Тело удерживают рукой.¦Within linear elasticity; massless spring. The body is held by hand.
+73¦Сила упругости¦Elastic force
+74¦Энергия упругости¦Elastic energy
+76¦Лифт движется с постоянным a (плюс — вверх). При a = −9,8 наступает невесомость.¦The lift moves with constant a (positive is up). At a = −9.8 there is weightlessness.
+77¦Вес (реакция опоры)¦Apparent weight (support force)
+78¦Сила тяжести¦Gravity force
+79¦Показание весов¦Scale reading
+82¦Силовой стол: третья сила уравновешивает F₁ и F₂. Блоки идеальные.¦Force table: a third force balances F₁ and F₂. The pulleys are ideal.
+83¦Уравновешивающая сила F₃¦Balancing force F₃
+84¦Вторая сила F2¦Second force F2
+86¦Путь 10 м, постоянная сила; тело равномерно проходит 10 м за 5 с (сопротивление уравновешивает).¦Path 10 m, constant force; the body covers 10 m evenly in 5 s (resistance balances the pull).
+88¦Совершённая работа¦Work done
+89¦Полная работа на 10 м¦Total work over 10 m
+90¦Эффективная сила¦Effective force
+91¦Поступательное движение, v ≪ c.¦Translational motion, v ≪ c.
+93¦Кинетическая энергия¦Kinetic energy
+94¦Импульс¦Momentum
+97¦Однородное поле, нулевой уровень — земля. Кран поднимает груз на высоту h за 5 с.¦Uniform field, the ground is the zero level. The crane lifts the load to height h in 5 s.
+98¦Потенциальная энергия (на h)¦Potential energy (at h)
+99¦Текущая энергия¦Current energy
+100¦Деформированная пружина отпускает тело массой 1 кг; трения нет.¦The deformed spring releases a 1 kg body; no friction.
+101¦Запасённая энергия¦Stored energy
+102¦Максимальная скорость¦Maximum speed
+103¦Текущая энергия упругости¦Current elastic energy
+106¦Свободное падение без сопротивления воздуха; g=9,8 м/с².¦Free fall without air resistance; g=9.8 m/s².
+107¦Полная энергия¦Total energy
+108¦Потенциальная энергия¦Potential energy
+109¦При постоянной скорости сила тяги равна силе сопротивления.¦At constant speed the driving force equals the resistance.
+110¦Мощность¦Power
+111¦В лошадиных силах¦In horsepower
+112¦Импульс — вектор: его направление совпадает с направлением скорости.¦Momentum is a vector: it points the same way as the velocity.
+116¦Постоянная сила действует на покоящееся тело в течение Δt. Время показано замедленно или ускоренно.¦A constant force acts on a body at rest for Δt. Time is shown slowed down or sped up.
+117¦Импульс силы¦Impulse of the force
+118¦Конечная скорость¦Final speed
+119¦Текущий импульс¦Current momentum
+121¦Масса тела¦Body mass
+123¦Отпускается сжатая пружина между двумя тележками. Вначале покой, внешних сил нет.¦A compressed spring between two carts is released. At rest at first, no external forces.
+124¦Суммарный импульс¦Total momentum
+125¦Энергия пружины¦Spring energy
+126¦e = 1; Σp и ΣEₖ сохраняются¦e = 1; Σp and ΣEₖ are conserved
+127¦Центральный упругий удар; второе тело вначале покоится.¦Head-on elastic collision; the second body is at rest at first.
+128¦Первое тело (после)¦First body (after)
+129¦Второе тело (после)¦Second body (after)
+130¦Вторая масса m2¦Second mass m2
+131¦Абсолютно неупругий удар: тела слипаются.¦Perfectly inelastic collision: the bodies stick together.
+132¦Общая скорость¦Common speed
+133¦Потерянная энергия¦Energy lost
+134¦v₁ ≤ v₂: первое тело не догонит второе, столкновения не будет.¦v₁ ≤ v₂: the first body never catches the second, so there is no collision.
+135¦Вторая скорость v2¦Second speed v2
+137¦Вертикальные отскоки; без сопротивления воздуха, удар мгновенный.¦Vertical bouncing; no air resistance, instantaneous impact.
+138¦Высота первого отскока¦First bounce height
+139¦Энергия после удара¦Energy left after impact
+140¦Число ударов¦Number of impacts
+143¦Гладкие шары равной массы, упругий удар. θ — угол между линией центров и v₁.¦Smooth balls of equal mass, elastic impact. θ is the angle between the line of centres and v₁.
+144¦Первый шар (после)¦First ball (after)
+145¦Второй шар (после)¦Second ball (after)
+146¦Сумма углов разлёта¦Sum of scattering angles
+148¦Горизонтальная окружность, сила тяжести не учитывается. Натяжение нити направлено к центру.¦Horizontal circle, gravity ignored. The string tension points to the centre.
+149¦Центростремительная сила¦Centripetal force
+150¦Период¦Period
+152¦Вращающаяся (неинерциальная) система отсчёта. Пробная масса 1 кг.¦Rotating (non-inertial) reference frame. Test mass 1 kg.
+153¦Центробежная сила¦Centrifugal force
+154¦Относительная перегрузка¦Relative g-force
+157¦Обруч, диск и шар с одинаковыми m и r. Катятся без проскальзывания по склону 15°, путь 5 м.¦A hoop, a disk and a ball with the same m and r. They roll without slipping down a 15° slope, 5 m long.
+158¦Обруч: mr²¦Hoop: mr²
+159¦Диск: mr²/2¦Disk: mr²/2
+160¦Шар: 2mr²/5¦Ball: 2mr²/5
+162¦Маховик вращается вокруг неподвижной оси, трения нет.¦A flywheel rotating about a fixed axis, no friction.
+163¦Кинетическая энергия вращения¦Rotational kinetic energy
+164¦Момент импульса¦Angular momentum
+165¦Вектор L направлен вдоль оси вращения по правилу правого винта.¦The vector L points along the rotation axis by the right-hand rule.
+167¦Внешнего момента сил нет. На 2–4 с фигурист меняет положение рук.¦No external torque. Between 2 and 4 s the skater changes the position of the arms.
+168¦Конечная угловая скорость¦Final angular velocity
+169¦Текущая угловая скорость¦Current angular velocity
+170¦Изменение энергии¦Change in energy
+172¦Начальная ω1¦Initial ω1
+174¦Быстро вращающийся гироскоп, Ω ≪ ω. Момент инерции ротора — дополнительный параметр.¦Fast-spinning gyroscope, Ω ≪ ω. The rotor's moment of inertia is an extra parameter.
+175¦Угловая скорость прецессии¦Precession angular velocity
+176¦Период прецессии¦Precession period
+177¦Ω и ω близки: приближение быстрого гироскопа здесь неточно.¦Ω and ω are close: the fast-gyroscope approximation is not accurate here.
+178¦Момент инерции ротора¦Rotor moment of inertia
+180¦Приближение малых углов: период считается не зависящим от амплитуды. Затухания нет.¦Small-angle approximation: the period is taken as independent of amplitude. No damping.
+181¦Период колебаний¦Oscillation period
+182¦Частота¦Frequency
+183¦Угол отклонения¦Deflection angle
+184¦Начальный угол отклонения¦Initial deflection angle
+187¦Приближение малых углов. По теореме Штейнера должно быть I ≥ md².¦Small-angle approximation. By the parallel axis theorem I ≥ md² must hold.
+188¦Приведённая длина¦Equivalent length
+189¦I < md²: такого твёрдого тела не существует (теорема Штейнера).¦I < md²: no such rigid body exists (parallel axis theorem).
+190¦Трения нет. Период не зависит от амплитуды.¦No friction. The period does not depend on amplitude.
+191¦Амплитуда A¦Amplitude A
+193¦Колебания около положения равновесия, амплитуда 0,5·x₀.¦Oscillation about equilibrium, amplitude 0.5·x₀.
+194¦Статическое удлинение¦Static extension
+196¦Груз в вязкой среде; при γ ≥ ω₀ колебаний нет.¦A load in a viscous medium; for γ ≥ ω₀ there are no oscillations.
+197¦Относительное смещение x/A₀¦Relative displacement x/A₀
+198¦Частота с затуханием¦Damped frequency
+199¦Огибающая амплитуды¦Amplitude envelope
+200¦Установившийся режим; γ=0,05ω₀ (Q=10). Точка подвеса колеблется с амплитудой x₀.¦Steady state; γ=0.05ω₀ (Q=10). The suspension point oscillates with amplitude x₀.
+201¦Усиление A/x₀¦Gain A/x₀
+202¦Отставание по фазе¦Phase lag
+203¦Отношение частот¦Frequency ratio
+205¦На вибрирующем столе — стержни с собственными частотами 2–8 рад/с. Выделен стержень с ω₀=5 рад/с.¦On a vibrating table stand rods with natural frequencies of 2–8 rad/s. The rod with ω₀=5 rad/s is highlighted.
+206¦Усиление (ω₀=5)¦Gain (ω₀=5)
+207¦Ширина резонанса ω₀/Q¦Resonance width ω₀/Q
+210¦Плоская гармоническая волна без затухания, среда без дисперсии.¦Plane harmonic wave without damping in a non-dispersive medium.
+211¦Скорость волны¦Wave speed
+212¦Волновое число k¦Wave number k
+215¦Скорость в среде постоянна: v=6 м/с. Сверху поперечная волна, снизу продольная.¦The speed in the medium is constant: v=6 m/s. Transverse wave above, longitudinal below.
+216¦Длина волны¦Wavelength
+217¦Макс. скорость частицы¦Max. particle speed
+219¦δ = mλ — усиление; δ = (m+½)λ — ослабление¦δ = mλ: reinforcement; δ = (m+½)λ: cancellation
+220¦Два когерентных точечных источника на расстоянии 6 м, скорость волны 3 м/с; амплитуда считается не зависящей от расстояния.¦Two coherent point sources 6 m apart, wave speed 3 m/s; the amplitude is taken as independent of distance.
+221¦Амплитуда на центральной линии¦Amplitude on the central line
+222¦Интенсивность в центре¦Central intensity
+224¦Струна закреплена с обоих концов, скорость волны 100 м/с.¦A string fixed at both ends, wave speed 100 m/s.
+225¦Число узлов¦Number of nodes
+227¦Сферические тела, r — расстояние между центрами. Размеры на рисунке условны.¦Spherical bodies, r is the distance between centres. Sizes in the picture are not to scale.
+228¦Сила притяжения¦Gravitational force
+229¦Ускорение первого тела¦Acceleration of the first body
+230¦Ускорение второго тела¦Acceleration of the second body
+231¦Вторая масса¦Second mass
+233¦Сферически симметричная планета, r — расстояние от центра (вне планеты).¦Spherically symmetric planet, r is the distance from the centre (outside the planet).
+234¦Напряжённость поля¦Field strength
+235¦Отношение к земному g¦Ratio to Earth's g
+236¦Потенциал¦Potential
+239¦Поле Земли (M=5,97×10²⁴ кг). Нулевой уровень — на бесконечности, поэтому U всегда отрицательна.¦Earth's field (M=5.97×10²⁴ kg). The zero level is at infinity, so U is always negative.
+240¦Работа для удаления на бесконечность¦Work to carry it to infinity
+241¦Энергия на поверхности Земли¦Energy at Earth's surface
+243¦Круговая орбита, масса планеты намного больше массы спутника. R — расстояние от центра.¦Circular orbit; the planet is far more massive than the satellite. R is the distance from the centre.
+244¦Орбитальная скорость¦Orbital speed
+245¦мин¦min
+246¦Центростремительное ускорение¦Centripetal acceleration
+248¦Атмосфера и другие тела не учитываются. Ракета стартует радиально ровно с v₂.¦The atmosphere and other bodies are ignored. The rocket is launched radially at exactly v₂.
+249¦Вторая космическая скорость¦Escape velocity
+250¦Первая космическая скорость¦First cosmic (circular) velocity
+251¦Текущая скорость¦Current speed
+252¦Расстояние от центра¦Distance from the centre
+253¦Скорость близка к скорости света: нужна релятивистская поправка.¦The speed is close to the speed of light: a relativistic correction is needed.
+256¦Задача двух тел; Солнце в фокусе эллипса, его масса 1 M☉.¦Two-body problem; the Sun is at a focus of the ellipse, its mass is 1 M☉.
+258¦Перигелий¦Perihelion
+259¦Афелий¦Aphelion
+260¦Текущее расстояние¦Current distance
+261¦лет¦yr
+263¦За равные времена (T/8) радиус-вектор описывает равные площади.¦In equal times (T/8) the radius vector sweeps out equal areas.
+265¦Секторная скорость¦Areal velocity
+266¦а.е.²/год¦AU²/yr
+267¦Отношение скоростей в перигелии и афелии¦Perihelion to aphelion speed ratio
+269¦T² = a³/M (год, а.е., M☉)¦T² = a³/M (yr, AU, M☉)
+270¦Круговая орбита. Для сравнения показана орбита Земли: a=1 а.е., M=1 M☉.¦Circular orbit. Earth's orbit with a=1 AU, M=1 M☉ is shown for comparison.
+271¦год²/а.е.³¦yr²/AU³
+274¦Круговая экваториальная орбита; период равен периоду вращения планеты, спутник висит над одной точкой.¦Circular equatorial orbit; its period equals the planet's rotation period, so the satellite hangs over one point.
+275¦Радиус орбиты¦Orbit radius
+276¦Высота над поверхностью (R=6371 км)¦Height above the surface (R=6371 km)
+277¦Для планеты с плотностью Земли такая орбита окажется под поверхностью — такой спутник невозможен.¦For a planet with Earth's density this orbit would lie below the surface, so such a satellite is impossible.
+278¦ч¦h
+280¦Приливное действие Луны (M=7,35×10²² кг) на Землю. Приливной горб на рисунке сильно увеличен.¦Tidal effect of the Moon (M=7.35×10²² kg) on the Earth. The bulge in the picture is greatly exaggerated.
+281¦Приливное ускорение¦Tidal acceleration
+282¦Разностная сила на 1 кг¦Differential force on 1 kg
+283¦Среднее притяжение Луны¦Mean pull of the Moon
+284¦Δr не мало по сравнению с r: линейное приближение неточно.¦Δr is not small compared with r: the linear approximation is not accurate.
+287¦Груз висит на двух симметричных тросах с одинаковым натяжением (F₁); α — угол между тросами.¦The load hangs on two symmetric ropes with equal tension (F₁); α is the angle between the ropes.
+288¦Вес груза в равновесии¦Load weight at equilibrium
+289¦Масса груза¦Load mass
+290¦Горизонтальная составляющая¦Horizontal component
+292¦Невесомая балка длиной 2 м; опора стоит в точке равновесия.¦Weightless 2 m beam; the support stands at the balance point.
+293¦Расстояние d₁¦Distance d₁
+294¦Расстояние d₂¦Distance d₂
+295¦Реакция опоры¦Support reaction
+298¦Момент направлен вдоль оси вращения; θ — угол между рукояткой и силой.¦The torque points along the rotation axis; θ is the angle between the handle and the force.
+299¦Момент силы¦Torque
+300¦Плечо силы¦Lever arm
+301¦Длина рукоятки r¦Handle length r
+302¦Балка невесома, второе плечо — дополнительный параметр. F₂ вычисляется из равновесия.¦Weightless beam, the second arm is an extra parameter. F₂ is calculated from equilibrium.
+303¦Уравновешивающая сила F₂¦Balancing force F₂
+304¦Момент¦Torque
+305¦Расстояние d2¦Distance d2
+306¦MA = d_силы/d_груза¦MA = d_effort/d_load
+307¦Рычаг первого рода (опора посередине). Груз 100 Н, трения нет.¦First-class lever (support in the middle). Load 100 N, no friction.
+308¦Выигрыш в силе¦Mechanical advantage
+309¦Необходимая сила¦Required force
+310¦Проигрыш в пути¦Loss in distance
+312¦Точечные массы на концах невесомого стержня длиной 2 м; x отсчитывается от первой массы.¦Point masses at the ends of a weightless 2 m rod; x is measured from the first mass.
+313¦Центр тяжести (x)¦Centre of gravity (x)
+314¦До второй массы¦To the second mass
+315¦Общая масса¦Total mass
+318¦Однородное прямоугольное тело наклоняется вокруг ребра. Если центр тяжести выходит за линию опоры, оно опрокидывается.¦A uniform rectangular body tilts about its edge. If the centre of gravity passes the support line, it tips over.
+319¦Критический угол¦Critical angle
+320¦Запас по углу¦Angle margin
+321¦Угол наклона превысил критический: тело опрокидывается.¦The tilt exceeds the critical value: the body tips over.
+323¦Текущий наклон¦Current tilt
+325¦F = mg/n; s_троса = n·h¦F = mg/n; s_rope = n·h
+326¦Идеальные блоки: без трения и веса. Груз поднимается на 1 м.¦Ideal pulleys: no friction, no weight. The load rises by 1 m.
+327¦Вес груза¦Load weight
+328¦Вытянутый трос¦Rope pulled
+331¦Гладкий склон, путь 4 м, тело скользит из состояния покоя.¦Smooth slope, 4 m long, the body slides from rest.
+332¦Сила вдоль склона¦Force along the slope
+333¦Нормальная реакция¦Normal force
+335¦Идеальный (без трения) винтовой домкрат, к рукоятке приложена сила 50 Н.¦Ideal (frictionless) screw jack with a 50 N force on the handle.
+336¦Поднимаемый груз¦Load it can lift
+337¦Подъём¦Rise
+338¦воздух¦air
+339¦пенопласт¦foam
+340¦пробка¦cork
+341¦сосна¦pine wood
+342¦дуб¦oak wood
+343¦лёд¦ice
+344¦вода¦water
+345¦кирпич¦brick
+346¦алюминий¦aluminium
+347¦титан¦titanium
+348¦сталь¦steel
+349¦медь¦copper
+350¦свинец¦lead
+351¦ртуть¦mercury
+352¦золото¦gold
+353¦осмий¦osmium
+355¦Однородный куб; рядом куб воды такой же массы.¦A uniform cube; next to it a cube of water of the same mass.
+356¦Плотность¦Density
+357¦Удельный вес¦Specific weight
+358¦Относительная плотность (к воде)¦Relative density (to water)
+359¦Самое плотное вещество на Земле — осмий, 22 590 кг/м³. Большей плотности у обычных веществ не бывает.¦The densest substance on Earth is osmium, 22,590 kg/m³. Ordinary matter is never denser than this.
+361¦Несжимаемая покоящаяся жидкость; избыточное (гидростатическое) давление, атмосферное показано отдельно.¦Incompressible fluid at rest; gauge (hydrostatic) pressure, with atmospheric pressure given separately.
+362¦Гидростатическое давление¦Hydrostatic pressure
+363¦Полное давление¦Total pressure
+364¦Сила на 1 дм²¦Force on 1 dm²
+366¦Идеальный гидравлический пресс, поршни на одной высоте. A₁ = 10 см².¦Ideal hydraulic press, pistons at the same height. A₁ = 10 cm².
+367¦Сила большого поршня¦Large piston force
+368¦Давление жидкости¦Fluid pressure
+369¦Отношение ходов¦Ratio of strokes
+371¦Несмешивающиеся жидкости, обе трубки открыты в атмосферу. h₁ = 0,5 м — выше границы раздела.¦Immiscible liquids, both sides open to the atmosphere. h₁ = 0.5 m above the interface.
+372¦Высота второго столба¦Second column height
+373¦Разность уровней h₁ − h₂¦Level difference h₁ − h₂
+374¦Давление на границе¦Pressure at the interface
+376¦Тело полностью погружено, V — погружённый объём, плотность тела — дополнительный параметр.¦The body is fully submerged, V is the submerged volume, the body density is an extra parameter.
+377¦Сила Архимеда¦Buoyant force
+378¦Равнодействующая (вверх +)¦Net force (up +)
+380¦Плотность тела¦Body density
+381¦V_погр/V = ρ_т/ρ_ж¦V_sub/V = ρ_b/ρ_f
+382¦Однородное тело объёмом 0,05 м³, поверхностное натяжение не учитывается.¦A uniform body of volume 0.05 m³; surface tension is ignored.
+384¦Погружённая доля¦Submerged fraction
+386¦Сосуды трёх разных форм: площадь дна и высота воды одинаковы, количество воды разное.¦Vessels of three different shapes: same base area and water height, different amounts of water.
+387¦Давление на дно¦Pressure at the bottom
+388¦Сила давления на дно¦Force on the bottom
+389¦Вес воды в прямом сосуде¦Water weight in the straight vessel
+391¦Горизонтальная труба, идеальная жидкость, P₁=300 кПа, в сужении площадь в 1,5 раза меньше.¦Horizontal pipe, ideal fluid, P₁=300 kPa, the narrow part has 1.5 times less area.
+392¦Динамическое давление ρv²/2¦Dynamic pressure ρv²/2
+393¦Скорость в сужении¦Speed in the narrow part
+394¦Давление в сужении¦Pressure in the narrow part
+395¦Давление ниже давления насыщенного пара: в реальности начинается кавитация, модель не работает.¦The pressure is below the saturated vapour pressure: in reality cavitation starts and the model fails.
+396¦Вода, ρ=1000 кг/м³, идеальное течение; P₁=300 кПа.¦Water, ρ=1000 kg/m³, ideal flow; P₁=300 kPa.
+397¦Скорость в узком месте¦Speed in the throat
+398¦Разность давлений¦Pressure difference
+399¦Давление в узком месте¦Pressure in the throat
+400¦Давление ниже давления насыщенного пара: кавитация, идеальная модель не работает.¦The pressure is below the saturated vapour pressure: cavitation, the ideal model fails.
+402¦Идеальная жидкость, малое отверстие, уровень не меняется. Отверстие на высоте H=1 м над землёй.¦Ideal fluid, small hole, constant level. The hole is H=1 m above the ground.
+403¦Скорость истечения¦Outflow speed
+404¦Объёмный расход¦Volume flow rate
+405¦Дальность струи¦Jet range
+407¦Стальной шар (7800 кг/м³) тонет с предельной скоростью в жидкости с плотностью глицерина (1260 кг/м³). Верно только при Re < 1.¦A steel ball (7800 kg/m³) sinks at terminal speed in a liquid with the density of glycerine (1260 kg/m³). Valid only for Re < 1.
+408¦Предельная скорость¦Terminal speed
+409¦Сила сопротивления¦Drag force
+410¦Число Рейнольдса¦Reynolds number
+411¦Re > 1: закон Стокса здесь неприменим, реальная скорость намного меньше.¦Re > 1: Stokes' law does not apply here, the real speed is much lower.
+413¦Вода, 20°C: ρ=1000 кг/м³, η=0,001 Па·с. Re<2300 — ламинарное, Re>4000 — турбулентное.¦Water, 20°C: ρ=1000 kg/m³, η=0.001 Pa·s. Re<2300 is laminar, Re>4000 is turbulent.
+414¦ЛАМИНАРНОЕ¦LAMINAR
+415¦ПЕРЕХОДНЫЙ РЕЖИМ¦TRANSITION
+416¦ТУРБУЛЕНТНОЕ¦TURBULENT
+417¦Предельная скорость ламинарности¦Laminar limit speed
+419¦Одноатомный идеальный газ, объём постоянен. T₀ = 273,15 К. Теплота и температура — разные величины.¦Monatomic ideal gas at constant volume. T₀ = 273.15 K. Heat and temperature are different quantities.
+420¦Температура по Цельсию¦Celsius temperature
+421¦Переданная теплота¦Heat supplied
+422¦Внутренняя энергия¦Internal energy
+424¦1 моль идеального газа. Частицы показаны качественно; их удары о стенки не пересчитываются в давление.¦1 mol of ideal gas. The particles are only illustrative; their wall hits are not converted into pressure.
+425¦Давление¦Pressure
+427¦Изотермический: pV = const; изобарный: V/T = const; изохорный: p/T = const¦Isothermal: pV = const; isobaric: V/T = const; isochoric: p/T = const
+428¦1 моль газа. V₀=20 л, T₀=300 К; три процесса сравниваются рядом.¦1 mol of gas. V₀=20 L, T₀=300 K; three processes are compared side by side.
+429¦Давление при изотерме (T₀=300 К)¦Isothermal pressure (T₀=300 K)
+430¦Давление при изохоре (V₀=20 л)¦Isochoric pressure (V₀=20 L)
+431¦Объём при изобаре¦Isobaric volume
+433¦Масса молекулы азота 4,65×10⁻²⁶ кг. Вид молекул — качественная модель.¦Mass of a nitrogen molecule 4.65×10⁻²⁶ kg. The look of the molecules is a qualitative model.
+434¦Средняя кинетическая энергия¦Mean kinetic energy
+435¦Средняя квадратичная скорость¦Root-mean-square speed
+436¦Одноатомный идеальный газ; учитываются только поступательные степени свободы.¦Monatomic ideal gas; only translational degrees of freedom are counted.
+437¦Теплоёмкость газа (V = const)¦Heat capacity of the gas (V = const)
+439¦Постоянное внешнее давление p=100 кПа. Работа газа положительна; при сжатии отрицательна.¦Constant external pressure p=100 kPa. Work done by the gas is positive; it is negative in compression.
+440¦Работа газа¦Work done by the gas
+441¦Изменение внутренней энергии¦Change in internal energy
+443¦Q = cmΔT; Q_пл = λm; Q_пар = Lm¦Q = cmΔT; Q_melt = λm; Q_vap = Lm
+444¦Вода при 1 атм. Начало — лёд при −50°C; c_льда=2100, c_воды=4200, c_пара=2000 Дж/(кг·К); λ=334 кДж/кг; L=2256 кДж/кг.¦Water at 1 atm. Start: ice at −50°C; c_ice=2100, c_water=4200, c_steam=2000 J/(kg·K); λ=334 kJ/kg; L=2256 kJ/kg.
+445¦плавление¦melting
+446¦кипение¦boiling
+447¦пар¦steam
+448¦Всего передано теплоты¦Total heat supplied
+449¦Температура¦Temperature
+451¦Доля, сменившая фазу (при 0/100°C)¦Fraction that changed phase (at 0/100°C)
+453¦Три отдельных идеальных случая: 1 — теплопроводность, 2 — конвекция, 3 — излучение. T₀=293,15 К, λ=0,5 Вт/(м·К), d=0,1 м, h=10 Вт/(м²·К), ε=0,9.¦Three separate ideal cases: 1 conduction, 2 convection, 3 radiation. T₀=293.15 K, λ=0.5 W/(m·K), d=0.1 m, h=10 W/(m²·K), ε=0.9.
+454¦Теплопроводность¦Conduction
+455¦Конвекция¦Convection
+456¦Излучение¦Radiation
+458¦В режиме двигателя 0 ≤ Q₂ < Q₁. Отрицательная работа означает, что нужна внешняя работа.¦In engine mode 0 ≤ Q₂ < Q₁. Negative work means that external work is required.
+459¦Работа за цикл¦Work per cycle
+460¦КПД¦Efficiency
+461¦Q₂ > Q₁: это не режим теплового двигателя, нужна внешняя работа.¦Q₂ > Q₁: this is not a heat engine, external work is needed.
+464¦1 моль одноатомного идеального газа, γ=5/3. Две изотермы и две адиабаты. V₁=1 л, V₂=2 л.¦1 mol of monatomic ideal gas, γ=5/3. Two isotherms and two adiabats. V₁=1 L, V₂=2 L.
+465¦Идеальный максимальный КПД¦Ideal maximum efficiency
+466¦Теплота от нагревателя¦Heat from the hot reservoir
+467¦Температура нагревателя должна быть выше температуры холодильника.¦The hot reservoir must be hotter than the cold one.
+469¦Теплота Q переходит от горячего резервуара с температурой T+100 К к холодному с температурой T.¦Heat Q passes from a hot reservoir at T+100 K to a cold reservoir at T.
+470¦ΔS холодного резервуара¦Cold reservoir ΔS
+471¦ΔS горячего резервуара¦Hot reservoir ΔS
+472¦Общий рост энтропии¦Total entropy increase
+475¦Приближение Магнуса, T в °C; p₀ — давление насыщенного пара над водой. При φ=0 точка росы не конечна.¦Magnus approximation, T in °C; p₀ is the saturated vapour pressure over water. At φ=0 the dew point is not finite.
+476¦Давление насыщенного пара¦Saturated vapour pressure
+477¦Парциальное давление пара¦Partial vapour pressure
+478¦Точка росы¦Dew point
+480¦Два точечных заряда в вакууме. Положительная F — отталкивание, отрицательная — притяжение.¦Two point charges in vacuum. Positive F is repulsion, negative F is attraction.
+481¦Сила Кулона¦Coulomb force
+482¦Второй заряд¦Second charge
+484¦Диполь из +q и −q. Значение дано в середине диполя: E=8kq/d². Линии нормированы.¦A dipole of +q and −q. The value is given at its midpoint: E=8kq/d². The lines are normalised.
+485¦Поле в центре¦Field at the centre
+486¦Дипольный момент¦Dipole moment
+488¦Однородное поле между параллельными пластинами. Краевых эффектов нет; пробный заряд +1 нКл.¦Uniform field between parallel plates. No edge effects; the test charge is +1 nC.
+489¦Работа для заряда 1 нКл¦Work on a 1 nC charge
+491¦Идеальный полностью заряженный конденсатор; C вводится в микрофарадах.¦Ideal fully charged capacitor; C is entered in microfarads.
+492¦Заряд на пластине¦Charge on a plate
+493¦Электрическая энергия¦Electric energy
+495¦Постоянный ток. Метки показывают условное направление тока от плюса.¦Direct current. The markers show the conventional direction of positive current.
+496¦Сила тока¦Current
+497¦Электронов в секунду¦Electrons per second
+498¦Идеальный резистор; температура и внутреннее сопротивление источника не учитываются.¦Ideal resistor; temperature and the source's internal resistance are ignored.
+500¦Последовательно: R = R₁+R₂; параллельно: R = R₁R₂/(R₁+R₂)¦Series: R = R₁+R₂; parallel: R = R₁R₂/(R₁+R₂)
+501¦Идеальный источник 12 В. Две цепи сравниваются одновременно.¦Ideal 12 V source. Two circuits are compared at once.
+502¦Последовательное сопротивление¦Series resistance
+503¦Параллельное сопротивление¦Parallel resistance
+504¦Последовательный ток¦Series current
+505¦Общий параллельный ток¦Total parallel current
+507¦Постоянные ток и напряжение; электрическая энергия превращается в тепло или работу.¦Constant current and voltage; electric energy turns into heat or work.
+508¦Израсходованная энергия¦Energy used
+510¦Бесконечно длинный прямой провод в вакууме. Направление B — по правилу правой руки.¦Infinitely long straight wire in vacuum. The direction of B follows the right-hand rule.
+511¦Магнитная индукция¦Magnetic field B
+514¦Однородное поле, l=1 м, B=0,1 Тл; угол между проводом и полем.¦Uniform field, l=1 m, B=0.1 T; the angle is between the wire and the field.
+515¦Сила Ампера¦Ampère force
+518¦Электрон, v ⟂ B. Электрического поля нет. Классическая модель (v ≤ 0,067c). Время в нс.¦Electron, v ⟂ B. No electric field. Classical model (v ≤ 0.067c). Time in ns.
+519¦Модуль силы Лоренца¦Lorentz force (magnitude)
+520¦Циклотронный период¦Cyclotron period
+523¦Стержень длиной 1 м, R=10 Ом; однородное поле. По правилу Ленца ток противодействует изменению потока.¦A 1 m rod, R=10 Ω; uniform field. By Lenz's law the current opposes the change in flux.
+524¦ЭДС индукции¦Induced EMF
+525¦Индукционный ток¦Induced current
+526¦Магнитный поток¦Magnetic flux

@@ -1,0 +1,1040 @@
+0|use strict
+1|drive
+2|Tezlik butun yo‘l davomida o‘zgarmas; jism moddiy nuqta.
+3|Bosib o‘tilgan masofa
+4|Yakuniy masofa
+5|Tezlanish
+6|O‘zgarmas tezlanish, 8 s kuzatuv. Manfiy tezlanishda jism to‘xtab, orqaga qaytishi mumkin.
+7|Tezlik
+8|Ko‘chish
+9|8 s dagi ko‘chish
+10|rotor
+11|Qattiq disk, o‘zgarmas burchak tezlik.
+12|Chiziqli tezlik
+13|Burilish burchagi
+14|rad
+15|Aylanish davri
+16|Aylanish chastotasi
+17|ayl/min
+18|O‘zgarmas burchak tezlanishi, radius 1 m.
+19|Burchak tezligi
+20|rad/s
+21|Tangensial tezlanish
+22|Normal tezlanish
+23|projectile
+24|x = v₀cosθ·t; y = v₀sinθ·t − gt²/2
+25|Havo qarshiligi yo‘q, g=9,8 m/s², otish va tushish bir xil balandlikda.
+26|Uchish masofasi
+27|Maksimal balandlik
+28|Uchish vaqti
+29|Hozirgi balandlik
+30|relative
+31|Tezliklar yorug‘lik tezligidan juda kichik (Galiley qo‘shish qoidasi). Parallel yo‘llar.
+32|A ning B ga nisbatan tezligi
+33|Oralaridagi masofa
+34|velocity3
+35|Fazoviy (3D) vektor. z o‘qi bo‘yicha komponent qo‘shimcha parametr sifatida berilgan; vz=0 da tekislikdagi formula.
+36|Tezlik moduli
+37|Ko‘chish moduli
+38|Ko‘tarilish burchagi
+39|vz komponent
+40|track
+41|Aylana bo‘ylab tekis harakat: tangensial tezlanish nolga teng.
+42|g ga nisbatan
+43|slide
+44|ΣF = 0 ⇒ v = const
+45|μ=0 — natijaviy kuch nol, tezlik saqlanadi. μ>0 — ishqalanish jismni to‘xtatadi.
+46|puck
+47|normal
+48|weight
+49|friction
+50|Natijaviy kuch
+51|Boshlang‘ich tezlik v0
+52|Silliq gorizontal sirt, jism tinch holatdan boshlaydi, 5 s kuzatuv.
+53|crate
+54|force
+55|push
+56|Muz ustida ikki konkichi 1 s davomida bir-birini 40 N kuch bilan itaradi, so‘ng inersiya bilan sirpanadi.
+57|Birinchi tezlanish
+58|Ikkinchi tezlanish
+59|Birinchi tezlik
+60|Ikkinchi tezlik
+61|f_s ≤ μ_s·N; f_max = μ_s·mg
+62|Tortish kuchi noldan 1,3·fs,max gacha tekis oshiriladi. Chegaradan so‘ng μk = 0,8μs deb olingan.
+63|SIRPANMOQDA
+64|TINCH TURIBDI
+65|Maksimal statik ishqalanish
+66|Tortish kuchi
+67|Ishqalanish kuchi
+68|Gorizontal sirt, faqat kinetik ishqalanish. Massa 1000 kg (tormoz yo‘li massaga bog‘liq emas).
+69|To‘xtash masofasi
+70|To‘xtash vaqti
+71|springH
+72|Chiziqli elastiklik chegarasi; prujina massasiz. Jism qo‘l bilan ushlab turilgan.
+73|Elastik kuch
+74|Elastik energiya
+75|lift
+76|Lift o‘zgarmas a bilan harakatlanadi (musbat — yuqoriga). a = −9,8 da vaznsizlik.
+77|Vazn (tayanch reaksiyasi)
+78|Og‘irlik kuchi
+79|Tarozi ko‘rsatkichi
+80|forceTable
+81|F₃ = √(F₁²+F₂²+2F₁F₂cosα)
+82|Kuch stoli: F₁ va F₂ kuchlarni uchinchi kuch muvozanatlaydi. Bloklar ideal.
+83|Muvozanatlovchi kuch F₃
+84|Ikkinchi kuch F2
+85|W = Fs·cosθ
+86|Yo‘l 10 m, o‘zgarmas kuch; jism 10 m ni 5 s da tekis bosib o‘tadi (qarshilik muvozanatlaydi).
+87|sled
+88|Bajarilgan ish
+89|10 m dagi to‘liq ish
+90|Samarali kuch
+91|Ilgarilanma harakat, v ≪ c.
+92|car
+93|Kinetik energiya
+94|Impuls
+95|crane
+96|Eₚ = mgh
+97|Bir jinsli maydon, nol sath — yer. Kran yukni h balandlikka 5 s da ko‘taradi.
+98|Potensial energiya (h da)
+99|Hozirgi energiya
+100|Deformatsiyalangan prujina 1 kg jismni qo‘yib yuboradi; ishqalanish yo‘q.
+101|Zaxiralangan energiya
+102|Maksimal tezlik
+103|Hozirgi elastik energiya
+104|freefall
+105|mgh + mv²/2 = const
+106|Erkin tushish, havo qarshiligi yo‘q; g=9,8 m/s².
+107|To‘liq energiya
+108|Potensial energiya
+109|O‘zgarmas tezlikda tortish kuchi qarshilik kuchiga teng.
+110|Quvvat
+111|Ot kuchida
+112|Impuls — vektor: yo‘nalishi tezlik yo‘nalishi bilan bir xil.
+113|ball
+114|momentum
+115|impulse
+116|O‘zgarmas kuch Δt davomida tinch turgan jismga ta’sir qiladi. Vaqt sekinlashtirib/tezlashtirib ko‘rsatiladi.
+117|Kuch impulsi
+118|Yakuniy tezlik
+119|Hozirgi impuls
+120|mass
+121|Jism massasi
+122|carts
+123|Ikki arava orasidagi siqilgan prujina qo‘yib yuboriladi. Boshida tinch, tashqi kuch yo‘q.
+124|Jami impuls
+125|Prujina energiyasi
+126|e = 1; Σp va ΣEₖ saqlanadi
+127|Markaziy elastik to‘qnashish; ikkinchi jism boshida tinch.
+128|Birinchi jism (keyin)
+129|Ikkinchi jism (keyin)
+130|Ikkinchi massa m2
+131|Mutlaq noelastik to‘qnashish: jismlar yopishib qoladi.
+132|Umumiy tezlik
+133|Yo‘qolgan energiya
+134|v₁ ≤ v₂: birinchi jism ikkinchisiga yetib bormaydi, to‘qnashish yuz bermaydi.
+135|Ikkinchi tezlik v2
+136|bounce
+137|Vertikal sakrash; havo qarshiligi yo‘q, zarba oniy.
+138|Birinchi sakrash balandligi
+139|Zarbada qolgan energiya
+140|Zarbalar soni
+141|billiard
+142|v₁′ = v₁sinθ; v₂′ = v₁cosθ
+143|Massalari teng silliq sharlar, elastik zarba. θ — markazlar chizig‘i va v₁ orasidagi burchak.
+144|Birinchi shar (keyin)
+145|Ikkinchi shar (keyin)
+146|Tarqalish burchaklari yig‘indisi
+147|whirl
+148|Gorizontal aylana, og‘irlik kuchi hisobga olinmaydi. Ip taranglik kuchi markazga yo‘nalgan.
+149|Markazga intiluvchi kuch
+150|Davr
+151|centrifuge
+152|Aylanayotgan (noinersial) sanoq sistemasi. Sinov massasi 1 kg.
+153|Markazdan qochuvchi kuch
+154|Nisbiy yuklanish
+155|rollRace
+156|I = Σmᵢrᵢ²; a = g·sinθ/(1+I/mr²)
+157|Halqa, disk va shar bir xil m va r bilan. 15° qiyalikda sirpanmasdan dumalaydi, yo‘l 5 m.
+158|Halqa: mr²
+159|Disk: mr²/2
+160|Shar: 2mr²/5
+161|flywheel
+162|Qo‘zg‘almas o‘q atrofida aylanayotgan maxovik, ishqalanish yo‘q.
+163|Aylanma kinetik energiya
+164|Impuls momenti
+165|L vektori aylanish o‘qi bo‘ylab, o‘ng parma qoidasiga ko‘ra yo‘nalgan.
+166|skater
+167|Tashqi kuch momenti yo‘q. Konkichi 2–4 s oralig‘ida qo‘llari holatini o‘zgartiradi.
+168|Yakuniy burchak tezlik
+169|Hozirgi burchak tezlik
+170|Energiya o‘zgarishi
+171|omega1
+172|Boshlang‘ich ω1
+173|gyro
+174|Tez aylanuvchi giroskop, Ω ≪ ω. Rotor inersiya momenti qo‘shimcha parametr.
+175|Pretsessiya burchak tezligi
+176|Pretsessiya davri
+177|Ω va ω yaqin: tez giroskop yaqinlashuvi bu yerda aniq emas.
+178|Rotor inersiya momenti
+179|pendulum
+180|Kichik burchaklar yaqinlashuvi: davr amplitudaga bog‘liq emas deb olinadi. So‘nish yo‘q.
+181|Tebranish davri
+182|Chastota
+183|Og‘ish burchagi
+184|Og‘dirish burchagi
+185|physicalPendulum
+186|T = 2π√(I/mgd)
+187|Kichik burchaklar yaqinlashuvi. Shteyner teoremasiga ko‘ra I ≥ md² bo‘lishi shart.
+188|Keltirilgan uzunlik
+189|I < md²: bunday qattiq jism mavjud emas (Shteyner teoremasi).
+190|Ishqalanish yo‘q. Davr amplitudaga bog‘liq emas.
+191|Amplituda A
+192|springV
+193|Muvozanat holati atrofida tebranish, amplituda 0,5·x₀.
+194|Statik cho‘zilish
+195|x = A₀e^(−γt)cos(ωt+φ); ω = √(ω₀²−γ²)
+196|Qovushqoq muhitdagi yuk; γ ≥ ω₀ da tebranish bo‘lmaydi.
+197|Nisbiy ko‘chish x/A₀
+198|So‘nuvchi chastota
+199|Amplituda o‘ramasi
+200|Barqaror rejim; γ=0,05ω₀ (Q=10). Osma nuqta x₀ amplituda bilan tebranadi.
+201|Kuchayish A/x₀
+202|Faza kechikishi
+203|Chastotalar nisbati
+204|resonance
+205|Tebranuvchi stolda xususiy chastotasi 2–8 rad/s bo‘lgan sterjenlar. ω₀=5 rad/s sterjen ajratilgan.
+206|Kuchayish (ω₀=5)
+207|Rezonans kengligi ω₀/Q
+208|waveSheet
+209|y = A sin(kx − ωt); v = λf
+210|Yassi garmonik to‘lqin, so‘nmaydi, dispersiyasiz muhit.
+211|To‘lqin tezligi
+212|To‘lqin soni k
+213|rad/m
+214|waveTypes
+215|Muhitdagi tezlik o‘zgarmas: v=6 m/s. Yuqorida ko‘ndalang, pastda bo‘ylama to‘lqin.
+216|To‘lqin uzunligi
+217|Zarraning maks. tezligi
+218|ripples
+219|δ = mλ — kuchayish; δ = (m+½)λ — susayish
+220|Ikki kogerent nuqtaviy manba, orasi 6 m, tarqalish tezligi 3 m/s; amplituda masofaga bog‘liq emas deb olingan.
+221|Markaziy chiziqdagi amplituda
+222|Markaziy intensivlik
+223|standing
+224|Ikki uchi mahkamlangan tor, to‘lqin tezligi 100 m/s.
+225|Tugunlar soni
+226|twoBody
+227|Sferik jismlar, r — markazlar orasidagi masofa. Tasvirdagi o‘lchamlar shartli.
+228|Tortishish kuchi
+229|Birinchi jism tezlanishi
+230|Ikkinchi jism tezlanishi
+231|Ikkinchi massa
+232|gravField
+233|Sferik simmetrik sayyora, r — markazdan masofa (sayyoradan tashqarida).
+234|Maydon kuchlanganligi
+235|Yerdagi g ga nisbati
+236|Potensial
+237|potentialWell
+238|U = −GMm/r
+239|Yer (M=5,97×10²⁴ kg) maydoni. Nol sath cheksizlikda; shuning uchun U doim manfiy.
+240|Cheksizlikka chiqarish ishi
+241|Yer sirtidagi energiya
+242|orbit
+243|Aylanma orbita, sayyora massasi sun’iy yo‘ldoshnikidan juda katta. R — markazdan masofa.
+244|Orbital tezlik
+245|min
+246|Markazga intiluvchi tezlanish
+247|escape
+248|Atmosfera va boshqa jismlar hisobga olinmaydi. Raketa aynan v₂ bilan radial uchiriladi.
+249|Ikkinchi kosmik tezlik
+250|Birinchi kosmik tezlik
+251|Hozirgi tezlik
+252|Markazdan masofa
+253|Tezlik yorug‘lik tezligiga yaqin: relyativistik tuzatish kerak.
+254|kepler
+255|e = c/a; r = a(1−e·cosE)
+256|Ikki jism masalasi; Quyosh ellips fokusida, massasi 1 M☉.
+257|ellipse
+258|Perigeliy
+259|Afeliy
+260|Hozirgi masofa
+261|yil
+262|dA/dt = L/(2m) = const
+263|Teng vaqtlarda (T/8) radius-vektor teng yuzalarni chizadi.
+264|areas
+265|Sektor tezligi
+266|a.b.²/yil
+267|Perigeliy/afeliy tezliklari nisbati
+268|kepler3
+269|T² = a³/M (yil, a.b., M☉)
+270|Aylanma orbita. Solishtirish uchun a=1 a.b., M=1 M☉ li Yer orbitasi ko‘rsatilgan.
+271|yil²/a.b.³
+272|geostationary
+273|r = ∛(GMT²/4π²)
+274|Ekvatorial aylanma orbita; davr sayyora aylanish davriga teng, yo‘ldosh bir nuqta ustida turadi.
+275|Orbita radiusi
+276|Sirtdan balandlik (R=6371 km)
+277|Yer zichligidagi sayyora uchun bu orbita sirt ostida qoladi — bunday yo‘ldosh mumkin emas.
+278|soat
+279|tidal
+280|Oyning (M=7,35×10²² kg) Yerga suv ko‘tarilish ta’siri. Bo‘rtiqlik tasvirda juda kattalashtirilgan.
+281|Suv ko‘tarilish tezlanishi
+282|1 kg ga farq kuchi
+283|Oyning o‘rtacha tortishi
+284|Δr r ga nisbatan kichik emas: chiziqli yaqinlashuv aniq emas.
+285|hang
+286|P = 2F₁cos(α/2)
+287|Yuk ikki bir xil taranglikdagi (F₁) simmetrik arqonda osilgan; α — arqonlar orasidagi burchak.
+288|Muvozanatdagi yuk og‘irligi
+289|Yuk massasi
+290|Gorizontal tashkil etuvchi
+291|beam
+292|Vaznsiz 2 m li to‘sin; tayanch muvozanat nuqtasiga qo‘yilgan.
+293|d₁ masofa
+294|d₂ masofa
+295|Tayanch reaksiyasi
+296|wrench
+297|M = rF·sinθ
+298|Moment aylanish o‘qi bo‘ylab yo‘nalgan; θ — dasta va kuch orasidagi burchak.
+299|Kuch momenti
+300|Moment qo‘li (kuch yelkasi)
+301|Dasta uzunligi r
+302|To‘sin vaznsiz, ikkinchi yelka qo‘shimcha parametr. F₂ muvozanat uchun hisoblanadi.
+303|Muvozanat kuchi F₂
+304|Moment
+305|Masofa d2
+306|MA = d_kuch/d_yuk
+307|Birinchi tur richag (tayanch o‘rtada). Yuk 100 N, ishqalanish yo‘q.
+308|Mexanik foyda
+309|Kerakli kuch
+310|Yo‘ldagi yutqazish
+311|massCenter
+312|Vaznsiz 2 m li sterjen uchlaridagi nuqtaviy massalar; x birinchi massadan o‘lchanadi.
+313|Og‘irlik markazi (x)
+314|Ikkinchi massagacha
+315|Umumiy massa
+316|tipping
+317|tanθ_kr = d/h
+318|Bir jinsli to‘g‘ri burchakli jism chekkasi atrofida og‘adi. Og‘irlik markazi tayanch chizig‘idan chiqsa — ag‘dariladi.
+319|Kritik burchak
+320|Zaxira burchak
+321|Og‘ish burchagi kritik qiymatdan oshdi: jism ag‘dariladi.
+322|tilt
+323|Hozirgi og‘ish
+324|pulleys
+325|F = mg/n; s_arqon = n·h
+326|Ideal bloklar: ishqalanish va blok og‘irligi yo‘q. Yuk 1 m ko‘tariladi.
+327|Yuk og‘irligi
+328|Tortilgan arqon
+329|incline
+330|F∥ = mg·sinθ; N = mg·cosθ
+331|Silliq qiyalik, yo‘l 4 m, jism tinch holatdan sirpanadi.
+332|Qiyalik bo‘ylab kuch
+333|Normal reaksiya
+334|screw
+335|Ideal (ishqalanishsiz) vint domkrat, dastaga 50 N kuch qo‘yilgan.
+336|Ko‘tarila oladigan yuk
+337|Ko‘tarilish
+338|havo
+339|penoplast
+340|po‘kak
+341|qarag‘ay yog‘ochi
+342|eman yog‘ochi
+343|muz
+344|suv
+345|g‘isht
+346|alyuminiy
+347|titan
+348|po‘lat
+349|mis
+350|qo‘rg‘oshin
+351|simob
+352|oltin
+353|osmiy
+354|density
+355|Bir jinsli kub; yonida xuddi shu massadagi suv kubi.
+356|Zichlik
+357|Solishtirma og‘irlik
+358|Nisbiy zichlik (suvga)
+359|Yerdagi eng zich modda — osmiy, 22 590 kg/m³. Bundan katta zichlik oddiy moddalarda uchramaydi.
+360|pressure
+361|Siqilmaydigan tinch suyuqlik; ortiqcha (gidrostatik) bosim, atmosfera bosimi alohida.
+362|Gidrostatik bosim
+363|To‘liq bosim
+364|1 dm² ga kuch
+365|hydraulic
+366|Ideal gidravlik press, porshenlar bir balandlikda. A₁ = 10 cm².
+367|Katta porshen kuchi
+368|Suyuqlik bosimi
+369|Yo‘llar nisbati
+370|uTube
+371|Aralashmaydigan suyuqliklar, ikkala tomon atmosferaga ochiq. h₁ = 0,5 m — chegara sathidan yuqorida.
+372|Ikkinchi ustun balandligi
+373|Sathlar farqi h₁ − h₂
+374|Chegaradagi bosim
+375|buoyancy
+376|Jism to‘liq botgan, V — botgan hajm, jism zichligi qo‘shimcha parametr.
+377|Arximed kuchi
+378|Natijaviy kuch (yuqoriga +)
+379|body
+380|Jism zichligi
+381|V_bot/V = ρ_j/ρ_s
+382|Bir jinsli jism, hajmi 0,05 m³, sirt tarangligi hisobga olinmaydi.
+383|float
+384|Botgan ulush
+385|paradox
+386|Uch xil shakldagi idish: tub yuzasi va suv balandligi bir xil, suv miqdori har xil.
+387|Tubdagi bosim
+388|Tubga bosim kuchi
+389|To‘g‘ri idishdagi suv og‘irligi
+390|venturi
+391|Gorizontal quvur, ideal suyuqlik, P₁=300 kPa, toraygan joyda yuza 1,5 marta kichik.
+392|Dinamik bosim ρv²/2
+393|Toraygan joy tezligi
+394|Toraygan joy bosimi
+395|Bosim to‘yingan bug‘ bosimidan past: haqiqatda kavitatsiya boshlanadi, model ishlamaydi.
+396|Suv, ρ=1000 kg/m³, ideal oqim; P₁=300 kPa.
+397|Tor joydagi tezlik
+398|Bosimlar farqi
+399|Tor joydagi bosim
+400|Bosim to‘yingan bug‘ bosimidan past: kavitatsiya, ideal model ishlamaydi.
+401|torricelli
+402|Ideal suyuqlik, kichik teshik, sath o‘zgarmaydi. Teshik yerdan H=1 m balandda.
+403|Oqib chiqish tezligi
+404|Hajmiy sarf
+405|Oqim tushish masofasi
+406|stokes
+407|Po‘lat shar (7800 kg/m³) glitserin zichligidagi (1260 kg/m³) suyuqlikda chegaraviy tezlik bilan cho‘kadi. Faqat Re < 1 da to‘g‘ri.
+408|Chegaraviy tezlik
+409|Qarshilik kuchi
+410|Reynolds soni
+411|Re > 1: Stoks qonuni bu yerda qo‘llanmaydi, haqiqiy tezlik ancha kichik bo‘ladi.
+412|pipeFlow
+413|Suv, 20°C: ρ=1000 kg/m³, η=0,001 Pa·s. Re<2300 — laminar, Re>4000 — turbulent.
+414|LAMINAR
+415|O‘TISH REJIMI
+416|TURBULENT
+417|Laminar chegarasi tezligi
+418|thermal
+419|Bir atomli ideal gaz, hajm o‘zgarmas. T₀ = 273,15 K. Issiqlik va temperatura turli kattaliklar.
+420|Selsiy temperaturasi
+421|Berilgan issiqlik
+422|Ichki energiya
+423|gas
+424|1 mol ideal gaz. Zarralar tasviri sifatli; devor va zarra to‘qnashuvlari statistik bosimga aylantirilmaydi.
+425|Bosim
+426|isoprocess
+427|Izotermik: pV = const; izobarik: V/T = const; izoxorik: p/T = const
+428|1 mol gaz. V₀=20 l, T₀=300 K; uch jarayon yonma-yon solishtiriladi.
+429|Izotermik bosim (T₀=300 K)
+430|Izoxorik bosim (V₀=20 l)
+431|Izobarik hajm
+432|p = nkT; ⟨Eₖ⟩ = 3kT/2
+433|Azot molekulasi massasi 4,65×10⁻²⁶ kg. Molekulalar ko‘rinishi sifat modeli.
+434|O‘rtacha kinetik energiya
+435|O‘rtacha kvadratik tezlik
+436|Bir atomli ideal gaz; faqat ilgarilanma erkinlik darajalari hisoblanadi.
+437|Gazning issiqlik sig‘imi (V = const)
+438|firstLaw
+439|O‘zgarmas tashqi bosim p=100 kPa. Gaz bajargan ish musbat; siqishda manfiy.
+440|Gaz bajargan ish
+441|Ichki energiya o‘zgarishi
+442|phase
+443|Q = cmΔT; Q_erish = λm; Q_bug‘ = Lm
+444|Suv 1 atm da. Boshlanish −50°C muz; c_muz=2100, c_suv=4200, c_bug‘=2000 J/(kg·K); λ=334 kJ/kg; L=2256 kJ/kg.
+445|erish
+446|qaynash
+447|bug‘
+448|Jami berilgan issiqlik
+449|Temperatura
+450|fraction
+451|Faza almashgan ulush (0/100°C da)
+452|heatTransfer
+453|Uchta alohida ideal holat: 1 — o‘tkazuvchanlik, 2 — konveksiya, 3 — nurlanish. T₀=293,15 K, λ=0,5 W/(m·K), d=0,1 m, h=10 W/(m²·K), ε=0,9.
+454|O‘tkazuvchanlik
+455|Konveksiya
+456|Nurlanish
+457|engine
+458|Dvigatel rejimida 0 ≤ Q₂ < Q₁. Manfiy ish tashqi ish talab etilishini bildiradi.
+459|Sikl ishi
+460|FIK
+461|Q₂ > Q₁: bu issiqlik dvigateli rejimi emas, tashqi ish kerak.
+462|carnot
+463|η_max = 1 − T₂/T₁; T₁V₂^(γ−1) = T₂V₃^(γ−1)
+464|1 mol bir atomli ideal gaz, γ=5/3. Ikki izoterma va ikki adiabata. V₁=1 l, V₂=2 l.
+465|Ideal maksimal FIK
+466|Isitgichdan issiqlik
+467|Isitgich temperaturasi sovutgichnikidan yuqori bo‘lishi kerak.
+468|entropy
+469|Q issiqlik T+100 K temperaturali issiq rezervuardan T temperaturali sovuq rezervuarga o‘tadi.
+470|Sovuq rezervuar ΔS
+471|Issiq rezervuar ΔS
+472|Jami entropiya o‘sishi
+473|humidity
+474|φ = p/p₀; p₀ ≈ 610,94·exp(17,625T/(T+243,04))
+475|Magnus yaqinlashuvi, T — °C da; p₀ — suv ustidagi to‘yingan bug‘ bosimi. φ=0 da shudring nuqtasi chekli emas.
+476|To‘yingan bug‘ bosimi
+477|Bug‘ parsial bosimi
+478|Shudring nuqtasi
+479|charge
+480|Ikki nuqtaviy zaryad, vakuum. Musbat F — itarilish; manfiy F — tortishish.
+481|Kulon kuchi
+482|Ikkinchi zaryad
+483|dipole
+484|+q va −q dan iborat dipol. Son qiymati dipol o‘rtasida: E=8kq/d². Chiziqlar normallangan.
+485|Markazdagi maydon
+486|Dipol momenti
+487|plates
+488|Parallel plastinalar orasidagi bir jinsli maydon. Chekka effektlar yo‘q; sinov zaryadi +1 nC.
+489|1 nC zaryad ishi
+490|capacitor
+491|Ideal to‘liq zaryadlangan kondensator; C mikrofaradda kiritiladi.
+492|Plastinadagi zaryad
+493|Elektr energiyasi
+494|circuit
+495|O‘zgarmas tok. Belgilar an’anaviy musbat tok yo‘nalishini ko‘rsatadi.
+496|Tok kuchi
+497|Har sekunddagi elektronlar
+498|Ideal rezistor; temperatura va manbaning ichki qarshiligi e’tiborga olinmaydi.
+499|network
+500|Ketma-ket: R = R₁+R₂; parallel: R = R₁R₂/(R₁+R₂)
+501|12 V ideal manba. Ikki zanjir bir vaqtda taqqoslanadi.
+502|Ketma-ket qarshilik
+503|Parallel qarshilik
+504|Ketma-ket tok
+505|Parallel jami tok
+506|P = UI; A = UIt
+507|O‘zgarmas tok va kuchlanish; elektr energiyasi issiqlik/ishga aylanadi.
+508|Sarflangan energiya
+509|wire
+510|Cheksiz uzun to‘g‘ri sim, vakuum. B yo‘nalishi o‘ng qo‘l qoidasi bilan.
+511|Magnit induksiya
+512|ampere
+513|F = BIl sinα
+514|Bir jinsli maydon, l=1 m, B=0,1 T; burchak sim va maydon orasida.
+515|Amper kuchi
+516|lorentz
+517|F = qvB; r = mv/(qB); T = 2πm/(qB)
+518|Elektron, v ⟂ B. Elektr maydon yo‘q. Klassik model (v ≤ 0,067c). Vaqt ns bilan.
+519|Lorens kuchi moduli
+520|Siklotron davri
+521|induction
+522|ε = Blv; Φ = Blx; I = ε/R
+523|Uzunligi 1 m sterjen, R=10 Ω; bir jinsli maydon. Lens qoidasiga ko‘ra tok oqim o‘zgarishiga qarshilik qiladi.
+524|Induksiya EYK
+525|Induksion tok
+526|Magnit oqim
+527|lightPaths
+528|Yuqorida vakuum, pastda n ko‘rsatkichli bir jinsli muhit; ikki impuls bir vaqtda yuboriladi. α — nurlar yo‘nalishi.
+529|Muhitdagi tezlik
+530|3 m yo‘l uchun vaqt
+531|Vakuumga nisbatan kechikish
+532|mirror
+533|Yassi ideal ko‘zgu, geometrik optika. Qaytish burchagi muhit n iga bog‘liq emas.
+534|Qaytish burchagi
+535|Nurlar orasidagi burchak
+536|Yorug‘lik tezligi
+537|refraction
+538|n₁sinα = n₂sinβ
+539|Yorug‘lik havodan (n₁=1) n₂ muhitga o‘tadi. Qaytgan ulush — Frenel, qutblanmagan nur.
+540|Sinish burchagi
+541|Qaytgan ulush
+542|sinα₀ = 1/n
+543|Nur n muhitdan havoga (n₂=1) chiqmoqchi. α > α₀ da to‘liq ichki qaytish.
+544|Chegaraviy burchak α₀
+545|lens
+546|Yupqa simmetrik qavariq linza, R=20 cm. Parallel nurlar α burchak ostida tushadi.
+547|Fokus masofasi
+548|Optik kuch
+549|dptr
+550|Tasvir siljishi F·tanα
+551|α > 20°: paraksial yaqinlashuv aniq emas, haqiqiy linzada kuchli aberratsiya bo‘ladi.
+552|lensImage
+553|Yupqa yig‘uvchi linza, paraksial nurlar. f < 0 — mavhum tasvir.
+554|Tasvir masofasi f
+555|Kattalashtirish
+556|prism
+557|n(λ) = A + B/λ² (Koshi); δ = α₁+α₂−60°
+558|Teng tomonli (60°) prizma; n — 589 nm uchun, B=0,0042 μm². Dispersiya tasvirda 4 marta kuchaytirilgan.
+559|Og‘ish (qizil 700 nm)
+560|Og‘ish (binafsha 400 nm)
+561|Ikkinchi yoqda to‘liq ichki qaytish: nur prizmadan bu tomondan chiqmaydi. Tushish burchagini oshiring.
+562|doubleSlit
+563|Yung tajribasi: L=1 m, juda tor tirqishlar, monoxromatik kogerent nur. Ekrandagi yo‘laklar masshtabi moslashadi.
+564|Yo‘laklar oralig‘i
+565|Birinchi maksimum burchagi
+566|1 cm dagi yo‘laklar
+567|grating
+568|d·sinφ = mλ
+569|Nur panjaraga tik tushadi; davr d = 1/N.
+570|Panjara davri
+571|1-tartib burchagi
+572|Eng yuqori tartib
+573|polarizer
+574|I = I₀cos²φ
+575|Malyus qonuni: I₀ — birinchi polyarizatordan chiqqan chiziqli qutblangan nur, ideal analizator.
+576|O‘tgan intensivlik
+577|O‘tgan ulush
+578|photons
+579|Monoxromatik manba, N — sekundiga chiqqan fotonlar.
+580|Foton energiyasi
+581|Foton impulsi
+582|Nurlanish quvvati
+583|photoeffect
+584|Bitta foton — bitta elektron. Eₖ — maksimal kinetik energiya, norelyativistik.
+585|Elektron kinetik energiyasi
+586|Qizil chegara
+587|To‘xtatuvchi kuchlanish
+588|bohr
+589|Vodorodsimon ion (bitta elektron), Bor modeli. Orbitalar masshtabi shartli.
+590|Sath energiyasi
+591|Elektron tezligi
+592|Vodorod atomi, elektron n sathdan m sathga o‘tib foton chiqaradi.
+593|Seriya raqami m
+594|Nurlanish uchun yuqori sath n quyi sath m dan katta bo‘lishi kerak.
+595|matterWave
+596|Norelyativistik formula. v=0,1c da xato 0,5% atrofida.
+597|De-Broyl to‘lqin uzunligi
+598|nucleus
+599|Nuklonlar joylashuvi shartli; bog‘lanish energiyasi — Veyszekker yarim empirik formulasi (yengil yadrolarda taxminiy).
+600|Massa soni A
+601|Yadro radiusi
+602|Taxminiy bog‘lanish energiyasi
+603|MeV
+604|Bu Z va N nisbati barqarorlik yo‘lagidan uzoq: bunday yadro mavjud bo‘lmasligi yoki tez yemirilishi mumkin.
+605|E = Δm·c²; 1 a.m.b. = 931,494 MeV
+606|Δm mustaqil parametr sifatida beriladi. Nuklonlar yig‘ilganda Δm energiya bo‘lib ajraladi.
+607|Bog‘lanish energiyasi
+608|Bir nuklonga
+609|Joulda
+610|Bir nuklonga 8,8 MeV dan katta: tabiatda bunday yadro yo‘q (maksimum Fe/Ni atrofida).
+611|decay
+612|Statistik qonun, N juda katta. Tasvirda 216 yadro namunasi.
+613|Boshlang‘ich aktivlik
+614|Hozirgi aktivlik
+615|Yarim yemirilish davri
+616|sut
+617|Qolgan yadrolar
+618|T=5730 yil — uglerod-14. Animatsiya tanlangan t vaqtgacha boradi.
+619|Hozir qolgan ulush
+620|t vaqtdan keyin qoladi
+621|Yarim davrlar soni
+622|chain
+623|N_g = N₀k^g; Q ≈ 200 MeV/bo‘linish
+624|U-235 bo‘linishi, g — neytron avlodi (0–6). k<1 so‘nadi, k=1 barqaror, k>1 ortadi.
+625|Joriy avloddagi bo‘linishlar
+626|Jami ajralgan energiya
+627|Ortiqcha ko‘payish k − 1
+628|avlod
+629|dropTube
+630|Jism tinch holatdan, vakuumda tushadi. g butun yo‘lda o‘zgarmas.
+631|Tushish vaqti
+632|Urilish tezligi
+633|Bosib o‘tilgan yo‘l
+634|throwUp
+635|Havo qarshiligi yo‘q, g = 9,8 m/s². Musbat yo‘nalish — yuqoriga.
+636|Ko‘tarilish vaqti
+637|ferris
+638|Tezlik moduli o‘zgarmas. Kabinalar bir xil davr bilan aylanadi.
+639|Burchak tezlik
+640|motionGraphs
+641|Tezlanish o‘zgarmas, x₀ = 0, kuzatish 6 s.
+642|Koordinata
+643|To‘xtash payti
+644|6 s dagi ko‘chish
+645|coriolis
+646|Platforma radiusi 2 m, u soat miliga teskari aylanadi. Shar markazdan ishqalanishsiz, o‘zgarmas v bilan ketadi.
+647|Koriolis tezlanishi
+648|Chetga yetish vaqti
+649|Chetdagi og‘ish yoyi
+650|Hozirgi og‘ish burchagi
+651|skydive
+652|C = 1, havo zichligi 1,2 kg/m³ (yer yaqinida). Jism tinch holatdan tik tushadi.
+653|Havo qarshiligi
+654|liftRide
+655|Lift 2 s tezlanadi, 3 s tekis ko‘tariladi, 2 s tormozlanadi. Tezlanish moduli ikkala holda bir xil.
+656|TEZLANADI
+657|TEKIS HARAKAT
+658|VAZNSIZLIK
+659|TORMOZLANADI
+660|TO‘XTADI
+661|Hozirgi vazn
+662|Qo‘zg‘alishdagi vazn
+663|Tormozlashdagi vazn
+664|atwood
+665|Ip cho‘zilmaydi va vaznsiz, blok yengil va ishqalanishsiz. Yo‘l 1 m. Musbat a — ikkinchi yuk pastga.
+666|Ip tarangligi
+667|bankedTurn
+668|v_max = √(gr(μ + tgθ)/(1 − μ·tgθ))
+669|Avtomobil moddiy nuqta, ag‘darilish hisobga olinmaydi. θ — yo‘lning markazga qiyaligi.
+670|Markazga intilma tezlanish
+671|Kerakli ishqalanish koeffitsiyenti
+672|Ishqalanish kerak bo‘lmaydigan tezlik
+673|Ishqalanish yetmaydi: avtomobil burilishning tashqi tomoniga sirpanadi.
+674|Tezlik bunday qiyalik uchun juda kichik: avtomobil ichkariga sirpanadi.
+675|Ishqalanish koeffitsiyenti μ
+676|bank
+677|Yo‘l qiyaligi θ
+678|rocket
+679|Boshlang‘ich massa 100 t, yoqilg‘i 60 s da tekis yonadi. Tashqi kuchlar (og‘irlik, havo) yo‘q.
+680|Oxirgi tezlik
+681|cradle
+682|nmv = n′mv′; nmv²/2 = n′mv′²/2 ⇒ n′ = n
+683|Beshta bir xil shar (50 g), ip uzunligi 20 sm. Zarba mutlaq elastik va oniy, tebranish garmonik deb ko‘rsatilgan.
+684|Uzatiladigan impuls
+685|Uzatiladigan energiya
+686|Qarshi tomonda ko‘tariladigan sharlar
+687|ballistic
+688|Ip uzunligi 2 m, zarba oniy. O‘qning zarbagacha uchishi sekinlashtirib ko‘rsatiladi.
+689|Zarbadan keyingi tezlik V
+690|Ko‘tarilish balandligi
+691|Eng katta og‘ish burchagi
+692|Issiqlikka aylangan energiya
+693|Bo‘lak massasi M
+694|rollSlide
+695|a = g·sinθ/(1 + β); β = I/(mr²)
+696|Yo‘l 3 m. Birinchi jism sirpanmasdan dumalaydi, ikkinchisi ishqalanishsiz sirpanadi.
+697|Dumalashdagi tezlanish
+698|Pastdagi tezlik
+699|Aylanish energiyasining ulushi
+700|Sirpanmaslik uchun eng kichik μ
+701|maxwellWheel
+702|Massa 0,5 kg, ip uzunligi 1 m, o‘q yengil. Ishqalanish yo‘q, pastda burilish oniy.
+703|Tushish tezlanishi
+704|Pastga tushish vaqti
+705|Pastdagi burchak tezlik
+706|coupled
+707|Mayatniklar massasi 1 kg, og‘ish 10° (kichik burchaklar). Boshida faqat birinchisi og‘dirilgan, so‘nish yo‘q.
+708|Sinfaz tebranish davri
+709|Qarama-qarshi tebranish davri
+710|Energiya to‘liq ko‘chadigan vaqt
+711|Birinchi mayatnik energiyasi
+712|doublePendulum
+713|E = E_k + E_p = const; δ ≈ δ₀·e^(λt)
+714|Ikkala sterjen 1 m va vaznsiz, sharlar 1 kg dan. Ishqalanish yo‘q. Ikkinchi nusxa birinchisidan θ₁ bo‘yicha 0,1° farq bilan boshlaydi. Harakat sonli usulda hisoblanadi.
+715|Ikki nusxa orasidagi masofa
+716|Pastki shar tezligi
+717|lissajous
+718|x = A·sin(2πat + δ); y = A·sin(2πbt)
+719|Ikki tebranish amplitudasi teng, a va b — butun sonlar (Hz).
+720|Chastotalar nisbati a/b
+721|Shakl takrorlanadigan davr
+722|Gorizontal siljish x/A
+723|Vertikal siljish y/A
+724|delta
+725|Fazalar farqi δ
+726|echo
+727|Shamol yo‘q, to‘siq tekis va tovushni to‘liq qaytaradi. Quloq kamida 0,1 s farqni ajratadi deb olingan.
+728|Sadoning qaytish vaqti
+729|Tovush tezligi
+730|Tovush bosib o‘tgan yo‘l
+731|Sado alohida eshitiladigan eng kichik masofa
+732|timbre
+733|y = sin(ωt) + a₂sin(2ωt) + a₃sin(3ωt)
+734|Uchta garmonika qo‘shiladi, asosiy ton amplitudasi 1. Tovush tezligi 343 m/s.
+735|Ikkinchi garmonika chastotasi
+736|Oniy siljish y
+737|Uchinchi garmonika ulushi
+738|wavefronts
+739|Havo tinch, c = 343 m/s. Kuzatuvchi yo‘ldan 10 m chetda turadi, tovushning yetib kelish vaqti hisobga olinmagan.
+740|doppler
+741|Manba oldidagi chastota
+742|Manba orqasidagi chastota
+743|Kuzatuvchi hozir eshitadigan chastota
+744|Manba oldidagi to‘lqin uzunligi
+745|M = v/c; sinα = 1/M
+746|Bir jinsli tinch havo, manba nuqtaviy. Kechikish 5 km balandlikda gorizontal uchayotgan samolyot uchun.
+747|shock
+748|Max soni
+749|Max konusining yarim burchagi
+750|Gumburlash kechikishi (5 km balandlikdan)
+751|solarSystem
+752|Orbitalar doiraviy va bir tekislikda. a — astronomik birlikda, T — yilda. Sayyoralar kattaligi va orbitalar oralig‘i sahnada siqib ko‘rsatilgan.
+753|Quyoshdan masofa
+754|Orbita davri
+755|Shu paytgacha aylanishlar
+756|eclipse
+757|d = r·sinβ; R_s = R_Y − r(R_Q − R_Y)/D
+758|Bir sinodik oy (29,53 sutka). β — yangi oy va to‘lin oy paytida Oyning Yer orbitasi tekisligidan og‘ishi, tutilish turi Yer markaziga nisbatan taxminiy aniqlanadi.
+759|to‘liq
+760|halqasimon
+761|qisman
+762|yarim soyali
+763|Oyning soya o‘qidan uzoqligi
+764|Oy diskining yoritilgan ulushi
+765|Oyning burchak diametri (Quyosh: 32′)
+766|Yer soyasining radiusi
+767|kun
+768|hohmann
+769|Doiraviy va bir tekislikdagi orbitalar, turtkilar oniy. Sayyoralarning o‘z tortishishi hisobga olinmaydi.
+770|Birinchi turtki Δv₁
+771|Ikkinchi turtki Δv₂
+772|Jami Δv
+773|threeBody
+774|G = 1, birinchi va ikkinchi massa 1 ga teng, birliklar shartli. Boshlang‘ich holat — «sakkizlik» orbita, massalar markazi tinch. Harakat sonli hisoblanadi, 0,01 dan yaqin masofada tortishish yumshatilgan.
+775|shartli
+776|Eng yaqin ikki jism orasi
+777|Eng uzoq ikki jism orasi
+778|soapFilm
+779|Sovun pardasining ikki sirti bor. Sim 3 cm ga sekin tortiladi va qo‘yib yuboriladi, simning og‘irligi hisobga olinmaydi.
+780|Pardaning tortish kuchi
+781|Uni muvozanatlaydigan yuk
+782|Cho‘zishda bajarilgan ish
+783|Qo‘shilgan sirt yuzasi
+784|capillary
+785|h = 2σcosθ/(ρgr)
+786|Naycha tik va ingichka, menisk sferik. θ < 90° da suyuqlik ho‘llaydi, θ > 90° da ho‘llamaydi.
+787|Menisk ostidagi bosim farqi
+788|Ko‘tarilgan suyuqlik massasi
+789|sigma
+790|Sirt taranglik σ
+791|rho
+792|Suyuqlik zichligi ρ
+793|stokesRace
+794|Po‘lat sharlar (7800 kg/m³), glitserin zichligi 1260 kg/m³, balandlik 20 cm. Ikkinchi shar radiusi ikki marta katta, idish devori ta’sir qilmaydi.
+795|Kichik shar tezligi
+796|Katta shar tezligi (2r)
+797|Kichik sharga Stoks kuchi
+798|Katta shar uchun Reynolds soni
+799|Re > 1: katta shar uchun Stoks qonuni aniq emas, haqiqiy tezlik kichikroq bo‘ladi.
+800|airfoil
+801|Havo zichligi 1,225 kg/m³. C_y — kichik burchaklarda chiziqli, 15° dan keyin oqim uzilishi bilan kamayadigan taxminiy model.
+802|Ko‘tarish kuchi
+803|Ko‘tarish koeffitsiyenti C_y
+804|Ko‘tara oladigan massa
+805|Pastki va ustki bosim farqi
+806|Hujum burchagi 15° dan katta: oqim qanot ustidan uziladi va ko‘tarish kuchi kamayadi.
+807|Qanot yuzasi S
+808|brownian
+809|Sharsimon zarracha (1050 kg/m³) suvda, qovushqoqlik 1 mPa·s deb olingan (haqiqatda u temperaturaga bog‘liq). Ko‘rsatilgan yo‘l — bitta tasodifiy namuna.
+810|Diffuziya koeffitsiyenti
+811|O‘rtacha kvadratik siljish
+812|Zarrachaning issiqlik tezligi
+813|diffusion
+814|Ikki gaz bir xil temperatura va bosimda, konveksiya yo‘q. Boshida to‘siq idishni teng ikkiga bo‘ladi.
+815|Aralashish vaqti τ
+816|O‘ng yarmiga o‘tgan ulush
+817|Zarrachaning o‘rtacha siljishi √(2Dt)
+818|speedDist
+819|Muvozanatdagi ideal gaz, relyativistik effektlar yo‘q.
+820|Eng ehtimoliy tezlik
+821|O‘rtacha tezlik
+822|1000 m/s dan tez molekulalar
+823|adiabatic
+824|pV^γ = const; T₂ = T₁(V₁/V₂)^(γ−1)
+825|1 mol ideal gaz, boshida 300 K va 100 kPa. Jarayon muvozanatli va issiqlik almashmasdan boradi.
+826|Oxirgi temperatura
+827|Oxirgi bosim
+828|kPa
+829|Hozirgi temperatura
+830|pvtSurface
+831|1 mol karbonat angidrid: a = 0,364 Pa·m⁶/mol², b = 4,27·10⁻⁵ m³/mol, kritik temperatura 304 K.
+832|Van-der-Vaals bosimi
+833|MPa
+834|Ideal gaz bosimi
+835|Siqiluvchanlik koeffitsiyenti Z
+836|Bu holatda bir jinsli gaz beqaror: u suyuqlik va bug‘ga ajraladi, formuladagi bosim haqiqiy emas.
+837|thermalExpansion
+838|α temperaturaga bog‘liq emas. Kuchlanish — ikki uchi mahkam qisilgan po‘lat (E = 200 GPa) uchun, elastiklik chegarasidan o‘tmaydi deb olingan.
+839|Uzayish
+840|Yangi uzunlik
+841|Qisilgan holdagi kuchlanish
+842|Boshlang‘ich uzunlik l0
+843|induceCharge
+844|Neytral, yakkalangan metall shar radiusi a = 5 cm; tayoqcha uchidagi zaryad nuqtaviy deb olingan.
+845|Neytral sharning tortilish kuchi
+846|Yaqin tomondagi zaryad zichligi
+847|Uzoq tomondagi zaryad zichligi
+848|Shar potensiali
+849|kirchhoff
+850|Manbalar tarmog‘ida R₁ = R₂ = 2 Ω (ichki qarshilik bilan birga). Manfiy tok — batareya zaryadlanmoqda.
+851|Birinchi tarmoq toki I₁
+852|Ikkinchi tarmoq toki I₂
+853|Yuklamadagi tok I₃
+854|Yuklamadagi kuchlanish
+855|Yuklama qarshiligi R3
+856|Manba 10 V. Birinchi 5τ da kondensator zaryadlanadi, keyingi 5τ da shu rezistor orqali razryadlanadi.
+857|Vaqt doimiysi τ
+858|Kondensator kuchlanishi
+859|Kondensator energiyasi
+860|acWave
+861|u = U_m·sin(2πνt); U = U_m/√2
+862|Sinusoidal kuchlanish, yuklama — 100 Ω rezistor.
+863|Ta’sir etuvchi kuchlanish
+864|Oniy kuchlanish
+865|O‘rtacha quvvat
+866|rlc
+867|Ketma-ket zanjir, manba 10 V (ta’sir etuvchi), L = 0,1 H. G‘altakning o‘z qarshiligi R ga qo‘shilgan.
+868|To‘liq qarshilik
+869|Fazalar siljishi
+870|Rezonans chastotasi
+871|Sig‘im C
+872|transformer
+873|Ideal transformator (isrofsiz), chastota 50 Hz, yuklama 100 Ω. Kuchlanish va tok — ta’sir etuvchi qiymatlar.
+874|Ikkilamchi kuchlanish U₂
+875|Ikkilamchi tok I₂
+876|Birlamchi tok I₁
+877|Uzatilgan quvvat
+878|Birlamchi o‘ramlar N1
+879|machines
+880|ε = NBSω·sin(ωt); M = NBIS
+881|Ramka yuzasi 100 cm², maydon bir jinsli. Dvigatel ramkasi generatornikidek, undan alohida tok o‘tadi.
+882|EYuK amplitudasi
+883|Oniy EYuK
+884|Dvigatelning eng katta momenti
+885|O‘ramlar soni N
+886|Dvigatel toki I
+887|emWave
+888|Bo‘shliqdagi yassi, chiziqli qutblangan to‘lqin.
+889|Magnit maydon amplitudasi
+890|O‘rtacha intensivlik
+891|junction
+892|Temperatura 300 K, diodning to‘yinish toki 10⁻¹³ A. Tranzistor faol rejimda, kollektor kuchlanishi yetarli deb olingan.
+893|Diod toki
+894|Kollektor toki I_K
+895|Emitter toki I_E
+896|beta
+897|Kuchaytirish koeffitsiyenti β
+898|electrolysis
+899|m = MIt/(Fn)
+900|Mis kuporosi eritmasi, elektrodlar misdan: M = 63,5 g/mol, n = 2. Butun tok faqat mis ajralishiga ketadi.
+901|Ajralgan mis massasi
+902|O‘tgan zaryad
+903|Ajralgan atomlar soni
+904|Shu paytgacha ajralgani
+905|sphericalMirror
+906|O‘qqa yaqin (paraksial) nurlar. f > 0 — haqiqiy tasvir ko‘zgu oldida, f < 0 — mavhum tasvir ko‘zgu orqasida.
+907|Tasvirgacha masofa f
+908|Kattalashtirish Γ
+909|Fokus masofasi F
+910|type
+911|Ko‘zgu turi: 1 — botiq, −1 — qavariq
+912|eyeGlasses
+913|D_um = D_ko‘z + D_linza
+914|Uzoqdagi buyum, ko‘z tinch holatda (akkomodatsiyasiz). Sog‘lom ko‘z 58,8 dioptriya, to‘r parda 17 mm masofada; ko‘zoynak ko‘zga tegib turibdi deb olingan.
+915|Tasvirning to‘r pardadan siljishi
+916|Tuzatilmagan qoldiq
+917|Taqilgan linzaning fokusi
+918|Eng uzoq aniq ko‘rinadigan nuqta
+919|opticalTubes
+920|Yupqa linzalar. Mikroskop tubusining optik uzunligi Δ = 16 cm, eng yaxshi ko‘rish masofasi 25 cm.
+921|Teleskop kattalashtirishi
+922|Teleskop uzunligi
+923|Mikroskop kattalashtirishi
+924|Mikroskop obyektivi fokusi
+925|gratingSpectrum
+926|d·sinφ = mλ; d = 1/N
+927|Yorug‘lik panjaraga tik tushadi, uzoqdagi ekran. Oq yorug‘lik 380–780 nm deb olingan.
+928|Panjara doimiysi d
+929|Birinchi tartib burchagi (λ uchun)
+930|Birinchi spektr kengligi
+931|Eng katta tartib m
+932|newtonRings
+933|Qaytgan yorug‘lik, linza va shisha orasida havo, linza shishaga nuqtada tegadi.
+934|Birinchi qorong‘i halqa radiusi
+935|Beshinchi qorong‘i halqa radiusi
+936|10-halqadagi havo qatlami
+937|9- va 10-halqa orasi
+938|blackbody
+939|λ_max = b/T; M = σT⁴
+940|Absolyut qora jism, issiqlik muvozanati. Sahnadagi rang va spektr balandligi har bir temperaturada qayta masshtablanadi.
+941|Spektr maksimumi λ_max
+942|Nurlanish zichligi M
+943|Ko‘rinadigan yorug‘lik ulushi
+944|compton
+945|Δλ = (h/(mₑc))(1 − cosθ)
+946|Elektron boshida tinch va erkin deb olingan.
+947|Sochilgan foton to‘lqin uzunligi
+948|To‘lqin uzunligi o‘zgarishi
+949|Elektron olgan energiya
+950|keV
+951|Elektronning uchish burchagi
+952|tunnel
+953|Elektron, to‘g‘ri burchakli to‘siq. Metrikalar aniq formula bilan hisoblanadi, yuqoridagi ifoda — qalin to‘siq uchun yaqinlashuv.
+954|O‘tish ehtimoli T
+955|Qaytish ehtimoli R
+956|To‘siqqa kirish chuqurligi 1/κ
+957|Elektron to‘lqin uzunligi
+958|To‘siq kengligi a
+959|uncertainty
+960|Gauss to‘lqin paketi (eng kichik noaniqlik) va erkin zarra: vaqt o‘tishi bilan paket yoyiladi, impuls noaniqligi esa o‘zgarmaydi.
+961|Impuls noaniqligi Δp
+962|Tezlik noaniqligi Δv
+963|Paketning hozirgi kengligi
+964|Eng kichik kinetik energiya
+965|rutherford
+966|Yadro qo‘zg‘almas va nuqtaviy, elektronlar ta’siri yo‘q. b — nishonga olish masofasi.
+967|Markaziy zarbadagi eng yaqin masofa
+968|Sochilish burchagi θ
+969|Shu b uchun eng yaqin masofa
+970|90° dan ko‘p og‘ish uchun b
+971|Alfa-zarra yadroga tegadi: yadro kuchlari ishga tushadi, Rezerford formulasi aniq emas.
+972|Nishonga olish masofasi b
+973|laser
+974|Shartli lazer: damlash chegarasi 3 W, chegaradan yuqoridagi samaradorlik 40%.
+975|Nur quvvati
+976|Damlash / chegara
+977|Bir sekunddagi fotonlar
+978|xray
+979|λ_min = hc/(eU); E_Kα ≈ 10,2(Z − 1)² eV
+980|Mozli qonuni og‘ir elementlarda bir necha foiz xato beradi. K-qobiqni ionlash energiyasi 13,6(Z − 1)² eV deb olingan.
+981|Eng qisqa to‘lqin uzunligi
+982|K_α chizig‘i energiyasi
+983|Elektron tezligi (yorug‘lik tezligiga nisbatan)
+984|Nurga aylanadigan energiya
+985|reactor
+986|Shartli reaktor: 3% boyitish va 50% kiritilgan sterjenda k = 1. Avlodning o‘rtacha vaqti kechikkan neytronlar bilan τ = 0,1 s deb olingan, issiqlik teskari aloqasi yo‘q.
+987|Ko‘payish koeffitsiyenti k
+988|Quvvat (boshlang‘ichga nisbatan)
+989|Ikkilanish vaqti
+990|k > 1,0065: haqiqiy reaktorda quvvat kechikkan neytronlarsiz ham, juda tez o‘sib ketardi. Bu — avariya holati.
+991|fusion
+992|nTτ ≥ 3·10²¹ keV·s/m³; P = (n²/4)·⟨σv⟩·E
+993|Deyteriy va tritiy teng miqdorda. ⟨σv⟩ — Bosch–Hale yaqinlashuvi.
+994|Uchlik ko‘paytma nTτ
+995|keV·s/m³
+996|Louson shartiga nisbati
+997|Sintez quvvati
+998|Temperatura energiya birligida
+999|tau
+1000|Energiyani saqlash vaqti τ
+1001|cyclotron
+1002|ν = qB/(2πm); E = (qBR)²/(2m)
+1003|Proton, tezlik yorug‘liknikidan ancha kichik deb olingan. Sahnada aylanishlar soni kamaytirib ko‘rsatiladi.
+1004|Siklotron chastotasi
+1005|MHz
+1006|Chiqishdagi energiya
+1007|To‘liq aylanishlar soni
+1008|Energiya 50 MeV dan katta: nisbiylik tufayli davr ortadi va oddiy siklotron sinxronlikni yo‘qotadi.
+1009|Duant radiusi R
+1010|lightClock
+1011|Kema o‘zgarmas tezlikda, to‘g‘ri uchadi. Tezlanish va gravitatsiya hisobga olinmaydi.
+1012|Yerda o‘tgan vaqt
+1013|Lorens koeffitsiyenti γ
+1014|Kema soati hozir
+1015|yorug‘lik yili
+1016|contraction
+1017|Yerdagi kuzatuvchi raketaning ikki uchini bir vaqtda belgilaydi. Bu o‘lchangan uzunlik: ko‘zga ko‘rinishi nurning kechikishi tufayli boshqacha bo‘lardi.
+1018|O‘lchangan uzunlik l
+1019|Qisqarish
+1020|Bitta nuqta yonidan o‘tish vaqti
+1021|massEnergy
+1022|Trotil ekvivalenti: 1 kt = 4,184·10¹² J.
+1023|Tinchlikdagi energiya E₀
+1024|To‘liq energiya E
+1025|E₀ ning trotil ekvivalenti
+1026|blackHole
+1027|Aylanmaydigan (Shvarsshild) qora tuynuk. Soat r masofada muallaq ushlab turiladi. Nurning egilishi shu maydon uchun hisoblab chiziladi, diskning rangi va yorqinligi shartli, 5r_s dan uzoq masofa tasvirda qisqartirilgan.
+1028|Gorizont radiusi r_s
+1029|Vaqt sekinlashishi Δτ/Δt
+1030|Yaqindagi soat ko‘rsatishi
+1031|Soatgacha masofa r
+1032|cosmos
+1033|Kengayish yaqin 5 milliard yilda o‘zgarmas tezlikda deb olingan. Galaktikalarning o‘z harakati yo‘q.
+1034|Uzoqlashish tezligi v
+1035|Qizilga siljish z ≈ v/c
+1036|Shu paytdagi masofa
+1037|Mpk
+1038|Habbl vaqti 1/H₀
+1039|mlrd yil
