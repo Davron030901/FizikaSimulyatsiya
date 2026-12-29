@@ -140,7 +140,7 @@ function detail(topic){
  tabs.forEach((x,j)=>{x.addEventListener('click',()=>show(x));x.addEventListener('keydown',e=>{const n={ArrowRight:(j+1)%tabs.length,ArrowLeft:(j+tabs.length-1)%tabs.length,Home:0,End:tabs.length-1}[e.key];if(n!==undefined){e.preventDefault();show(tabs[n],true);}});});
 
  /* Topshiriqlar */
- let folded=false;const box=$('mission'),bits=text=>nice(text).replace(/\*(.+?)\*/g,'<b>$1</b>');
+ let folded=false;const box=$('mission'),bits=text=>nice(text).replace(/\*(.+?)\*/g,(_,s)=>'<b>'+s.replace(/(\d) (?=\S{1,8}$)/,'$1\u00a0')+'</b>'); // «3 s» ikki qatorga bo'linmasin
  function mission(q){
   box.hidden=false;box.className='mission'+(folded?' folded':'')+(q.just?' won':'')+(q.done?' done':'');
   const stars=q.stars.map((on,i)=>`<button data-open="${i}" class="${on?'on':''}${i===q.n?' now':''}" aria-label="${L(on?'{}-topshiriq, bajarildi':'{}-topshiriq',i+1)}">★</button>`).join('');
@@ -151,7 +151,7 @@ function detail(topic){
  const party=n=>{sound(n===3?'win':'star');if(calm||!document.createDocumentFragment)return;const f=document.createDocumentFragment(),C=['#b7f76b','#ffd24a','#62d6ff','#ff8ad8','#ff6b5e'];for(let j=0;j<(n===3?70:34);j++){const q=document.createElement('i');q.className='bit';q.style.cssText=`left:${50+(Math.random()-.5)*50}%;background:${C[j%5]};--x:${(Math.random()-.5)*26}rem;--y:${-6-Math.random()*13}rem;--r:${Math.random()*1400-700}deg;animation-delay:${Math.random()*.18}s`;f.append(q);setTimeout(()=>q.remove(),2300);}$('stage-panel').querySelector('.viewport').append(f);};
  const calm=typeof matchMedia!=='undefined'&&matchMedia('(prefers-reduced-motion: reduce)').matches;
  game=G.start(topic,model,params,{draw:mission,won:(j,n)=>party(n),miss:()=>sound('no'),aim:()=>{if(viewer){viewer.current.kit.aim=game.aim;draw();}}});
- game.show=m=>{if(!watch)return;const q=m[watch.metric];$('m-now').textContent=L('Hozir: {}',`${names[watch.metric]} = ${fmt(q.value)}${q.unit?' '+q.unit:''}`);};
+ game.show=m=>{if(!watch)return;const q=m[watch.metric];$('m-now').textContent=L('Hozir: {}',`${names[watch.metric]} = ${fmt(q.value)}${q.unit?' '+q.unit:''}`).replace(/ (?=[^ ]*$)/,'\u00a0');};
 
  /* 3D ko'rgazma */
  const trouble=text=>{$('scene-error-text').textContent=text;$('scene-reload').hidden=$('scene-error').hidden=false;};$('scene-reload').onclick=()=>location.reload();
