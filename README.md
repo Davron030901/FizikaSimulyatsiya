@@ -84,23 +84,46 @@ Saytdagi 188 ta mavzuning har biri `apps/web/public/lab3d/` papkasidagi 3D sahna
 ochiladi. Three.js shu papkaning ichida, shuning uchun sahifalar internetsiz ham ishlaydi.
 Eski `/laboratoriya/...` havolalari shu mavzuning 3D sahifasiga yo'naltiriladi.
 
+Har bir mavzu — qo'l bilan bajariladigan tajriba. Belgilangan jismni sichqoncha yoki barmoq
+bilan ushlab tortsangiz, parametr shu zahoti o'zgaradi: to'pni otasiz, mashinani itarasiz,
+charxpalakni aylantirasiz, tarozi pallasiga yuk qo'yasiz. Kamera istalgan tomonga aylanadi,
+yaqinlashadi va suriladi (tayyor rakurslar ham bor). Har mavzuda ikkita topshiriq va bitta savol
+bor, ular uchun yulduz beriladi; yulduzlar, daraja va ovoz sozlamasi brauzerning o'zida saqlanadi.
+
 Sahifa ekranga o'zi moslashadi (`lab.css`): keng ekranda model va slayderlar yonma-yon, tik
 telefonda model tepada qoladi va slayderlar uning ostida suriladi, yotiq telefonda ikkalasi
-yonma-yon, katta ekran va proyektorda hamma narsa kattalashadi. WebGL 2 kerak: Chrome 80+,
-Firefox 75+, Safari 15+, Samsung Internet 13+.
+yonma-yon, katta ekran va proyektorda hamma narsa kattalashadi. Sekin qurilmada tasvir sifati
+o'zi pasayadi (aniqlik, soya). WebGL 2 kerak: Chrome 80+, Firefox 75+, Safari 15+,
+Samsung Internet 13+.
 
 | Fayl | Vazifasi |
 |------|----------|
 | `engine.js`, `mechanics.js`, `fields-fluids.js`, `thermal-electric.js`, `optics-quantum.js`, `mechanics-2.js`, `modern-2.js` | Fizik modellar: formulalar, birliklar, model chegaralari |
-| `scene-kit.js`, `scenes-mechanics.js`, `scenes-fields.js`, `scenes-modern.js`, `scenes-mechanics-2.js`, `scenes-fields-2.js`, `scenes-electric-2.js`, `scenes-modern-2.js` | 3D sahnalar |
+| `scene-kit.js` | Sahna qurish vositalari: jismlar, strelkalar, asboblar, ushlagichlar |
+| `scenes-mechanics.js`, `scenes-mechanics-2.js`, `scenes-gravity.js`, `scenes-statics.js`, `scenes-fluids.js`, `scenes-thermal.js`, `scenes-electric.js`, `scenes-optics.js`, `scenes-atomic.js` | 188 ta mavzuning 3D sahnalari |
+| `worlds.js`, `textures.js`, `sound.js` | Tajriba joylari (fizika xonasi, dala, yo'l, muz, fazo, mikrodunyo, suv osti), naqshlar va ovozlar. Rasm va ovoz fayllari yo'q, hammasi kodda hosil qilinadi |
+| `hands.js` | Jismni ushlash, tortish, burash va bosish |
+| `play.js`, `game.js` | Topshiriqlar va savollar matni; ularni tekshirish, yulduz va daraja |
 | `viewer.js`, `app.js`, `lab.css`, `shell.html` | Kamera, sahifa mantig'i va ko'rinishi |
 | `index.html`, `<mavzu>.html`, `catalog.*`, `coverage.json` | `build-labs.mjs` yaratadi, qo'lda tahrirlanmaydi |
 
 ```bash
-node tools/build-labs.mjs     # mavzu ma'lumoti yoki shell.html o'zgarganda (Node 22.13+)
+node tools/build-labs.mjs     # mavzu ma'lumoti, play.js yoki shell.html o'zgarganda (Node 22.13+)
 node tools/serve-labs.mjs     # http://127.0.0.1:4173/lab3d/index.html
 node --test tools/test-labs.mjs tools/test-lab-ui.mjs
 ```
+
+**Sahna qo'shish yoki o'zgartirish.** Sahna `S.add('tur', (k, model) => { … return f => { … } })`
+ko'rinishida yoziladi: birinchi qism jismlarni bir marta quradi, qaytarilgan funksiya har kadrda
+ularni `f.p` (parametrlar), `f.s` (model holati), `f.m` (ko'rsatkichlar) va `f.t` (vaqt) bo'yicha
+joylashtiradi. `k.grab(jism, 'parametr')` jismni ushlanadigan qiladi: qaysi qiymatda jism barmoq
+ostiga tushishini `hands.js` sahnaning o'zidan topadi, shuning uchun jism har doim modeldagi
+yo'li bo'ylab yuradi. Har bir parametrning sahnada ushlagichi bo'lishi kerak, buni test tekshiradi.
+
+**Topshiriq va savol.** `play.js` da `T('1.5', 'Otish', ['Koptokni *60 m* dagi nishonga tushiring', '0~60±1.5'])`:
+shartda son — ko'rsatkichning tartib raqami, so'z — parametr kaliti, `~` — taxminan teng,
+`< > =` — solishtirish, `&` — «va». Testlar har bir topshiriq boshida bajarilmagan
+bo'lishini va uni parametrlar oralig'ida bajarish mumkinligini tekshiradi.
 
 ---
 
