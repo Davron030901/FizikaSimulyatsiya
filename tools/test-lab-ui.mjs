@@ -6,7 +6,8 @@ import {readFileSync} from 'node:fs';
 import {resolve} from 'node:path';
 const root=resolve('apps/web/public/lab3d');
 const catalog=JSON.parse(readFileSync(resolve(root,'catalog.json'),'utf8'));
-const scripts=['engine','mechanics','fields-fluids','thermal-electric','optics-quantum','mechanics-2','modern-2','scene-kit','scenes-mechanics','scenes-fields','scenes-modern','scenes-mechanics-2','scenes-fields-2','scenes-electric-2','scenes-modern-2','app'].map(f=>readFileSync(resolve(root,f+'.js'),'utf8'));
+// Skriptlar ro'yxati shell.html da; 3D ko'rinish (viewer, hands) va tovush brauzersiz ishlamaydi, app.js ularsiz ham ishlashi kerak.
+const scripts=[...readFileSync(resolve(root,'shell.html'),'utf8').matchAll(/src="([\w-]+)\.js"/g)].map(m=>m[1]).filter(f=>!['catalog','viewer','hands','sound'].includes(f)).map(f=>readFileSync(resolve(root,f+'.js'),'utf8'));
 function boot(slug){
  const elements=new Map(),storage=new Map(),downloads=[];
  const canvas=new Proxy({}, {get:()=>()=>{},set:()=>true});

@@ -7,7 +7,10 @@ import {fileURLToPath} from 'node:url';
 import vm from 'node:vm';
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'../apps/web/public/lab3d');
 const require=createRequire(import.meta.url);
-for(const file of ['engine','mechanics','fields-fluids','thermal-electric','optics-quantum','mechanics-2','modern-2','scene-kit','scenes-mechanics','scenes-fields','scenes-modern','scenes-mechanics-2','scenes-fields-2','scenes-electric-2','scenes-modern-2'])require(resolve(root,file+'.js'));
+// Skriptlar ro'yxati shell.html da: brauzerga bog'liq qismlardan tashqari hammasi Node'da ham ishlaydi.
+const scripts=[...readFileSync(resolve(root,'shell.html'),'utf8').matchAll(/src="([\w-]+)\.js"/g)].map(m=>m[1]).filter(f=>!['catalog','sound','viewer','hands','app'].includes(f));
+vm.runInThisContext(readFileSync(resolve(root,'vendor/three.min.js'),'utf8'));
+for(const file of scripts)require(resolve(root,file+'.js'));
 const {models,collision,damped,kepler}=globalThis.PhysicsEngine;
 const catalog=JSON.parse(readFileSync(resolve(root,'catalog.json'),'utf8'));
 const topics=catalog.flatMap(s=>s.topics);
@@ -16,7 +19,6 @@ function parameters(topic){const m=models[topic.code];return m.parameters||[topi
 function defaults(code){const t=topics.find(t=>t.code===code);return Object.fromEntries(parameters(t).map(p=>[p.key,p.value]));}
 function calc(code,p,t=0){return models[code].evaluate({...defaults(code),...p},t);}
 function finiteTree(value,path){if(typeof value==='number')assert.ok(Number.isFinite(value),path);else if(value&&typeof value==='object')for(const [k,v] of Object.entries(value))finiteTree(v,path+'.'+k);}
-vm.runInThisContext(readFileSync(resolve(root,'vendor/three.min.js'),'utf8'));
 // 3D sahnadagi har bir obyekt o'rni, o'lchami va geometriyasi chekli son bo'lishi shart (WebGL'siz tekshiriladi).
 function finiteScene(root,where){root.updateMatrixWorld(true);root.traverse(o=>{for(const x of o.matrixWorld.elements)assert.ok(Number.isFinite(x),where+' matrix '+o.type);if(!o.visible)return;const list=[o.geometry&&o.geometry.attributes.position,o.isInstancedMesh&&o.instanceMatrix].filter(Boolean);for(const a of list){const r=a.usage===35048||o.isInstancedMesh?a.array:[];const n=a===o.instanceMatrix?o.count*16:Math.min(r.length,(Number.isFinite(o.geometry.drawRange.count)?o.geometry.drawRange.count:Infinity)*3);for(let i=0;i<n;i++)assert.ok(Number.isFinite(r[i]),where+' vertex '+o.type);}});}
 test('14 sections, 188 unique topics, exact model and scene coverage',()=>{
@@ -26,7 +28,7 @@ test('14 sections, 188 unique topics, exact model and scene coverage',()=>{
 });
 for(const section of catalog)test(section.code+' '+section.titleUz+': all parameter corners and times yield finite models and 3D scenes',()=>{
  for(const topic of section.topics){const model=models[topic.code],params=parameters(topic),base=defaults(topic.code);assert.equal(new Set(params.map(p=>p.key)).size,params.length,'duplicate parameters '+topic.code);
-  const scene=PhysicsScenes.create(model,0x3b82f6);const cases=[base];for(let mask=0;mask<2**params.length;mask++)cases.push(Object.fromEntries(params.map((p,i)=>[p.key,mask&(1<<i)?p.max:p.min])));
+  const scene=PhysicsScenes.create(model,0x3b82f6,params);const cases=[base];for(let mask=0;mask<2**params.length;mask++)cases.push(Object.fromEntries(params.map((p,i)=>[p.key,mask&(1<<i)?p.max:p.min])));
   for(const p of cases){const end=model.duration(p);assert.ok(Number.isFinite(end)&&end>0,topic.code+' duration');for(const time of [0,end*.25,end*.5,end]){const result=model.evaluate(p,time);assert.ok(result.metrics.length,topic.code);finiteTree(result,topic.code);scene.update(p,result,time,time/end*10);finiteScene(scene.root,topic.code+' '+JSON.stringify(p)+' t='+time);}}
   scene.dispose();}
 });
@@ -38,7 +40,7 @@ test('Opening values lie inside each formula’s range: no topic starts with a w
 });
 test('Momentum: recoiling carts sum to exactly zero, and the 3D label carries the sign of the velocity',()=>{
  for(const m1 of [.5,1.3,7.7,20])for(const m2 of [.5,2.9,20])for(const E0 of [1,37,200])assert.equal(calc('4.3',{m1,m2,E0},2).metrics[2].value,0);
- const p={m:.1,v:-30},scene=PhysicsScenes.create(models['4.1'],0x3b82f6),labels=[];scene.update(p,models['4.1'].evaluate(p,1),1,0);scene.root.traverse(o=>{if(o.userData.txt)labels.push(o.userData.txt);});scene.dispose();
+ const p={m:.1,v:-30},scene=PhysicsScenes.create(models['4.1'],0x3b82f6,parameters(topics.find(t=>t.code==='4.1'))),labels=[];scene.update(p,models['4.1'].evaluate(p,1),1,0);scene.root.traverse(o=>{if(o.userData.txt)labels.push(o.userData.txt);});scene.dispose();
  near(calc('4.1',p,1).metrics[0].value,-3);assert.ok(labels.includes('p = -3 kg·m/s'),labels.join(' | '));
 });
 test('Projectile landing, complementary ranges, free-fall energy',()=>{
@@ -110,6 +112,43 @@ test('Optics, quantum and relativity models match reference values',()=>{
  for(const [E,U] of [[3,5],[5,5],[8,5]]){const s=calc('13.13',{E,U,a:.2}).scene;for(const x of [0,.2]){const l=s.psi(x-1e-9),r=s.psi(x+1e-9);near(l[0],r[0],1e-6);near(l[1],r[1],1e-6);}}
  near(calc('13.15',{E:5,Z:79,b:0}).metrics[1].value,180);near(calc('14.1',{b:.6,t0:4}).metrics[0].value,5);near(calc('14.2',{b:.8,L0:100}).metrics[0].value,60);
  assert.ok(Math.abs(calc('14.4',{M:1,x:4}).metrics[0].value-2.953)<.001);near(calc('14.4',{x:4}).metrics[1].value,Math.sqrt(.75));near(calc('14.5',{d:100,H:70}).metrics[0].value,7000);
+});
+// O'yin qismi: sahnadagi qo'l dastalari, topshiriqlar va savollar.
+test('Every parameter can be changed by hand inside its 3D scene',()=>{
+ for(const topic of topics){const params=parameters(topic),scene=PhysicsScenes.create(models[topic.code],0x3b82f6,params),{grabs,taps}=scene.kit,keys=new Set(params.map(p=>p.key));
+  const acts=[...taps,...grabs.map(g=>({act:g.tap}))],byHand=new Set([...grabs.flatMap(g=>g.keys),...taps.flatMap(t=>t.sets||[]),...acts.flatMap(t=>t.act&&typeof t.act==='object'?Object.keys(t.act):[])]);
+  for(const p of params)assert.ok(byHand.has(p.key),topic.code+': nothing in the scene changes '+p.key);
+  for(const g of grabs){assert.ok(g.say,topic.code+': handle '+g.keys+' has no description');for(const k of g.keys)assert.ok(k==='@t'||keys.has(k),topic.code+': unknown parameter '+k);}
+  scene.dispose();}
+});
+/** Topshiriqning biror yechimini slayder qadamlarida qidiradi: avval shartda aytilgan parametrlar, keyin qolganlari navbat bilan. */
+function solve(topic,rules){
+ const model=models[topic.code],params=parameters(topic),base=defaults(topic.code);let seed=7;const rnd=()=>(seed=(seed*1103515245+12345)&0x7fffffff)/0x7fffffff;
+ const snap=(q,v)=>{v=q.max-v<q.step/2?q.max:Math.min(q.max,Math.max(q.min,q.min+Math.round((v-q.min)/q.step)*q.step));return +v.toFixed(9);};
+ const states=p=>{const T=model.duration(p);return (model.once?[T]:model.dynamic?[0,T*.25,T*.5,T*.75,T*.99]:[0]).map(t=>model.evaluate(p,t).metrics.map(m=>m.value));};
+ const done=p=>states(p).some(m=>PhysicsGame.passes(rules,m,p)),own=rules.filter(r=>r.metric===null),rest=rules.filter(r=>r.metric!==null);
+ if(done(base))return {atStart:true};
+ const fits=(q,v)=>PhysicsGame.passes(own.filter(r=>r.name===q.key),[],{[q.key]:v});
+ const grid=params.map(q=>{const list=new Set();for(let i=0;i<=60;i++){list.add(snap(q,q.min+(q.max-q.min)*i/60));if(q.min>0)list.add(snap(q,q.min*(q.max/q.min)**(i/60)));}for(const r of own)if(r.name===q.key)for(let i=-3;i<=3;i++)list.add(snap(q,r.x+i*q.step));return [...list].filter(v=>fits(q,v));});
+ const miss=p=>Math.min(...states(p).map(m=>rest.reduce((n,r)=>{const v=m[r.metric];if(v===null||!Number.isFinite(v))return n+9;const d=r.op==='~'?Math.max(0,Math.abs(v-r.x)-r.tol):r.op==='='?Math.abs(v-r.x):r.op==='>'?Math.max(0,r.x-v):Math.max(0,v-r.x),size=Math.abs(r.x)||1;return n+d/(d+size)+(PhysicsGame.passes([r],m,p)?0:1e-6);},0)));
+ for(let k=0;k<60;k++){const p=Object.fromEntries(params.map((q,i)=>[q.key,k<2&&fits(q,base[q.key])?base[q.key]:grid[i][Math.floor(rnd()*grid[i].length)]]));let best=miss(p);
+  for(let round=0,moved=true;round<40&&moved&&best>0;round++){moved=false;
+   for(let i=0;i<params.length&&best>0;i++){const q=params[i],near=[];for(let j=-12;j<=12;j++)near.push(snap(q,p[q.key]+j*q.step));for(const v of [...grid[i],...near.filter(v=>fits(q,v))]){if(best<=0)break;const n=miss({...p,[q.key]:v});if(n<best-1e-12){best=n;p[q.key]=v;moved=true;}}}
+   // Bir xil birlikdagi ikki kattalik birga o'zgaradi (masalan, ikkala yuk teng).
+   for(let i=0;i<params.length&&best>0;i++)for(let j=i+1;j<params.length;j++)if(params[i].unit===params[j].unit)for(const v of grid[i]){if(best<=0||!fits(params[j],v)||v<params[j].min||v>params[j].max)continue;const o={...p,[params[i].key]:v,[params[j].key]:snap(params[j],v)},n=miss(o);if(n<best-1e-12){best=n;Object.assign(p,o);moved=true;}}}
+  if(best<=0&&done(p))return {p};}
+ return {};
+}
+test('Every topic has two missions that are not solved at the start and can be solved with the sliders',()=>{
+ for(const topic of topics){const params=parameters(topic),plan=PhysicsGame.plan(topic,models[topic.code],params),keys=params.map(p=>p.key),count=models[topic.code].evaluate(defaults(topic.code),0).metrics.length;assert.equal(plan.tasks.length,3,topic.code);assert.ok(plan.go,topic.code);
+  plan.tasks.slice(0,2).forEach((task,i)=>{const where=topic.code+' mission '+(i+1)+': '+task.text;assert.match(task.text,/\*[^*]+\*/,where+' has nothing in bold');for(const r of task.rules)assert.ok(r.metric===null?keys.includes(r.name):r.metric<count,where+' unknown '+r.name);const found=solve(topic,task.rules);assert.ok(!found.atStart,where+' is already solved');assert.ok(found.p,where+' cannot be solved');});}
+});
+test('Every topic asks its own question with three different answers, the right one first in the source',()=>{
+ const seen=new Set();for(const topic of topics){const q=PhysicsGame.plan(topic,models[topic.code],parameters(topic)).tasks[2].quiz;assert.ok(globalThis.PHYSICS_PLAY[topic.code].quiz,topic.code+' has no question');assert.equal(new Set(q.options).size,3,topic.code);assert.equal(q.right,0);assert.ok(!seen.has(q.text),topic.code+' repeats a question');seen.add(q.text);assert.ok(q.text.endsWith('?'),topic.code);}
+});
+test('Mission rules: tolerance, comparison and parameter names',()=>{
+ const {rule,passes}=PhysicsGame,ok=(text,m,p={})=>passes(rule(text),m,p);
+ assert.ok(ok('0~60±2',[61.9]));assert.ok(!ok('0~60±2',[62.1]));assert.ok(ok('0~-2.25e-5±1e-6',[-2.2e-5]));assert.ok(ok('0>5 & theta<45',[6],{theta:44}));assert.ok(!ok('0>5 & theta<45',[6],{theta:45}));assert.ok(ok('T=300',[],{T:300}));assert.ok(!ok('0>5',[null]));assert.throws(()=>rule('0 ga teng'));
 });
 test('Every local script and stylesheet reference resolves',()=>{
  const html=readFileSync(resolve(root,'index.html'),'utf8');for(const match of html.matchAll(/(?:src|href)="([^"#?]+\.(?:js|css))"/g))assert.ok(existsSync(resolve(root,match[1])),match[1]);
