@@ -14,11 +14,11 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000';
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'PhysicsLab UZ — Interaktiv fizika simulyatsiyalari',
+    default: 'PhysicsLab UZ — Interaktiv fizika va matematika simulyatsiyalari',
     template: '%s | PhysicsLab UZ',
   },
   description:
-    `O'zbek tilidagi interaktiv 3D fizika simulyatsiyalari. ${SECTION_COUNT} ta bo'lim va ${TOPIC_COUNT} ta mavzu: mexanika, suyuqliklar, termodinamika, elektr va magnetizm, optika, atom va yadro fizikasi.`,
+    `O'zbek tilidagi interaktiv 3D fizika va matematika simulyatsiyalari. ${SECTION_COUNT} ta bo'lim va ${TOPIC_COUNT} ta mavzu: mexanika, suyuqliklar, termodinamika, elektr va magnetizm, optika, atom va yadro fizikasi, algebra, analiz va geometriya.`,
   applicationName: 'PhysicsLab UZ',
   robots: { index: true, follow: true },
   openGraph: {

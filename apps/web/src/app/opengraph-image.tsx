@@ -1,7 +1,7 @@
 import { SECTION_COUNT, TOPIC_COUNT } from '@/lib/lab';
 import { ImageResponse } from 'next/og';
 
-export const alt = 'PhysicsLab UZ — Interaktiv fizika simulyatsiyalari';
+export const alt = 'PhysicsLab UZ — Interaktiv fizika va matematika simulyatsiyalari';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
@@ -40,7 +40,7 @@ export default function OgImage() {
         </div>
 
         <div style={{ fontSize: 68, fontWeight: 700, lineHeight: 1.15, maxWidth: 900 }}>
-          Interaktiv fizika simulyatsiyalari
+          Interaktiv fizika va matematika simulyatsiyalari
         </div>
 
         <div style={{ marginTop: 32, fontSize: 30, color: '#94a3b8' }}>

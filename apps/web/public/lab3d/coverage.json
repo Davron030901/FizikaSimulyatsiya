@@ -2807,5 +2807,186 @@
         "formula": "V − E + F = 2 yoki −6; zichlik 3 yoki 7"
       }
     ]
+  },
+  {
+    "section": "Geometriya: yuqori",
+    "code": "20",
+    "topics": [
+      {
+        "code": "20.1",
+        "slug": "kvaternion-gimbal-lock",
+        "title": "Kvaternionlar va gimbal lock",
+        "scene": "hGimbal",
+        "formula": "q = cos(φ/2) + n·sin(φ/2); v′ = q·v·q*"
+      },
+      {
+        "code": "20.2",
+        "slug": "stereografik-proyeksiya",
+        "title": "Stereografik proyeksiya",
+        "scene": "hStereo",
+        "formula": "r = 2R·tg(α/2)"
+      },
+      {
+        "code": "20.3",
+        "slug": "fazoviy-egri-chiziqlar",
+        "title": "Fazoviy egri chiziqlar: vint, sferik spiral, Lissaju",
+        "scene": "hCurves",
+        "formula": "r(t) = (x(t); y(t); z(t)); L = ∫|r′(t)|dt"
+      },
+      {
+        "code": "20.4",
+        "slug": "egrilik-va-buralish",
+        "title": "Egrilik va buralish",
+        "scene": "hHelix",
+        "formula": "κ = r/(r² + c²); τ = c/(r² + c²)"
+      },
+      {
+        "code": "20.5",
+        "slug": "frene-serre-uchligi",
+        "title": "Frene–Serre uchligi",
+        "scene": "hFrenet",
+        "formula": "T′ = κN; N′ = −κT + τB; B′ = −τN"
+      },
+      {
+        "code": "20.6",
+        "slug": "geodezik-chiziqlar",
+        "title": "Geodezik chiziqlar",
+        "scene": "hGeodesic",
+        "formula": "ρ·cos α = const (Klero)"
+      },
+      {
+        "code": "20.7",
+        "slug": "parametrik-sirtlar",
+        "title": "Parametrik sirtlar va normallar",
+        "scene": "hPatch",
+        "formula": "n = ±(r_u × r_v)/|r_u × r_v|; dA = |r_u × r_v|du dv"
+      },
+      {
+        "code": "20.8",
+        "slug": "gauss-egriligi",
+        "title": "Bosh egriliklar, Gauss va o‘rtacha egrilik",
+        "scene": "hCurvature",
+        "formula": "K = k₁·k₂; H = (k₁ + k₂)/2; k(ψ) = k₁cos²ψ + k₂sin²ψ"
+      },
+      {
+        "code": "20.9",
+        "slug": "minimal-sirtlar",
+        "title": "Minimal sirtlar: sovun pardasi, katenoid, gelikoid",
+        "scene": "hSoap",
+        "formula": "H = 0; ρ(z) = c·ch(z/c)"
+      },
+      {
+        "code": "20.10",
+        "slug": "chiziqli-sirtlar",
+        "title": "Chiziqli sirtlar",
+        "scene": "hRuled",
+        "formula": "r(u; v) = a(u) + v·b(u)"
+      },
+      {
+        "code": "20.11",
+        "slug": "myobius-tasmasi",
+        "title": "Myobius tasmasi",
+        "scene": "hMobius",
+        "formula": "tomonlar soni: toq k da 1, juft k da 2"
+      },
+      {
+        "code": "20.12",
+        "slug": "kleyn-butilkasi",
+        "title": "Kleyn butilkasi",
+        "scene": "hKlein",
+        "formula": "χ = 0; tomonlar 1; cheti yo‘q"
+      },
+      {
+        "code": "20.13",
+        "slug": "boy-sirti",
+        "title": "Boy sirti va proyektiv tekislik",
+        "scene": "hBoy",
+        "formula": "χ = 1; uch karra nuqta — 1 ta"
+      },
+      {
+        "code": "20.14",
+        "slug": "enneper-dini",
+        "title": "Enneper va Dini sirtlari",
+        "scene": "hEnneper",
+        "formula": "H = 0 (Enneper); K = −1/(1 + b²) (Dini)"
+      },
+      {
+        "code": "20.15",
+        "slug": "tugunlar-trefoil",
+        "title": "Tugunlar nazariyasi va trefoil",
+        "scene": "hKnot",
+        "formula": "x = (2 + cos qt)cos pt; y = (2 + cos qt)sin pt; z = sin qt"
+      },
+      {
+        "code": "20.16",
+        "slug": "reydemeyster-almashtirishlari",
+        "title": "Reydemeyster almashtirishlari",
+        "scene": "hReide",
+        "formula": "tugun turi I, II va III almashtirishlarda o‘zgarmaydi"
+      },
+      {
+        "code": "20.17",
+        "slug": "delone-voronoi-3d",
+        "title": "Delone va Voronoi bo‘linishlari 3D da",
+        "scene": "hVoronoi",
+        "formula": "V(pᵢ) = {x: |x − pᵢ| ≤ |x − pⱼ|}"
+      },
+      {
+        "code": "20.18",
+        "slug": "qavariq-qobiq",
+        "title": "Qavariq qobiq algoritmlari",
+        "scene": "hHull",
+        "formula": "conv(P) — nuqtalarni o‘rab turgan eng kichik qavariq jism"
+      },
+      {
+        "code": "20.19",
+        "slug": "noevklid-geometriyalar",
+        "title": "Noevklid geometriyalar: sferik uchburchak va Puankare shari",
+        "scene": "hNonEuclid",
+        "formula": "α + β + γ − 180° = S·K"
+      },
+      {
+        "code": "20.20",
+        "slug": "serpinskiy-piramidasi",
+        "title": "Serpinskiy piramidasi va oktaedri",
+        "scene": "hSierpinski",
+        "formula": "D = log N/log 2"
+      },
+      {
+        "code": "20.21",
+        "slug": "menger-gubkasi",
+        "title": "Menger gubkasi",
+        "scene": "hMenger",
+        "formula": "N = 20ᵏ; V = (20/27)ᵏ; D = log 20/log 3"
+      },
+      {
+        "code": "20.22",
+        "slug": "kox-sirti-daraxtlar",
+        "title": "Kox sirti va fraktal daraxtlar",
+        "scene": "hKoch",
+        "formula": "S = (3/2)ᵏ·S₀; D = log 6/log 2"
+      },
+      {
+        "code": "20.23",
+        "slug": "tesserakt",
+        "title": "Tesserakt, ya’ni giperkub",
+        "scene": "hTesseract",
+        "formula": "(x; y; z; w) → d·(x; y; z)/(d − w)"
+      },
+      {
+        "code": "20.24",
+        "slug": "politoplar-24-600",
+        "title": "24 va 600 katakli politoplar",
+        "scene": "hCells",
+        "formula": "V − E + F − C = 0"
+      },
+      {
+        "code": "20.25",
+        "slug": "hopf-tolalanishi",
+        "title": "Hopf tolalanishi",
+        "scene": "hHopf",
+        "formula": "h(z₁; z₂) = (2z₁z̄₂; |z₁|² − |z₂|²)"
+      }
+    ]
   }
 ]

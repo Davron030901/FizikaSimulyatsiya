@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Loyiha haqida',
   alternates: { canonical: "/haqida" },
-  description: "PhysicsLab UZ — o'zbek tilidagi interaktiv fizika simulyatsiyalari platformasi.",
+  description: "PhysicsLab UZ — o'zbek tilidagi interaktiv fizika va matematika simulyatsiyalari platformasi.",
 };
 
 export default function AboutPage() {
@@ -15,12 +15,12 @@ export default function AboutPage() {
 
       <div className="mt-6 max-w-2xl space-y-4 text-[15px] leading-relaxed text-muted-foreground">
         <p>
-          PhysicsLab UZ — o&apos;zbek tilidagi interaktiv fizika simulyatsiyalari platformasi.
+          PhysicsLab UZ — o&apos;zbek tilidagi interaktiv fizika va matematika simulyatsiyalari platformasi.
           Maqsad oddiy: formulani yodlash o&apos;rniga uning ortidagi hodisani ko&apos;rish.
         </p>
         <p>
           Laboratoriyada {SECTION_COUNT} ta bo&apos;lim va {TOPIC_COUNT} ta mavzu bor:
-          kinematikadan atom va yadro fizikasigacha. Har bir mavzuda nazariya, formulalar va
+          fizikada kinematikadan yadro fizikasigacha, matematikada vektordan giperkubgacha. Har bir mavzuda nazariya, formulalar va
           interaktiv 3D simulyatsiya bor.
         </p>
         <p>

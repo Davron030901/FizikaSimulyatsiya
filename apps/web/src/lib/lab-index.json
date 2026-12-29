@@ -1923,5 +1923,130 @@
     "slug": "kepler-puanso",
     "title": "Kepler–Puanso jismlari",
     "section": "geometriya-orta"
+  },
+  {
+    "slug": "kvaternion-gimbal-lock",
+    "title": "Kvaternionlar va gimbal lock",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "stereografik-proyeksiya",
+    "title": "Stereografik proyeksiya",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "fazoviy-egri-chiziqlar",
+    "title": "Fazoviy egri chiziqlar: vint, sferik spiral, Lissaju",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "egrilik-va-buralish",
+    "title": "Egrilik va buralish",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "frene-serre-uchligi",
+    "title": "Frene–Serre uchligi",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "geodezik-chiziqlar",
+    "title": "Geodezik chiziqlar",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "parametrik-sirtlar",
+    "title": "Parametrik sirtlar va normallar",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "gauss-egriligi",
+    "title": "Bosh egriliklar, Gauss va o‘rtacha egrilik",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "minimal-sirtlar",
+    "title": "Minimal sirtlar: sovun pardasi, katenoid, gelikoid",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "chiziqli-sirtlar",
+    "title": "Chiziqli sirtlar",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "myobius-tasmasi",
+    "title": "Myobius tasmasi",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "kleyn-butilkasi",
+    "title": "Kleyn butilkasi",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "boy-sirti",
+    "title": "Boy sirti va proyektiv tekislik",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "enneper-dini",
+    "title": "Enneper va Dini sirtlari",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "tugunlar-trefoil",
+    "title": "Tugunlar nazariyasi va trefoil",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "reydemeyster-almashtirishlari",
+    "title": "Reydemeyster almashtirishlari",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "delone-voronoi-3d",
+    "title": "Delone va Voronoi bo‘linishlari 3D da",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "qavariq-qobiq",
+    "title": "Qavariq qobiq algoritmlari",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "noevklid-geometriyalar",
+    "title": "Noevklid geometriyalar: sferik uchburchak va Puankare shari",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "serpinskiy-piramidasi",
+    "title": "Serpinskiy piramidasi va oktaedri",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "menger-gubkasi",
+    "title": "Menger gubkasi",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "kox-sirti-daraxtlar",
+    "title": "Kox sirti va fraktal daraxtlar",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "tesserakt",
+    "title": "Tesserakt, ya’ni giperkub",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "politoplar-24-600",
+    "title": "24 va 600 katakli politoplar",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "hopf-tolalanishi",
+    "title": "Hopf tolalanishi",
+    "section": "geometriya-yuqori"
   }
 ]

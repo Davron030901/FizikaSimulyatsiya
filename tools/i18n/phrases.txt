@@ -4380,3 +4380,318 @@ Bu katta yulduzli dodekaedr.¦Это большой звёздчатый дод�
 Bu katta ikosaedr.¦Это большой икосаэдр.¦It is the great icosahedron.
 silindrli¦цилиндрическая¦cylindrical
 sferali¦сферическая¦spherical
+Samolyotni burish¦Поворачивать самолёт¦Turn the plane
+Qiyalik (kren)¦Крен¦Roll
+Halqalar tartibi: burilish, tangaj, qiyalik. Birlik kvaternionda w² + x² + y² + z² = 1.¦Порядок рамок: рыскание, тангаж, крен. У единичного кватерниона w² + x² + y² + z² = 1.¦Order of the rings: yaw, pitch, roll. A unit quaternion has w² + x² + y² + z² = 1.
+Erkinlik zaxirasi |cos θ|¦Запас свободы |cos θ|¦Freedom margin |cos θ|
+qulflandi: ikki o‘q ustma-ust!¦заперто: две оси совпали!¦locked: two axes line up!
+uchta erkin burilish¦три свободных поворота¦three free rotations
+ko‘k halqani aylantiring: burilish¦вращайте синюю рамку: рыскание¦turn the blue ring: yaw
+yashil halqani og‘diring: tangaj¦наклоните зелёную рамку: тангаж¦tilt the green ring: pitch
+qanot uchini buring: qiyalik¦поверните конец крыла: крен¦turn the wing tip: roll
+Aylanani ko‘chirish¦Двигать окружность¦Move the circle
+Aylananing uzunligi (meridian)¦Долгота окружности (меридиан)¦Longitude of the circle (meridian)
+Radiusi 1 dm bo‘lgan shar tekislikka janubiy qutbi bilan tegib turadi. Chiroq shimoliy qutbda.¦Шар радиусом 1 дм касается плоскости южным полюсом. Лампа в северном полюсе.¦A ball of radius 1 dm touches the plane with its south pole. The lamp is at the north pole.
+Soya radiusi¦Радиус тени¦Radius of the shadow
+Soya markazining urinish nuqtasidan masofasi¦Расстояние центра тени от точки касания¦Distance of the shadow’s centre from the touching point
+Soya turi (1 — aylana, 2 — to‘g‘ri chiziq)¦Вид тени (1 — окружность, 2 — прямая)¦Kind of shadow (1 — circle, 2 — straight line)
+Shar ustidagi aylana radiusi¦Радиус окружности на шаре¦Radius of the circle on the ball
+Markazdagi kattalashish¦Увеличение в центре¦Magnification at the centre
+aylana qutbdan o‘tdi: soya — to‘g‘ri chiziq¦окружность прошла через полюс: тень — прямая¦the circle passes the pole: the shadow is a line
+soya ham aylana¦тень тоже окружность¦the shadow is a circle too
+soya cheksizga ketdi¦тень ушла в бесконечность¦the shadow runs off to infinity
+qizil sharchani shar bo‘ylab suring: aylana ko‘chadi¦двигайте красный шарик по шару: окружность сместится¦drag the red ball over the sphere: the circle moves
+sariq sharchani suring: aylana radiusi¦двигайте жёлтый шарик: радиус окружности¦drag the yellow ball: radius of the circle
+Chiziq chizdirish¦Рисовать кривую¦Draw a curve
+Chiziq (1 — vint, 2 — sferik spiral, 3 — Lissaju)¦Кривая (1 — винтовая, 2 — сферическая спираль, 3 — Лиссажу)¦Curve (1 — helix, 2 — spherical spiral, 3 — Lissajous)
+Vint balandligi 3 m. Lissaju chizig‘ida a va b — ikki tebranish chastotasi.¦Высота винтовой линии 3 м. В кривой Лиссажу a и b — частоты двух колебаний.¦The helix is 3 m high. In the Lissajous curve a and b are the frequencies of two oscillations.
+Chiziq uzunligi L¦Длина кривой L¦Length of the curve L
+Yopiq chiziqmi? (1 — ha, 0 — yo‘q)¦Кривая замкнута? (1 — да, 0 — нет)¦Is the curve closed? (1 — yes, 0 — no)
+O‘qdan eng uzoq nuqta¦Самая далёкая от оси точка¦Farthest point from the axis
+Lissaju takrorlanishlari soni¦Число повторений Лиссажу¦Number of Lissajous repeats
+vint¦винтовая линия¦helix
+sferik spiral¦сферическая спираль¦spherical spiral
+Lissaju¦Лиссажу¦Lissajous
+Sirpanchiqni egish¦Изгибать горку¦Bend the slide
+Chiziqdagi o‘rni¦Место на линии¦Position on the line
+Sirpanchiq — vint chizig‘i: har radian burilishda c metr ko‘tariladi.¦Горка — винтовая линия: за каждый радиан поворота она поднимается на c метров.¦The slide is a helix: it rises c metres for each radian of turn.
+Egrilik κ¦Кривизна κ¦Curvature κ
+Buralish τ¦Кручение τ¦Torsion τ
+Egrilik radiusi 1/κ¦Радиус кривизны 1/κ¦Radius of curvature 1/κ
+Bir aylanadagi uzunlik¦Длина одного витка¦Length of one turn
+Bir aylanadagi balandlik¦Высота одного витка¦Rise in one turn
+qizil sharchani suring: sirpanchiq radiusi r¦двигайте красный шарик: радиус горки r¦drag the red ball: slide radius r
+ko‘k sharchani ko‘taring: qadam c¦поднимайте синий шарик: шаг c¦lift the blue ball: pitch c
+bolani ushlab, sirpanchiq bo‘ylab suring¦возьмите ребёнка и двигайте по горке¦grab the child and move them along the slide
+Vagonda yurish¦Ехать в вагончике¦Ride the car
+Attraksion yo‘li yopiq va silliq. Uchlik vagon bilan birga yuradi.¦Путь аттракциона замкнутый и гладкий. Тройка едет вместе с вагончиком.¦The track is closed and smooth. The frame travels with the car.
+B va tik chiziq orasidagi burchak¦Угол между B и вертикалью¦Angle between B and the vertical
+vagonni ushlab, yo‘l bo‘ylab suring¦возьмите вагончик и двигайте по пути¦grab the car and move it along the track
+binafsha sharchani ko‘taring: tepaliklar balandligi¦поднимайте фиолетовый шарик: высота горок¦lift the violet ball: height of the hills
+Chumoliga yo‘l berish¦Вести муравья¦Guide the ant
+Sirt (1 — shar, 2 — silindr, 3 — tor)¦Поверхность (1 — шар, 2 — цилиндр, 3 — тор)¦Surface (1 — sphere, 2 — cylinder, 3 — torus)
+Chumoli sirt ustida doimo to‘g‘ri yuradi: na chapga, na o‘ngga buriladi. Silindr balandligi 3,2 m.¦Муравей всегда идёт по поверхности прямо и не сворачивает. Высота цилиндра 3,2 м.¦The ant always walks straight over the surface and never turns. The cylinder is 3.2 m high.
+Yo‘l uzunligi¦Длина пути¦Path length
+Boshlang‘ich nuqtagacha masofa¦Расстояние до начальной точки¦Distance to the starting point
+Klero o‘zgarmasi ρ·cos α¦Постоянная Клеро ρ·cos α¦Clairaut constant ρ·cos α
+O‘qqa eng yaqin masofa¦Наименьшее расстояние до оси¦Closest distance to the axis
+chumolini yo‘l bo‘ylab yurgizing¦ведите муравья по пути¦walk the ant along its path
+qizil o‘qni buring: yo‘nalish α¦поверните красную стрелку: направление α¦turn the red arrow: direction α
+Nuqtani yurgizish¦Вести точку¦Move the point
+Sirt (1 — sfera, 2 — tor, 3 — gelikoid)¦Поверхность (1 — сфера, 2 — тор, 3 — геликоид)¦Surface (1 — sphere, 2 — torus, 3 — helicoid)
+u va v — sirtdagi ikki ichki koordinata, xuddi uzunlik va kenglik kabi.¦u и v — две внутренние координаты на поверхности, как долгота и широта.¦u and v are two inner coordinates on the surface, like longitude and latitude.
+Yuz elementi |r_u × r_v|¦Элемент площади |r_u × r_v|¦Area element |r_u × r_v|
+Normal va z o‘qi orasidagi burchak¦Угол между нормалью и осью z¦Angle between the normal and the z axis
+sfera¦сфера¦sphere
+gelikoid¦геликоид¦helicoid
+qutb: normal topilmaydi¦полюс: нормаль не найти¦pole: the normal cannot be found
+oq sharchani sirt ustida yurgizing¦водите белый шарик по поверхности¦move the white ball over the surface
+Sirtni egish¦Изгибать поверхность¦Bend the surface
+Kesim yo‘nalishi ψ¦Направление сечения ψ¦Direction of the section ψ
+Nuqta atrofida sirt z = (k₁x² + k₂y²)/2 ko‘rinishida.¦Около точки поверхность имеет вид z = (k₁x² + k₂y²)/2.¦Near the point the surface is z = (k₁x² + k₂y²)/2.
+Gauss egriligi K¦Гауссова кривизна K¦Gaussian curvature K
+O‘rtacha egrilik H¦Средняя кривизна H¦Mean curvature H
+Kesimning normal egriligi k(ψ)¦Нормальная кривизна сечения k(ψ)¦Normal curvature of the section k(ψ)
+Nuqta turi (1 — elliptik, 2 — parabolik, 3 — giperbolik, 4 — yassi)¦Вид точки (1 — эллиптическая, 2 — параболическая, 3 — гиперболическая, 4 — плоская)¦Kind of point (1 — elliptic, 2 — parabolic, 3 — hyperbolic, 4 — flat)
+elliptik nuqta: kosa¦эллиптическая точка: чаша¦elliptic point: a bowl
+parabolik nuqta: tarnov¦параболическая точка: жёлоб¦parabolic point: a gutter
+giperbolik nuqta: egar¦гиперболическая точка: седло¦hyperbolic point: a saddle
+yassi nuqta¦плоская точка¦flat point
+qizil chetini egib ko‘ring: k₁¦согните красный край: k₁¦bend the red edge: k₁
+yashil chetini egib ko‘ring: k₂¦согните зелёный край: k₂¦bend the green edge: k₂
+tekislikni buring: kesim yo‘nalishi ψ¦поворачивайте плоскость: направление сечения ψ¦turn the plane: direction of the section ψ
+Pardani tortish¦Растягивать плёнку¦Stretch the film
+Parda (1 — katenoid, 2 — gelikoid)¦Плёнка (1 — катеноид, 2 — геликоид)¦Film (1 — catenoid, 2 — helicoid)
+Parda og‘irligi hisobga olinmagan. Halqalar bir xil va bitta o‘qda turadi. Gelikoidda pog‘onalar bir marta buriladi.¦Вес плёнки не учтён. Кольца одинаковы и стоят на одной оси. Геликоид делает один оборот.¦The weight of the film is ignored. The rings are equal and share one axis. The helicoid makes one turn.
+Parda yuzi¦Площадь плёнки¦Area of the film
+Ikki doira yuzi¦Площадь двух кругов¦Area of two discs
+Bo‘yin radiusi c¦Радиус талии c¦Waist radius c
+Parda yaxlitmi? (1 — ha, 0 — uzildi)¦Плёнка цела? (1 — да, 0 — лопнула)¦Is the film whole? (1 — yes, 0 — snapped)
+katenoid¦катеноид¦catenoid
+gelikoid: H = 0¦геликоид: H = 0¦helicoid: H = 0
+yaxlit parda: H = 0¦целая плёнка: H = 0¦whole film: H = 0
+parda uzildi: ikki doira¦плёнка лопнула: два круга¦the film snapped: two discs
+ko‘k sharchani ko‘taring: halqalar orasi h¦поднимайте синий шарик: расстояние между кольцами h¦lift the blue ball: distance between the rings h
+qizil sharchani suring: halqa radiusi r¦двигайте красный шарик: радиус кольца r¦drag the red ball: ring radius r
+Iplarni burash¦Закручивать нити¦Twist the threads
+Karkas (1 — ikki halqa, 2 — ikki nov)¦Каркас (1 — два кольца, 2 — две балки)¦Frame (1 — two rings, 2 — two beams)
+Iplar tarang va to‘g‘ri. Minora balandligi 3 m, halqa radiusi 1,2 m.¦Нити натянуты и прямые. Высота башни 3 м, радиус кольца 1,2 м.¦The threads are taut and straight. The tower is 3 m high, the ring radius is 1.2 m.
+Bo‘yin radiusi¦Радиус горловины¦Waist radius
+Ip uzunligi¦Длина нити¦Thread length
+Sirt (1 — silindr, 2 — giperboloid, 3 — konus, 4 — egar, 5 — tekislik)¦Поверхность (1 — цилиндр, 2 — гиперболоид, 3 — конус, 4 — седло, 5 — плоскость)¦Surface (1 — cylinder, 2 — hyperboloid, 3 — cone, 4 — saddle, 5 — plane)
+egar (giperbolik paraboloid)¦седло (гиперболический параболоид)¦saddle (hyperbolic paraboloid)
+minora¦башня¦tower
+tom¦крыша¦roof
+ko‘k sharchani aylantiring: iplar buraladi¦вращайте синий шарик: нити закручиваются¦turn the blue ball: the threads twist
+Chumolini yurgizish¦Вести муравья по кругу¦Walk the ant
+Lenta eni¦Ширина ленты¦Width of the strip
+Lenta uchlari k marta yarim burilib yelimlangan. Chumoli lentaning o‘rta chizig‘i bo‘ylab yuradi.¦Концы ленты склеены после k полуоборотов. Муравей идёт по средней линии ленты.¦The ends of the strip are glued after k half twists. The ant walks along the middle line.
+Tomonlar soni¦Число сторон¦Number of sides
+Chetlar soni¦Число краёв¦Number of edges
+Bosib o‘tilgan aylanalar¦Пройдено кругов¦Laps walked
+Chumoli boshlang‘ich joyida ag‘darilganmi? (1 — ha, 0 — yo‘q)¦Муравей в начале вверх ногами? (1 — да, 0 — нет)¦Is the ant upside down at its start? (1 — yes, 0 — no)
+Eyler soni χ¦Эйлерова характеристика χ¦Euler number χ
+bitta tomon, bitta chet¦одна сторона, один край¦one side, one edge
+ikki tomon, ikki chet¦две стороны, два края¦two sides, two edges
+oddiy halqa: ikki tomon¦простое кольцо: две стороны¦plain ring: two sides
+chumolini lenta bo‘ylab yurgizing¦ведите муравья по ленте¦walk the ant along the strip
+Butilkani ochish¦Вскрыть бутылку¦Open the bottle
+Chumolining yon o‘rni¦Боковое положение муравья¦Sideways position of the ant
+χ = 0; tomonlar 1; cheti yo‘q¦χ = 0; одна сторона; края нет¦χ = 0; one side; no edge
+Butilka uch o‘lchovli fazoda o‘zini kesib o‘tadi. To‘rt o‘lchovli fazoda bunday kesishish yo‘q.¦В трёхмерном пространстве бутылка пересекает себя. В четырёхмерном такого пересечения нет.¦In three-dimensional space the bottle crosses itself. In four dimensions there is no such crossing.
+Kesib olingan qismi¦Вырезанная часть¦Part cut away
+Chumoli o‘tgan aylanalar¦Кругов пройдено муравьём¦Laps walked by the ant
+Chumoli teskari tomondami? (1 — ha, 0 — yo‘q)¦Муравей на обратной стороне? (1 — да, 0 — нет)¦Is the ant on the reverse side? (1 — yes, 0 — no)
+bitta tomon: ichi va tashqarisi yo‘q¦одна сторона: нет ни внутри, ни снаружи¦one side: no inside and no outside
+chumoli narigi tomondan chiqdi!¦муравей вышел с другой стороны!¦the ant came out on the other side!
+chumolini shisha bo‘ylab yurgizing¦ведите муравья по стеклу¦walk the ant over the glass
+ko‘k sharchani suring: shishaning old devorini oching¦двигайте синий шарик: откройте переднюю стенку¦drag the blue ball: open the front wall
+Shaklni o‘zgartirish¦Менять форму¦Change the shape
+χ = 1; uch karra nuqta — 1 ta¦χ = 1; тройная точка — одна¦χ = 1; one triple point
+Shakl silliq o‘zgaradi: 0 da Shteynerning Rim sirti, 1 da Boy sirti.¦Форма меняется плавно: при 0 это римская поверхность Штейнера, при 1 — поверхность Боя.¦The shape changes smoothly: at 0 it is Steiner’s Roman surface, at 1 it is Boy’s surface.
+Uch karra nuqtalar soni¦Число тройных точек¦Number of triple points
+Kesilgan balandligi¦Срезанная высота¦Height cut away
+Boy sirti¦поверхность Боя¦Boy’s surface
+Shteynerning Rim sirti¦римская поверхность Штейнера¦Steiner’s Roman surface
+silliq o‘zgaryapti¦плавно меняется¦changing smoothly
+ko‘k sharchani pastga bosing: ustini kesib, ichiga qarang¦опустите синий шарик: срежьте верх и загляните внутрь¦push the blue ball down: slice off the top and look inside
+Qanotlarni qayirish¦Загибать крылья¦Curl the wings
+H = 0 (Enneper); K = −1/(1 + b²) (Dini)¦H = 0 (Эннепер); K = −1/(1 + b²) (Дини)¦H = 0 (Enneper); K = −1/(1 + b²) (Dini)
+Sirt (1 — Enneper, 2 — Dini)¦Поверхность (1 — Эннепер, 2 — Дини)¦Surface (1 — Enneper, 2 — Dini)
+Enneper sirti r radiusli doiraning tasviri. Dini sirti — buralgan psevdosfera, uning K si hamma joyda bir xil.¦Поверхность Эннепера — образ круга радиуса r. Поверхность Дини — закрученная псевдосфера, её K всюду одинакова.¦The Enneper surface is the image of a disc of radius r. The Dini surface is a twisted pseudosphere, its K is the same everywhere.
+Sirt yuzi¦Площадь поверхности¦Surface area
+O‘zini kesadimi? (1 — ha, 0 — yo‘q)¦Пересекает себя? (1 — да, 0 — нет)¦Does it cross itself? (1 — yes, 0 — no)
+Enneper¦Эннепер¦Enneper
+Dini¦Дини¦Dini
+chetlari kesishdi!¦края пересеклись!¦the edges crossed!
+hali kesishmagan¦ещё не пересеклись¦not crossed yet
+qizil sharchani suring: doira radiusi r¦двигайте красный шарик: радиус круга r¦drag the red ball: disc radius r
+Arqonni o‘rash¦Наматывать верёвку¦Wind the rope
+Arqon yo‘g‘onligi¦Толщина верёвки¦Rope thickness
+Arqon tor sirtida p marta uzunasiga, q marta ko‘ndalangiga aylanadi. Umumiy bo‘luvchi bo‘lsa, bir nechta halqa chiqadi.¦Верёвка обходит тор p раз вдоль и q раз поперёк. Если есть общий делитель, получается несколько колец.¦The rope goes around the torus p times the long way and q times the short way. A common divisor gives several rings.
+Eng kam kesishmalar soni¦Наименьшее число пересечений¦Smallest number of crossings
+Halqalar soni¦Число колец¦Number of rings
+Tugun jinsi (genus)¦Род узла¦Genus of the knot
+Arqon uzunligi¦Длина верёвки¦Rope length
+Tugunmi? (1 — ha, 0 — yo‘q)¦Это узел? (1 — да, 0 — нет)¦Is it a knot? (1 — yes, 0 — no)
+trefoil: uch bargli tugun¦трилистник: узел с тремя лепестками¦trefoil: a knot with three leaves
+haqiqiy tugun¦настоящий узел¦a true knot
+tugun yechilib ketadi: oddiy halqa¦узел развяжется: простое кольцо¦the knot comes undone: a plain ring
+Tugunni yechish¦Развязывать узел¦Undo the knot
+tugun turi I, II va III almashtirishlarda o‘zgarmaydi¦вид узла не меняется при движениях I, II и III¦the knot type does not change under moves I, II and III
+Arqon uzilmaydi va o‘zidan teshib o‘tmaydi. Uchlari mahkamlangan.¦Верёвка не рвётся и не проходит сквозь себя. Концы закреплены.¦The rope does not break or pass through itself. Its ends are fixed.
+Chizmadagi kesishmalar soni¦Число пересечений на рисунке¦Crossings in the drawing
+Boshidagi kesishmalar soni¦Число пересечений в начале¦Crossings at the start
+Arqonlar soni¦Число верёвок¦Number of ropes
+O‘tilgan qismi¦Пройденная часть¦Part completed
+I: halqa¦I: петля¦I: loop
+II: ikki arqon¦II: две верёвки¦II: two ropes
+III: uchinchi arqon¦III: третья верёвка¦III: third rope
+sariq sharchani torting: arqonni suring¦тяните жёлтый шарик: двигайте верёвку¦pull the yellow ball: move the rope
+Kataklarni ajratish¦Раздвигать ячейки¦Separate the cells
+Kataklarning surilishi¦Раздвижение ячеек¦Cell separation
+Nuqtalar tomoni 2 dm bo‘lgan kub ichida. Har bir katak — bitta nuqtaga eng yaqin joylar.¦Точки находятся в кубе со стороной 2 дм. Каждая ячейка — места, ближайшие к одной точке.¦The points are in a cube with side 2 dm. Each cell holds the places nearest to one point.
+Kataklar soni¦Число ячеек¦Number of cells
+Bir katakdagi yoqlar (o‘rtacha)¦Граней у ячейки (в среднем)¦Faces per cell (average)
+Delone qirralari soni¦Число рёбер Делоне¦Number of Delaunay edges
+Eng katta va kichik katak nisbati¦Отношение наибольшей ячейки к наименьшей¦Ratio of largest to smallest cell
+Kataklar hajmi yig‘indisi¦Суммарный объём ячеек¦Total volume of the cells
+sariq sharchani torting: kataklar ajraladi¦тяните жёлтый шарик: ячейки раздвинутся¦pull the yellow ball: the cells separate
+Nuqtalarni qo‘shish¦Добавлять точки¦Add points
+Nuqtalar to‘plami¦Набор точек¦Set of points
+conv(P) — nuqtalarni o‘rab turgan eng kichik qavariq jism¦conv(P) — наименьшее выпуклое тело, содержащее точки¦conv(P) is the smallest convex body containing the points
+Nuqtalar bittadan qo‘shiladi. Yangi nuqta ichkarida bo‘lsa, qobiq o‘zgarmaydi.¦Точки добавляются по одной. Если новая точка внутри, оболочка не меняется.¦Points are added one by one. If the new point is inside, the hull does not change.
+Qo‘shilgan nuqtalar¦Добавленные точки¦Points added
+Qobiq uchlari¦Вершины оболочки¦Hull vertices
+Ichkarida qolganlari¦Остались внутри¦Points left inside
+Qobiq yoqlari¦Грани оболочки¦Hull faces
+Qobiq hajmi¦Объём оболочки¦Hull volume
+yangi nuqta qobiqni kengaytirdi¦новая точка расширила оболочку¦the new point enlarged the hull
+yangi nuqta ichkarida qoldi¦новая точка осталась внутри¦the new point stayed inside
+Uchburchakni cho‘zish¦Растягивать треугольник¦Stretch the triangle
+Fazo (1 — sfera, 2 — Lobachevskiy)¦Пространство (1 — сфера, 2 — Лобачевский)¦Space (1 — sphere, 2 — Lobachevsky)
+Ikki tomoni teng uchburchak. Sferada K = 1, Lobachevskiy fazosida K = −1, uzunliklar egrilik radiusi birligida.¦Треугольник с двумя равными сторонами. На сфере K = 1, в пространстве Лобачевского K = −1, длины в единицах радиуса кривизны.¦A triangle with two equal sides. On the sphere K = 1, in Lobachevsky space K = −1, lengths are in units of the curvature radius.
+Burchaklar yig‘indisi¦Сумма углов¦Sum of the angles
+180° dan farqi¦Отличие от 180°¦Difference from 180°
+Uchburchak yuzi S¦Площадь треугольника S¦Triangle area S
+Asosidagi burchak¦Угол при основании¦Base angle
+Uchinchi tomon¦Третья сторона¦Third side
+Puankare shari¦шар Пуанкаре¦Poincaré ball
+qizil sharchani suring: tomon uzunligi a¦двигайте красный шарик: длина стороны a¦drag the red ball: side length a
+yashil sharchani suring: uchdagi burchak γ¦двигайте зелёный шарик: угол при вершине γ¦drag the green ball: angle at the apex γ
+Fraktalni o‘stirish¦Растить фрактал¦Grow the fractal
+Har qadamda har bir bo‘lak ikki marta kichik nusxalarga almashtiriladi. Boshlang‘ich qirra 1 dm deb olingan.¦На каждом шаге каждый кусочек заменяется вдвое меньшими копиями. Начальное ребро принято за 1 дм.¦At each step every piece is replaced by copies half its size. The starting edge is taken as 1 dm.
+Bo‘laklar soni¦Число кусочков¦Number of pieces
+Hajm ulushi¦Доля объёма¦Share of the volume
+Sirt yuzi ulushi¦Доля площади поверхности¦Share of the surface area
+Bitta bo‘lak qirrasi¦Ребро одного кусочка¦Edge of one piece
+Fraktal o‘lcham D¦Фрактальная размерность D¦Fractal dimension D
+Gubkani teshish¦Проделывать отверстия¦Drill the sponge
+Har qadamda kub 27 bo‘lakka bo‘linib, 7 tasi olib tashlanadi. Boshlang‘ich qirra 3 dm.¦На каждом шаге куб делится на 27 частей и 7 из них убирают. Начальное ребро 3 дм.¦At each step a cube is divided into 27 parts and 7 are removed. The starting edge is 3 dm.
+Kubchalar soni¦Число кубиков¦Number of small cubes
+Eng kichik teshik eni¦Ширина самого малого отверстия¦Width of the smallest hole
+kesimda olti burchakli yulduz!¦в сечении шестиконечная звезда!¦a six-pointed star in the section!
+qizil sharchani markazga suring: burchagini qiya kesing¦двигайте красный шарик к центру: срежьте угол наискось¦drag the red ball to the centre: slice the corner
+Fraktal o‘stirish¦Вырастить фрактал¦Grow a fractal
+Shakl (1 — Kox sirti, 2 — daraxt)¦Фигура (1 — поверхность Коха, 2 — дерево)¦Shape (1 — Koch surface, 2 — tree)
+Kox sirtida har uchburchak o‘rtasida tetraedr o‘sadi. Daraxtda har shox uchta kichik shoxga bo‘linadi, har biri 0,66 marta qisqa.¦На поверхности Коха в середине каждого треугольника растёт тетраэдр. В дереве ветка делится на три, длина каждой — 0,66 прежней.¦On the Koch surface a tetrahedron grows in the middle of every triangle. In the tree each branch splits into three, each 0.66 as long.
+Uchburchaklar soni¦Число треугольников¦Number of triangles
+Shoxlar soni¦Число веток¦Number of branches
+Kox sirti¦поверхность Коха¦Koch surface
+daraxt¦дерево¦tree
+To‘rtinchi o‘qda burish¦Вращать через четвёртую ось¦Turn through the fourth axis
+Ko‘zning 4-o‘qdagi masofasi d¦Расстояние глаза по 4-й оси d¦Distance of the eye along the 4th axis d
+Uch o‘lchovli «soya» ko‘rsatiladi: to‘rtinchi o‘q bo‘ylab uzoqdagi kub kichikroq chiqadi.¦Показана трёхмерная «тень»: куб, далёкий по четвёртой оси, выходит меньше.¦A three-dimensional “shadow” is shown: the cube that is far along the fourth axis looks smaller.
+Kvadrat yoqlar soni¦Число квадратных граней¦Number of square faces
+Kub katakchalar soni¦Число кубических ячеек¦Number of cubic cells
+Yaqin va uzoq kub nisbati¦Отношение ближнего куба к дальнему¦Ratio of the near cube to the far one
+sariq uchni torting: to‘rtinchi o‘q orqali aylantiring¦тяните жёлтую вершину: вращайте через четвёртую ось¦pull the yellow vertex: rotate through the fourth axis
+ko‘k — uzoqda, sariq-qizil — yaqinda¦синее — далеко, жёлто-красное — близко¦blue is far, yellow-red is near
+Politopni ochish¦Раскрыть политоп¦Open the polytope
+Politop (1 — 24 katakli, 2 — 600 katakli)¦Политоп (1 — 24-ячейник, 2 — 600-ячейник)¦Polytope (1 — 24-cell, 2 — 600-cell)
+Uchlari to‘rt o‘lchovli birlik sferada yotadi. Rang — to‘rtinchi koordinata w.¦Вершины лежат на единичной сфере в четырёх измерениях. Цвет — четвёртая координата w.¦The vertices lie on the unit sphere in four dimensions. The colour is the fourth coordinate w.
+Uchburchak yoqlar soni¦Число треугольных граней¦Number of triangular faces
+Katakchalar soni¦Число ячеек политопа¦Number of cells
+Ko‘rinayotgan uchlar¦Видимые вершины¦Visible vertices
+24 katak¦24 ячейки¦24 cells
+600 katak¦600 ячеек¦600 cells
+Tolalarni to‘qish¦Сплетать слои¦Weave the fibres
+Sferani burish¦Поворот сферы¦Turn the sphere
+Sferaning har bir nuqtasiga uch o‘lchovli sferada bitta aylana mos keladi. Rasm — stereografik proyeksiya.¦Каждой точке сферы отвечает одна окружность в трёхмерной сфере. Рисунок — стереографическая проекция.¦Every point of the sphere matches one circle in the three-dimensional sphere. The picture is a stereographic projection.
+Tolalar soni¦Число слоёв¦Number of fibres
+Tor halqasining radiusi R¦Радиус кольца тора R¦Ring radius R of the torus
+Tor naychasining radiusi r¦Радиус трубки тора r¦Tube radius r of the torus
+Ikki tolaning ilashish soni¦Число зацепления двух слоёв¦Linking number of two fibres
+Sferadagi kenglik¦Широта на сфере¦Latitude on the sphere
+sariq sharchani kichik sfera ustida suring: tolalar ham siljiydi¦двигайте жёлтый шарик по маленькой сфере: слои тоже сместятся¦drag the yellow ball over the small sphere: the fibres move too
+Tangajni chegarasigacha olib boring.¦Доведите тангаж до предела.¦Take the pitch to its limit.
+w = cos(φ/2), demak umumiy burilish 180° bo‘lishi kerak.¦w = cos(φ/2), значит общий поворот должен быть 180°.¦w = cos(φ/2), so the total rotation must be 180°.
+Aylana chiroq turgan qutbdan o‘tishi kerak.¦Окружность должна пройти через полюс с лампой.¦The circle must pass through the pole with the lamp.
+Ekvatorda α = 90°.¦На экваторе α = 90°.¦On the equator α = 90°.
+Tokchadan Lissaju chizig‘ini tanlang.¦Выберите на полке кривую Лиссажу.¦Pick the Lissajous curve from the shelf.
+Radius yoki aylanishlar sonini oshiring.¦Увеличьте радиус или число витков.¦Increase the radius or the number of turns.
+Qadam c nol bo‘lsin.¦Пусть шаг c станет нулём.¦Let the pitch c become zero.
+Radiusni kichraytiring.¦Уменьшите радиус.¦Reduce the radius.
+Tepaliklar balandligini nolga tushiring.¦Опустите высоту горок до нуля.¦Lower the hills to zero.
+Yo‘lning eng to‘g‘ri qismini qidiring.¦Ищите самый прямой участок пути.¦Look for the straightest part of the track.
+Shar radiusi 1,5 m, katta aylana uzunligi 2πR.¦Радиус шара 1,5 м, длина большого круга 2πR.¦The sphere has radius 1.5 m, a great circle is 2πR long.
+Yo‘nalishni tikroq qiling va uzoqroq yurgizing.¦Возьмите направление круче и пройдите дальше.¦Choose a steeper direction and walk further.
+Barcha meridianlar uchrashadigan nuqtaga boring.¦Идите туда, где сходятся все меридианы.¦Go to the point where all meridians meet.
+Tashqi tomon ichki tomondan kattaroq cho‘zilgan.¦Внешняя сторона растянута сильнее внутренней.¦The outer side is stretched more than the inner side.
+Bitta chetini yuqoriga, ikkinchisini pastga eging.¦Один край согните вверх, другой вниз.¦Bend one edge up and the other one down.
+k₁ va k₂ qarama-qarshi sonlar bo‘lishi kerak.¦k₁ и k₂ должны быть противоположными числами.¦k₁ and k₂ must be opposite numbers.
+Halqalarni uzoqlashtiring yoki kichraytiring.¦Разведите кольца или уменьшите их.¦Move the rings apart or make them smaller.
+Halqalarni kattalashtirib, bir-biriga yaqinlashtiring.¦Увеличьте кольца и сблизьте их.¦Make the rings larger and bring them closer.
+Ustki halqani oxirigacha burang.¦Поверните верхнее кольцо до конца.¦Twist the upper ring all the way.
+Radius 1,2 m, demak cos(φ/2) = 0,5.¦Радиус 1,2 м, значит cos(φ/2) = 0,5.¦The radius is 1.2 m, so cos(φ/2) = 0.5.
+k toq bo‘lsin, chumoli bir aylana yursin.¦Возьмите нечётное k и пройдите один круг.¦Take an odd k and walk one lap.
+Ikki aylana 720° ga teng.¦Два круга — это 720°.¦Two laps are 720°.
+Bir to‘liq aylana yurgizing.¦Пройдите один полный круг.¦Walk one full lap.
+Ko‘k sharchani suring.¦Двигайте синий шарик.¦Drag the blue ball.
+Buramani oxirigacha burang.¦Поверните ручку до конца.¦Turn the knob all the way.
+Ko‘k sharchani pastga bosing.¦Опустите синий шарик.¦Push the blue ball down.
+Radius √3 dan katta bo‘lsin.¦Радиус должен быть больше √3.¦The radius must exceed √3.
+K = −1/(1 + b²), burash qadamini oshiring.¦K = −1/(1 + b²), увеличьте шаг закрутки.¦K = −1/(1 + b²), increase the twist pitch.
+p = 2 va q = 3 ni sinab ko‘ring.¦Попробуйте p = 2 и q = 3.¦Try p = 2 and q = 3.
+p va q ning eng katta umumiy bo‘luvchisi 3 bo‘lsin.¦Наибольший общий делитель p и q должен быть 3.¦The greatest common divisor of p and q must be 3.
+Sariq sharchani torting.¦Тяните жёлтый шарик.¦Pull the yellow ball.
+Tokchadan II ni tanlang va arqonni suring.¦Выберите на полке II и сдвиньте верёвку.¦Pick II on the shelf and slide the rope.
+Nuqtalar sonini oshiring.¦Увеличьте число точек.¦Increase the number of points.
+Tekislash qadamlarini oshirib ko‘ring.¦Попробуйте больше шагов выравнивания.¦Try more smoothing steps.
+Qo‘shilgan nuqtalar sonini oshiring.¦Увеличьте число добавленных точек.¦Increase the number of added points.
+Nuqtalarni bittadan qo‘shib, uchlar sonini kuzating.¦Добавляйте точки по одной и следите за числом вершин.¦Add points one by one and watch the number of vertices.
+Uchala burchak ham 90° ga yaqin bo‘lsin.¦Все три угла должны быть близки к 90°.¦All three angles should be close to 90°.
+Tomonlarni uzaytiring, burchakni toraytiring.¦Удлините стороны и сузьте угол.¦Lengthen the sides and narrow the angle.
+4 ning qaysi darajasi 256 ga teng?¦Какая степень 4 равна 256?¦Which power of 4 is 256?
+Har qadamda hajm 0,75 ga ko‘payadi.¦На каждом шаге объём умножается на 0,75.¦Each step multiplies the volume by 0.75.
+Qadamlar sonini oshiring.¦Увеличьте число шагов.¦Increase the number of steps.
+Qizil sharchani yarmigacha suring.¦Сдвиньте красный шарик до половины.¦Drag the red ball halfway.
+Yana bitta qadam qo‘shing.¦Добавьте ещё один шаг.¦Add one more step.
+Har qadamda yuz 1,5 marta o‘sadi.¦На каждом шаге площадь растёт в 1,5 раза.¦The area grows 1.5 times at each step.
+Sariq uchni torting yoki buramani burang.¦Тяните жёлтую вершину или поверните ручку.¦Pull the yellow vertex or turn the knob.
+(d + 1)/(d − 1) = 2 tenglamani yeching.¦Решите уравнение (d + 1)/(d − 1) = 2.¦Solve the equation (d + 1)/(d − 1) = 2.
+Tokchadan 600 katakli jismni oling va kesishni oshiring.¦Возьмите на полке 600-ячейник и поднимите срез.¦Take the 600-cell from the shelf and raise the cut.
+Aylanish 0° bo‘lganda kesish chegarasini oshirib ko‘ring.¦При повороте 0° поднимайте границу среза.¦Set the rotation to 0° and raise the cut level.
+Ekvatorda θ = 90°.¦На экваторе θ = 90°.¦On the equator θ = 90°.
+Nuqtalarni shimoliy qutbga yaqinlashtiring.¦Приблизьте точки к северному полюсу.¦Move the points towards the north pole.
+r = 2R·tg(α/2)¦r = 2R·tg(α/2)¦r = 2R·tan(α/2)
+ρ(z) = c·ch(z/c)¦ρ(z) = c·ch(z/c)¦ρ(z) = c·cosh(z/c)
+tomonlar soni: toq k da 1, juft k da 2¦число сторон: 1 при нечётном k, 2 при чётном¦number of sides: 1 for odd k, 2 for even k
+H = 0; ρ(z) = c·ch(z/c)¦H = 0; ρ(z) = c·ch(z/c)¦H = 0; ρ(z) = c·cosh(z/c)
+Egrilik radiusi¦Радиус кривизны¦Radius of curvature
+u va v — sirtdagi ikki ichki koordinata, xuddi uzunlik va kenglik kabi. Normalning tashqi tomoni olingan.¦u и v — две внутренние координаты на поверхности, как долгота и широта. Взята внешняя нормаль.¦u and v are two inner coordinates on the surface, like longitude and latitude. The outward normal is taken.
+Shakl o‘tishi¦Переход формы¦Shape change
+kesishmalar¦пересечения¦crossings
+kataklar¦ячейки¦cells
+bo‘laklar¦кусочки¦pieces
+kubchalar¦кубики¦cubes
+uchburchaklar¦треугольники¦triangles
+shoxlar¦ветки¦branches
+ko‘rinayotgan uchlar¦видимые вершины¦visible vertices
+tolalar¦слои¦fibres
+halqalar soni¦число колец¦number of rings
+Iplar soni¦Число нитей¦Number of threads
+tekislik¦плоскость¦plane
+Uchlar soni¦Число вершин¦Number of vertices
+Qirralar soni¦Число рёбер¦Number of edges
+ρ·cos α = const (Klero)¦ρ·cos α = const (Клеро)¦ρ·cos α = const (Clairaut)

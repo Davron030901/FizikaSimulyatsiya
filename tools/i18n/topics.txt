@@ -3867,3 +3867,254 @@ Build a star solid face by face. The five-pointed stars pass through each other,
 Kepler-Poinsot polyhedra, star polyhedron, pentagram, density, regular
 Symbols of the four solids | For two of them the Euler number is not 2 | Cayley's formula, D is the density
 Star solid | Number of faces placed
+@@20¦Геометрия: высший уровень¦Кватернионы, кривые и поверхности, минимальные поверхности, топология, узлы, фракталы и четырёхмерные тела.¦Quaternions, curves and surfaces, minimal surfaces, topology, knots, fractals and four-dimensional solids.
+@20.1
+Кватернионы и складывание рамок
+Поворачивайте самолёт в подвесе из трёх рамок. При тангаже 90° две рамки совпадают и один поворот пропадает. На табло виден кватернион.
+кватернион, складывание рамок, углы Эйлера, поворот, гироскоп
+Кватернион поворота на угол φ | Поворот вектора | Правило мнимых единиц
+Рыскание ψ | Тангаж θ
+Turn a plane held in three rings. At a pitch of 90° two rings line up and one rotation is lost. The board shows the quaternion.
+quaternion, gimbal lock, Euler angles, rotation, gyroscope
+Quaternion of a rotation by φ | Rotating a vector | Rule for the imaginary units
+Yaw ψ | Pitch θ
+@20.2
+Стереографическая проекция
+Лампа на вершине стеклянного шара отбрасывает тень окружности на стол. Двигайте окружность: тень всегда окружность, и только в одном случае прямая.
+стереографическая проекция, шар, тень, карта, конформное отображение
+Расстояние точки тени от точки касания | Коэффициент увеличения | Координаты точки
+Угол центра окружности α | Угловой радиус окружности
+A lamp on top of a glass ball casts the shadow of a circle onto the table. Drag the circle: its shadow is always a circle, and in one case a straight line.
+stereographic projection, sphere, shadow, map, conformal map
+Distance of a shadow point from the touching point | Magnification factor | Point coordinates
+Angle of the circle’s centre α | Angular radius of the circle
+@20.3
+Пространственные кривые: винтовая линия, сферическая спираль, Лиссажу
+Дрон летит по трём видам кривых. Меняйте число витков и частоты и рисуйте новые узоры.
+винтовая линия, спираль, Лиссажу, параметрическая кривая, длина
+Винтовая линия | Длина кривой | Пространственная кривая Лиссажу
+Величина a (радиус или частота) | Число витков b
+A drone flies along three kinds of curves. Change the number of turns and the frequencies and draw new patterns.
+helix, spiral, Lissajous, parametric curve, length
+Helix | Length of a curve | Lissajous curve in space
+Quantity a (radius or frequency) | Number of turns b
+@20.4
+Кривизна и кручение
+Меняйте радиус и шаг водной горки. Фиолетовая окружность показывает, насколько изогнут путь, а ребёнка можно сдвинуть в любое место.
+кривизна, кручение, винтовая линия, радиус кривизны, горка
+Кривизна | Кручение | Для винтовой линии
+Радиус горки r | Шаг c (подъём на радиан)
+Change the radius and the pitch of a water slide. The violet circle shows how strongly the path bends, and you can slide the child anywhere.
+curvature, torsion, helix, radius of curvature, slide
+Curvature | Torsion | For a helix
+Slide radius r | Pitch c (rise per radian)
+@20.5
+Трёхгранник Френе–Серре
+На вагончике аттракциона три стрелки: вперёд, в сторону поворота и вбок. Двигайте вагончик по пути и смотрите, как поворачивается тройка.
+Френе, касательная, нормаль, бинормаль, аттракцион
+Векторы тройки | Изменение касательной и бинормали | Изменение нормали
+Место вагончика на пути | Высота горок h
+A roller coaster car carries three arrows: forward, towards the turn, and sideways. Move the car along the track and watch the triple turn.
+Frenet, tangent, normal, binormal, roller coaster
+Vectors of the frame | Change of the tangent and the binormal | Change of the normal
+Position of the car on the track | Height of the hills h
+@20.6
+Геодезические линии
+Муравей идёт по поверхности только прямо, не сворачивая ни влево, ни вправо. Выберите направление и посмотрите его след на шаре, цилиндре и торе.
+геодезическая, кратчайший путь, шар, тор, теорема Клеро
+Соотношение Клеро | Расстояние по шару | Геодезическая кривизна
+Начальное направление α | Длина пути s
+An ant walks straight over a surface and never turns left or right. Choose a direction and see its track on a sphere, a cylinder and a torus.
+geodesic, shortest path, sphere, torus, Clairaut’s theorem
+Clairaut’s relation | Distance on a sphere | Geodesic curvature
+Starting direction α | Path length s
+@20.7
+Параметрические поверхности и нормали
+Водите белый шарик по поверхности: красная и зелёная стрелки показывают направления u и v, а жёлтая — нормаль.
+параметрическая поверхность, нормаль, касательная плоскость, элемент площади, геликоид
+Параметрическое уравнение поверхности | Единичная нормаль | Площадь поверхности
+Параметр u | Параметр v
+Move the white ball over the surface: the red and green arrows show the directions u and v, and the yellow one shows the normal.
+parametric surface, normal, tangent plane, area element, helicoid
+Parametric equation of a surface | Unit normal | Surface area
+Parameter u | Parameter v
+@20.8
+Главные кривизны, гауссова и средняя кривизна
+Изгибайте края поверхности рукой: сделайте чашу, жёлоб или седло. Поворачивайте плоскость и смотрите, как меняется кривизна сечения.
+гауссова кривизна, средняя кривизна, седло, главные кривизны, поверхность
+Гауссова кривизна | Средняя кривизна | Формула Эйлера
+Главная кривизна k₁ | Главная кривизна k₂
+Bend the edges of a surface by hand: make a bowl, a gutter or a saddle. Turn the plane and see how the curvature of the section changes.
+Gaussian curvature, mean curvature, saddle, principal curvatures, surface
+Gaussian curvature | Mean curvature | Euler’s formula
+Principal curvature k₁ | Principal curvature k₂
+@20.9
+Минимальные поверхности: мыльная плёнка, катеноид, геликоид
+Окуните два кольца в мыльную воду и медленно разводите. Между ними появится плёнка с талией, а если развести слишком далеко, она лопнет и станет двумя кругами.
+минимальная поверхность, мыльная плёнка, катеноид, геликоид, поверхностное натяжение
+Условие минимальной поверхности | Катеноид | Площадь катеноида
+Расстояние между кольцами h | Радиус кольца r
+Dip two rings into soapy water and pull them apart slowly. A film with a waist appears between them; pulled too far, it snaps into two discs.
+minimal surface, soap film, catenoid, helicoid, surface tension
+Condition for a minimal surface | Catenoid | Area of the catenoid
+Distance between the rings h | Ring radius r
+@20.10
+Линейчатые поверхности
+Между двумя кольцами натянуты вертикальные нити. Поверните верхнее кольцо: из прямых нитей получится изогнутая башня, а при 180° — конус.
+линейчатая поверхность, гиперболоид, гиперболический параболоид, башня, нить
+Уравнение линейчатой поверхности | Радиус горловины башни | Длина нити
+Угол поворота φ | Число нитей
+Upright threads run between two rings. Twist the upper ring: straight threads make a curved tower, and at 180° it becomes a cone.
+ruled surface, hyperboloid, hyperbolic paraboloid, tower, thread
+Equation of a ruled surface | Radius of the waist | Thread length
+Twist angle φ | Number of threads
+@20.11
+Лента Мёбиуса
+Закрутите ленту на пол-оборота, склейте концы и пустите по ней муравья. Через один круг он вернётся в начало с обратной стороны!
+лента Мёбиуса, односторонняя поверхность, топология, край, муравей
+Эйлерова характеристика ленты | Координата x | Координата z (k — число полуоборотов)
+Число полуоборотов k | Путь муравья
+Give a strip a half twist, glue its ends and let an ant walk on it. After one lap it returns to its start on the other side!
+Möbius strip, one-sided surface, topology, edge, ant
+Euler number of the strip | The x coordinate | The z coordinate (k is the number of half twists)
+Number of half twists k | Path of the ant
+@20.12
+Бутылка Клейна
+Горлышко стеклянной бутылки проходит сквозь стенку и соединяется с дном. Вскройте стенку и пустите муравья: где тут внутри, а где снаружи?
+бутылка Клейна, односторонняя поверхность, топология, четвёртое измерение
+Эйлерова характеристика | Правило склейки сторон квадрата | Бутылка склеена из двух лент Мёбиуса
+Вырезанная часть | Путь муравья
+The neck of a glass bottle passes through its wall and joins the bottom. Cut the wall open and let an ant walk: where is inside and where is outside?
+Klein bottle, one-sided surface, topology, fourth dimension
+Euler number | Rule for gluing the sides of a square | The bottle is made of two Möbius strips
+Part cut away | Path of the ant
+@20.13
+Поверхность Боя и проективная плоскость
+Плавно превратите римскую поверхность в поверхность Боя, затем срежьте верх и найдите внутри точку, где встречаются три слоя.
+поверхность Боя, проективная плоскость, римская поверхность, топология, тройная точка
+Эйлерова характеристика проективной плоскости | Противоположные точки шара считаются одной | Лента Мёбиуса и круг
+Переход формы (0 — римская, 1 — Боя) | Срезанная сверху часть
+Slowly turn the Roman surface into Boy’s surface, then slice off the top and find the point inside where three sheets meet.
+Boy’s surface, projective plane, Roman surface, topology, triple point
+Euler number of the projective plane | Opposite points of a sphere count as one | A Möbius strip and a disc
+Shape change (0 — Roman, 1 — Boy) | Part cut from the top
+@20.14
+Поверхности Эннепера и Дини
+Увеличивайте круг: крылья поверхности Эннепера загибаются и наконец пересекаются. А поверхность Дини закрутите и вытяните, как раковину.
+поверхность Эннепера, поверхность Дини, псевдосфера, отрицательная кривизна
+Поверхность Эннепера | Гауссова кривизна поверхности Эннепера | Гауссова кривизна поверхности Дини
+Радиус круга r (Эннепер) | Шаг закрутки b (Дини)
+Enlarge the disc: the wings of the Enneper surface curl and finally cross. Twist the Dini surface and stretch it like a shell.
+Enneper surface, Dini surface, pseudosphere, negative curvature
+Enneper surface | Gaussian curvature of the Enneper surface | Gaussian curvature of the Dini surface
+Disc radius r (Enneper) | Twist pitch b (Dini)
+@20.15
+Теория узлов и трилистник
+Обмотайте верёвку вокруг бублика p и q раз. При каких числах получится настоящий узел, а при каких верёвка распадётся на несколько колец?
+узел, трилистник, торический узел, число пересечений, топология
+Наименьшее число пересечений | Род узла | Число колец
+Обороты вдоль p | Обороты поперёк q
+Wind a rope around a doughnut p and q times. Which numbers give a real knot, and which split the rope into several rings?
+knot, trefoil, torus knot, crossing number, topology
+Smallest number of crossings | Genus of the knot | Number of rings
+Turns the long way p | Turns the short way q
+@20.16
+Движения Рейдемейстера
+Тяните верёвку: петля развяжется, две верёвки разойдутся или третья пройдёт за пересечением. На доске видно, как меняется рисунок узла.
+Рейдемейстер, диаграмма узла, пересечение, петля, инвариант
+Добавить или убрать петлю | Наложить две верёвки | Провести под пересечением
+Вид движения (1–3) | Насколько сдвинута верёвка
+Pull the rope: a loop comes undone, two ropes part, or a third one slides past a crossing. The board shows how the knot drawing changes.
+Reidemeister, knot diagram, crossing, loop, invariant
+Add or remove a loop | Slide two ropes over each other | Pass under a crossing
+Kind of move (1–3) | How far the rope has moved
+@20.17
+Разбиения Делоне и Вороного в 3D
+Бросьте точки в куб: каждая займёт ближайшее к себе место. Раздвиньте ячейки и увидите сеть Делоне, которая соединяет соседей.
+Вороной, Делоне, ячейка, ближайшая точка, пена, кристалл
+Ячейка Вороного | Стенка между ячейками | Шаг Ллойда
+Число точек N | Шаги выравнивания (Ллойд)
+Throw points into a cube: each one claims the space nearest to it. Pull the cells apart and see the Delaunay net that links the neighbours.
+Voronoi, Delaunay, cell, nearest point, foam, crystal
+Voronoi cell | Wall between two cells | Lloyd’s step
+Number of points N | Smoothing steps (Lloyd)
+@20.18
+Алгоритмы выпуклой оболочки
+Точки добавляются по одной, а оболочка растёт, как натянутая плёнка. Какая точка расширит оболочку, а какая останется внутри?
+выпуклая оболочка, алгоритм, облако точек, многогранник, робот
+Выпуклая оболочка | Точка снаружи грани | Если грани — треугольники
+Всего точек N | Добавлено точек k
+Points are added one by one, and the hull grows like a stretched skin. Which point enlarges the hull and which stays inside?
+convex hull, algorithm, point cloud, polyhedron, robot
+Convex hull | The point is outside a face | When the faces are triangles
+Total number of points N | Points added k
+@20.19
+Неевклидовы геометрии: сферический треугольник и шар Пуанкаре
+Растяните один и тот же треугольник на сфере и в шаре Пуанкаре. В одном случае сумма углов больше 180°, в другом меньше.
+неевклидова геометрия, сферический треугольник, Лобачевский, шар Пуанкаре, сумма углов
+Сумма углов на сфере | Сумма углов в пространстве Лобачевского | Гиперболическая теорема косинусов
+Длина стороны a | Угол при вершине γ
+Stretch the same triangle on a sphere and in the Poincaré ball. In one case the angles add up to more than 180°, in the other to less.
+non-Euclidean geometry, spherical triangle, Lobachevsky, Poincaré ball, angle sum
+Angle sum on a sphere | Angle sum in Lobachevsky space | Hyperbolic law of cosines
+Side length a | Angle at the apex γ
+@20.20
+Пирамида и октаэдр Серпинского
+На каждом шаге тело заменяется своими уменьшенными вдвое копиями. Увеличивайте шаги: кусочков тысячи, а объём стремится к нулю.
+Серпинский, фрактал, пирамида, октаэдр, фрактальная размерность
+Фрактальная размерность | Объём пирамиды | Поверхность пирамиды не меняется
+Число шагов k | Фигура (1 — пирамида, 2 — октаэдр)
+At every step the solid is replaced by copies of half its size. Add steps: the pieces run into thousands while the volume goes to zero.
+Sierpinski, fractal, pyramid, octahedron, fractal dimension
+Fractal dimension | Volume of the pyramid | The pyramid’s surface does not change
+Number of steps k | Shape (1 — pyramid, 2 — octahedron)
+@20.21
+Губка Менгера
+Разделите куб на 27 частей, уберите центральные и повторите. Затем разрежьте губку наискось: внутри окажутся шестиконечные звёзды!
+губка Менгера, фрактал, куб, сечение, площадь поверхности
+Число кубиков | Объём | Фрактальная размерность
+Число шагов k | Глубина косого разреза
+Divide a cube into 27 parts, remove the central ones and repeat. Then cut the sponge at a slant: six-pointed stars appear inside!
+Menger sponge, fractal, cube, section, surface area
+Number of small cubes | Volume | Fractal dimension
+Number of steps k | Depth of the slanted cut
+@20.22
+Поверхность Коха и фрактальные деревья
+Повторяйте простое правило: из каждого треугольника растёт тетраэдр, а из каждой ветки — три новые. Меняйте угол и вырастите своё дерево.
+поверхность Коха, фрактальное дерево, повторение, подобие, ветка
+Площадь поверхности Коха | Фрактальная размерность поверхности Коха | Число веток дерева
+Число шагов k | Угол ветвления
+Repeat a simple rule: a tetrahedron grows from every triangle, or three new branches from every branch. Change the angle and grow your own tree.
+Koch surface, fractal tree, iteration, similarity, branch
+Area of the Koch surface | Fractal dimension of the Koch surface | Number of branches
+Number of steps k | Branching angle
+@20.23
+Тессеракт, или гиперкуб
+Возьмите трёхмерную тень четырёхмерного куба и вращайте. Маленький куб выходит из большого и занимает его место.
+тессеракт, гиперкуб, четвёртое измерение, проекция, вращение
+Центральная проекция | Формула Эйлера для тессеракта | Поворот в плоскости xw
+Поворот в плоскости xw | Поворот в плоскости zw
+Grab the three-dimensional shadow of a four-dimensional cube and rotate it. The small cube comes out of the large one and takes its place.
+tesseract, hypercube, fourth dimension, projection, rotation
+Central projection | Euler’s formula for the tesseract | Rotation in the xw plane
+Rotation in the xw plane | Rotation in the zw plane
+@20.24
+24-ячейник и 600-ячейник
+Вращайте тени правильных четырёхмерных тел. Ручкой среза открывайте внутренние слои один за другим.
+политоп, 24-ячейник, 600-ячейник, четвёртое измерение, симметрия
+Формула Эйлера в четырёх измерениях | 24-ячейник | 600-ячейник
+Поворот через четвёртую ось | Граница среза w
+Rotate the shadows of regular four-dimensional solids. Use the cut knob to open their inner layers one by one.
+polytope, 24-cell, 600-cell, fourth dimension, symmetry
+Euler’s formula in four dimensions | The 24-cell | The 600-cell
+Rotation through the fourth axis | Cut level w
+@20.25
+Расслоение Хопфа
+Каждой точке маленькой сферы отвечает окружность в пространстве. Двигайте точки: окружности собираются в торы, и любые две сцеплены, как звенья цепи.
+расслоение Хопфа, трёхмерная сфера, окружность, тор, зацепление
+Трёхмерная сфера | Отображение Хопфа | Движение вдоль слоя
+Угол θ на сфере (от северного полюса) | Число слоёв N
+Every point of the small sphere matches one circle in space. Move the points: the circles gather into tori, and any two are linked like chain links.
+Hopf fibration, three-dimensional sphere, circle, torus, linking
+The three-dimensional sphere | The Hopf map | Motion along a fibre
+Angle θ on the sphere (from the north pole) | Number of fibres N

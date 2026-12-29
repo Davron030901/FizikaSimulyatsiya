@@ -1,8 +1,8 @@
 # PhysicsLab UZ
 
-O'zbek tilidagi interaktiv fizika simulyatsiyalari platformasi.
-**19 ta bo'lim** va **385 ta mavzu** — har biri uchun alohida sahifa va
-alohida simulyatsiya.
+O'zbek tilidagi interaktiv fizika va matematika simulyatsiyalari platformasi.
+**20 ta bo'lim** va **410 ta mavzu** — har biri uchun alohida sahifa va
+alohida simulyatsiya: Fizika (14 bo'lim, 283 mavzu) va Matematika (6 bo'lim, 127 mavzu).
 
 | Qism | Texnologiya | Deployment |
 |------|-------------|------------|
@@ -24,7 +24,7 @@ physicslab/
 │   │   │   └── data/
 │   │   │       ├── types.ts         # SectionSeed, TopicSeed, SimConfigSeed
 │   │   │       ├── 01-kinematika.ts ... 14-nisbiylik.ts
-│   │   │       ├── index.ts         # 19 bo'lim / 385 mavzu birlashtiriladi
+│   │   │       ├── index.ts         # 20 bo'lim / 410 mavzu birlashtiriladi
 │   │   │       └── validate.ts      # bazasiz butunlik tekshiruvi
 │   │   ├── src/
 │   │   │   ├── config/env.ts        # zod bilan env validatsiya
@@ -80,12 +80,19 @@ physicslab/
 
 ## 3D laboratoriya
 
-Saytdagi 385 ta mavzuning har biri `apps/web/public/lab3d/` papkasidagi 3D sahna bilan
+Saytdagi 410 ta mavzuning har biri `apps/web/public/lab3d/` papkasidagi 3D sahna bilan
 ochiladi. Three.js shu papkaning ichida, shuning uchun sahifalar internetsiz ham ishlaydi.
 Eski `/laboratoriya/...` havolalari shu mavzuning 3D sahifasiga yo'naltiriladi.
 5.10, 10.19–10.21, 11.23–11.35, 12.16–12.17 va 13.21–13.23-mavzular
 [davron030901/fizika](https://github.com/Davron030901/fizika) dagi laboratoriya ishlari asosida
 qo'shilgan; modeli va sahnasi shu yerdagi vositalar bilan qaytadan yozilgan.
+
+**Ikki fan.** Bo'limlar ikki fanga ajratilgan: Fizika (1–14) va Matematika (15–20: algebra va
+analiz, keyin geometriya, har biri boshlang'ich, o'rta va yuqori darajada). Fan bo'lim faylidagi
+`subject: 'matematika'` qatori bilan belgilanadi (qator bo'lmasa — fizika), katalogda «Fizika» va
+«Matematika» tugmalari shu bo'yicha ishlaydi, `/lab3d/?fan=matematika` havolasi ham bor.
+Matematika sahifalariga fizika sahnalari yuklanmaydi. Matematik koordinatalarda z o'qi tik
+yuqoriga qaraydi.
 
 Har bir mavzu — qo'l bilan bajariladigan tajriba. Belgilangan jismni sichqoncha yoki barmoq
 bilan ushlab tortsangiz, parametr shu zahoti o'zgaradi: to'pni otasiz, mashinani itarasiz,
@@ -102,8 +109,11 @@ Samsung Internet 13+.
 | Fayl | Vazifasi |
 |------|----------|
 | `engine.js`, `mechanics.js`, `fields-fluids.js`, `thermal-electric.js`, `optics-quantum.js`, `mechanics-2.js`, `modern-2.js`, `practicum.js`, `curriculum*.js` | Fizik modellar: formulalar, birliklar, model chegaralari |
+| `math-core.js` | Vektor, matritsa, ko'pyoq, qavariq qobiq, kesim va kvaternion amallari |
+| `math-algebra.js`, `math-calculus.js`, `math-geometry.js`, `math-topology.js` | Matematika modellari |
+| `scenes-math.js`, `scenes-math-1.js` … `scenes-math-11.js` | Matematika sahnalari: birinchisida umumiy qismlar (koordinatalar qutisi, sirt, ko'pyoq), qolganlarida mavzular |
 | `scene-kit.js` | Sahna qurish vositalari: jismlar, strelkalar, asboblar, ushlagichlar |
-| `scenes-mechanics.js`, `scenes-mechanics-2.js`, `scenes-gravity.js`, `scenes-statics.js`, `scenes-fluids.js`, `scenes-thermal.js`, `scenes-electric.js`, `scenes-optics.js`, `scenes-atomic.js`, `scenes-electric-2.js`, `scenes-practicum.js`, `scenes-curriculum-*.js` | 385 ta mavzuning 3D sahnalari |
+| `scenes-mechanics.js`, `scenes-mechanics-2.js`, `scenes-gravity.js`, `scenes-statics.js`, `scenes-fluids.js`, `scenes-thermal.js`, `scenes-electric.js`, `scenes-optics.js`, `scenes-atomic.js`, `scenes-electric-2.js`, `scenes-practicum.js`, `scenes-curriculum-*.js` | Fizika mavzularining 3D sahnalari |
 | `worlds.js`, `textures.js`, `sound.js` | Tajriba joylari (fizika xonasi, dala, yo'l, muz, fazo, mikrodunyo, suv osti), naqshlar va ovozlar. Rasm va ovoz fayllari yo'q, hammasi kodda hosil qilinadi |
 | `hands.js` | Jismni ushlash, tortish, burash va bosish |
 | `play.js`, `game.js` | Topshiriqlar va savollar matni; ularni tekshirish, yulduz va daraja |
@@ -180,7 +190,7 @@ docker run --name physicslab-db -e POSTGRES_PASSWORD=postgres -e POSTGRES_DB=phy
 
 # 4. Sxemani bazaga qo'llash va ma'lumotlarni yuklash
 npm run prisma:migrate -w @physicslab/api   # birinchi marta: nom so'raydi -> "init"
-npm run seed -w @physicslab/api             # 19 bo'lim + 385 mavzu
+npm run seed -w @physicslab/api             # 20 bo'lim + 410 mavzu
 
 # 5. Ikkalasini birga ishga tushirish
 npm run dev
@@ -229,7 +239,7 @@ bo'lishi shart.
 | Buyruq | Vazifasi |
 |--------|----------|
 | `npm run create:admin` | Admin hisobini yaratish/yangilash (interaktiv yoki env orqali) |
-| `npm run validate:data` | Seed ma'lumotlarini bazasiz tekshirish (385 mavzu, slug, formula) |
+| `npm run validate:data` | Seed ma'lumotlarini bazasiz tekshirish (410 mavzu, slug, formula) |
 | `npm run prisma:migrate` | Migratsiya yaratish va qo'llash (dev) |
 | `npm run prisma:deploy` | Mavjud migratsiyalarni qo'llash (prod) |
 | `npm run seed` | Bo'lim va mavzularni yuklash (idempotent) |
@@ -348,7 +358,7 @@ DIRECT_URL="postgresql://user:parol@ep-xxx.eu-central-1.aws.neon.tech/physicslab
 
 ```bash
 npm run prisma:deploy -w @physicslab/api   # jadvallar (migratsiya repoda tayyor)
-npm run seed -w @physicslab/api            # 19 bo'lim + 385 mavzu + 385 simulyatsiya
+npm run seed -w @physicslab/api            # 20 bo'lim + 410 mavzu + 410 simulyatsiya
 npm run db:check                           # hammasi joyidami?
 ```
 
@@ -356,8 +366,8 @@ npm run db:check                           # hammasi joyidami?
 
 ```
   Bo'limlar:        13 / 13
-  Mavzular:         385 / 385
-  Simulyatsiyalar:  385 / 385
+  Mavzular:         410 / 410
+  Simulyatsiyalar:  410 / 410
 
   OK   1   Kinematika                    8 mavzu
   OK   2   Dinamika                      8 mavzu
@@ -368,7 +378,7 @@ npm run db:check                           # hammasi joyidami?
   OK   12  Optika                       10 mavzu
   OK   13  Atom va yadro fizikasi       10 mavzu
 
-  Demo (avtomatik)           PUBLISHED  385
+  Demo (avtomatik)           PUBLISHED  410
 ```
 
 ### Baza qanday to'ldiriladi
@@ -383,8 +393,8 @@ prisma/data/01-kinematika.ts     ──┐
 prisma/data/02-dinamika.ts         │
         ...                        ├──>  seed.ts  ──>  PostgreSQL
 prisma/data/14-nisbiylik.ts     ──┘                    Section    (14)
-                                                        Topic      (385)
-                                                        Simulation (385)
+                                                        Topic      (410)
+                                                        Simulation (410)
 ```
 
 Seed har bir mavzuga bitta `Simulation` yozuvi qo'shadi. Uning `kind` maydoni
@@ -413,7 +423,7 @@ Bu fayl ham idempotent (`ON CONFLICT`) va admin qo'ygan kodni saqlaydi.
 ## Ma'lumotlar modeli
 
 ```
-Section (19 ta) ──1:N──>  Topic (385 ta) ──1:1──>  Simulation
+Section (20 ta) ──1:N──>  Topic (410 ta) ──1:1──>  Simulation
    slug, code,              slug, code, order,        kind: DEFAULT | HTML | EXTERNAL
    titleUz, color,          titleUz, summary,         htmlContent | externalUrl
    icon, order              theory (Markdown),        config (demo parametrlari)
@@ -449,7 +459,7 @@ FAZA 3 dagi HTML generatori aynan shu konfiguratsiyani o'qiydi.
 |-------|------|--------|
 | `GET` | `/api` | API haqida ma'lumot va endpointlar ro'yxati |
 | `GET` | `/api/health` | `status`, `version`, `uptimeSeconds`, `database`, `content` |
-| `GET` | `/api/sections` | 19 ta bo'lim + har birida nechta mavzu borligi |
+| `GET` | `/api/sections` | 20 ta bo'lim + har birida nechta mavzu borligi |
 | `GET` | `/api/sections/:slug` | Bo'lim va uning mavzulari |
 | `GET` | `/api/topics` | `?section=&q=&difficulty=&page=&limit=` — sahifalangan ro'yxat |
 | `GET` | `/api/topics/:slug` | Nazariya, formulalar, oldingi/keyingi mavzu, bog'liq mavzular |
@@ -464,7 +474,7 @@ FAZA 3 dagi HTML generatori aynan shu konfiguratsiyani o'qiydi.
 |-------|------|--------|
 | `POST` | `/api/auth/login` | Email + parol → JWT token |
 | `GET` | `/api/auth/me` | Joriy admin ma'lumoti |
-| `GET` | `/api/admin/topics` | 385 ta mavzu + simulyatsiya holati |
+| `GET` | `/api/admin/topics` | 410 ta mavzu + simulyatsiya holati |
 | `GET` | `/api/admin/simulations/:topicSlug` | HTML kod bilan birga |
 | `PUT` | `/api/admin/simulations/:topicSlug` | Kod/manzil va holatni saqlash |
 | `POST` | `/api/admin/simulations/:topicSlug/reset` | Demo holatiga qaytarish |
@@ -555,7 +565,7 @@ git push -u origin main
 4. Deploy tugagach **Shell** ni oching va bir marta ishga tushiring:
 
    ```bash
-   npm run seed        # 19 bo'lim + 385 mavzu + admin
+   npm run seed        # 20 bo'lim + 410 mavzu + admin
    ```
 
    > Jadvallar `startCommand` ichidagi `prisma migrate deploy` orqali avtomatik
@@ -563,7 +573,7 @@ git push -u origin main
    > qilingan. Seed esa faqat ma'lumot to'ldiradi.
 
 5. Tekshiring: `https://<servis>.onrender.com/api/health` → `"database": "connected"`,
-   `"content": { "topics": 385 }`
+   `"content": { "topics": 410 }`
 
 ### 3. Frontend → Vercel
 
@@ -679,10 +689,10 @@ npm run verify        # MANIFEST.sha256 bo'yicha barcha faylni solishtiradi
 Bazasiz ishlaydigan tekshiruvlar (istalgan joyda, CI'da ham):
 
 ```bash
-npm test              # sxema + seed ma'lumotlari + 385 demo sahifa
+npm test              # sxema + seed ma'lumotlari + 410 demo sahifa
 npm run test:schema   # schema.prisma strukturasi (engine talab qilmaydi)
-npm run test:data     # 385 mavzu, slug, formula, slider chegaralari
-npm run test:demos    # 385 ta demo HTML generatsiyasi va tuzilishi
+npm run test:data     # 410 mavzu, slug, formula, slider chegaralari
+npm run test:demos    # 410 ta demo HTML generatsiyasi va tuzilishi
 npm run typecheck     # ikkala app
 ```
 
@@ -719,7 +729,7 @@ tokenlarining WCAG kontrast nisbatlari (light va dark uchun alohida).
   (bo'lim rangi, kodi va nomi bilan)
 - JSON-LD: `WebSite` + `SearchAction` (bosh sahifa), `Course` (bo'lim),
   `LearningResource` (mavzu), `BreadcrumbList` (bo'lim va mavzu)
-- `sitemap.xml` — laboratoriya, «Loyiha haqida» va 385 mavzu, `robots.txt` — `/admin` yopiq
+- `sitemap.xml` — laboratoriya, «Loyiha haqida» va 410 mavzu, `robots.txt` — `/admin` yopiq
 - `manifest.webmanifest` + SVG ikonka (telefonga o'rnatish mumkin)
 
 **Fon bezagi.** Bosh sahifa va admin login sahifasida fizika belgilari (`v`, `F`,
@@ -756,7 +766,7 @@ tokenlarining WCAG kontrast nisbatlari (light va dark uchun alohida).
 ## Bosqichlar
 
 - [x] **FAZA 1** — Skelet: monorepo, Express + `/api/health`, Next.js + Tailwind, deploy konfiglari
-- [x] **FAZA 2** — Prisma sxema, migratsiya, 19 bo'lim + 385 mavzu seed
+- [x] **FAZA 2** — Prisma sxema, migratsiya, 20 bo'lim + 410 mavzu seed
 - [x] **FAZA 3** — API: sections, topics, simulations, `/embed`, demo shablon generatori
 - [x] **FAZA 4** — Frontend: bo'limlar, mavzular gridi, simulyatsiya sahifasi, qidiruv
 - [x] **FAZA 5** — Admin panel: JWT auth, HTML editor + preview
