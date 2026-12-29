@@ -52,12 +52,12 @@ h1{font-size:clamp(1.5rem,min(3vw,4.6vh),2.6rem);line-height:1.14;letter-spacing
 .stage-panel button,.stage-panel select{background-color:#1b2d27;border-color:#365046;color:#e8f2ea}.stage-panel .primary{background:var(--lime);color:#14240f;border-color:var(--lime);font-weight:650;min-width:8.6rem}
 .viewport{position:relative;height:var(--canvas);background:var(--deep)}#scene{position:absolute;top:0;right:0;bottom:0;left:0;width:100%;height:100%;display:block;cursor:grab;outline-offset:-3px;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}#scene:active{cursor:grabbing}
 #scene-error{position:absolute;top:0;right:0;bottom:0;left:0;margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.8rem;text-align:center;padding:1.5rem;background:var(--deep)}
-.view-tools{position:absolute;right:.6rem;bottom:.6rem;display:flex;flex-direction:column;gap:.35rem}.view-tools button{width:var(--tap);height:var(--tap);padding:0;background:#13241ed9;line-height:0;border-radius:.7rem}.view-tools .ic{width:1.3rem;height:1.3rem}#panel-toggle{display:none}.view-tools [aria-expanded=true]{border-color:var(--lime);color:var(--lime)}
+.view-tools{position:absolute;right:.6rem;bottom:.6rem;display:flex;flex-direction:column;gap:.35rem;pointer-events:none}.view-tools button{pointer-events:auto;width:var(--tap);height:var(--tap);padding:0;background:#13241ed9;line-height:0;border-radius:.7rem}.view-tools .ic{width:1.3rem;height:1.3rem}#panel-toggle{display:none}.view-tools [aria-expanded=true]{border-color:var(--lime);color:var(--lime)}
 .view-menu{position:absolute;right:calc(var(--tap) + 1rem);bottom:.6rem;display:grid;grid-template-columns:repeat(2,minmax(5.2rem,1fr));gap:.35rem;padding:.5rem;border-radius:.8rem;background:#0d1a16e6;border:1px solid #365046}.view-menu button:last-child{grid-column:1/-1}
 .hint{position:absolute;left:.6rem;bottom:.6rem;max-width:calc(100% - var(--tap) - 2rem);padding:.3rem .7rem;border-radius:.6rem;background:#0d1a16cc;font-size:.8rem;color:#dbe9e0;pointer-events:none;transition:opacity .5s}.by-touch{display:none}
 @media(pointer:coarse){.by-touch{display:inline}.by-mouse{display:none}}
 #bubble{position:absolute;transform:translate(-50%,-50%);max-width:min(20rem,90%);padding:.3rem .75rem;border-radius:2rem;background:#0d1a16e6;border:2px solid var(--lime);color:#fff;font-weight:650;font-size:.95rem;line-height:1.3;text-align:center;pointer-events:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-variant-numeric:tabular-nums}#bubble.tip{border-width:1px;border-color:#5f7a6c;font-weight:500;font-size:.82rem}
-.follow{position:absolute;left:50%;top:.6rem;transform:translateX(-50%);background:#0d1a16cc!important;border-radius:2rem;font-size:.78rem}
+.follow{position:absolute;left:50%;bottom:.6rem;white-space:nowrap;transform:translateX(-50%);background:#0d1a16cc!important;border-radius:2rem;font-size:.78rem}
 /* Topshiriq kartasi va yulduzlar */
 .mission{position:absolute;left:.6rem;top:.6rem;width:min(20rem,calc(100% - var(--tap) - 1.8rem));padding:.5rem .75rem .6rem;border-radius:.9rem;background:#0d1a16db;border:1px solid #365046;color:#e8f2ea;font-size:.86rem;line-height:1.35;transition:background .3s,border-color .3s}.mission p{margin:.15rem 0 0}.mission small{display:block;margin-top:.2rem;color:#a9d57f;font-variant-numeric:tabular-nums;min-height:1.2em}.mission a{color:var(--lime);white-space:nowrap}
 .m-head{display:flex;align-items:center;gap:.5rem}.m-head b{flex:1;font-size:.8rem;color:#a9bdb1;font-weight:600}.m-head button,.stage-panel .m-head button{min-height:1.9rem;border:0;background:none;padding:0 .2rem;line-height:1}.m-stars{display:flex}.stage-panel .m-stars button{font-size:1.35rem;color:#4a6257;padding:0 .08rem}.stage-panel .m-stars .now{color:#8fae9c;text-shadow:0 0 .6rem #b7f76b88}.stage-panel .m-stars .on{color:#ffd24a;text-shadow:0 0 .7rem #ffd24a99}
@@ -107,7 +107,7 @@ footer{display:flex;justify-content:space-between;gap:.75rem;flex-wrap:wrap;marg
 
 /* Tik telefon va planshet: model ekran tepasida qoladi, ostidagi slayderlar esa suriladi. */
 @media(max-width:860px){
- :root{--canvas:clamp(15rem,min(125vw,56*var(--vh)),60rem)}
+ :root{--canvas:clamp(15rem,min(140vw,62*var(--vh)),60rem)}
  .sidebar{position:sticky;top:-3.2rem;z-index:10;flex-wrap:wrap;gap:.4rem;padding-top:.6rem}.brand{min-height:2.4rem;flex:1}.home-link{min-height:2.4rem}#sections{flex:1 0 100%}
  .topbar>a span,.topbar>a b{display:none}
  .detail-heading{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;padding:.5rem 0 .75rem}.detail-heading>div:first-child{display:contents}.detail-heading h1,.detail-heading p{grid-column:1/-1;margin:0}.detail-heading p{font-size:.88rem;line-height:1.4}.heading-actions{grid-area:1/2}.detail-heading .eyebrow{order:-2}
@@ -120,6 +120,13 @@ footer{display:flex;justify-content:space-between;gap:.75rem;flex-wrap:wrap;marg
  .stage-footer{gap:.45rem;padding:.4rem .6rem} .intro{padding:1rem 0}.intro p{font-size:.95rem;margin:.5rem 0}.overview{font-size:.85rem}.overview b{font-size:1.1rem}.catalog-tools select{flex:1 1 8rem}.search{flex-basis:100%}
  .cards{gap:.5rem}.topic-card{display:grid;grid-template-columns:3.1rem minmax(0,1fr) auto;gap:.1rem .6rem;align-items:center;padding:.6rem .75rem}.card-top{display:contents}.card-top b{grid-area:1/1/3/2;justify-self:start}.card-top i,.topic-card>span:not(.card-top){display:none}.card-top em{grid-area:1/3}.card-top em+em{grid-area:2/3}.topic-card strong{grid-area:1/2;font-size:.94rem}.topic-card code{grid-area:2/2;margin:0;padding:0}
  .graph-panel,.theory-panel{padding:1rem .85rem}.graph-controls button{flex:1 1 100%}
+}
+
+/* Tik telefon: tugmalar pastda bir qatorda, topshiriq kartasi butun kenglikda — modelga ko'proq joy qoladi. */
+@media(max-width:559px){
+ .view-tools{left:.6rem;flex-direction:row;justify-content:space-between;gap:.25rem}.view-tools button{flex:0 1 var(--tap);min-width:0}.mission{width:calc(100% - 1.2rem)}
+ .view-menu{left:.6rem;right:.6rem;bottom:calc(var(--tap) + 1.1rem);grid-template-columns:repeat(4,minmax(0,1fr))}.view-menu button{padding:.35rem .2rem}.view-menu button:last-child{grid-column:auto}
+ .hint,.follow{bottom:calc(var(--tap) + 1.1rem)}.hint{max-width:calc(100% - 1.2rem)}
 }
 
 /* Yotiq telefon: sarlavha bitta qatorga yig'iladi, model butun balandlikni egallaydi, slayderlar uning yonida. */
