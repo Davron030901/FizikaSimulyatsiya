@@ -503,6 +503,16 @@ A disk on a wound string descends very slowly and climbs again: the energy goes 
 Maxwell's wheel, yo-yo, rotational energy, string tension
 Acceleration of descent | Moment of inertia of the disk | String tension | Conservation of energy
 Axle radius r | Disk radius R
+@5.10
+Маятник Обербека
+Отодвиньте грузики от оси — и крестовина раскрутится медленнее, хотя её масса не изменилась: основной закон вращения на опыте.
+маятник Обербека, момент инерции, момент силы, крестовина, угловое ускорение
+Основное уравнение вращения | Момент инерции крестовины | Натяжение нити | Ускорение, найденное по времени спуска
+Масса груза m | Расстояние грузиков от оси R
+Move the weights away from the axis and the cross spins up more slowly, though its mass is the same: the basic law of rotation in an experiment.
+Oberbeck pendulum, moment of inertia, torque, rotating cross, angular acceleration
+Basic equation of rotation | Moment of inertia of the cross | Thread tension | Acceleration found from the descent time
+Mass of the load m | Distance of the weights from the axis R
 @@6¦Колебания и волны¦Гармонические колебания, маятники, затухание и резонанс, а также волновые явления.¦Harmonic oscillations, pendulums, damping and resonance, and wave phenomena.
 @6.1
 Математический маятник
@@ -1268,6 +1278,36 @@ A heated body grows longer: rails, bridges and bimetallic strips.
 thermal expansion, linear expansion, bimetal, rail
 Elongation | New length | Stress in a clamped body | Volume expansion
 Temperature change ΔT | Expansion coefficient α
+@10.19
+Барометрическая формула
+С высотой давление воздуха падает сначала быстро, потом медленно. Как это зависит от массы газа, температуры и планеты?
+барометрическая формула, атмосферное давление, высота, распределение Больцмана, барометр
+Барометрическая формула | Высота, на которой давление падает вдвое | Плотность газа | Распределение Больцмана
+Высота h | Температура атмосферы T
+As you climb, air pressure drops quickly at first and then more slowly. How does this depend on the gas, the temperature and the planet?
+barometric formula, atmospheric pressure, altitude, Boltzmann distribution, barometer
+Barometric formula | Height at which the pressure halves | Gas density | Boltzmann distribution
+Altitude h | Atmosphere temperature T
+@10.20
+Двигатель внутреннего сгорания
+Загляните внутрь четырёхтактного бензинового двигателя: как степень сжатия и теплота сгорания определяют КПД и мощность.
+двигатель внутреннего сгорания, ДВС, цикл Отто, степень сжатия, поршень, такт, детонация
+КПД цикла Отто | Степень сжатия | Температура в конце сжатия | Наибольшее давление при сгорании
+Степень сжатия ε | Нагрев при сгорании ΔT
+Look inside a four-stroke petrol engine: how the compression ratio and the heat of combustion set its efficiency and power.
+internal combustion engine, Otto cycle, compression ratio, piston, stroke, engine knock
+Efficiency of the Otto cycle | Compression ratio | Temperature at the end of compression | Peak pressure during combustion
+Compression ratio ε | Heating during combustion ΔT
+@10.21
+Психрометр Августа
+Один термометр сухой, другой влажный: как по их разности узнать влажность воздуха в комнате.
+психрометр, влажность, влажный термометр, испарение, абсолютная влажность
+Относительная влажность | Психрометрическая формула | Абсолютная влажность
+Сухой термометр t₁ | Относительная влажность воздуха φ
+One dry thermometer, one wet: how the difference between them tells you the humidity of the room.
+psychrometer, humidity, wet bulb, evaporation, absolute humidity
+Relative humidity | Psychrometric formula | Absolute humidity
+Dry thermometer t₁ | Relative humidity of the air φ
 @@11¦Электричество и магнетизм¦Заряды, электрическое поле, законы тока, магнитное поле и электромагнитная индукция.¦Charges, electric fields, current laws, magnetic fields and electromagnetic induction.
 @11.1
 Электрический заряд и закон Кулона
@@ -1489,6 +1529,136 @@ The more charge passes through the solution, the more substance is deposited.
 electrolysis, Faraday's law, ions, cathode, anode
 Faraday's first law | Electrochemical equivalent | Faraday constant | Charge passed
 Current I | Electrolysis time
+@11.23
+Потенциал точечных зарядов
+Электрический потенциал как рельеф: положительный заряд создаёт гору, отрицательный — яму, а пробный заряд катится по ним, как шарик.
+потенциал, эквипотенциальная линия, точечный заряд, работа поля, суперпозиция
+Потенциал точечного заряда | Принцип суперпозиции | Работа поля | Напряжённость и потенциал
+Первый заряд q₁ | Второй заряд q₂
+Electric potential as a landscape: a positive charge makes a mountain, a negative one a pit, and a test charge rolls over it like a ball.
+electric potential, equipotential line, point charge, work of the field, superposition
+Potential of a point charge | Superposition principle | Work done by the field | Field strength and potential
+First charge q₁ | Second charge q₂
+@11.24
+Движение электрона в электрическом поле
+Внутри электронно-лучевой трубки: разогнанные электроны отклоняются между пластинами и зажигают точку на экране.
+электронный пучок, электронно-лучевая трубка, осциллограф, отклоняющие пластины, ускоряющее напряжение
+Скорость разогнанного электрона | Поле между пластинами | Отклонение между пластинами | Смещение на экране
+Отклоняющее напряжение U | Ускоряющее напряжение U₀
+Inside a cathode-ray tube: accelerated electrons are deflected between two plates and light up a spot on the screen.
+electron beam, cathode-ray tube, oscilloscope, deflecting plates, accelerating voltage
+Speed of the accelerated electron | Field between the plates | Deflection between the plates | Displacement on the screen
+Deflecting voltage U | Accelerating voltage U₀
+@11.25
+Плоский конденсатор
+Двигайте пластины: как меняются ёмкость, заряд, напряжение и энергия? С подключённым и отключённым источником результат разный.
+плоский конденсатор, ёмкость, пластина, заряд, энергия электрического поля
+Ёмкость плоского конденсатора | Заряд на пластине | Энергия поля | Поле между пластинами
+Площадь пластины S | Расстояние между пластинами d
+Move the plates: how do capacitance, charge, voltage and energy change? The result differs with the source connected and disconnected.
+parallel-plate capacitor, capacitance, plate, charge, electric field energy
+Capacitance of a parallel-plate capacitor | Charge on a plate | Field energy | Field between the plates
+Plate area S | Plate separation d
+@11.26
+Поляризация диэлектриков
+Поместите в электрическое поле стекло или воду: молекулы повернутся по полю, и внутри оно ослабнет в несколько раз.
+диэлектрик, поляризация, диполь, диэлектрическая проницаемость, связанный заряд
+Поле внутри диэлектрика | Поляризованность | Плотность связанных зарядов | Сила Кулона в среде
+Внешнее поле E₀ | Диэлектрическая проницаемость ε
+Put glass or water into an electric field: the molecules turn along the field and inside it becomes several times weaker.
+dielectric, polarization, dipole, relative permittivity, bound charge
+Field inside the dielectric | Polarization | Bound charge density | Coulomb force in a medium
+External field E₀ | Relative permittivity ε
+@11.27
+Соединение конденсаторов
+Соедините два конденсатора параллельно или последовательно, зарядите и зажгите лампу: в каком случае она горит дольше?
+соединение конденсаторов, параллельное соединение, последовательное соединение, общая ёмкость, разряд
+Параллельное соединение | Последовательное соединение | Накопленная энергия | Время разряда
+Первая ёмкость C₁ | Вторая ёмкость C₂
+Connect two capacitors in parallel or in series, charge them and light the lamp: which way does it glow longer?
+capacitors in series, capacitors in parallel, total capacitance, discharge
+Parallel connection | Series connection | Stored energy | Discharge time
+First capacitance C₁ | Second capacitance C₂
+@11.28
+ЭДС и внутреннее сопротивление
+Почему под нагрузкой напряжение батареи падает, до какого значения дорастает ток короткого замыкания и когда мощность наибольшая.
+ЭДС, внутреннее сопротивление, полная цепь, короткое замыкание, батарея, полезная мощность
+Закон Ома для полной цепи | Напряжение на зажимах батареи | Наибольшая полезная мощность (R = r) | Коэффициент полезного действия
+Внешнее сопротивление R | Внутреннее сопротивление r
+Why a battery's voltage drops under load, how large the short-circuit current gets and when the power is greatest.
+EMF, internal resistance, complete circuit, short circuit, battery, useful power
+Ohm's law for a complete circuit | Voltage across the battery terminals | Greatest useful power (R = r) | Efficiency
+External resistance R | Internal resistance r
+@11.29
+Сопротивление лампы накаливания
+Сопротивление холодной нити в 14 раз меньше, чем раскалённой, поэтому график для лампы — не прямая.
+лампа накаливания, вольфрамовая нить, сопротивление и температура, вольт-амперная характеристика, нелинейный элемент
+Сопротивление вольфрамовой нити | Линейный закон для малого интервала | Сила тока | Мощность
+Напряжение U | Номинальная мощность лампы
+A cold filament has 14 times less resistance than a glowing one, so the graph of a bulb is not a straight line.
+light bulb, tungsten filament, resistance and temperature, current-voltage curve, non-linear element
+Resistance of a tungsten filament | Linear law for a small range | Current | Power
+Voltage U | Rated power of the bulb
+@11.30
+Мост Уитстона
+Измерьте неизвестное сопротивление, как на весах: когда гальванометр покажет ноль, ответ готов.
+мост Уитстона, реохорд, гальванометр, удельное сопротивление, равновесие
+Условие равновесия моста | Удельное сопротивление проволоки | Сопротивление проводника
+Положение движка l₁ | Магазин сопротивлений R₀
+Measure an unknown resistance as if on a balance: when the galvanometer reads zero, the answer is ready.
+Wheatstone bridge, slide wire, galvanometer, resistivity, balance
+Bridge balance condition | Resistivity of the wire | Resistance of a conductor
+Slider position l₁ | Resistance box R₀
+@11.31
+Термопара
+Нагрейте спай двух разных металлических проволок: электрическое напряжение появится без батареи.
+термопара, термо-ЭДС, эффект Зеебека, константан, градуировка
+Термо-ЭДС | Чувствительность | Термопара как термометр
+Горячий спай t₁ | Холодный спай t₂
+Heat the junction of two different metal wires: a voltage appears without any battery.
+thermocouple, thermo-EMF, Seebeck effect, constantan, calibration
+Thermo-EMF | Sensitivity | Thermocouple as a thermometer
+Hot junction t₁ | Cold junction t₂
+@11.32
+Взаимодействие параллельных токов
+Пустите ток по двум соседним проводам: при одинаковом направлении они притягиваются, при противоположном — отталкиваются.
+параллельные токи, сила Ампера, определение ампера, магнитное поле, притяжение
+Сила на каждый метр провода | Магнитное поле прямого тока | Сила Ампера
+Ток в первом проводе I₁ | Ток во втором проводе I₂
+Send current through two neighbouring wires: they attract when the currents flow the same way and repel when they flow opposite ways.
+parallel currents, Ampere force, definition of the ampere, magnetic field, attraction
+Force on each metre of wire | Magnetic field of a straight current | Ampere force
+Current in the first wire I₁ | Current in the second wire I₂
+@11.33
+Тангенс-гальванометр
+Компас внутри катушки складывает поле Земли и поле тока: по углу стрелки находят магнитное поле Земли.
+тангенс-гальванометр, магнитное поле Земли, компас, поле катушки
+Угол поворота стрелки | Поле в центре катушки | Горизонтальная часть поля Земли
+Ток в катушке I | Число витков катушки N
+A compass inside a coil adds the Earth's field to the field of the current: the needle's angle reveals the Earth's magnetic field.
+tangent galvanometer, Earth's magnetic field, compass, field of a coil
+Deflection angle of the needle | Field at the centre of the coil | Horizontal part of the Earth's field
+Current in the coil I | Number of turns N
+@11.34
+Магнит и катушка: опыт Фарадея
+Вдвигайте магнит в катушку и выдвигайте: ток появляется, только когда магнитный поток меняется, и всегда мешает этому изменению.
+опыт Фарадея, электромагнитная индукция, правило Ленца, магнитный поток, катушка
+Закон электромагнитной индукции | Полный поток в катушке из N витков | Магнитный поток через один виток
+Частота колебаний магнита ν | Число витков катушки N
+Push a magnet into a coil and pull it out: a current appears only while the magnetic flux is changing, and it always opposes that change.
+Faraday's experiment, electromagnetic induction, Lenz's law, magnetic flux, coil
+Law of electromagnetic induction | Total flux in a coil of N turns | Magnetic flux through one turn
+Oscillation frequency of the magnet ν | Number of turns in the coil N
+@11.35
+Самоиндукция
+Почему лампа, включённая через катушку, загорается с опозданием, а при размыкании ключа обе лампы гаснут не сразу?
+самоиндукция, индуктивность, катушка, постоянная времени, энергия магнитного поля
+ЭДС самоиндукции | Ток после замыкания ключа | Постоянная времени | Энергия магнитного поля
+Индуктивность катушки L | Сопротивление каждой ветви R
+Why does a lamp connected through a coil light up late, and why don't both lamps go out at once when the switch opens?
+self-induction, inductance, coil, time constant, magnetic energy
+EMF of self-induction | Current after the switch is closed | Time constant | Magnetic field energy
+Inductance of the coil L | Resistance of each branch R
 @@12¦Оптика¦Отражение и преломление света, зеркала, линзы и волновые свойства.¦Reflection and refraction of light, mirrors, lenses and wave properties.
 @12.1
 Прямолинейное распространение света
@@ -1640,6 +1810,26 @@ Interference rings in the thin air layer between a lens and glass.
 Newton's rings, thin film, interference, radius of curvature
 Radius of dark rings | Radius of bright rings | Thickness of the air layer | Measuring the lens curvature
 Radius of curvature of the lens R | Wavelength λ
+@12.16
+Законы фотометрии
+Отодвиньте лампу вдвое — и книга освещена вчетверо слабее: как влияют сила света, расстояние и угол.
+освещённость, сила света, световой поток, люкс, люмен, кандела
+Освещённость | Полный поток точечного источника | Определение освещённости
+Световой поток лампы Φ | Расстояние до лампы r
+Move the lamp twice as far away and the book gets four times less light: the effect of luminous intensity, distance and angle.
+illuminance, luminous intensity, luminous flux, lux, lumen, candela
+Illuminance | Total flux of a point source | Definition of illuminance
+Luminous flux of the lamp Φ | Distance to the lamp r
+@12.17
+Кажущаяся толщина и показатель преломления
+Почему черта под стеклом кажется приподнятой и как с помощью микроскопа измерить показатель преломления стекла.
+кажущаяся толщина, кажущаяся глубина, показатель преломления, микроскоп, стеклянная пластина
+Показатель преломления | Кажущийся подъём черты | Закон преломления света
+Толщина пластины d | Показатель преломления n
+Why a line under glass seems raised, and how a microscope measures the refractive index of the glass.
+apparent depth, refractive index, microscope, glass plate, refraction
+Refractive index | Apparent rise of the line | Law of refraction
+Thickness of the plate d | Refractive index n
 @@13¦Атомная и ядерная физика¦Фотоэффект, кванты, модель Бора, радиоактивность и ядерные реакции.¦The photoelectric effect, quanta, the Bohr model, radioactivity and nuclear reactions.
 @13.1
 Кванты света
@@ -1841,6 +2031,36 @@ A magnetic field turns the particle and an electric field speeds it up every hal
 cyclotron, accelerator, dee, magnetic field
 Cyclotron frequency | Orbit radius | Maximum energy | Number of full turns
 Magnetic field B | Dee voltage U
+@13.21
+Модель чёрного тела: полость
+Даже ящик со светлыми стенками через маленькое отверстие выглядит совершенно чёрным: луч многократно отражается внутри и почти полностью поглощается.
+чёрное тело, полость, коэффициент поглощения, закон Кирхгофа, тепловое излучение
+Коэффициент поглощения отверстия | Энергия после n отражений | Закон Стефана — Больцмана
+Коэффициент поглощения стенки a | Диаметр отверстия D
+Even a box with light walls looks pitch black through a small hole: a ray bounces inside many times and is almost completely absorbed.
+black body, cavity, absorptivity, Kirchhoff's law, thermal radiation
+Absorptivity of the hole | Energy after n reflections | Stefan–Boltzmann law
+Absorptivity of the wall a | Diameter of the hole D
+@13.22
+Температура планеты
+На каком расстоянии от звезды вода может быть жидкой? Равновесие поглощённой и излучённой планетой энергии.
+температура планеты, зона обитаемости, альбедо, солнечная постоянная, парниковый эффект
+Баланс поглощённой и излучённой энергии | Мощность излучения звезды | Равновесная температура планеты
+Расстояние до звезды r | Альбедо планеты A
+How far from a star can water be liquid? The balance between the energy a planet absorbs and radiates.
+planet temperature, habitable zone, albedo, solar constant, greenhouse effect
+Balance of absorbed and radiated energy | Power of the starlight | Equilibrium temperature of the planet
+Distance to the star r | Albedo of the planet A
+@13.23
+Альфа-, бета- и гамма-лучи
+Магнитное поле разделяет три вида лучей, а бумага, алюминий и свинец по очереди их задерживают.
+альфа-лучи, бета-лучи, гамма-лучи, радиоактивность, проникающая способность, магнитное поле
+Радиус поворота частицы | Ослабление гамма-лучей | Толщина половинного ослабления
+Магнитное поле B | Толщина преграды d
+A magnetic field separates the three kinds of rays, while paper, aluminium and lead stop them one after another.
+alpha rays, beta rays, gamma rays, radioactivity, penetrating power, magnetic field
+Radius of the particle's path | Attenuation of gamma rays | Half-value thickness
+Magnetic field B | Thickness of the barrier d
 @@14¦Относительность и космология¦Замедление времени, сокращение длины, масса и энергия, чёрные дыры, расширение Вселенной.¦Time dilation, length contraction, mass and energy, black holes and the expanding Universe.
 @14.1
 Замедление времени

@@ -1829,3 +1829,280 @@ Si¦Си¦Ti
 port¦порт¦port
 a.b.¦а.е.¦AU
 a.m.b.¦а.е.м.¦u
+Shkiv radiusi r¦Радиус шкива r¦Pulley radius r
+Har bir yukcha massasi m₀¦Масса каждого грузика m₀¦Mass of each weight m₀
+Yukchalar nuqtaviy, ip va yo‘naltiruvchi blok vaznsiz, ip cho‘zilmaydi, ishqalanish yo‘q. Yuksiz krestovinaning inersiya momenti I₀ = 4 g·m², yuk 60 cm balanddan tushadi.¦Грузики точечные, нить и направляющий блок невесомы, нить нерастяжима, трения нет. Момент инерции крестовины без грузиков I₀ = 4 г·м², груз опускается с высоты 60 см.¦The weights are point masses, the thread and the guide pulley are massless, the thread does not stretch and there is no friction. The moment of inertia of the cross without weights is I₀ = 4 g·m²; the load falls from a height of 60 cm.
+Inersiya momenti I¦Момент инерции I¦Moment of inertia I
+Burchak tezlanish ε¦Угловое ускорение ε¦Angular acceleration ε
+Ip tarangligi T¦Натяжение нити T¦Thread tension T
+Yukning tushish vaqti¦Время спуска груза¦Descent time of the load
+yukchalarni sterjen bo‘ylab suring: o‘qdan masofa R¦передвиньте грузики по стержню: расстояние от оси R¦slide the weights along the rod: distance from the axis R
+yukni qo‘lingiz bilan torting: ip krestovinani aylantiradi¦потяните груз рукой: нить раскрутит крестовину¦pull the load by hand: the thread spins the cross
+Yukchalarni o‘qqa suring va katta shkivni tanlang¦Придвиньте грузики к оси и возьмите большой шкив¦Move the weights to the axis and choose the large pulley
+Gazning molyar massasi M¦Молярная масса газа M¦Molar mass of the gas M
+Erkin tushish tezlanishi g¦Ускорение свободного падения g¦Free-fall acceleration g
+Atmosfera tinch, temperaturasi hamma balandlikda bir xil, g o‘zgarmaydi. Sirtdagi bosim hamma sayyora uchun 101,3 kPa deb olingan.¦Атмосфера спокойна, её температура одинакова на всех высотах, g не меняется. Давление у поверхности для всех планет принято равным 101,3 кПа.¦The atmosphere is calm, its temperature is the same at every height and g does not change. The surface pressure is taken as 101.3 kPa for every planet.
+Bosim p¦Давление p¦Pressure p
+Sirtdagi bosimga nisbati¦Отношение к давлению у поверхности¦Ratio to the surface pressure
+Bosim ikki marta kamayadigan balandlik¦Высота, на которой давление падает вдвое¦Height at which the pressure halves
+Gaz zichligi ρ¦Плотность газа ρ¦Gas density ρ
+termometr ustunini suring: atmosfera temperaturasi T¦сдвиньте столбик термометра: температура атмосферы T¦drag the thermometer column: atmosphere temperature T
+havo sharini ko‘taring yoki tushiring: balandlik h¦поднимите или опустите воздушный шар: высота h¦raise or lower the balloon: altitude h
+Yengilroq gaz yoki kichikroq sayyorani tanlang¦Возьмите газ полегче или планету поменьше¦Choose a lighter gas or a smaller planet
+geliy¦гелий¦helium
+ksenon¦ксенон¦xenon
+Everest {} km¦Эверест {} km¦Everest {} km
+Siqish darajasi ε¦Степень сжатия ε¦Compression ratio ε
+Aylanishlar soni n¦Частота вращения n¦Engine speed n
+Ideal Otto sikli: γ = 1,4, T₁ = 300 K, p₁ = 0,1 MPa, silindrning ish hajmi 0,5 l. Ishqalanish va devorlarga ketgan issiqlik hisobga olinmagan, shuning uchun haqiqiy motorning FIK bundan ancha kichik.¦Идеальный цикл Отто: γ = 1,4, T₁ = 300 К, p₁ = 0,1 МПа, рабочий объём цилиндра 0,5 л. Трение и потери тепла через стенки не учтены, поэтому КПД настоящего двигателя намного меньше.¦Ideal Otto cycle: γ = 1.4, T₁ = 300 K, p₁ = 0.1 MPa, cylinder displacement 0.5 L. Friction and heat lost through the walls are ignored, so the efficiency of a real engine is much lower.
+Foydali ish koeffitsiyenti η¦Коэффициент полезного действия η¦Efficiency η
+Siqish oxiridagi temperatura T₂¦Температура в конце сжатия T₂¦Temperature at the end of compression T₂
+Eng katta bosim p₃¦Наибольшее давление p₃¦Peak pressure p₃
+Bitta silindr quvvati¦Мощность одного цилиндра¦Power of one cylinder
+Aralashma siqilganda 800 K dan oshib ketdi: u uchqunsiz ham alanga oladi (detonatsiya).¦При сжатии смесь нагрелась выше 800 К: она загорится и без искры (детонация).¦Compression heated the mixture above 800 K: it ignites even without a spark (knocking).
+Otto sikli¦Цикл Отто¦Otto cycle
+so‘rish¦впуск¦intake
+siqish¦сжатие¦compression
+ish yo‘li¦рабочий ход¦power
+chiqarish¦выпуск¦exhaust
+yoqilg‘i jo‘mragini burang: yonishdagi qizish ΔT¦поверните топливный кран: нагрев при сгорании ΔT¦turn the fuel valve: heating during combustion ΔT
+maxovikni dastasidan aylantiring: porshen yuradi¦вращайте маховик за рукоятку: поршень движется¦turn the flywheel by its handle: the piston moves
+Aylanishlar sonini oshiring¦Увеличьте частоту вращения¦Increase the engine speed
+Havo oqimi tezligi v¦Скорость потока воздуха v¦Air flow speed v
+Bosim Toshkentdagidek H = 96 kPa (720 mm simob ustuni). Psixrometr doimiysi A = (65 + 6,75/v)·10⁻⁵ 1/°C; tinch xonada havo tezligi v ≈ 0,15 m/s.¦Давление как в Ташкенте: H = 96 кПа (720 мм рт. ст.). Постоянная психрометра A = (65 + 6,75/v)·10⁻⁵ 1/°C; в спокойной комнате скорость воздуха v ≈ 0,15 м/с.¦The pressure is that of Tashkent: H = 96 kPa (720 mm of mercury). Psychrometer constant A = (65 + 6.75/v)·10⁻⁵ 1/°C; in a calm room the air speed is v ≈ 0.15 m/s.
+Ho‘l termometr ko‘rsatishi t₂¦Показание влажного термометра t₂¦Wet thermometer reading t₂
+Termometrlar farqi t₁ − t₂¦Разность показаний t₁ − t₂¦Thermometer difference t₁ − t₂
+Suv bug‘ining bosimi e¦Давление водяного пара e¦Water vapour pressure e
+Mutlaq namlik¦Абсолютная влажность¦Absolute humidity
+Havoning namligi φ¦Влажность воздуха φ¦Air humidity φ
+quruq termometr ustunini suring: havo temperaturasi t₁¦сдвиньте столбик сухого термометра: температура воздуха t₁¦drag the dry thermometer column: air temperature t₁
+Psixrometrik jadval: φ, %¦Психрометрическая таблица: φ, %¦Psychrometric table: φ, %
+Havo namligini kamaytiring¦Уменьшите влажность воздуха¦Lower the humidity of the air
+Nuqta koordinatasi x¦Координата точки x¦Point coordinate x
+Nuqta koordinatasi y¦Координата точки y¦Point coordinate y
+Zaryadlar radiusi 3 cm bo‘lgan sharlarda, oralari 50 cm. Shar ichida uning o‘z potensiali o‘zgarmaydi. Koordinata boshi — sharlar o‘rtasi.¦Заряды находятся на шарах радиусом 3 см, между шарами 50 см. Внутри шара его собственный потенциал не меняется. Начало координат — посередине между шарами.¦The charges sit on balls of radius 3 cm, 50 cm apart. Inside a ball its own potential is constant. The origin is midway between the balls.
+Potensial φ¦Потенциал φ¦Potential φ
+Maydon kuchlanganligi E¦Напряжённость поля E¦Field strength E
+1 nC zaryadning energiyasi W = q₀φ¦Энергия заряда 1 нКл W = q₀φ¦Energy of a 1 nC charge W = q₀φ
+Sharlarning o‘zaro energiyasi¦Энергия взаимодействия шаров¦Interaction energy of the balls
+chap sharni ko‘taring yoki tushiring: zaryad q₁¦поднимите или опустите левый шар: заряд q₁¦raise or lower the left ball: charge q₁
+o‘ng sharni ko‘taring yoki tushiring: zaryad q₂¦поднимите или опустите правый шар: заряд q₂¦raise or lower the right ball: charge q₂
+sinov sharchasini relyef bo‘ylab yuriting¦проведите пробный шарик по рельефу¦roll the test ball over the relief
+Ikkala zaryadni musbat va teng qiling¦Сделайте оба заряда положительными и равными¦Make both charges positive and equal
+Tezlatuvchi kuchlanish U₀¦Ускоряющее напряжение U₀¦Accelerating voltage U₀
+Og‘diruvchi kuchlanish U¦Отклоняющее напряжение U¦Deflecting voltage U
+Plastinalar uzunligi L¦Длина пластин L¦Plate length L
+Plastinalar oralig‘i d = 2 cm, ekrangacha l = 10 cm, plastinalar tashqarisida maydon yo‘q. Tezlik yorug‘lik tezligidan ancha kichik, og‘irlik kuchi hisobga olinmaydi.¦Расстояние между пластинами d = 2 см, до экрана l = 10 см, вне пластин поля нет. Скорость намного меньше скорости света, сила тяжести не учитывается.¦Plate separation d = 2 cm, distance to the screen l = 10 cm, no field outside the plates. The speed is far below the speed of light; gravity is ignored.
+Elektronning tezligi v₀¦Скорость электрона v₀¦Electron speed v₀
+Plastinalar orasidagi og‘ish y¦Отклонение между пластинами y¦Deflection between the plates y
+Ekrandagi siljish Y¦Смещение на экране Y¦Displacement on the screen Y
+Plastinalar orasidan o‘tish vaqti¦Время пролёта между пластинами¦Time between the plates
+Nur plastinaga urildi: ekranga yetib bormaydi.¦Луч попал в пластину и до экрана не дойдёт.¦The beam hits a plate and does not reach the screen.
+Nur ekran chetidan chiqib ketdi: ekran radiusi 5 cm.¦Луч вышел за край экрана: радиус экрана 5 см.¦The beam misses the edge of the screen: the screen radius is 5 cm.
+nur plastinaga urildi¦луч попал в пластину¦the beam hit a plate
+ekrandagi dog‘ni yuqoriga yoki pastga torting: og‘diruvchi kuchlanish U¦тяните пятно на экране вверх или вниз: отклоняющее напряжение U¦drag the spot on the screen up or down: deflecting voltage U
+plastinalar uchini suring: uzunlik L¦сдвиньте край пластин: длина L¦drag the end of the plates: length L
+Plastinalarni uzaytiring¦Удлините пластины¦Make the plates longer
+Zaryadlash kuchlanishi U¦Напряжение зарядки U¦Charging voltage U
+Manba: 1 — ulangan, 0 — uzilgan¦Источник: 1 — подключён, 0 — отключён¦Source: 1 — connected, 0 — disconnected
+Plastinalar orasida havo, chetki maydon hisobga olinmaydi. Manba uzilgan holat: plastinalar oralig‘i 2 mm bo‘lganda U gacha zaryadlangan, keyin manbadan ajratilgan.¦Между пластинами воздух, краевое поле не учитывается. Источник отключён: конденсатор зарядили до U при расстоянии между пластинами 2 мм, затем отсоединили.¦There is air between the plates; the edge field is ignored. Source disconnected: the capacitor was charged to U with the plates 2 mm apart and then cut off.
+Plastinadagi zaryad q¦Заряд на пластине q¦Charge on a plate q
+Plastinalar orasidagi kuchlanish¦Напряжение между пластинами¦Voltage between the plates
+Maydon energiyasi W¦Энергия поля W¦Field energy W
+manbaga ulangan: U o‘zgarmaydi¦источник подключён: U не меняется¦source connected: U is constant
+manbadan uzilgan: q o‘zgarmaydi¦источник отключён: q не меняется¦source disconnected: q is constant
+o‘ng plastinani dastasidan suring: oraliq d¦сдвиньте правую пластину за ручку: расстояние d¦slide the right plate by its handle: separation d
+plastinalarni yuqoriga cho‘zing: yuza S¦растяните пластины вверх: площадь S¦stretch the plates upwards: area S
+kalitni bosing: manbani ulang yoki uzing¦нажмите на ключ: подключите или отключите источник¦tap the switch: connect or disconnect the source
+Zaryadlangan plastinalarni uzoqlashtiring¦Раздвиньте заряженные пластины¦Move the charged plates apart
+Tashqi maydon E₀¦Внешнее поле E₀¦External field E₀
+Dielektrik maydonga tik qo‘yilgan bir jinsli plastina, maydon uni teshib o‘tadigan darajada kuchli emas.¦Диэлектрик — однородная пластина, стоящая поперёк поля; поле слабее пробивного.¦The dielectric is a uniform slab placed across the field; the field is too weak to break it down.
+Dielektrik ichidagi maydon E¦Поле внутри диэлектрика E¦Field inside the dielectric E
+Bog‘langan zaryad zichligi σ′ = P¦Плотность связанных зарядов σ′ = P¦Bound charge density σ′ = P
+Bog‘langan zaryadlar maydoni E₀ − E¦Поле связанных зарядов E₀ − E¦Field of the bound charges E₀ − E
+Suvni sinab ko‘ring¦Попробуйте воду¦Try water
+Parallel: C = C₁ + C₂; ketma-ket: 1/C = 1/C₁ + 1/C₂; W = CU²/2¦Параллельно: C = C₁ + C₂; последовательно: 1/C = 1/C₁ + 1/C₂; W = CU²/2¦Parallel: C = C₁ + C₂; series: 1/C = 1/C₁ + 1/C₂; W = CU²/2
+Ulash simlarining qarshiligi yo‘q, lampaning qarshiligi 200 Ω va o‘zgarmaydi. Kondensatorlar avval to‘liq zaryadlanadi, keyin lampaga ulanadi.¦Сопротивления у проводов нет, сопротивление лампы 200 Ом и не меняется. Конденсаторы сначала полностью заряжаются, потом подключаются к лампе.¦The wires have no resistance; the lamp has a constant 200 Ω. The capacitors are first fully charged and then connected to the lamp.
+Batareya kuchlanishi U¦Напряжение батареи U¦Battery voltage U
+Ulanish: 1 — parallel, 0 — ketma-ket¦Соединение: 1 — параллельно, 0 — последовательно¦Connection: 1 — parallel, 0 — series
+Umumiy sig‘im C¦Общая ёмкость C¦Total capacitance C
+Batareyaga to‘plangan zaryad q¦Заряд, накопленный в батарее конденсаторов q¦Charge stored in the capacitor bank q
+To‘plangan energiya W¦Накопленная энергия W¦Stored energy W
+Razryad vaqti τ = RC¦Время разряда τ = RC¦Discharge time τ = RC
+Lampadagi kuchlanish¦Напряжение на лампе¦Voltage across the lamp
+parallel: C = {} μF¦параллельно: C = {} μF¦parallel: C = {} μF
+ketma-ket: C = {} μF¦последовательно: C = {} μF¦series: C = {} μF
+chap kondensatorni kattalashtiring: sig‘im C₁¦увеличьте левый конденсатор: ёмкость C₁¦make the left capacitor larger: capacitance C₁
+o‘ng kondensatorni kattalashtiring: sig‘im C₂¦увеличьте правый конденсатор: ёмкость C₂¦make the right capacitor larger: capacitance C₂
+ulagichni bosing: parallel yoki ketma-ket¦нажмите на переключатель: параллельно или последовательно¦tap the selector: parallel or series
+kalitni bosing: kondensatorlar lampa orqali razryadlanadi¦нажмите на ключ: конденсаторы разрядятся через лампу¦tap the switch: the capacitors discharge through the lamp
+Lampani yoqish¦Зажечь лампу¦Light the lamp
+Batareya EYuK ε¦ЭДС батареи ε¦Battery EMF ε
+EYuK va ichki qarshilik tokka bog‘liq emas, batareya quvvatini yo‘qotmaydi.¦ЭДС и внутреннее сопротивление не зависят от тока, батарея не разряжается.¦The EMF and the internal resistance do not depend on the current; the battery does not run down.
+Batareya qisqichlaridagi kuchlanish U¦Напряжение на зажимах батареи U¦Voltage across the battery terminals U
+Foydali quvvat P¦Полезная мощность P¦Useful power P
+Foydali quvvat P(R)¦Полезная мощность P(R)¦Useful power P(R)
+Qisqa tutashuv: butun quvvat batareyaning o‘zida issiqlikka aylanadi.¦Короткое замыкание: вся мощность превращается в тепло в самой батарее.¦Short circuit: all the power turns into heat inside the battery itself.
+Ichki qarshilik r¦Внутреннее сопротивление r¦Internal resistance r
+reostat surgichini suring: tashqi qarshilik R¦сдвиньте движок реостата: внешнее сопротивление R¦slide the rheostat: external resistance R
+grafik nuqtasini suring: tashqi qarshilik R¦сдвиньте точку на графике: внешнее сопротивление R¦drag the point on the graph: external resistance R
+Tashqi qarshilikni ichkisiga tenglashtiring¦Сделайте внешнее сопротивление равным внутреннему¦Make the external resistance equal to the internal one
+Volfram tola, nominal kuchlanish 220 V, to‘liq yonganda temperaturasi 2700 K. Quvvatning deyarli hammasi nurlanishga ketadi, tok barqarorlashgan holat ko‘rsatilgan.¦Нить вольфрамовая, номинальное напряжение 220 В, при полном накале её температура 2700 К. Почти вся мощность уходит на излучение, показан установившийся ток.¦Tungsten filament, rated voltage 220 V, temperature 2700 K at full glow. Almost all the power is radiated; the steady current is shown.
+Tolaning qarshiligi R¦Сопротивление нити R¦Filament resistance R
+Tola temperaturasi T¦Температура нити T¦Filament temperature T
+Quvvat P¦Мощность P¦Power P
+sovuq tola: R₀ = {} Ω¦холодная нить: R₀ = {} Ω¦cold filament: R₀ = {} Ω
+Tok va kuchlanish¦Ток и напряжение¦Current and voltage
+grafik nuqtasini suring: kuchlanish U¦сдвиньте точку на графике: напряжение U¦drag the point on the graph: voltage U
+Kuchlanish 20 V dan ham past bo‘ladi¦Напряжение будет даже ниже 20 В¦The voltage will be below 20 V
+Namuna raqami¦Номер образца¦Sample number
+Reoxord bir jinsli, uzunligi 100 cm, qarshiligi 5 Ω, batareya kuchlanishi 2 V, galvanometr qarshiligi 100 Ω. Namuna — uzunligi 2 m, diametri 0,3 mm sim. Hisob faqat galvanometr nolni ko‘rsatganda to‘g‘ri.¦Реохорд однородный, длиной 100 см, сопротивлением 5 Ом, напряжение батареи 2 В, сопротивление гальванометра 100 Ом. Образец — проволока длиной 2 м и диаметром 0,3 мм. Расчёт верен, только когда гальванометр показывает ноль.¦The slide wire is uniform, 100 cm long, with a resistance of 5 Ω, the battery voltage is 2 V, the galvanometer resistance is 100 Ω. The sample is a wire 2 m long and 0.3 mm in diameter. The result is valid only when the galvanometer reads zero.
+Galvanometr toki¦Ток гальванометра¦Galvanometer current
+Topilgan qarshilik Rₓ¦Найденное сопротивление Rₓ¦Resistance found Rₓ
+Solishtirma qarshilik ρ¦Удельное сопротивление ρ¦Resistivity ρ
+surgichni sim bo‘ylab suring: galvanometr nolni ko‘rsatsin¦двигайте движок по проволоке, пока гальванометр не покажет ноль¦slide the contact along the wire until the galvanometer reads zero
+R₀ ni namuna qarshiligiga yaqinlashtiring¦Приблизьте R₀ к сопротивлению образца¦Bring R₀ close to the resistance of the sample
+nixrom¦нихром¦nichrome
+konstantan¦константан¦constantan
+temir¦железо¦iron
+xromel¦хромель¦chromel
+alyumel¦алюмель¦alumel
+mis–konstantan¦медь–константан¦copper–constantan
+temir–konstantan¦железо–константан¦iron–constantan
+xromel–alyumel¦хромель–алюмель¦chromel–alumel
+Juftlik: 1 — mis–konstantan, 2 — temir–konstantan, 3 — xromel–alyumel¦Пара: 1 — медь–константан, 2 — железо–константан, 3 — хромель–алюмель¦Pair: 1 — copper–constantan, 2 — iron–constantan, 3 — chromel–alumel
+Simlar bir jinsli, millivoltmetrning qarshiligi juda katta. EYuK jadval qiymatlariga moslangan formuladan olinadi, 0–400 °C da xatosi 0,03 mV dan kichik.¦Проволоки однородные, сопротивление милливольтметра очень велико. ЭДС берётся по формуле, подобранной под табличные значения; ошибка при 0–400 °C меньше 0,03 мВ.¦The wires are uniform and the millivoltmeter has a very high resistance. The EMF comes from a formula fitted to table values; its error at 0–400 °C is below 0.03 mV.
+Termo-EYuK¦Термо-ЭДС¦Thermo-EMF
+Termo-EYuK ε¦Термо-ЭДС ε¦Thermo-EMF ε
+Sezgirlik α (issiq uchida)¦Чувствительность α (у горячего спая)¦Sensitivity α (at the hot junction)
+Uchlar temperaturasi farqi¦Разность температур спаев¦Temperature difference of the junctions
+gaz jo‘mragini burang: issiq uchining temperaturasi t₁¦поверните газовый кран: температура горячего спая t₁¦turn the gas tap: hot junction temperature t₁
+termometr ustunini suring: issiq uchi t₁¦сдвиньте столбик термометра: горячий спай t₁¦drag the thermometer column: hot junction t₁
+termometr ustunini suring: sovuq uchi t₂¦сдвиньте столбик термометра: холодный спай t₂¦drag the thermometer column: cold junction t₂
+grafik nuqtasini suring: issiq uchi t₁¦сдвиньте точку на графике: горячий спай t₁¦drag the point on the graph: hot junction t₁
+Qizdirish¦Нагреть¦Heat
+Ikkala uchni bir xil qizdiring¦Нагрейте оба спая одинаково¦Heat both junctions equally
+Birinchi simdagi tok I₁¦Ток в первом проводе I₁¦Current in the first wire I₁
+Ikkinchi simdagi tok I₂¦Ток во втором проводе I₂¦Current in the second wire I₂
+Simlar orasidagi masofa d¦Расстояние между проводами d¦Distance between the wires d
+Simlar cheksiz uzun, ingichka va vakuumda (havoda). Musbat kuch — tortishish, manfiy — itarishish; tok ishorasi uning yo‘nalishini bildiradi.¦Провода бесконечно длинные, тонкие и находятся в вакууме (в воздухе). Положительная сила — притяжение, отрицательная — отталкивание; знак тока показывает его направление.¦The wires are infinitely long, thin and in a vacuum (in air). A positive force means attraction, a negative one repulsion; the sign of a current gives its direction.
+Har bir metr simga ta’sir kuchi F/l¦Сила на каждый метр провода F/l¦Force on each metre of wire F/l
+Birinchi simning ikkinchi sim turgan joydagi maydoni¦Поле первого провода в месте второго¦Field of the first wire at the second one
+Simlar o‘rtasidagi umumiy maydon¦Общее поле посередине между проводами¦Total field midway between the wires
+toklar bir tomonga: tortishadi¦токи в одну сторону: притягиваются¦same direction: they attract
+toklar qarama-qarshi: itarishadi¦токи навстречу: отталкиваются¦opposite directions: they repel
+o‘ng simni ustki qisqichidan suring: masofa d¦сдвиньте правый провод за верхний зажим: расстояние d¦slide the right wire by its top clamp: distance d
+Toklarni qarama-qarshi yo‘naltiring¦Направьте токи навстречу друг другу¦Make the currents flow in opposite directions
+G‘altakdagi tok I¦Ток в катушке I¦Current in the coil I
+Yer maydonining gorizontal qismi B₀¦Горизонтальная часть поля Земли B₀¦Horizontal part of the Earth's field B₀
+G‘altak radiusi r = 12 cm, tekisligi magnit meridiani bo‘ylab turadi. Strelka g‘altakdan ancha kichik va faqat gorizontal tekislikda buriladi.¦Радиус катушки r = 12 см, её плоскость стоит вдоль магнитного меридиана. Стрелка намного меньше катушки и поворачивается только в горизонтальной плоскости.¦The coil radius is r = 12 cm and its plane lies along the magnetic meridian. The needle is much smaller than the coil and turns only in the horizontal plane.
+Strelkaning burilish burchagi α¦Угол поворота стрелки α¦Deflection angle of the needle α
+G‘altak markazidagi maydon¦Поле в центре катушки¦Field at the centre of the coil
+Natijaviy maydon¦Результирующее поле¦Resultant field
+1° xato natijani qancha o‘zgartiradi¦Насколько меняет результат ошибка в 1°¦Effect of a 1° error on the result
+ko‘k strelkani cho‘zing: Yer maydonining gorizontal qismi B₀¦потяните синюю стрелку: горизонтальная часть поля Земли B₀¦stretch the blue arrow: horizontal part of the Earth's field B₀
+Toshkent¦Ташкент¦Tashkent
+Singapur¦Сингапур¦Singapore
+Murmansk¦Мурманск¦Murmansk
+shimol¦север¦north
+janub¦юг¦south
+Magnit momenti p_m¦Магнитный момент p_m¦Magnetic moment p_m
+Magnit — nuqtaviy dipol, u g‘altak o‘qi bo‘ylab ±10,4 cm amplituda bilan garmonik harakatlanadi. G‘altak radiusi 2,8 cm, uzunligi 5,2 cm; undagi tok magnitni tormozlamaydi.¦Магнит — точечный диполь, он совершает гармонические колебания вдоль оси катушки с амплитудой ±10,4 см. Радиус катушки 2,8 см, длина 5,2 см; ток в ней не тормозит магнит.¦The magnet is a point dipole oscillating harmonically along the axis of the coil with an amplitude of ±10.4 cm. The coil is 2.8 cm in radius and 5.2 cm long; its current does not slow the magnet.
+G‘altak orqali to‘liq oqim Ψ¦Полный поток через катушку Ψ¦Total flux through the coil Ψ
+Induksiya EYuK¦ЭДС индукции¦Induced EMF
+Induksiya EYuK (shu paytda)¦ЭДС индукции (в этот момент)¦Induced EMF (at this moment)
+Eng katta EYuK¦Наибольшая ЭДС¦Peak EMF
+magnit yaqinlashmoqda¦магнит приближается¦the magnet is approaching
+magnit uzoqlashmoqda¦магнит удаляется¦the magnet is moving away
+Tebranish chastotasi ν¦Частота колебаний ν¦Oscillation frequency ν
+magnitni qo‘lingiz bilan suring: EYuK qo‘l tezligiga bog‘liq¦двигайте магнит рукой: ЭДС зависит от скорости руки¦move the magnet by hand: the EMF depends on how fast you move
+ferrit¦феррит¦ferrite
+neodim¦неодим¦neodymium
+Tezlikni va o‘ramlar sonini oshiring¦Увеличьте скорость и число витков¦Increase the speed and the number of turns
+G‘altak va lampa ketma-ket, umumiy qarshiligi R; yonidagi reostatli tarmoqning qarshiligi ham R. Kalit 5τ davomida ulangan turadi, so‘ng uziladi va tok ikkala lampadan o‘tadi. Lampalar qarshiligi o‘zgarmaydi.¦Катушка и лампа включены последовательно, их общее сопротивление R; у соседней ветви с реостатом сопротивление тоже R. Ключ замкнут в течение 5τ, затем размыкается, и ток идёт через обе лампы. Сопротивление ламп не меняется.¦The coil and a lamp are in series with a total resistance R; the neighbouring branch with the rheostat also has resistance R. The switch stays closed for 5τ, then opens and the current flows through both lamps. The lamp resistance is constant.
+Vaqt doimiysi τ = L/R¦Постоянная времени τ = L/R¦Time constant τ = L/R
+O‘zinduksiya EYuK¦ЭДС самоиндукции¦EMF of self-induction
+G‘altakdagi magnit energiya W¦Магнитная энергия катушки W¦Magnetic energy of the coil W
+{}-lampa: {} A¦лампа {}: {} A¦lamp {}: {} A
+Lampalardagi tok¦Ток в лампах¦Current in the lamps
+uzildi¦ключ разомкнут¦switch opened
+g‘altakli lampa kechikmoqda¦лампа с катушкой запаздывает¦the lamp with the coil lags
+ikkala tok tenglashdi¦оба тока сравнялись¦both currents are equal
+kalit uzildi: tok g‘altakdan ikkala lampaga o‘tdi¦ключ разомкнут: ток катушки идёт через обе лампы¦switch open: the coil current flows through both lamps
+reostat surgichini suring: tarmoq qarshiligi R¦сдвиньте движок реостата: сопротивление ветви R¦slide the rheostat: branch resistance R
+temir o‘zakni g‘altakka kiriting: induktivlik L¦вдвиньте железный сердечник в катушку: индуктивность L¦push the iron core into the coil: inductance L
+kalitni bosing: tok ulanadi, keyin uziladi¦нажмите на ключ: ток включится, потом выключится¦tap the switch: the current goes on, then off
+Kalitni ulash¦Замкнуть ключ¦Close the switch
+Tushish burchagi α¦Угол падения α¦Angle of incidence α
+Lampa hamma tomonga bir xil yorug‘lik sochadigan nuqtaviy manba, devorlardan qaytgan yorug‘lik hisobga olinmaydi.¦Лампа — точечный источник, который светит одинаково во все стороны; свет, отражённый от стен, не учитывается.¦The lamp is a point source shining equally in all directions; light reflected from the walls is ignored.
+Yoritilganlik E¦Освещённость E¦Illuminance E
+Yorug‘lik kuchi I¦Сила света I¦Luminous intensity I
+O‘qish me’yoriga nisbati (300 lx)¦Отношение к норме для чтения (300 лк)¦Ratio to the reading norm (300 lx)
+FIZIKA¦ФИЗИКА¦PHYSICS
+o‘qish uchun qorong‘i¦темно для чтения¦too dark to read
+o‘qish uchun kamroq¦маловато для чтения¦a little dim for reading
+o‘qish uchun yetarli¦достаточно для чтения¦bright enough to read
+sahifani rels bo‘ylab suring: lampagacha masofa r¦сдвиньте страницу по рельсу: расстояние до лампы r¦slide the page along the rail: distance to the lamp r
+sahifani dastasidan qiyalating: tushish burchagi α¦наклоните страницу за ручку: угол падения α¦tilt the page by its handle: angle of incidence α
+grafik nuqtasini suring: masofa r¦сдвиньте точку на графике: расстояние r¦drag the point on the graph: distance r
+Mikroskop tubusi pastga surilgan masofa a¦Опускание тубуса микроскопа a¦Distance the microscope tube is lowered a
+Shishaga deyarli tik qaraladi (kichik burchaklar). Mikroskopning noldagi holati plastinaning ustki sirtiga fokuslangan.¦Смотрят почти отвесно (малые углы). В нулевом положении микроскоп наведён на верхнюю поверхность пластины.¦The view is almost vertical (small angles). At zero the microscope is focused on the top surface of the plate.
+Tuyulma qalinlik h = d/n¦Кажущаяся толщина h = d/n¦Apparent thickness h = d/n
+Pastki chiziqning ko‘tarilib ko‘rinishi Δ¦Кажущийся подъём нижней черты Δ¦Apparent rise of the lower line Δ
+Pastki chiziqning xiraligi¦Размытость нижней черты¦Blur of the lower line
+okulyardagi ko‘rinish¦вид в окуляр¦view in the eyepiece
+ustki chiziq aniq: a = 0¦верхняя черта резкая: a = 0¦upper line sharp: a = 0
+pastki chiziq aniq: a = h¦нижняя черта резкая: a = h¦lower line sharp: a = h
+ikkala chiziq ham xira¦обе черты размыты¦both lines are blurred
+mikroskop tubusini sekin tushiring: masofa a¦медленно опустите тубус микроскопа: расстояние a¦lower the microscope tube slowly: distance a
+plastinani qalinlashtiring: d¦сделайте пластину толще: d¦make the plate thicker: d
+Tubusni sekin pastga tushiring¦Медленно опускайте тубус¦Lower the tube slowly
+Olmosni sinab ko‘ring¦Попробуйте алмаз¦Try diamond
+orgshisha¦оргстекло¦acrylic
+Devor temperaturasi T¦Температура стенки T¦Wall temperature T
+Kovak — ichki diametri 20 cm bo‘lgan shar, devori yorug‘likni hamma tomonga sochib qaytaradi va temperaturasi hamma joyda bir xil.¦Полость — шар с внутренним диаметром 20 см; его стенка рассеивает свет во все стороны, температура стенки везде одинакова.¦The cavity is a sphere with an inner diameter of 20 cm; its wall scatters light in all directions and has the same temperature everywhere.
+Tuynukning yutish koeffitsiyenti¦Коэффициент поглощения отверстия¦Absorptivity of the hole
+10 marta qaytgach qolgan energiya¦Энергия, оставшаяся после 10 отражений¦Energy left after 10 reflections
+Tuynukning nurlanishi¦Излучение отверстия¦Radiation of the hole
+Devor sirtining nurlanishi¦Излучение поверхности стенки¦Radiation of the wall surface
+devor yutadi: {} %¦стенка поглощает: {} %¦the wall absorbs: {} %
+tuynuk yutadi: {} %¦отверстие поглощает: {} %¦the hole absorbs: {} %
+oq bo‘yoq¦белая краска¦white paint
+och kulrang¦светло-серая¦light grey
+to‘q kulrang¦тёмно-серая¦dark grey
+qora bo‘yoq¦чёрная краска¦black paint
+tuynuk chetini suring: diametr D¦сдвиньте край отверстия: диаметр D¦drag the edge of the hole: diameter D
+tuynuk halqasini kattalashtiring: diametr D¦растяните кольцо отверстия: диаметр D¦stretch the ring of the hole: diameter D
+Yulduz sirtining temperaturasi¦Температура поверхности звезды¦Surface temperature of the star
+Yulduz radiusi (Quyoshniki = 1)¦Радиус звезды (у Солнца = 1)¦Radius of the star (Sun = 1)
+Sayyora yutgan energiyasini to‘liq qaytarib nurlaydi va tez aylanadi, atmosferasining issiqxona effekti yo‘q. Yulduz qora jismdek nurlanadi.¦Планета излучает всю поглощённую энергию и быстро вращается, парникового эффекта нет. Звезда излучает как чёрное тело.¦The planet radiates all the energy it absorbs and spins fast; there is no greenhouse effect. The star radiates like a black body.
+Sayyora temperaturasi T¦Температура планеты T¦Planet temperature T
+Selsiy shkalasida¦По шкале Цельсия¦In degrees Celsius
+Yulduz nurining quvvati q¦Мощность излучения звезды q¦Power of the starlight q
+Har bir m² yutadigan o‘rtacha quvvat¦Средняя мощность, поглощаемая 1 м²¦Average power absorbed by each m²
+suyuq suv hududi¦зона жидкой воды¦liquid water zone
+Yulduz temperaturasi¦Температура звезды¦Star temperature
+Yulduz radiusi (Quyosh = 1)¦Радиус звезды (Солнце = 1)¦Star radius (Sun = 1)
+Sayyora albedosi A¦Альбедо планеты A¦Planet albedo A
+suv muzlaydi¦вода замерзает¦water freezes
+suv suyuq bo‘la oladi¦вода может быть жидкой¦water can be liquid
+suv qaynab ketadi¦вода выкипит¦water boils away
+sayyorani yulduzga yaqinlashtiring yoki uzoqlashtiring: masofa r¦приблизьте планету к звезде или отодвиньте: расстояние r¦move the planet towards the star or away from it: distance r
+To‘siq: 0 — yo‘q, 1 — qog‘oz, 2 — alyuminiy, 3 — qo‘rg‘oshin¦Преграда: 0 — нет, 1 — бумага, 2 — алюминий, 3 — свинец¦Barrier: 0 — none, 1 — paper, 2 — aluminium, 3 — lead
+α — 5 MeV, β — 1 MeV, γ — 1 MeV energiyali. β-zarralar oqimi eksponensial qonun bilan kamayadi va yugurish yo‘li (0,41 g/cm²) oxirida tugaydi. α-zarrani 0,1 mm qog‘oz ham to‘xtatadi.¦Энергия α — 5 МэВ, β — 1 МэВ, γ — 1 МэВ. Поток β-частиц убывает по экспоненте и обрывается в конце пробега (0,41 г/см²). α-частицу останавливает даже бумага толщиной 0,1 мм.¦Energies: α 5 MeV, β 1 MeV, γ 1 MeV. The β flux falls exponentially and ends at the range limit (0.41 g/cm²). Even 0.1 mm of paper stops an α particle.
+qog‘oz¦бумага¦paper
+to‘siq yo‘q¦без преграды¦no barrier
+Magnit maydon B¦Магнитное поле B¦Magnetic field B
+To‘siq qalinligi d¦Толщина преграды d¦Barrier thickness d
+β-zarraning burilish radiusi¦Радиус поворота β-частицы¦Radius of the β particle's path
+α-zarraning burilish radiusi¦Радиус поворота α-частицы¦Radius of the α particle's path
+To‘siqdan o‘tgan β-zarralar¦Доля β-частиц за преградой¦β particles passing the barrier
+To‘siqdan o‘tgan γ-nurlar¦Доля γ-лучей за преградой¦γ rays passing the barrier
+α ning og‘ishi 20 marta kattalashtirilgan¦отклонение α увеличено в 20 раз¦α deflection enlarged 20 times
+{} imp/s¦{} имп/с¦{} counts/s
+to‘siqni qalinlashtiring: d¦сделайте преграду толще: d¦make the barrier thicker: d
+Qalin qo‘rg‘oshin kerak¦Нужен толстый свинец¦You need thick lead
+Qarshiliklar magazini R₀¦Магазин сопротивлений R₀¦Resistance box R₀
+parafin¦парафин¦paraffin
+Tuynukni kichraytiring¦Уменьшите отверстие¦Make the hole smaller
+Yulduzga yaqinroq keling¦Подойдите ближе к звезде¦Move closer to the star

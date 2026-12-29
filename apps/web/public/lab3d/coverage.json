@@ -376,6 +376,13 @@
         "title": "Maksvell mayatnigi",
         "scene": "maxwellWheel",
         "formula": "a = g/(1 + I/(mr²)); I = mR²/2"
+      },
+      {
+        "code": "5.10",
+        "slug": "oberbek-mayatnigi",
+        "title": "Oberbek mayatnigi",
+        "scene": "oberbeck",
+        "formula": "I = I₀ + 4m₀R²; ε = mgr/(I + mr²); T = m(g − a)"
       }
     ]
   },
@@ -938,6 +945,27 @@
         "title": "Issiqlikdan kengayish",
         "scene": "thermalExpansion",
         "formula": "Δl = α·l₀·ΔT; σ = E·α·ΔT"
+      },
+      {
+        "code": "10.19",
+        "slug": "barometrik-formula",
+        "title": "Barometrik formula",
+        "scene": "barometric",
+        "formula": "p = p₀·e^(−Mgh/RT); h½ = RT·ln2/(Mg)"
+      },
+      {
+        "code": "10.20",
+        "slug": "ichki-yonuv-dvigateli",
+        "title": "Ichki yonuv dvigateli",
+        "scene": "otto",
+        "formula": "η = 1 − ε^(1−γ); T₂ = T₁·ε^(γ−1); p₃ = p₁·ε·T₃/T₁"
+      },
+      {
+        "code": "10.21",
+        "slug": "avgust-psixrometri",
+        "title": "Avgust psixrometri",
+        "scene": "psychro",
+        "formula": "e = E(t₂) − A·(t₁ − t₂)·H; φ = e/E(t₁)"
       }
     ]
   },
@@ -1098,6 +1126,97 @@
         "title": "Elektroliz",
         "scene": "electrolysis",
         "formula": "m = MIt/(Fn)"
+      },
+      {
+        "code": "11.23",
+        "slug": "potensial-relyefi",
+        "title": "Nuqtaviy zaryadlar potensiali",
+        "scene": "potentialRelief",
+        "formula": "φ = k(q₁/r₁ + q₂/r₂); A = q₀(φ₁ − φ₂)"
+      },
+      {
+        "code": "11.24",
+        "slug": "elektron-nuri",
+        "title": "Elektronning elektr maydonidagi harakati",
+        "scene": "electronBeam",
+        "formula": "v₀ = √(2eU₀/m); y = UL²/(4U₀d); Y = UL·(L/2 + l)/(2U₀d)"
+      },
+      {
+        "code": "11.25",
+        "slug": "yassi-kondensator",
+        "title": "Yassi kondensator",
+        "scene": "plateCap",
+        "formula": "C = ε₀S/d; q = CU; W = CU²/2"
+      },
+      {
+        "code": "11.26",
+        "slug": "dielektriklar",
+        "title": "Dielektriklarning qutblanishi",
+        "scene": "polarization",
+        "formula": "E = E₀/ε; P = ε₀(ε − 1)E; σ′ = P"
+      },
+      {
+        "code": "11.27",
+        "slug": "kondensatorlarni-ulash",
+        "title": "Kondensatorlarni ulash",
+        "scene": "capNetwork",
+        "formula": "Parallel: C = C₁ + C₂; ketma-ket: 1/C = 1/C₁ + 1/C₂; W = CU²/2"
+      },
+      {
+        "code": "11.28",
+        "slug": "eyuk-va-ichki-qarshilik",
+        "title": "EYuK va ichki qarshilik",
+        "scene": "emfCircuit",
+        "formula": "I = ε/(R + r); U = ε − Ir; P = I²R; η = R/(R + r)"
+      },
+      {
+        "code": "11.29",
+        "slug": "lampochka-qarshiligi",
+        "title": "Cho'g'lanma lampochka qarshiligi",
+        "scene": "filament",
+        "formula": "R = R₀·(T/T₀)^(1,2); I = U/R"
+      },
+      {
+        "code": "11.30",
+        "slug": "uitston-koprigi",
+        "title": "Uitston ko'prigi",
+        "scene": "bridge",
+        "formula": "Rₓ = R₀·l₁/l₂; ρ = πd²Rₓ/(4l)"
+      },
+      {
+        "code": "11.31",
+        "slug": "termopara",
+        "title": "Termopara",
+        "scene": "thermocouple",
+        "formula": "ε = α(t₁ − t₂)"
+      },
+      {
+        "code": "11.32",
+        "slug": "parallel-toklar",
+        "title": "Parallel toklarning o'zaro ta'siri",
+        "scene": "parallelWires",
+        "formula": "F/l = μ₀I₁I₂/(2πd); B = μ₀I/(2πd)"
+      },
+      {
+        "code": "11.33",
+        "slug": "tangens-galvanometr",
+        "title": "Tangens galvanometr",
+        "scene": "tangentGalv",
+        "formula": "tg α = μ₀NI/(2rB₀)"
+      },
+      {
+        "code": "11.34",
+        "slug": "magnit-va-galtak",
+        "title": "Magnit va g'altak: Faradey tajribasi",
+        "scene": "magnetCoil",
+        "formula": "Ψ = NΦ; ε = −dΨ/dt"
+      },
+      {
+        "code": "11.35",
+        "slug": "ozinduksiya",
+        "title": "O'zinduksiya",
+        "scene": "selfInduction",
+        "formula": "I = I₀(1 − e^(−t/τ)); τ = L/R; W = LI²/2"
       }
     ]
   },
@@ -1209,6 +1328,20 @@
         "title": "Nyuton halqalari",
         "scene": "newtonRings",
         "formula": "r_m = √(mλR)"
+      },
+      {
+        "code": "12.16",
+        "slug": "fotometriya-qonunlari",
+        "title": "Fotometriya qonunlari",
+        "scene": "photometry",
+        "formula": "E = I·cos α/r²; Φ = 4πI"
+      },
+      {
+        "code": "12.17",
+        "slug": "tuyulma-qalinlik",
+        "title": "Tuyulma qalinlik va sindirish ko'rsatkichi",
+        "scene": "apparentDepth",
+        "formula": "n = d/h; Δ = d − h"
       }
     ]
   },
@@ -1355,6 +1488,27 @@
         "title": "Siklotron",
         "scene": "cyclotron",
         "formula": "ν = qB/(2πm); E = (qBR)²/(2m)"
+      },
+      {
+        "code": "13.21",
+        "slug": "qora-jism-modeli",
+        "title": "Qora jism modeli: kovak",
+        "scene": "cavity",
+        "formula": "a_k = a/(a + (1 − a)s/S); W_n = W₀(1 − a)ⁿ; R_e = a_k·σT⁴"
+      },
+      {
+        "code": "13.22",
+        "slug": "sayyora-harorati",
+        "title": "Sayyora harorati",
+        "scene": "planetTemp",
+        "formula": "T = T_*·√(R/2r)·(1 − A)^¼; q = σT_*⁴(R/r)²"
+      },
+      {
+        "code": "13.23",
+        "slug": "alfa-beta-gamma-nurlari",
+        "title": "Alfa, beta va gamma nurlari",
+        "scene": "abgRays",
+        "formula": "r = mv/(|q|B); I = I₀·e^(−μd)"
       }
     ]
   },

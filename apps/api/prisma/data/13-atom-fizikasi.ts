@@ -681,5 +681,139 @@ Kasalxonalardagi siklotronlar pozitron-emission tomografiya (PET) uchun qisqa ya
         paramB: { key: 'U', label: 'Duantlar kuchlanishi U', unit: 'kV', min: 10, max: 200, step: 5, value: 100 },
       },
     },
+    {
+      code: '13.21',
+      slug: 'qora-jism-modeli',
+      order: 21,
+      titleUz: 'Qora jism modeli: kovak',
+      titleEn: 'Black Body Model: a Cavity',
+      difficulty: 'ORTA',
+      summary:
+        "Devori oqish quti ham kichkina tuynugidan qop-qora ko'rinadi: nur ichkarida ko'p marta qaytib, deyarli butunlay yutiladi.",
+      keywords: [
+        'qora jism',
+        'kovak',
+        'yutish koeffitsiyenti',
+        'Kirxgof qonuni',
+        'issiqlik nurlanishi',
+        'black body',
+      ],
+      theory: `Mutlaq qora jism o'ziga tushgan hamma nurni yutadi. Tabiatda bunday modda yo'q: hatto qurum ham nurning bir necha foizini qaytaradi. Lekin uni **kovak** yordamida juda yaxshi yasash mumkin: ichi bo'sh qutida kichkina tuynuk ochiladi.
+
+Tuynukka kirgan nur devorga urilib, bir qismi yutiladi, qolgani qaytadi. Tuynuk kichik bo'lgani uchun nur tashqariga chiqquncha devorga ko'p marta uriladi va har safar energiyasining bir qismini yo'qotadi. Devor nurning 30 % ini yutsa, 10 marta qaytgandan keyin energiyaning atigi **3 %** i qoladi. Shuning uchun tuynuk devorning rangidan qat'i nazar qora ko'rinadi.
+
+Kirxgof qonuniga ko'ra, yaxshi yutadigan jism yaxshi nurlaydi ham. Kovak qizdirilsa, tuynuk atrofidagi devordan **yorqinroq** yonadi va uning spektri faqat temperaturaga bog'liq bo'ladi. Fiziklar Plank formulasini aynan shunday kovaklarning nurlanishini o'lchab tekshirgan.
+
+### Hayotiy misol
+Kunduzi uylarning ochiq derazalari devori oq bo'lsa ham qora ko'rinadi. Ko'z qorachig'i ham shu sabab qora: yorug'lik ichkariga kirib, deyarli qaytib chiqmaydi. Temperaturani masofadan o'lchaydigan pirometrlar esa kovakli etalon pech bilan tekshiriladi.`,
+      formulas: [
+        { latex: 'a_k = \\frac{a}{a + (1 - a) s/S}', label: 'Tuynukning yutish koeffitsiyenti' },
+        { latex: 'W_n = W_0 (1 - a)^n', label: 'n marta qaytgandan keyingi energiya' },
+        { latex: 'R_e = \\sigma T^4', label: 'Stefan–Bolsman qonuni' },
+      ],
+      sim: {
+        demoType: 'particles',
+        accent: ACCENT,
+        formula: 'a_k = \\frac{a}{a + (1 - a) s/S}',
+        paramA: {
+          key: 'a',
+          label: 'Devorning yutish koeffitsiyenti a',
+          unit: '%',
+          min: 5,
+          max: 95,
+          step: 1,
+          value: 30,
+        },
+        paramB: { key: 'D', label: 'Tuynuk diametri D', unit: 'cm', min: 0.5, max: 6, step: 0.1, value: 2 },
+      },
+    },
+    {
+      code: '13.22',
+      slug: 'sayyora-harorati',
+      order: 22,
+      titleUz: 'Sayyora harorati',
+      titleEn: 'Temperature of a Planet',
+      difficulty: 'ORTA',
+      summary:
+        "Yulduzdan qancha uzoqda suv suyuq bo'la oladi? Sayyora yutgan va nurlagan energiya muvozanati.",
+      keywords: [
+        'sayyora harorati',
+        'hayot zonasi',
+        'albedo',
+        'Quyosh doimiysi',
+        'issiqxona effekti',
+        'habitable zone',
+      ],
+      theory: `Sayyora yulduzdan energiya oladi va o'zi ham issiqlik nurlaydi. Temperatura yutilgan va nurlangan quvvat tenglashgunga qadar o'zgaradi, so'ng **muvozanat** o'rnatiladi. Nurni sayyoraning faqat yulduzga qaragan doirasi tutadi, issiqlikni esa butun shar nurlaydi: balansdagi 4 soni shundan.
+
+Sayyora uzoqlashsa, nurning quvvati masofa kvadratiga teskari kamayadi, temperatura esa atigi **masofaning kvadrat ildiziga** teskari: to'rt marta uzoq sayyora ikki marta sovuqroq, xolos. **Albedo** qaytarilgan nurning ulushini bildiradi: oq bulut va muz sayyorani sovitadi, qoramtir okean isitadi.
+
+Yer uchun formula 255 K, ya'ni −18 °C beradi. Haqiqatda esa o'rtacha temperatura +15 °C: 33 gradusni atmosferaning **issiqxona effekti** qo'shadi. Veneraning quyuq karbonat angidridli atmosferasi sirtini 460 °C gacha qizdirgan. Suv suyuq bo'la oladigan masofalar oralig'i **hayot zonasi** deyiladi.
+
+### Hayotiy misol
+Astronomlar boshqa yulduzlar atrofida minglab sayyora topgan va ularda hayot bo'lishi mumkinligini dastlab aynan shu formula bilan baholaydi. Yer iqlimida ham shu balans ishlaydi: muz erisa, albedo kamayadi va isish tezlashadi.`,
+      formulas: [
+        { latex: 'q (1 - A) = 4 \\sigma T^4', label: 'Yutilgan va nurlangan energiya balansi' },
+        { latex: 'q = \\sigma T_*^4 \\left( \\frac{R}{r} \\right)^2', label: 'Yulduz nurining quvvati' },
+        {
+          latex: 'T = T_* \\sqrt{\\frac{R}{2 r}} \\sqrt[4]{1 - A}',
+          label: 'Sayyoraning muvozanat temperaturasi',
+        },
+      ],
+      sim: {
+        demoType: 'orbit',
+        accent: ACCENT,
+        formula: 'T = T_* \\sqrt{\\frac{R}{2 r}} \\sqrt[4]{1 - A}',
+        paramA: {
+          key: 'r',
+          label: 'Yulduzgacha masofa r',
+          unit: 'a.b.',
+          min: 0.05,
+          max: 6,
+          step: 0.01,
+          value: 1,
+        },
+        paramB: { key: 'A', label: 'Sayyora albedosi A', unit: '', min: 0, max: 0.9, step: 0.01, value: 0.3 },
+      },
+    },
+    {
+      code: '13.23',
+      slug: 'alfa-beta-gamma-nurlari',
+      order: 23,
+      titleUz: 'Alfa, beta va gamma nurlari',
+      titleEn: 'Alpha, Beta and Gamma Rays',
+      difficulty: 'ORTA',
+      summary:
+        "Magnit maydon uch xil nurni ajratadi, qog'oz, alyuminiy va qo'rg'oshin esa ularni navbat bilan to'xtatadi.",
+      keywords: [
+        'alfa nurlar',
+        'beta nurlar',
+        'gamma nurlar',
+        'radioaktivlik',
+        "o'tuvchanlik",
+        'magnit maydon',
+        'radiation',
+      ],
+      theory: `Radioaktiv yadrolar uch xil nur chiqaradi. **Alfa** geliy yadrosi: og'ir, zaryadi +2e. **Beta** tez elektron: yengil, zaryadi −e. **Gamma** esa zaryadsiz, energiyasi juda katta foton. Magnit maydonda alfa va beta qarama-qarshi tomonga buriladi, gamma to'g'ri ketaveradi. Rezerford va uning zamondoshlari ularni shunday ajratgan.
+
+Alfa-zarra elektrondan yetti ming marta og'ir, shuning uchun uning izi deyarli to'g'ri: 40 mT maydonda 1 MeV energiyali elektron 12 cm radiusli aylana chizadi, 5 MeV energiyali alfa-zarraniki esa 8 metr.
+
+O'tuvchanlik teskari tartibda. Alfani bir varaq **qog'oz** yoki terining ustki qatlami to'xtatadi: u yo'lidagi juda ko'p atomni ionlashtirib, energiyasini tez yo'qotadi. Betani bir necha millimetr **alyuminiy** ushlab qoladi. Gamma butunlay to'xtamaydi, faqat susayadi: uni ikki marta kamaytirish uchun 9 mm **qo'rg'oshin** kerak.
+
+### Hayotiy misol
+Tutun datchigida kuchsiz alfa manba havoni ionlashtiradi: tutun kirsa, tok kamayib, signal chalinadi. Beta nurlar bilan zavodda qog'oz va plyonka qalinligi tegmasdan o'lchanadi, gamma nurlar esa tibbiy asboblarni sterillaydi va o'smalarni davolashda ishlatiladi.`,
+      formulas: [
+        { latex: 'r = \\frac{m v}{|q| B}', label: 'Zarraning burilish radiusi' },
+        { latex: 'I = I_0 e^{-\\mu d}', label: 'Gamma nurlarining susayishi' },
+        { latex: 'd_{1/2} = \\frac{\\ln 2}{\\mu}', label: 'Yarim susaytirish qalinligi' },
+      ],
+      sim: {
+        demoType: 'particles',
+        accent: ACCENT,
+        formula: 'r = \\frac{m v}{|q| B}',
+        paramA: { key: 'B', label: 'Magnit maydon B', unit: 'mT', min: -150, max: 150, step: 1, value: 40 },
+        paramB: { key: 'd', label: "To'siq qalinligi d", unit: 'mm', min: 0.1, max: 50, step: 0.1, value: 3 },
+      },
+    },
   ],
 };

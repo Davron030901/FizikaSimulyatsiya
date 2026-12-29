@@ -515,5 +515,106 @@ Optik zavodlarda linza sirti namuna shishaga qo'yib tekshiriladi: halqalar qiysh
         paramB: { key: 'lambda', label: "To'lqin uzunligi λ", unit: 'nm', min: 380, max: 780, step: 1, value: 589 },
       },
     },
+    {
+      code: '12.16',
+      slug: 'fotometriya-qonunlari',
+      order: 16,
+      titleUz: 'Fotometriya qonunlari',
+      titleEn: 'Laws of Photometry',
+      difficulty: 'OSON',
+      summary:
+        "Lampa ikki marta uzoqlashsa, kitob to'rt marta xira yoritiladi: yorug'lik kuchi, masofa va burchakning ta'siri.",
+      keywords: [
+        'yoritilganlik',
+        "yorug'lik kuchi",
+        "yorug'lik oqimi",
+        'lyuks',
+        'lyumen',
+        'kandela',
+        'illuminance',
+      ],
+      theory: `Fotometriya yorug'likni ko'z sezadigan kattaliklarda o'lchaydi. Lampa har sekundda sochadigan yorug'lik **yorug'lik oqimi** (lyumen), uning birlik fazoviy burchakka to'g'ri kelgan qismi **yorug'lik kuchi** (kandela), sirtning 1 m² iga tushgani esa **yoritilganlik** (lyuks) deyiladi.
+
+Nuqtaviy manbadan chiqqan nurlar kengayib boradi: masofa ikki marta ortsa, xuddi shu oqim to'rt marta katta yuzaga yoyiladi. Shuning uchun yoritilganlik masofa **kvadratiga** teskari mutanosib. Sirt qiya tursa, oqim yanada kattaroq yuzaga taqsimlanadi va yoritilganlik tushish burchagining kosinusiga mutanosib kamayadi.
+
+O'qish uchun kamida **300 lx** kerak. Ochiq kunda Quyosh 100 000 lx, to'lin oy esa atigi 0,2 lx beradi, ko'z ikkalasiga ham moslasha oladi. 60 vattli cho'g'lanma lampa 710 lm yorug'lik chiqaradi, LED lampaga esa buning uchun atigi 8 vatt kerak.
+
+### Hayotiy misol
+Stol lampasi shiftdagi chiroqdan yaqin turgani uchun kitobni ancha kuchliroq yoritadi va elektrni tejaydi. Yozda Quyosh tikroq turadi va yer kuchliroq isiydi, qishda nurlar qiya tushadi: fasllar ham shu kosinusga bog'liq.`,
+      formulas: [
+        { latex: 'E = \\frac{I}{r^2} \\cos \\alpha', label: 'Yoritilganlik' },
+        { latex: '\\Phi = 4 \\pi I', label: "Nuqtaviy manbaning to'liq oqimi" },
+        { latex: 'E = \\frac{\\Phi}{S}', label: "Yoritilganlikning ta'rifi" },
+      ],
+      sim: {
+        demoType: 'ray',
+        accent: ACCENT,
+        formula: 'E = \\frac{I}{r^2} \\cos \\alpha',
+        paramA: {
+          key: 'F',
+          label: "Lampaning yorug'lik oqimi Φ",
+          unit: 'lm',
+          min: 100,
+          max: 1500,
+          step: 5,
+          value: 710,
+        },
+        paramB: { key: 'r', label: 'Lampagacha masofa r', unit: 'm', min: 0.3, max: 3, step: 0.05, value: 1 },
+      },
+    },
+    {
+      code: '12.17',
+      slug: 'tuyulma-qalinlik',
+      order: 17,
+      titleUz: "Tuyulma qalinlik va sindirish ko'rsatkichi",
+      titleEn: 'Apparent Depth and Refractive Index',
+      difficulty: 'ORTA',
+      summary:
+        "Shisha ostidagi chiziq nega ko'tarilib ko'rinadi va mikroskop yordamida shishaning sindirish ko'rsatkichi qanday o'lchanadi.",
+      keywords: [
+        'tuyulma qalinlik',
+        'tuyulma chuqurlik',
+        "sindirish ko'rsatkichi",
+        'mikroskop',
+        'shisha plastina',
+        'apparent depth',
+      ],
+      theory: `Shisha plastinaning pastki sirtidagi chiziqqa tepadan qarasangiz, u haqiqiy joyidan **yuqoriroqda** ko'rinadi. Chiziqdan chiqqan nurlar shishadan havoga o'tayotganda sinib, kattaroq burchak ostida tarqaladi. Ko'z esa nurlarni to'g'ri chiziq bo'ylab orqaga davom ettiradi va ular kesishgan joyda tasvirni ko'radi.
+
+Deyarli tik qaralganda tuyulma qalinlik haqiqiysidan **n marta** kichik: h = d/n. Demak, haqiqiy qalinlikni shtangensirkul bilan, tuyulma qalinlikni esa mikroskop bilan o'lchab, sindirish ko'rsatkichini topish mumkin. Mikroskop avval ustki, keyin pastki chiziqqa fokuslanadi va tubusning siljishi h ga teng bo'ladi.
+
+Bu usulda nurlarning burchagini o'lchash shart emas, kichik namuna ham yetarli. Oddiy shishada n taxminan 1,5, og'ir flint shishada 1,6–1,75, olmosda esa 2,42.
+
+### Hayotiy misol
+Hovuz tubi sayoz ko'rinishining sababi ham shu: 2 m chuqurlik 1,5 m bo'lib tuyuladi. Nayza bilan baliq ovlagan odam baliq ko'ringan joydan pastroqni mo'ljalga oladi. Zargarlar esa toshning haqiqiyligini sindirish ko'rsatkichidan bilib oladi.`,
+      formulas: [
+        { latex: 'n = \\frac{d}{h}', label: "Sindirish ko'rsatkichi" },
+        { latex: '\\Delta = d \\left( 1 - \\frac{1}{n} \\right)', label: "Chiziqning ko'tarilib ko'rinishi" },
+        { latex: 'n = \\frac{\\sin \\alpha}{\\sin \\gamma}', label: "Yorug'likning sinish qonuni" },
+      ],
+      sim: {
+        demoType: 'ray',
+        accent: ACCENT,
+        formula: 'n = \\frac{d}{h}',
+        paramA: {
+          key: 'd',
+          label: 'Plastina qalinligi d',
+          unit: 'mm',
+          min: 2,
+          max: 30,
+          step: 0.5,
+          value: 12,
+        },
+        paramB: {
+          key: 'n',
+          label: "Sindirish ko'rsatkichi n",
+          unit: '',
+          min: 1.3,
+          max: 2.5,
+          step: 0.01,
+          value: 1.52,
+        },
+      },
+    },
   ],
 };

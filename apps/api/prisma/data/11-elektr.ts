@@ -733,5 +733,643 @@ Buyumlarni xrom, nikel yoki oltin bilan qoplash, toza mis va alyuminiy olish ele
         paramB: { key: 't', label: 'Elektroliz vaqti', unit: 'min', min: 1, max: 120, step: 1, value: 30 },
       },
     },
+    {
+      code: '11.23',
+      slug: 'potensial-relyefi',
+      order: 23,
+      titleUz: 'Nuqtaviy zaryadlar potensiali',
+      titleEn: 'Potential of Point Charges',
+      difficulty: 'ORTA',
+      summary:
+        "Elektr potensiali relyef ko'rinishida: musbat zaryad tog', manfiy zaryad chuqur hosil qiladi, sinov zaryadi esa shu yerda shardek dumalaydi.",
+      keywords: [
+        'potensial',
+        'ekvipotensial chiziq',
+        'nuqtaviy zaryad',
+        'maydon ishi',
+        'superpozitsiya',
+        'electric potential',
+      ],
+      theory: `Potensial birlik musbat zaryadning maydondagi potensial energiyasini bildiradi. Nuqtaviy zaryad potensiali masofaga **teskari mutanosib** kamayadi, bir nechta zaryadning potensiallari esa oddiy sonlardek **qo'shiladi**: kuchlardan farqli ravishda bu yerda yo'nalish haqida o'ylash shart emas.
+
+Potensialni relyef sifatida tasavvur qilish qulay. Musbat zaryad ustida tog', manfiy zaryad ustida chuqur hosil bo'ladi. Musbat sinov zaryadi xuddi shardek tepadan pastga «dumalaydi»; qiyalik qancha tik bo'lsa, unga ta'sir qiladigan kuch shuncha katta. Bir xil balandlikdagi nuqtalar **ekvipotensial chiziq** hosil qiladi, kuch chiziqlari ularga doim tik.
+
+Maydonning ishi yo'l shakliga bog'liq emas, faqat boshlang'ich va oxirgi nuqtalar potensiallari farqiga bog'liq: tog'dan qaysi so'qmoq bilan tushmang, balandlik farqi bir xil. Potensial nol bo'lgan joyda maydon nol bo'lishi shart emas, maydon nol bo'lgan joyda ham potensial nol bo'lishi shart emas.
+
+### Hayotiy misol
+Elektrokardiogramma yurak hosil qilgan potensiallar farqining yozuvi: badanning turli nuqtalaridagi «balandliklar» farqi o'lchanadi. Qush bitta simga qo'nsa, oyoqlari orasida potensiallar farqi deyarli nol, shuning uchun u shikastlanmaydi.`,
+      formulas: [
+        { latex: '\\varphi = k \\frac{q}{r}', label: 'Nuqtaviy zaryad potensiali' },
+        { latex: '\\varphi = \\varphi_1 + \\varphi_2', label: 'Superpozitsiya prinsipi' },
+        { latex: 'A = q_0 (\\varphi_1 - \\varphi_2)', label: 'Maydonning ishi' },
+        { latex: 'E = -\\frac{\\Delta \\varphi}{\\Delta r}', label: 'Kuchlanganlik va potensial' },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: '\\varphi = k \\left( \\frac{q_1}{r_1} + \\frac{q_2}{r_2} \\right)',
+        paramA: {
+          key: 'q1',
+          label: 'Birinchi zaryad q₁',
+          unit: 'nC',
+          min: -10,
+          max: 10,
+          step: 0.5,
+          value: 8,
+        },
+        paramB: {
+          key: 'q2',
+          label: 'Ikkinchi zaryad q₂',
+          unit: 'nC',
+          min: -10,
+          max: 10,
+          step: 0.5,
+          value: -5,
+        },
+      },
+    },
+    {
+      code: '11.24',
+      slug: 'elektron-nuri',
+      order: 24,
+      titleUz: 'Elektronning elektr maydonidagi harakati',
+      titleEn: 'Electron Beam in an Electric Field',
+      difficulty: 'QIYIN',
+      summary:
+        "Elektron-nurli trubka ichida: tezlatilgan elektronlar plastinalar orasida og'adi va ekranda yorug' nuqta hosil qiladi.",
+      keywords: [
+        'elektron nuri',
+        'elektron-nurli trubka',
+        'ossillograf',
+        "og'diruvchi plastinalar",
+        'tezlatuvchi kuchlanish',
+        'cathode ray tube',
+      ],
+      theory: `Qizdirilgan katoddan uchib chiqqan elektronlar anod tomon tezlashadi. Maydonning ishi kinetik energiyaga aylanadi: eU₀ = mv₀²/2. Atigi 400 V kuchlanish elektronga sekundiga qariyb **12 ming kilometr** tezlik beradi.
+
+So'ng elektron ikki plastina orasiga kiradi. U yerda maydon tik yo'nalgan: gorizontal tezlik o'zgarmaydi, tik yo'nalishda esa elektron tekis tezlanuvchan harakatlanadi. Bu gorizontal otilgan toshning harakatiga o'xshaydi va trayektoriya **parabola** bo'ladi. Elektron manfiy zaryadlangani uchun musbat plastina tomonga og'adi.
+
+Plastinalardan chiqqach, elektron to'g'ri chiziq bo'ylab uchib, ekranga tegadi. Ekrandagi siljish og'diruvchi kuchlanishga **to'g'ri**, tezlatuvchi kuchlanishga **teskari mutanosib**. Zarraning massasi va zaryadi oxirgi formuladan qisqarib ketadi: shu kuchlanishlarda tezlatilgan istalgan zaryadli zarra xuddi shuncha og'gan bo'lardi.
+
+### Hayotiy misol
+Ossillograf ekranida kuchlanish grafigi shunday chiziladi: bir juft plastina nurni yon tomonga bir tekis suradi, ikkinchisi esa o'lchanayotgan kuchlanishga mos ravishda yuqoriga va pastga og'diradi. Eski televizorlar ham ekranga elektron nuri bilan rasm chizgan.`,
+      formulas: [
+        { latex: 'v_0 = \\sqrt{\\frac{2 e U_0}{m}}', label: 'Tezlatilgan elektronning tezligi' },
+        { latex: 'E = \\frac{U}{d}', label: 'Plastinalar orasidagi maydon' },
+        { latex: 'y = \\frac{U L^2}{4 U_0 d}', label: "Plastinalar orasidagi og'ish" },
+        { latex: 'Y = \\frac{U L}{2 U_0 d} \\left( \\frac{L}{2} + l \\right)', label: 'Ekrandagi siljish' },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: 'Y = \\frac{U L}{2 U_0 d} \\left( \\frac{L}{2} + l \\right)',
+        paramA: {
+          key: 'U',
+          label: "Og'diruvchi kuchlanish U",
+          unit: 'V',
+          min: -150,
+          max: 150,
+          step: 1,
+          value: 60,
+        },
+        paramB: {
+          key: 'U0',
+          label: 'Tezlatuvchi kuchlanish U₀',
+          unit: 'V',
+          min: 100,
+          max: 2000,
+          step: 10,
+          value: 400,
+        },
+      },
+    },
+    {
+      code: '11.25',
+      slug: 'yassi-kondensator',
+      order: 25,
+      titleUz: 'Yassi kondensator',
+      titleEn: 'Parallel-Plate Capacitor',
+      difficulty: 'ORTA',
+      summary:
+        "Plastinalarni suring: sig'im, zaryad, kuchlanish va energiya qanday o'zgaradi? Manba ulangan va uzilgan holatda natija boshqacha.",
+      keywords: ['yassi kondensator', "sig'im", 'plastina', 'zaryad', 'elektr energiyasi', 'capacitor'],
+      theory: `Bir-biriga parallel ikki metall plastina yassi kondensator hosil qiladi. Uning sig'imi plastinalar yuziga to'g'ri, ular orasidagi masofaga teskari mutanosib. Masofa kichik bo'lsa, qarama-qarshi zaryadlar bir-birini kuchliroq tortadi va o'sha kuchlanishning o'zida plastinalarga ko'proq zaryad sig'adi.
+
+Endi plastinalarni uzoqlashtiramiz. **Manba ulangan** bo'lsa, kuchlanish o'zgarmaydi: sig'im kamayadi, ortiqcha zaryad batareyaga qaytadi, energiya ham kamayadi. **Manba uzilgan** bo'lsa, zaryadning ketadigan joyi yo'q: u o'zgarmaydi, kuchlanish va energiya esa ortadi. Qo'shimcha energiyani siz berasiz: bir-birini tortayotgan plastinalarni ajratish uchun ish bajarasiz.
+
+Haqiqiy sig'imlar kichik: yuzi 200 cm² bo'lgan plastinalar 2 mm oraliqda atigi 89 pF beradi. Shuning uchun kondensatorlarda katta yuzali yupqa folga rulon qilib o'raladi va orasiga dielektrik qo'yiladi.
+
+### Hayotiy misol
+Telefonning sensorli ekrani barmoq yaqinlashganda sig'im o'zgarishini sezadi. Kondensatorli mikrofon va telefondagi akselerometrda plastinalardan biri qimirlaydi: sig'im o'zgarishi tovush yoki harakatni elektr signaliga aylantiradi.`,
+      formulas: [
+        { latex: 'C = \\frac{\\varepsilon_0 S}{d}', label: "Yassi kondensator sig'imi" },
+        { latex: 'q = C U', label: 'Plastinadagi zaryad' },
+        { latex: 'W = \\frac{C U^2}{2} = \\frac{q^2}{2 C}', label: 'Maydon energiyasi' },
+        { latex: 'E = \\frac{U}{d}', label: 'Plastinalar orasidagi maydon' },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: 'C = \\frac{\\varepsilon_0 S}{d}',
+        paramA: { key: 'S', label: 'Plastina yuzi S', unit: 'cm²', min: 50, max: 400, step: 10, value: 200 },
+        paramB: {
+          key: 'd',
+          label: "Plastinalar oralig'i d",
+          unit: 'mm',
+          min: 0.5,
+          max: 6,
+          step: 0.1,
+          value: 2,
+        },
+      },
+    },
+    {
+      code: '11.26',
+      slug: 'dielektriklar',
+      order: 26,
+      titleUz: 'Dielektriklarning qutblanishi',
+      titleEn: 'Polarization of Dielectrics',
+      difficulty: 'ORTA',
+      summary:
+        "Elektr maydonga shisha yoki suv qo'ying: molekulalar maydon bo'ylab buriladi va ichkarida maydon bir necha marta susayadi.",
+      keywords: [
+        'dielektrik',
+        'qutblanish',
+        'dipol',
+        'dielektrik singdiruvchanlik',
+        "bog'langan zaryad",
+        'polarization',
+      ],
+      theory: `Dielektrikda erkin zaryadlar yo'q, lekin uning har bir molekulasida musbat va manfiy zaryadlar bor. Tashqi maydonda ular bir-biridan biroz siljiydi yoki tayyor dipol molekulalar maydon bo'ylab buriladi. Bu hodisa **qutblanish** deyiladi.
+
+Dielektrikning ichida qo'shni dipollarning ishoralari bir-birini yo'qotadi, sirtida esa **bog'langan zaryadlar** ochilib qoladi: bir tomonda musbat, ikkinchi tomonda manfiy. Ularning maydoni tashqi maydonga qarshi yo'nalgan, shuning uchun ichkarida maydon ε marta zaiflashadi. Metallda zaryadlar erkin va ular ichkaridagi maydonni butunlay yo'qotadi.
+
+Qutbsiz moddalarda (parafin, polietilen) ε kichik, taxminan 2. Suv molekulasi esa tayyor dipol, shu sabab suvda ε = 81: suvda zaryadlar havodagidan 81 marta kuchsiz ta'sirlashadi.
+
+### Hayotiy misol
+Osh tuzi suvda aynan shuning uchun yaxshi eriydi: natriy va xlor ionlari orasidagi tortishish suvda juda susayib ketadi. Mikroto'lqinli pechda esa o'zgaruvchan maydon suv dipollarini sekundiga milliardlab marta buradi va ovqat isiydi.`,
+      formulas: [
+        { latex: 'E = \\frac{E_0}{\\varepsilon}', label: 'Dielektrik ichidagi maydon' },
+        { latex: 'P = \\varepsilon_0 (\\varepsilon - 1) E', label: 'Qutblanganlik' },
+        { latex: "\\sigma' = P", label: "Bog'langan zaryadlar zichligi" },
+        { latex: 'F = \\frac{k q_1 q_2}{\\varepsilon r^2}', label: 'Muhitdagi Kulon kuchi' },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: 'E = \\frac{E_0}{\\varepsilon}',
+        paramA: { key: 'E0', label: 'Tashqi maydon E₀', unit: 'kV/m', min: 0, max: 300, step: 5, value: 120 },
+        paramB: {
+          key: 'eps',
+          label: 'Dielektrik singdiruvchanlik ε',
+          unit: '',
+          min: 1,
+          max: 81,
+          step: 0.1,
+          value: 6,
+        },
+      },
+    },
+    {
+      code: '11.27',
+      slug: 'kondensatorlarni-ulash',
+      order: 27,
+      titleUz: 'Kondensatorlarni ulash',
+      titleEn: 'Connecting Capacitors',
+      difficulty: 'ORTA',
+      summary:
+        "Ikki kondensatorni parallel yoki ketma-ket ulang, zaryadlang va lampani yoqing: qaysi birida yorug'lik uzoqroq yonadi?",
+      keywords: [
+        'kondensatorlarni ulash',
+        'parallel ulash',
+        'ketma-ket ulash',
+        "umumiy sig'im",
+        'razryad',
+        'capacitors in series',
+      ],
+      theory: `Parallel ulanganda kondensatorlarning plastinalari go'yo bitta katta plastinaga birlashadi: kuchlanish ikkalasida bir xil, zaryadlar esa qo'shiladi. Shuning uchun umumiy sig'im **sig'imlar yig'indisiga** teng.
+
+Ketma-ket ulanganda ikkala kondensatorda zaryad bir xil, kuchlanish esa bo'linadi: sig'imi kichigiga **kattaroq** kuchlanish tushadi. Umumiy sig'im eng kichigidan ham kichik chiqadi. E'tibor bering: qoidalar rezistorlarnikiga teskari.
+
+Zaryadlangan kondensatorlar lampaga ulansa, elektr energiyasi yorug'lik va issiqlikka aylanadi, kuchlanish esa eksponensial kamayadi. Sig'im qancha katta bo'lsa, lampa shuncha uzoq yonadi: τ = RC vaqtda kuchlanish taxminan 2,7 marta pasayadi.
+
+### Hayotiy misol
+Katta kuchlanishga chidash uchun kondensatorlar ketma-ket, ko'p energiya to'plash uchun esa parallel ulanadi. Ayrim shaharlardagi elektr avtobuslarda superkondensatorlar bekatda bir necha o'n soniyada zaryadlanib, keyingi bekatgacha yetadigan energiyani beradi.`,
+      formulas: [
+        { latex: 'C = C_1 + C_2', label: 'Parallel ulash' },
+        { latex: '\\frac{1}{C} = \\frac{1}{C_1} + \\frac{1}{C_2}', label: 'Ketma-ket ulash' },
+        { latex: 'W = \\frac{C U^2}{2}', label: "To'plangan energiya" },
+        { latex: '\\tau = R C', label: 'Razryad vaqti' },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: 'C = C_1 + C_2',
+        paramA: {
+          key: 'C1',
+          label: "Birinchi sig'im C₁",
+          unit: 'μF',
+          min: 500,
+          max: 5000,
+          step: 100,
+          value: 1000,
+        },
+        paramB: {
+          key: 'C2',
+          label: "Ikkinchi sig'im C₂",
+          unit: 'μF',
+          min: 500,
+          max: 5000,
+          step: 100,
+          value: 2000,
+        },
+      },
+    },
+    {
+      code: '11.28',
+      slug: 'eyuk-va-ichki-qarshilik',
+      order: 28,
+      titleUz: 'EYuK va ichki qarshilik',
+      titleEn: 'EMF and Internal Resistance',
+      difficulty: 'ORTA',
+      summary:
+        'Yuk ulanganda batareya kuchlanishi nega pasayadi, qisqa tutashuvda tok nechaga yetadi va eng katta quvvat qachon olinadi.',
+      keywords: [
+        'EYuK',
+        'ichki qarshilik',
+        "to'liq zanjir",
+        'qisqa tutashuv',
+        'batareya',
+        'foydali quvvat',
+        'internal resistance',
+      ],
+      theory: `Batareya ichida kimyoviy kuchlar zaryadlarni ajratadi. Ularning birlik zaryadni ko'chirishda bajargan ishi **elektr yurituvchi kuch** (EYuK) deyiladi. Batareyaning o'zi ham o'tkazgich: tok uning ichidan ham o'tadi va **ichki qarshilikka** duch keladi.
+
+Zanjir ochiq bo'lsa, voltmetr EYuKni ko'rsatadi. Tok oqa boshlasa, kuchlanishning bir qismi batareya ichida «yo'qoladi»: U = ε − Ir. Tok qancha katta bo'lsa, qisqichlardagi kuchlanish shuncha past. Tashqi qarshilik nol bo'lsa, **qisqa tutashuv** yuz beradi: tokni faqat ichki qarshilik cheklaydi va butun quvvat batareyani qizdiradi.
+
+Foydali quvvat R = r bo'lganda eng katta bo'ladi, lekin o'sha paytda energiyaning roppa-rosa yarmi batareya ichida isrof bo'ladi (FIK 50 %). Shuning uchun elektr stansiyalarda yuklama qarshiligi manba qarshiligidan ancha katta qilib olinadi.
+
+### Hayotiy misol
+Sovuqda avtomobil akkumulyatorining ichki qarshiligi ortadi: starter yoqilganda kuchlanish keskin tushib, chiroqlar xiralashadi. Eskirgan telefon batareyasining ham ichki qarshiligi katta, shuning uchun u foizi bor bo'lsa-da to'satdan o'chib qoladi.`,
+      formulas: [
+        { latex: 'I = \\frac{\\varepsilon}{R + r}', label: "To'liq zanjir uchun Om qonuni" },
+        { latex: 'U = \\varepsilon - I r', label: 'Batareya qisqichlaridagi kuchlanish' },
+        { latex: 'P_0 = \\frac{\\varepsilon^2}{4 r}', label: 'Eng katta foydali quvvat (R = r)' },
+        { latex: '\\eta = \\frac{R}{R + r}', label: 'Foydali ish koeffitsiyenti' },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: 'I = \\frac{\\varepsilon}{R + r}',
+        paramA: { key: 'R', label: 'Tashqi qarshilik R', unit: 'Ω', min: 0, max: 20, step: 0.1, value: 6 },
+        paramB: { key: 'r', label: 'Ichki qarshilik r', unit: 'Ω', min: 0.1, max: 5, step: 0.1, value: 2 },
+      },
+    },
+    {
+      code: '11.29',
+      slug: 'lampochka-qarshiligi',
+      order: 29,
+      titleUz: "Cho'g'lanma lampochka qarshiligi",
+      titleEn: 'Resistance of an Incandescent Bulb',
+      difficulty: 'ORTA',
+      summary:
+        "Sovuq tolaning qarshiligi yonganidagidan 14 marta kichik, shuning uchun lampochka grafigi to'g'ri chiziq bo'lmaydi.",
+      keywords: [
+        'lampochka',
+        'volfram tola',
+        'qarshilik va temperatura',
+        'volt-amper xarakteristika',
+        'nochiziqli element',
+        'light bulb',
+      ],
+      theory: `Metall qiziganda uning ionlari kuchliroq tebranadi va elektronlarga ko'proq xalaqit beradi, shuning uchun qarshilik ortadi. Volfram tola xona temperaturasidan 2700 K gacha qizisa, uning qarshiligi taxminan **14 marta** oshadi.
+
+Shu sabab lampochkaning volt-amper xarakteristikasi to'g'ri chiziq emas: kuchlanish ikki marta oshsa, tok ikki martadan ancha kam ortadi. Har bir nuqtada I = U/R o'rinli, faqat R ning o'zi temperaturaga bog'liq. Bunday o'tkazgich **nochiziqli element** deyiladi.
+
+Yoqilgan zahoti tola hali sovuq va qarshiligi kichik. Shuning uchun birinchi lahzada tok odatdagidan o'n martadan ko'proq katta bo'ladi. Keyin tola qiziydi, qarshiligi ortadi va tok o'z-o'zidan kamayadi: berilgan quvvat nurlanib ketayotgan quvvatga tenglashadi.
+
+### Hayotiy misol
+Lampochkalar ko'pincha aynan yoqilgan paytda kuyadi: ingichkalashib qolgan joyga sovuq holatdagi katta tok zarba beradi. Qarshilikning temperaturaga bog'liqligidan foydali asbob ham yasalgan: platina simli termometr −200 dan 850 °C gacha juda aniq o'lchaydi.`,
+      formulas: [
+        { latex: 'R = R_0 \\left( \\frac{T}{T_0} \\right)^{1{,}2}', label: 'Volfram tolaning qarshiligi' },
+        { latex: 'R = R_0 (1 + \\alpha \\Delta T)', label: 'Kichik oraliq uchun chiziqli qonun' },
+        { latex: 'I = \\frac{U}{R}', label: 'Tok kuchi' },
+        { latex: 'P = \\frac{U^2}{R}', label: 'Quvvat' },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: 'R = R_0 \\left( \\frac{T}{T_0} \\right)^{1{,}2}',
+        paramA: { key: 'U', label: 'Kuchlanish U', unit: 'V', min: 0, max: 250, step: 1, value: 110 },
+        paramB: {
+          key: 'Pn',
+          label: 'Lampaning nominal quvvati',
+          unit: 'W',
+          min: 15,
+          max: 100,
+          step: 5,
+          value: 60,
+        },
+      },
+    },
+    {
+      code: '11.30',
+      slug: 'uitston-koprigi',
+      order: 30,
+      titleUz: "Uitston ko'prigi",
+      titleEn: 'Wheatstone Bridge',
+      difficulty: 'ORTA',
+      summary:
+        "Noma'lum qarshilikni tarozidagidek o'lchang: galvanometr nolni ko'rsatganda javob tayyor bo'ladi.",
+      keywords: [
+        "Uitston ko'prigi",
+        'reoxord',
+        'galvanometr',
+        'solishtirma qarshilik',
+        'muvozanat',
+        'Wheatstone bridge',
+      ],
+      theory: `Uitston ko'prigi qarshilikni ampermetr va voltmetrga qaraganda ancha aniq o'lchaydi. Noma'lum sim Rₓ bilan ma'lum qarshilik R₀ ketma-ket, ularga parallel ravishda bir jinsli uzun sim — **reoxord** ulanadi. Ikki tarmoqning o'rtasini sezgir galvanometr tutashtiradi.
+
+Reoxord bo'ylab surgichni sursangiz, shunday nuqta topiladiki, galvanometrdan tok o'tmaydi. Bu **muvozanat**: galvanometrning ikkala uchida potensial teng, qarshiliklar nisbati esa reoxord bo'laklari uzunliklari nisbatiga teng. Batareya kuchlanishi va galvanometr qarshiligi natijaga ta'sir qilmaydi, chunki biz tokning kattaligini emas, uning **yo'qligini** kuzatamiz.
+
+Eng aniq natija surgich simning o'rtasiga yaqin turganda chiqadi: chetda uzunlikdagi 1 mm xato nisbatni ancha ko'p o'zgartiradi. Shuning uchun R₀ ni Rₓ ga yaqin qilib tanlash kerak. Topilgan qarshilikdan simning **solishtirma qarshiligi**, undan esa uning qaysi metall ekani aniqlanadi.
+
+### Hayotiy misol
+Elektron tarozilar va ko'prik mustahkamligini kuzatadigan datchiklar shu sxemada ishlaydi: yuk ta'sirida cho'zilgan yupqa simning qarshiligi atigi mingdan bir ulushga o'zgaradi, lekin ko'prik buni darhol sezadi.`,
+      formulas: [
+        { latex: 'R_x = R_0 \\frac{l_1}{l_2}', label: "Ko'prik muvozanati sharti" },
+        { latex: '\\rho = \\frac{\\pi d^2 R_x}{4 l}', label: 'Simning solishtirma qarshiligi' },
+        { latex: 'R = \\rho \\frac{l}{S}', label: "O'tkazgich qarshiligi" },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: 'R_x = R_0 \\frac{l_1}{l_2}',
+        paramA: {
+          key: 'l1',
+          label: "Surgichning o'rni l₁",
+          unit: 'cm',
+          min: 1,
+          max: 99,
+          step: 0.1,
+          value: 30,
+        },
+        paramB: {
+          key: 'R0',
+          label: 'Qarshiliklar magazini R₀',
+          unit: 'Ω',
+          min: 1,
+          max: 200,
+          step: 1,
+          value: 50,
+        },
+      },
+    },
+    {
+      code: '11.31',
+      slug: 'termopara',
+      order: 31,
+      titleUz: 'Termopara',
+      titleEn: 'Thermocouple',
+      difficulty: 'ORTA',
+      summary:
+        "Ikki xil metall simning kavsharlangan uchini qizdiring: batareyasiz elektr kuchlanishi paydo bo'ladi.",
+      keywords: ['termopara', 'termo-EYuK', 'Zeyebek effekti', 'konstantan', 'darajalash', 'thermocouple'],
+      theory: `Har xil metallarda erkin elektronlarning zichligi va energiyasi har xil. Ikki xil simning uchlari kavsharlanib, kavsharlar **turli temperaturada** ushlab turilsa, zanjirda elektr yurituvchi kuch hosil bo'ladi. Bu hodisani 1821-yilda Tomas Zeyebek kashf etgan va u **termoelektrik effekt** deb ataladi.
+
+Termo-EYuK juda kichik: mis–konstantan juftligi har gradusga taxminan 43 mikrovolt beradi. U faqat metallar turiga va uchlar temperaturasiga bog'liq, simlarning uzunligi va qalinligi ahamiyatsiz. Ikkala uch bir xil temperaturada bo'lsa, ular qanchalik issiq bo'lmasin, EYuK nolga teng.
+
+Bir uchini 0 °C li muzli suvda ushlab, ikkinchisini o'lchanayotgan joyga tegizsangiz, millivoltmetr ko'rsatishidan temperatura topiladi. Katta oraliqda bog'lanish biroz egri chiziq bo'ladi, shuning uchun aniq o'lchashda **darajalash jadvali** ishlatiladi.
+
+### Hayotiy misol
+Gaz plitasi va suv isitgichda termopara alanga bor-yo'qligini kuzatadi: olov o'chsa, kuchlanish yo'qoladi va klapan gazni yopadi. Uzoqqa uchgan kosmik apparatlarda esa yuzlab termoparalar plutoniy issiqligini o'nlab yillar davomida elektrga aylantiradi.`,
+      formulas: [
+        { latex: '\\varepsilon = \\alpha (t_1 - t_2)', label: 'Termo-EYuK' },
+        { latex: '\\alpha = \\frac{\\Delta \\varepsilon}{\\Delta t}', label: 'Sezgirlik' },
+        { latex: 't_1 = t_2 + \\frac{\\varepsilon}{\\alpha}', label: 'Termopara termometr sifatida' },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: '\\varepsilon = \\alpha (t_1 - t_2)',
+        paramA: { key: 't1', label: 'Issiq uchi t₁', unit: '°C', min: 0, max: 400, step: 1, value: 200 },
+        paramB: { key: 't2', label: 'Sovuq uchi t₂', unit: '°C', min: 0, max: 100, step: 1, value: 20 },
+      },
+    },
+    {
+      code: '11.32',
+      slug: 'parallel-toklar',
+      order: 32,
+      titleUz: "Parallel toklarning o'zaro ta'siri",
+      titleEn: 'Force Between Parallel Currents',
+      difficulty: 'ORTA',
+      summary:
+        "Yonma-yon ikki simdan tok o'tkazing: toklar bir tomonga oqsa simlar tortishadi, qarama-qarshi oqsa itarishadi.",
+      keywords: [
+        'parallel toklar',
+        'Amper kuchi',
+        "amper ta'rifi",
+        'magnit maydon',
+        'tortishish',
+        'parallel currents',
+      ],
+      theory: `Har bir tokli sim o'z atrofida magnit maydon hosil qiladi, ikkinchi sim esa shu maydonda turibdi va unga **Amper kuchi** ta'sir qiladi. Toklar bir tomonga oqsa, simlar tortishadi, qarama-qarshi tomonga oqsa, itarishadi. Bu zaryadlardagi qoidaning teskarisi: «bir xil» toklar bir-biriga intiladi.
+
+Kuch ikkala tokka to'g'ri, masofaga teskari mutanosib. Uydagi simlarda u sezilmaydi: oralig'i 1 cm bo'lgan va 10 A tok o'tayotgan simlarning har metriga atigi 2 mN kuch ta'sir qiladi. Lekin tok 1000 marta ortsa, kuch million marta ortadi: 10 kA da u har metrga **2000 N** bo'ladi.
+
+2019-yilgacha **amper** ning ta'rifi shu hodisaga asoslangan edi: bir-biridan 1 m masofadagi ikki simning har metriga 2·10⁻⁷ N kuch ta'sir qilsa, tok 1 A deb olingan. Simlar orasida bir tomonga oqayotgan toklarning maydonlari bir-birini susaytiradi, qarama-qarshi toklarniki esa kuchaytiradi.
+
+### Hayotiy misol
+Podstansiyalarda qisqa tutashuv paytida yo'g'on shinalar bir-biriga shunday kuch bilan ta'sir qiladiki, ular mustahkam izolatorlarga mahkamlanadi. Plazma ichidagi toklar ham bir-birini tortib, plazmani ingichka ipga siqadi: bu «pinch-effekt» termoyadro tajribalarida qo'llanadi.`,
+      formulas: [
+        {
+          latex: '\\frac{F}{l} = \\frac{\\mu_0 I_1 I_2}{2 \\pi d}',
+          label: "Har bir metr simga ta'sir kuchi",
+        },
+        { latex: 'B = \\frac{\\mu_0 I}{2 \\pi d}', label: "To'g'ri tokning magnit maydoni" },
+        { latex: 'F = B I l', label: 'Amper kuchi' },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: '\\frac{F}{l} = \\frac{\\mu_0 I_1 I_2}{2 \\pi d}',
+        paramA: {
+          key: 'I1',
+          label: 'Birinchi simdagi tok I₁',
+          unit: 'A',
+          min: -100,
+          max: 100,
+          step: 1,
+          value: 50,
+        },
+        paramB: {
+          key: 'I2',
+          label: 'Ikkinchi simdagi tok I₂',
+          unit: 'A',
+          min: -100,
+          max: 100,
+          step: 1,
+          value: 50,
+        },
+      },
+    },
+    {
+      code: '11.33',
+      slug: 'tangens-galvanometr',
+      order: 33,
+      titleUz: 'Tangens galvanometr',
+      titleEn: 'Tangent Galvanometer',
+      difficulty: 'ORTA',
+      summary:
+        "G'altak ichidagi kompas Yer va tok maydonlarini qo'shadi: strelka burchagidan Yer magnit maydoni topiladi.",
+      keywords: [
+        'tangens galvanometr',
+        'Yer magnit maydoni',
+        'kompas',
+        "g'altak maydoni",
+        'tangent galvanometer',
+      ],
+      theory: `Kompas strelkasi Yer magnit maydonining gorizontal qismi bo'ylab turadi. Uni tik turgan g'altakning markaziga qo'yib, g'altak tekisligini strelka bo'ylab to'g'rilaymiz. Tok yoqilsa, g'altak Yer maydoniga **tik** maydon hosil qiladi va strelka ikkala maydonning vektor yig'indisi bo'ylab buriladi.
+
+Burilish burchagining tangensi ikki maydonning nisbatiga teng. G'altak maydonini o'ramlar soni, radius va tokdan hisoblab topish mumkin, demak, bitta burchakni o'lchab, Yer maydonini aniqlaymiz. Toshkentda uning gorizontal qismi taxminan **25 μT**, to'liq maydon esa ikki baravardan ko'proq, chunki u yerga tik kirib boradi.
+
+Burchak 45° ga yaqin bo'lganda o'lchash eng aniq: 0° va 90° yaqinida bir gradusli xato natijani juda ko'p o'zgartiradi. Ekvatorga yaqin joylarda gorizontal maydon 40 μT gacha yetadi, magnit qutblarda esa deyarli nolga tushadi va kompas ishlamay qo'yadi.
+
+### Hayotiy misol
+XIX asrda tangens galvanometr tokni o'lchashning asosiy asbobi bo'lgan, telegraf liniyalari shu asbob bilan sinalgan. Bugun telefondagi magnit datchik ham Yer maydonini o'lchab, xaritada qaysi tomonga qarab turganingizni ko'rsatadi.`,
+      formulas: [
+        { latex: '\\tan \\alpha = \\frac{\\mu_0 N I}{2 r B_0}', label: 'Strelkaning burilish burchagi' },
+        { latex: 'B = \\frac{\\mu_0 N I}{2 r}', label: "G'altak markazidagi maydon" },
+        { latex: 'B_0 = \\frac{\\mu_0 N I}{2 r \\tan \\alpha}', label: 'Yer maydonining gorizontal qismi' },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: '\\tan \\alpha = \\frac{\\mu_0 N I}{2 r B_0}',
+        paramA: { key: 'I', label: "G'altakdagi tok I", unit: 'A', min: 0, max: 2, step: 0.01, value: 0.3 },
+        paramB: {
+          key: 'N',
+          label: "G'altakdagi o'ramlar soni N",
+          unit: '',
+          min: 5,
+          max: 50,
+          step: 5,
+          value: 10,
+        },
+      },
+    },
+    {
+      code: '11.34',
+      slug: 'magnit-va-galtak',
+      order: 34,
+      titleUz: "Magnit va g'altak: Faradey tajribasi",
+      titleEn: "Magnet and Coil: Faraday's Experiment",
+      difficulty: 'ORTA',
+      summary:
+        "Magnitni g'altakka kiriting va chiqaring: tok faqat magnit oqim o'zgarganda paydo bo'ladi va doim shu o'zgarishga qarshilik qiladi.",
+      keywords: [
+        'Faradey tajribasi',
+        'elektromagnit induksiya',
+        'Lens qoidasi',
+        'magnit oqim',
+        "g'altak",
+        "Faraday's law",
+      ],
+      theory: `1831-yilda Maykl Faradey g'altakka magnit kiritganda galvanometr strelkasi qimirlashini ko'rdi. Magnit qo'zg'almay tursa, u qancha kuchli bo'lmasin, tok yo'q. Tok faqat g'altak orqali o'tayotgan **magnit oqim o'zgarganda** paydo bo'ladi.
+
+EYuK oqimning o'zgarish tezligiga teng: magnit qancha tez harakatlansa, o'ramlar qancha ko'p va magnit qancha kuchli bo'lsa, kuchlanish shuncha katta. Magnit g'altak markazidan o'tayotganda oqim eng katta, lekin shu lahzada u o'zgarmaydi va EYuK **nolga** teng bo'ladi. Shuning uchun har bir o'tishda ishorasi qarama-qarshi ikkita impuls hosil bo'ladi.
+
+Tokning yo'nalishini **Lens qoidasi** aytadi: g'altakdagi tok o'z maydoni bilan o'zgarishga qarshilik qiladi. Magnit yaqinlashsa, g'altak uni itaradi, uzoqlashsa, tortadi. Aks holda energiya yo'qdan paydo bo'lar edi: magnitni surayotgan qo'lning ishi elektr energiyasiga aylanadi.
+
+### Hayotiy misol
+Silkitib zaryadlanadigan fonarda magnit g'altak ichida u yoqdan-bu yoqqa sirpanadi. Elektrogitarada po'lat tor magnitli g'altak ustida tebranib, unda tok hosil qiladi. Elektr stansiyalardagi generatorlar ham shu tajribaning ulkan ko'rinishidir.`,
+      formulas: [
+        {
+          latex: '\\varepsilon = -\\frac{\\Delta \\Psi}{\\Delta t}',
+          label: 'Elektromagnit induksiya qonuni',
+        },
+        { latex: '\\Psi = N \\Phi', label: "N o'ramli g'altakdagi to'liq oqim" },
+        { latex: '\\Phi = B S \\cos \\alpha', label: "Bitta o'ramdan o'tgan magnit oqim" },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: '\\varepsilon = -\\frac{\\Delta \\Psi}{\\Delta t}',
+        paramA: {
+          key: 'nu',
+          label: 'Magnitning tebranish chastotasi ν',
+          unit: 'Hz',
+          min: 0.1,
+          max: 1.5,
+          step: 0.05,
+          value: 0.3,
+        },
+        paramB: {
+          key: 'N',
+          label: "G'altak o'ramlari soni N",
+          unit: '',
+          min: 50,
+          max: 800,
+          step: 50,
+          value: 400,
+        },
+      },
+    },
+    {
+      code: '11.35',
+      slug: 'ozinduksiya',
+      order: 35,
+      titleUz: "O'zinduksiya",
+      titleEn: 'Self-Induction',
+      difficulty: 'ORTA',
+      summary:
+        "G'altakka ulangan lampa nega kechikib yonadi va kalit uzilganda ikkala lampa nega birdan o'chmaydi?",
+      keywords: [
+        "o'zinduksiya",
+        'induktivlik',
+        "g'altak",
+        'vaqt doimiysi',
+        'magnit energiya',
+        'self-induction',
+      ],
+      theory: `G'altakdagi tok o'zgarsa, uning o'z magnit maydoni ham o'zgaradi va shu g'altakning o'zida EYuK hosil qiladi. Bu **o'zinduksiya**. Lens qoidasiga ko'ra u tokning o'zgarishiga qarshilik qiladi: tok ortayotganda uni ushlab turadi, kamayayotganda esa davom ettirishga harakat qiladi.
+
+Shuning uchun kalit ulanganda reostatli lampa darhol, g'altakli lampa esa **asta-sekin** yonadi. Tok τ = L/R vaqtda oxirgi qiymatining 63 % iga, 5τ da esa deyarli to'liq qiymatiga yetadi. Induktivlik mexanikadagi massaga o'xshaydi: u tokning «inertligi»ni bildiradi.
+
+Kalit uzilganda g'altak to'plagan **magnit energiya** bir zumda yo'qola olmaydi. Tok ikkala lampa orqali aylanib o'tadi, birinchi lampada uning yo'nalishi teskarisiga o'zgaradi va lampalar birga so'nadi. Tokka boshqa yo'l qolmasa, kuchlanish keskin ko'tariladi va kalitda uchqun chiqadi.
+
+### Hayotiy misol
+Avtomobilning o't oldirish g'altagi shu uchqundan foydalanadi: 12 V li zanjir uzilganda 20–30 ming volt hosil bo'lib, benzinni yondiradi. Rele va motor kalitlari kuymasligi uchun esa g'altakka parallel himoya diodi qo'yiladi.`,
+      formulas: [
+        { latex: '\\varepsilon = -L \\frac{\\Delta I}{\\Delta t}', label: "O'zinduksiya EYuK" },
+        { latex: 'I = I_0 \\left( 1 - e^{-t/\\tau} \\right)', label: 'Kalit ulangandan keyingi tok' },
+        { latex: '\\tau = \\frac{L}{R}', label: 'Vaqt doimiysi' },
+        { latex: 'W = \\frac{L I^2}{2}', label: 'Magnit maydon energiyasi' },
+      ],
+      sim: {
+        demoType: 'field',
+        accent: ACCENT,
+        formula: 'I = I_0 \\left( 1 - e^{-t/\\tau} \\right)',
+        paramA: {
+          key: 'L',
+          label: "G'altak induktivligi L",
+          unit: 'H',
+          min: 0.5,
+          max: 20,
+          step: 0.5,
+          value: 10,
+        },
+        paramB: {
+          key: 'R',
+          label: 'Har bir tarmoqning qarshiligi R',
+          unit: 'Ω',
+          min: 5,
+          max: 40,
+          step: 1,
+          value: 10,
+        },
+      },
+    },
   ],
 };

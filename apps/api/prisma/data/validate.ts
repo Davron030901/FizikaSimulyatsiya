@@ -7,7 +7,7 @@ import { allTopics, sections } from './index';
  */
 
 const EXPECTED_SECTIONS = 14;
-const EXPECTED_TOPICS = 188;
+const EXPECTED_TOPICS = 210;
 const SLUG_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 // Generator qabul qiladigan ro'yxatning o'zi — takrorlanmaydi.
 const VALID_DEMO_TYPES: readonly string[] = DEMO_TYPES;

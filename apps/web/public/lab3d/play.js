@@ -61,6 +61,7 @@ T('5.6','Aylanish',['Uchuvchi *10 rad/s* gacha tezlashsin','0~10±0.2'],['Qo‘l
 T('5.7','Aylantirish',['Giroskop o‘qi *30 s* da bir marta aylansin','2~30±0.8'],['Pretsessiyani *1 rad/s* dan tezlashtiring','0>1']);
 T('5.8','Dumalatish',['Pastdagi tezlik *5 m/s* dan oshsin','1>5'],['Energiyaning *yarmi* aylanishga ketsin','2~50±0.6',{hint:'Halqani tanlang'}]);
 T('5.9','Qo‘yib yuborish',['Disk *6 s* dan sekin tushsin','1>6'],['Pastda burchak tezligi *150 rad/s* dan oshsin','2>150']);
+T('5.10','Qo‘yib yuborish',['Yuk 60 cm ni roppa-rosa *3 s* da tushsin','3~3±0.06'],['Eng yengil yuk (100 g) bilan ham burchak tezlanish *8 rad/s²* dan oshsin','m<0.11 & 1>8',{hint:'Yukchalarni o‘qqa suring va katta shkivni tanlang'}]);
 /* 6. Tebranish va to'lqinlar */
 T('6.1','Qo‘yib yuborish',['Yerda davri *1 s* bo‘lgan soat mayatnigini yasang','0~1±0.03 & g=9.8'],['*Oyda* (g = 1,6) davr *4 s* bo‘lsin','0~4±0.08 & g=1.6']);
 T('6.2','Qo‘yib yuborish',['Tebranish davri *1,5 s* bo‘lsin','0~1.5±0.04'],['Keltirilgan uzunlik *2 m* bo‘lsin','1~2±0.05']);
@@ -142,6 +143,9 @@ T('10.15','Boshlash',['*Vodorod* (2 g/mol) molekulalari o‘rtacha *2000 m/s* da
 T('10.16','Siqish',['*Dizel*: havoni siqib *700 K* dan issiq qiling','0>700 & gamma=1.4'],['Gazni kengaytirib *200 K* gacha soviting','0~200±5']);
 T('10.17','Boshlash',['Real gazni ideal gazga yaqinlashtiring: *Z* 0,95 dan katta bo‘lsin','2>0.95 & V>0.5',{hint:'Siyrak va issiq gaz ideal gazga yaqin'}],['Bosimni *10 MPa* ga yetkazing','0~10±0.3']);
 T('10.18','Boshlash',['Rels *30 mm* uzaysin','0~30±0.8'],['100 °C isiganda ham *5 mm* dan kam uzaysin','dT>99 & 0<5 & L0>20',{hint:'Kengayish koeffitsiyenti kichik qotishmani tanlang'}]);
+T('10.19','Boshlash',['Yer havosida bosim *yarmi* qoladigan balandlikka chiqing','1~50±1 & M=29 & g~9.8±0.05'],['*24 km* balandda ham bosim *80 kPa* dan yuqori bo‘lsin','h>23.9 & 0>80',{hint:'Yengilroq gaz yoki kichikroq sayyorani tanlang'}]);
+T('10.20','Aylantirish',['Dvigatelning FIK *60 %* bo‘lsin','0~60±0.7'],['Silindrdan *20 kW* dan ko‘p quvvat oling, bosim esa *7 MPa* dan oshmasin','3>20 & 2<7',{hint:'Aylanishlar sonini oshiring'}]);
+T('10.21','Boshlash',['Ho‘l termometr quruqdan *5 °C* past ko‘rsatsin','1~5±0.15'],['Yozgi jazirama (*40 °C*): ho‘l termometr *24 °C* ni ko‘rsatsin','t1=40 & 0~24±0.3',{hint:'Havo namligini kamaytiring'}]);
 /* 11. Elektr va magnetizm */
 T('11.1','Boshlash',['Zaryadlar *0,001 N* dan katta kuch bilan *itarishsin*','0>0.001'],['Faqat masofani o‘zgartirib, tortishishni *4 marta* kamaytiring','0~-2.25e-5±1e-6 & q=10 & q2=-10']);
 T('11.2','Boshlash',['Markazdagi maydon *200 kV/m* bo‘lsin','0~200000±6000'],['Dipol momenti *8·10⁻⁹ C·m* bo‘lsin','1~8e-9±2e-10']);
@@ -165,6 +169,19 @@ T('11.19','Aylantirish',['Generator *12 V* EYuK bersin','0~12±0.4'],['Dvigatel 
 T('11.20','To‘lqin yuborish',['*Wi‑Fi* to‘lqini: uzunligi *12,5 cm*','0~0.125±0.004'],['Intensivlik quyosh nuriniki kabi *1000 W/m²* bo‘lsin','2~1000±30']);
 T('11.21','Boshlash',['Diodni *teskari* ulang: tok o‘tmasin','U<-0.5 & 0<0.01'],['Kollektor toki *10 mA* bo‘lsin','1~10±0.3']);
 T('11.22','Tokni ulash',['Buyumga *5 g* mis qoplang','0~5±0.15'],['*20 minutda* *3 g* dan ko‘p mis ajrating','t<20.5 & 0>3']);
+T('11.23','Boshlash',['Har xil ishorali zaryadlar orasidan *nol potensialli* nuqtani toping','0~0±8 & q1>2 & q2<-2'],['Maydon deyarli *nol*, lekin potensial *300 V* dan katta bo‘lgan nuqtani toping','1<100 & 0>300',{hint:'Ikkala zaryadni musbat va teng qiling'}]);
+T('11.24','Boshlash',['Nurni ekranda *3 cm* yuqoriga og‘diring','2~3±0.06'],['Tez elektronlar (*1500 V*) ham *2 cm* dan ko‘proqqa og‘sin','U0>1499 & 2>2',{hint:'Plastinalarni uzaytiring'}]);
+T('11.25','Boshlash',['Sig‘imni *200 pF* ga yetkazing','0~200±4'],['Manbani uzing va kuchlanishni *1000 V* dan oshiring','src=0 & 2>1000',{hint:'Zaryadlangan plastinalarni uzoqlashtiring'}]);
+T('11.26','Boshlash',['Shisha (ε = 6) ichida maydon *40 kV/m* bo‘lsin','eps=6 & 0~40±1'],['*200 kV/m* dan kuchli maydon modda ichida *5 kV/m* dan kam qolsin','E0>200 & 0<5',{hint:'Suvni sinab ko‘ring'}]);
+T('11.27','Lampani yoqish',['Ketma-ket ulab, umumiy sig‘imni *1000 μF* qiling','par=0 & 0~1000±25'],['Kondensatorlarga *2 J* dan ko‘p energiya to‘plang','2>2000']);
+T('11.28','Tokni ulash',['Batareyadan *eng katta* foydali quvvat oling: FIK 50 % bo‘ladi','3~50±1',{hint:'Tashqi qarshilikni ichkisiga tenglashtiring'}],['FIK *90 %* dan yuqori, foydali quvvat esa *50 W* dan ko‘p bo‘lsin','3>90 & 2>50']);
+T('11.29','Tokni ulash',['Lampani to‘liq yoqing: tola temperaturasi *2700 K* bo‘lsin','1~2700±15'],['60 W li lampa tolasini *280 Ω* gacha qizdiring: bu sovug‘idan 5 marta ko‘p','Pn=60 & 0~280±8',{hint:'Kuchlanish 20 V dan ham past bo‘ladi'}]);
+T('11.30','Boshlash',['Birinchi namunani o‘lchang: galvanometr *nolni* ko‘rsatsin','n=1 & 0~0±15'],['Ikkinchi namuna: muvozanat reoxordning o‘rtasida, *45–55 cm* oralig‘ida topilsin','n=2 & 0~0±15 & l1>45 & l1<55',{hint:'R₀ ni namuna qarshiligiga yaqinlashtiring'}]);
+T('11.31','Qizdirish',['Termopara *10 mV* EYuK bersin','0~10±0.15'],['Ikkala uch *60 °C* dan issiq bo‘lsin, lekin EYuK *nol* chiqsin','t1>60 & t2>60 & 0~0±0.05',{hint:'Ikkala uchni bir xil qizdiring'}]);
+T('11.32','Tokni ulash',['Simlar bir-birini har metrga *20 mN* kuch bilan *itarsin*','0~-20±0.5',{hint:'Toklarni qarama-qarshi yo‘naltiring'}],['Ikkala tok *80 A* dan katta, o‘rtadagi maydon esa *nol* bo‘lsin','I1>80 & I2>80 & 2~0±5']);
+T('11.33','Tokni ulash',['Strelkani roppa-rosa *45°* ga buring','0~45±0.8'],['Ekvatorda (*40 μT*) 20 tadan ko‘p o‘ram ishlatmay, strelkani *60°* ga buring','B0=40 & N<21 & 0~60±1']);
+T('11.34','Harakatlantirish',['Eng katta EYuKni *200 mV* ga yetkazing','2~200±5'],['Kuchsiz magnit (*1 A·m²* dan kam) bilan ham *100 mV* dan ko‘p oling','pm<1 & 2>100',{hint:'Tezlikni va o‘ramlar sonini oshiring'}]);
+T('11.35','Kalitni ulash',['Vaqt doimiysi *2 s* bo‘lsin','0~2±0.04'],['G‘altakda *20 J* dan ko‘p magnit energiya to‘plang','3>20']);
 /* 12. Optika */
 T('12.1','Nur yuborish',['Nur muhitda *2 marta* sekinlashsin: 150·10⁶ m/s','0~150±3'],['*Olmos*: 3 m yo‘lni *24 ns* da o‘tsin','1~24±0.3']);
 T('12.2','Boshlash',['Nurni *60°* dagi qo‘ng‘iroqqa tushiring','0~60±1'],['Nur *kelgan yo‘lidan* qaytsin','1~0±1']);
@@ -181,6 +198,8 @@ T('12.12','Boshlash',['Yaqindan ko‘ruvchiga (*−3 dptr*) ko‘zoynak tanlang'
 T('12.13','Boshlash',['Teleskop *100 marta* kattalashtirsin','0~100±3'],['Mikroskop *600 marta* kattalashtirsin','2~600±20']);
 T('12.14','Boshlash',['Birinchi tartib *20°* da chiqsin','1~20±0.6'],['Spektrni *20°* dan keng yoying','2>20']);
 T('12.15','Boshlash',['Beshinchi qorong‘i halqa radiusi *5 mm* bo‘lsin','1~5±0.1'],['Birinchi halqani *1 mm* dan kichik qiling','0<1']);
+T('12.16','Boshlash',['Kitobga me’yordagi *300 lx* yorug‘lik tushsin','0~300±8'],['Lampa *2 m* dan uzoqda tursa ham yoritilganlik *20 lx* dan oshsin','r>2 & 0>20']);
+T('12.17','Boshlash',['Mikroskopni *pastki chiziqqa* fokuslang: xiralik 2 % dan kam bo‘lsin','2<2',{hint:'Tubusni sekin pastga tushiring'}],['*20 mm* dan qalin plastina *9 mm* dan yupqa bo‘lib ko‘rinsin','d>20 & 0<9',{hint:'Olmosni sinab ko‘ring'}]);
 /* 13. Atom va yadro fizikasi */
 T('13.1','Boshlash',['*Ko‘k* foton oling: *2,75 eV*','0~2.75±0.06'],['Ultrabinafsha (*6 eV* dan katta) nur *50 mW* dan kuchli bo‘lsin','0>6 & 2>0.05']);
 T('13.2','Boshlash',['*Ruxdan* (A = 4,3 eV) elektron urib chiqaring','A=4.3 & 1>0.01'],['Elektronlar *2 eV* energiya bilan uchsin','1~2±0.1']);
@@ -202,6 +221,9 @@ T('13.17','Boshlash',['Eng qisqa to‘lqin *10 pm* dan ham qisqa bo‘lsin','0<1
 T('13.18','Ishga tushirish',['Quvvatni 10 s da *2 marta* oshiring','1~2±0.15'],['Reaktorni *o‘chiring*: quvvat 1 % dan past bo‘lsin','1<0.01']);
 T('13.19','Boshlash',['Louson shartidan *2,5 marta* oshib keting','1>2.5'],['Sintez quvvati *10 MW/m³* dan oshsin','2>10']);
 T('13.20','Tezlatish',['Protonga *20 MeV* energiya bering','1~20±1'],['*20 aylanishdan* kamida *5 MeV* dan ko‘p energiya bering','2<20 & 1>5']);
+T('13.21','Boshlash',['Tuynuk unga kirgan nurning *99,9 %* dan ko‘pini yutsin','0>99.9'],['Yaltiroq devorli (a < 10 %) kovak ham *98 %* dan ko‘p yutsin','a<10 & 0>98',{hint:'Tuynukni kichraytiring'}]);
+T('13.22','Boshlash',['Sayyorani hayot zonasiga ko‘chiring: *280–300 K*','0>280 & 0<300'],['Sovuq yulduz (*3000 K*) yonida ham *290 K* li sayyora toping','Ts<3100 & 0~290±5',{hint:'Yulduzga yaqinroq keling'}]);
+T('13.23','Boshlash',['β-zarralar *5 cm* radiusli yoy bo‘ylab burilsin','0~5±0.15'],['γ-nurni *4 marta* susaytiring: to‘siqdan 25 % dan kami o‘tsin','3<25',{hint:'Qalin qo‘rg‘oshin kerak'}]);
 /* 14. Nisbiylik va kosmologiya */
 T('14.1','Uchirish',['Kemada *5 yil* o‘tganda Yerda *20 yil* o‘tsin','0~20±1 & t0=5'],['*4,2 yorug‘lik yili* dagi yulduzga yeting','3~4.2±0.2']);
 T('14.2','Uchirish',['Raketani *2 marta* qisqartiring: γ = 2','1~2±0.05'],['*200 m* li raketa *50 m* li tunnelga sig‘sin','L0=200 & 0<50']);
@@ -260,6 +282,7 @@ Q('5.6','Figurali uchuvchi yoyilgan qo‘llarini yig‘di. Nima bo‘ladi?','Tez
 Q('5.7','Giroskop tezroq aylantirilsa, uning o‘qi qanday buriladi?','Sekinroq','Tezroq','Bir xil');
 Q('5.8','Nishabdan yaxlit shar, disk va halqa dumaladi. Kim birinchi keladi?','Shar','Disk','Halqa');
 Q('5.9','Maksvell diski nega erkin tushayotgan toshdan sekin tushadi?','Energiyaning ko‘pi aylanishga ketadi','Havo ushlab turadi','Massasi kichik');
+Q('5.10','Yukchalarni o‘qdan uzoqlashtirsak, krestovina qanday tezlashadi?','Sekinroq','Tezroq','Xuddi avvalgidek');
 Q('6.1','Mayatnikli soat orqada qolyapti. Uni tezlatish uchun nima qilasiz?','Mayatnikni kaltalashtiraman','Og‘irroq yuk osaman','Mayatnikni uzaytiraman');
 Q('6.2','Belanchakda o‘tirgan bola o‘rnidan turib uchsa, davr qanday o‘zgaradi?','Kamayadi','Ortadi','O‘zgarmaydi');
 Q('6.3','Gorizontal prujinali mayatnikni Oyga olib chiqdik. Davri qanday o‘zgaradi?','O‘zgarmaydi','Ortadi','Kamayadi');
@@ -336,6 +359,9 @@ Q('10.15','Bir xil temperaturada qaysi gaz molekulalari tezroq uchadi?','Vodorod
 Q('10.16','Ballondan gaz tez chiqsa, ballon nega soviydi?','Kengayayotgan gaz o‘z energiyasidan ish bajaradi','Ichida muz bo‘lgani uchun','Tashqaridan sovuq kirgani uchun');
 Q('10.17','Real gaz qachon ideal gazga o‘xshab ketadi?','Siyrak va issiq bo‘lganda','Siqilgan va sovuq bo‘lganda','Suyuqlanayotganda');
 Q('10.18','Ko‘prik va relslarda nega tirqish qoldiriladi?','Issiqda uzayishiga joy bo‘lsin deb','Suv oqib ketishi uchun','Og‘irlikni kamaytirish uchun');
+Q('10.19','Qaysi sayyorada bosim balandlik bilan tezroq kamayadi?','Tortishishi kuchli sayyorada','Tortishishi kuchsiz sayyorada','Hammasida bir xil');
+Q('10.20','Siqish darajasi oshsa, dvigatelning FIK qanday o‘zgaradi?','Ortadi','Kamayadi','O‘zgarmaydi');
+Q('10.21','Quruq va ho‘l termometr bir xil ko‘rsatsa, havoning namligi qancha?','100 %','0 %','50 %');
 Q('11.1','Zaryadlar orasi 2 marta yaqinlashsa, kuch qanday o‘zgaradi?','4 marta ortadi','2 marta ortadi','4 marta kamayadi');
 Q('11.2','Elektr maydon chiziqlari qayerdan boshlanadi?','Musbat zaryaddan','Manfiy zaryaddan','Istalgan joydan');
 Q('11.3','Yuqori kuchlanishli bitta simda o‘tirgan qushni nega tok urmaydi?','Oyoqlari orasida kuchlanish deyarli yo‘q','Qush tok o‘tkazmaydi','Simda tok yo‘q');
@@ -358,6 +384,19 @@ Q('11.19','Generator nimani nimaga aylantiradi?','Mexanik energiyani elektrga','
 Q('11.20','Vakuumda qaysi biri tezroq tarqaladi: radioto‘lqinmi yoki yorug‘likmi?','Ikkalasi bir xil','Yorug‘lik','Radioto‘lqin');
 Q('11.21','Diod tokka nima qiladi?','Faqat bir tomonga o‘tkazadi','Kuchaytirib beradi','To‘plab qo‘yadi');
 Q('11.22','Elektrolizda mis qaysi elektrodga o‘tiradi?','Katodga (−)','Anodga (+)','Ikkalasiga teng');
+Q('11.23','Musbat va manfiy zaryad orasida potensial nol bo‘lgan nuqta bor. U yerda maydon ham nolmi?','Yo‘q, maydon nol emas','Ha, doim nol','Faqat zaryadlar teng bo‘lsa nol');
+Q('11.24','Tezlatuvchi kuchlanish ikki marta oshsa, ekrandagi siljish qanday o‘zgaradi?','Ikki marta kamayadi','Ikki marta ortadi','To‘rt marta kamayadi');
+Q('11.25','Zaryadlangan kondensator manbadan uzilib, plastinalari uzoqlashtirildi. Kuchlanish nima bo‘ladi?','Ortadi','Kamayadi','O‘zgarmaydi');
+Q('11.26','Suvdagi (ε = 81) ikki zaryad orasidagi kuch havodagidan qanday farq qiladi?','81 marta kichik','81 marta katta','Farq qilmaydi');
+Q('11.27','Ikkita bir xil kondensator ketma-ket ulansa, umumiy sig‘im bittasinikiga nisbatan qanday bo‘ladi?','Ikki marta kichik','Ikki marta katta','Teng');
+Q('11.28','Batareya qachon eng katta foydali quvvat beradi?','R = r bo‘lganda','Qisqa tutashuvda','R juda katta bo‘lganda');
+Q('11.29','Lampochka nega ko‘pincha aynan yoqilgan paytda kuyadi?','Sovuq tolaning qarshiligi kichik, tok katta','O‘sha paytda tarmoq kuchlanishi ortadi','Sovuq tola yorug‘likni yomon tarqatadi');
+Q('11.30','Ko‘prik muvozanatga kelganda galvanometr nimani ko‘rsatadi?','Nolni','Eng katta tokni','Batareya kuchlanishini');
+Q('11.31','Termoparaning ikkala uchi ham 100 °C ga qizdirildi. EYuK qancha?','Nol','Eng katta','Bitta uch qizdirilgandagidan ikki marta ko‘p');
+Q('11.32','Ikki parallel simda tok bir tomonga oqyapti. Simlar bir-biriga qanday ta’sir qiladi?','Tortishadi','Itarishadi','Ta’sir qilmaydi');
+Q('11.33','Strelka 45° ga burildi. G‘altak maydoni Yer maydonining gorizontal qismiga nisbatan qanday?','Unga teng','Ikki marta katta','Ikki marta kichik');
+Q('11.34','Magnit g‘altak markazidan o‘tayotgan lahzada oqim eng katta. EYuK esa qancha?','Nol','Eng katta','Oqimga teng');
+Q('11.35','G‘altak orqali ulangan lampa nega kechikib yonadi?','O‘zinduksiya tokning ortishiga qarshilik qiladi','Elektronlar g‘altakda uzoq yo‘l yuradi','G‘altak batareyani zaryadlaydi');
 Q('12.1','Soya nega hosil bo‘ladi?','Yorug‘lik to‘g‘ri chiziq bo‘ylab tarqaladi','Yorug‘lik buyumni aylanib o‘tadi','Buyum yorug‘likni tezlashtiradi');
 Q('12.2','Ko‘zgudan 1 m narida turibsiz. Aksingiz sizdan qancha uzoqda?','2 m','1 m','50 cm');
 Q('12.3','Hovuz tubidagi tanga tepadan qaraganda qanday ko‘rinadi?','Haqiqiysidan yaqinroq','Haqiqiysidan chuqurroq','Aynan o‘z joyida');
@@ -373,6 +412,8 @@ Q('12.12','Uzoqni yaxshi ko‘rmaydigan (yaqindan ko‘ruvchi) odamga qanday lin
 Q('12.13','Teleskop kuchliroq kattalashtirishi uchun qanday okulyar qo‘yasiz?','Fokusi qisqaroq','Fokusi uzunroq','Farqi yo‘q');
 Q('12.14','Difraksion panjarada qaysi rang ko‘proq og‘adi?','Qizil','Binafsha','Hammasi bir xil');
 Q('12.15','Nyuton halqalarining markazi nega qorong‘i?','Qaytishda yarim to‘lqin yo‘qoladi','U yerga nur yetmaydi','Linza u yerda qalin');
+Q('12.16','Lampa kitobdan ikki marta uzoqlashtirildi. Yoritilganlik qanday o‘zgaradi?','To‘rt marta kamayadi','Ikki marta kamayadi','O‘zgarmaydi');
+Q('12.17','Chuqurligi 3 m bo‘lgan hovuz tubi (n = 1,33) tepadan qaraganda qayerda ko‘rinadi?','Yaqinroq, taxminan 2,3 m da','Uzoqroq, taxminan 4 m da','Aynan 3 m da');
 Q('13.1','Qaysi fotonning energiyasi katta?','Binafsha','Yashil','Qizil');
 Q('13.2','Kuchsiz binafsha nur elektron urib chiqardi, kuchli qizil nur esa yo‘q. Nega?','Bitta qizil fotonning energiyasi yetmaydi','Qizil nur sekinroq uchadi','Qizil nurda foton yo‘q');
 Q('13.3','Elektron yuqori orbitadan pastiga tushsa nima bo‘ladi?','Foton chiqadi','Foton yutiladi','Elektron yo‘qoladi');
@@ -393,6 +434,9 @@ Q('13.17','Suyak rentgen suratida nega oq chiqadi?','Nurni ko‘proq yutadi','O�
 Q('13.18','Reaktorga kiritilgan boshqaruv sterjenlari nima qiladi?','Neytronlarni yutadi','Neytron chiqaradi','Uranni isitadi');
 Q('13.19','Termoyadro sintezi uchun nega millionlab gradus kerak?','Yadrolar itarilishini yengish uchun','Magnitni qizdirish uchun','Suvni qaynatish uchun');
 Q('13.20','Siklotronda protonning energiyasini nima oshiradi?','Tirqishdagi elektr maydon','Magnit maydon','Tortishish kuchi');
+Q('13.21','Kunduzi ko‘chadan qaraganda ochiq deraza nega qora ko‘rinadi?','Yorug‘lik xonaga kirib, deyarli qaytib chiqmaydi','Xona devorlari doim qora bo‘ladi','Xonada havo yorug‘likni yutadi');
+Q('13.22','Sayyora yulduzdan to‘rt marta uzoqlashsa, uning mutlaq temperaturasi qanday o‘zgaradi?','Ikki marta kamayadi','To‘rt marta kamayadi','O‘n olti marta kamayadi');
+Q('13.23','Magnit maydonda uch nurdan qaysi biri burilmaydi?','Gamma','Beta','Alfa');
 Q('14.1','Yorug‘likka yaqin tezlikda uchayotgan kema soati Yerdan qaraganda qanday yuradi?','Sekinroq','Tezroq','Bir xil');
 Q('14.2','Tez uchayotgan raketaning qaysi o‘lchami qisqaradi?','Faqat harakat yo‘nalishidagisi','Hamma o‘lchami','Faqat balandligi');
 Q('14.3','Jismni yorug‘lik tezligigacha tezlatib bo‘ladimi?','Yo‘q, cheksiz energiya kerak','Ha, uzoqroq tezlatilsa','Ha, og‘ir jism bo‘lsa');

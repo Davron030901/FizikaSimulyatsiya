@@ -48,6 +48,7 @@
 5.7¦Пусть ось гироскопа делает оборот за *30 с*¦Ускорьте прецессию выше *1 рад/с*¦Make the gyroscope axis turn once in *30 s*¦Speed the precession up above *1 rad/s*
 5.8¦Скорость внизу должна превысить *5 м/с*¦Пусть *половина* энергии уйдёт во вращение¦Exceed *5 m/s* at the bottom¦Put *half* of the energy into rotation
 5.9¦Пусть диск опускается дольше *6 с*¦Угловая скорость внизу должна превысить *150 рад/с*¦Make the disk take longer than *6 s* to descend¦Exceed *150 rad/s* at the bottom
+5.10¦Пусть груз опустится на 60 см ровно за *3 с*¦Даже с самым лёгким грузом (100 г) угловое ускорение должно превысить *8 рад/с²*¦Make the load descend 60 cm in exactly *3 s*¦Even with the lightest load (100 g) get an angular acceleration above *8 rad/s²*
 6.1¦Сделайте маятник часов с периодом *1 с* на Земле¦На *Луне* (g = 1,6) период должен быть *4 с*¦Build a clock pendulum with a *1 s* period on Earth¦On the *Moon* (g = 1.6) make the period *4 s*
 6.2¦Период колебаний должен быть *1,5 с*¦Приведённая длина должна быть *2 м*¦Make the oscillation period *1.5 s*¦Make the equivalent length *2 m*
 6.3¦Период должен быть *2 с*¦Груз *2 кг* должен совершать колебание за *0,5 с*¦Make the period *2 s*¦Make a *2 kg* load oscillate once in *0.5 s*
@@ -124,6 +125,9 @@
 10.16¦*Дизель*: сжатием нагрейте воздух выше *700 К*¦Расширением охладите газ до *200 К*¦*Diesel*: compress the air to above *700 K*¦Cool the gas to *200 K* by expansion
 10.17¦Приблизьте реальный газ к идеальному: *Z* больше 0,95¦Доведите давление до *10 МПа*¦Bring the real gas close to ideal: *Z* above 0.95¦Raise the pressure to *10 MPa*
 10.18¦Пусть рельс удлинится на *30 мм*¦Даже при нагреве на 100 °C удлинение меньше *5 мм*¦Make the rail expand by *30 mm*¦Even when heated by 100 °C keep it below *5 mm*
+10.19¦Поднимитесь в земном воздухе на высоту, где остаётся *половина* давления¦Пусть и на высоте *24 км* давление будет больше *80 кПа*¦In the air of the Earth, climb to the height where *half* the pressure remains¦Keep the pressure above *80 kPa* even at a height of *24 km*
+10.20¦КПД двигателя должен быть *60 %*¦Получите от цилиндра больше *20 кВт*, но чтобы давление не превысило *7 МПа*¦Get an efficiency of *60 %*¦Get more than *20 kW* from the cylinder while keeping the pressure below *7 MPa*
+10.21¦Пусть влажный термометр показывает на *5 °C* меньше сухого¦Летний зной (*40 °C*): влажный термометр должен показывать *24 °C*¦Make the wet thermometer read *5 °C* below the dry one¦Summer heat (*40 °C*): make the wet thermometer read *24 °C*
 11.1¦Пусть заряды *отталкиваются* с силой больше *0,001 Н*¦Меняя только расстояние, ослабьте притяжение в *4 раза*¦Make the charges *repel* with more than *0.001 N*¦Changing only the distance, make the attraction *4 times* weaker
 11.2¦Поле в центре должно быть *200 кВ/м*¦Дипольный момент должен быть *8·10⁻⁹ Кл·м*¦Make the field at the centre *200 kV/m*¦Make the dipole moment *8·10⁻⁹ C·m*
 11.3¦Напряжённость поля должна быть *10 кВ/м*¦Доведите поле выше *40 кВ/м*¦Make the field strength *10 kV/m*¦Raise the field above *40 kV/m*
@@ -146,6 +150,19 @@
 11.20¦Волна *Wi‑Fi*: длина *12,5 см*¦Интенсивность как у солнечного света: *1000 Вт/м²*¦A *Wi‑Fi* wave: length *12.5 cm*¦Intensity like sunlight: *1000 W/m²*
 11.21¦Включите диод *в обратном направлении*: тока нет¦Ток коллектора должен быть *10 мА*¦Connect the diode *in reverse*: no current¦Make the collector current *10 mA*
 11.22¦Покройте предмет *5 г* меди¦Выделите больше *3 г* меди за *20 минут*¦Coat the object with *5 g* of copper¦Deposit more than *3 g* of copper in *20 minutes*
+11.23¦Найдите точку *нулевого потенциала* между зарядами разного знака¦Найдите точку, где поле почти *нулевое*, а потенциал больше *300 В*¦Find a point of *zero potential* between charges of opposite sign¦Find a point where the field is almost *zero* but the potential is above *300 V*
+11.24¦Отклоните луч на экране на *3 см* вверх¦Пусть и быстрые электроны (*1500 В*) отклонятся больше чем на *2 см*¦Deflect the beam *3 cm* up on the screen¦Deflect even fast electrons (*1500 V*) by more than *2 cm*
+11.25¦Доведите ёмкость до *200 пФ*¦Отключите источник и поднимите напряжение выше *1000 В*¦Bring the capacitance to *200 pF*¦Disconnect the source and raise the voltage above *1000 V*
+11.26¦Поле внутри стекла (ε = 6) должно быть *40 кВ/м*¦Пусть от поля сильнее *200 кВ/м* внутри вещества останется меньше *5 кВ/м*¦Make the field inside glass (ε = 6) equal to *40 kV/m*¦Take a field above *200 kV/m* and leave less than *5 kV/m* of it inside the substance
+11.27¦Соедините последовательно и получите общую ёмкость *1000 мкФ*¦Накопите в конденсаторах больше *2 Дж* энергии¦Connect them in series and get a total of *1000 μF*¦Store more than *2 J* of energy in the capacitors
+11.28¦Возьмите от батареи *наибольшую* полезную мощность: КПД будет 50 %¦КПД должен быть выше *90 %*, а полезная мощность больше *50 Вт*¦Get the *greatest* useful power from the battery: the efficiency will be 50 %¦Get an efficiency above *90 %* and a useful power above *50 W*
+11.29¦Зажгите лампу в полную силу: температура нити *2700 К*¦Нагрейте нить лампы 60 Вт до *280 Ом*: это в 5 раз больше, чем у холодной¦Light the bulb fully: a filament temperature of *2700 K*¦Heat the filament of a 60 W bulb to *280 Ω*, five times its cold value
+11.30¦Измерьте первый образец: гальванометр должен показать *ноль*¦Второй образец: равновесие должно быть у середины реохорда, между *45 и 55 см*¦Measure the first sample: bring the galvanometer to *zero*¦Second sample: find the balance near the middle of the slide wire, between *45 and 55 cm*
+11.31¦Пусть термопара даст ЭДС *10 мВ*¦Пусть оба спая будут горячее *60 °C*, а ЭДС равна *нулю*¦Get an EMF of *10 mV* from the thermocouple¦Make both junctions hotter than *60 °C* with an EMF of *zero*
+11.32¦Пусть провода *отталкиваются* с силой *20 мН* на метр¦Оба тока больше *80 А*, а поле посередине равно *нулю*¦Make the wires *repel* with *20 mN* on every metre¦Both currents above *80 A*, yet *zero* field in the middle
+11.33¦Поверните стрелку ровно на *45°*¦На экваторе (*40 мкТл*) поверните стрелку на *60°*, имея не больше 20 витков¦Turn the needle by exactly *45°*¦At the equator (*40 μT*) turn the needle by *60°* with no more than 20 turns
+11.34¦Доведите наибольшую ЭДС до *200 мВ*¦Получите больше *100 мВ* даже со слабым магнитом (меньше *1 А·м²*)¦Bring the peak EMF to *200 mV*¦Get more than *100 mV* even with a weak magnet (below *1 A·m²*)
+11.35¦Постоянная времени должна быть *2 с*¦Накопите в катушке больше *20 Дж* магнитной энергии¦Get a time constant of *2 s*¦Store more than *20 J* of magnetic energy in the coil
 12.1¦Замедлите свет в среде в *2 раза*: 150·10⁶ м/с¦*Алмаз*: 3 м пути за *24 нс*¦Slow light down *2 times*: 150·10⁶ m/s¦*Diamond*: cover 3 m in *24 ns*
 12.2¦Попадите лучом в звонок под углом *60°*¦Пусть луч вернётся *тем же путём*¦Hit the bell at *60°* with the ray¦Send the ray back *the way it came*
 12.3¦Попадите лучом в *монету* на дне (β = 35°)¦В *алмазе* (n = 2,4) угол преломления должен быть *20°*¦Hit the *coin* on the bottom with the ray (β = 35°)¦In *diamond* (n = 2.4) make the angle of refraction *20°*
@@ -161,6 +178,8 @@
 12.13¦Телескоп должен увеличивать в *100 раз*¦Микроскоп должен увеличивать в *600 раз*¦Make the telescope magnify *100 times*¦Make the microscope magnify *600 times*
 12.14¦Первый порядок должен быть под углом *20°*¦Растяните спектр шире *20°*¦Put the first order at *20°*¦Spread the spectrum wider than *20°*
 12.15¦Радиус пятого тёмного кольца должен быть *5 мм*¦Сделайте первое кольцо меньше *1 мм*¦Make the fifth dark ring's radius *5 mm*¦Make the first ring smaller than *1 mm*
+12.16¦На книгу должно падать *300 лк*, как требует норма¦Пусть лампа дальше *2 м*, но освещённость больше *20 лк*¦Give the book the recommended *300 lx*¦With the lamp more than *2 m* away, get over *20 lx*
+12.17¦Наведите микроскоп на *нижнюю черту*: размытость меньше 2 %¦Пусть пластина толще *20 мм* кажется тоньше *9 мм*¦Focus the microscope on the *lower line*: blur below 2 %¦Make a plate thicker than *20 mm* look thinner than *9 mm*
 13.1¦Получите *синий* фотон: *2,75 эВ*¦Ультрафиолет (больше *6 эВ*) мощнее *50 мВт*¦Get a *blue* photon: *2.75 eV*¦Ultraviolet (above *6 eV*) stronger than *50 mW*
 13.2¦Выбейте электрон из *цинка* (A = 4,3 эВ)¦Электроны должны вылетать с энергией *2 эВ*¦Knock an electron out of *zinc* (A = 4.3 eV)¦Make the electrons leave with *2 eV*
 13.3¦Почти оторвите электрон от атома: выше *−0,3 эВ*¦Найдите нижний уровень иона *He⁺*: *−54,4 эВ*¦Almost free the electron from the atom: above *−0.3 eV*¦Find the lowest level of the *He⁺* ion: *−54.4 eV*
@@ -181,6 +200,9 @@
 13.18¦Увеличьте мощность в *2 раза* за 10 с¦*Заглушите* реактор: мощность ниже 1 %¦Raise the power *2 times* in 10 s¦*Shut down* the reactor: power below 1 %
 13.19¦Превысьте критерий Лоусона в *2,5 раза*¦Мощность синтеза должна превысить *10 МВт/м³*¦Exceed the Lawson criterion *2.5 times*¦Raise the fusion power above *10 MW/m³*
 13.20¦Дайте протону энергию *20 МэВ*¦Меньше чем за *20 оборотов* дайте больше *5 МэВ*¦Give the proton *20 MeV*¦In fewer than *20 turns* give it more than *5 MeV*
+13.21¦Отверстие должно поглощать больше *99,9 %* света¦Пусть и полость с блестящими стенками (a < 10 %) поглощает больше *98 %*¦Make the hole absorb more than *99.9 %* of the light¦Make a cavity with shiny walls (a < 10 %) absorb more than *98 %* too
+13.22¦Переместите планету в зону обитаемости: *280–300 К*¦И у холодной звезды (*3000 К*) найдите планету с температурой *290 К*¦Move the planet into the habitable zone: *280–300 K*¦Find a planet at *290 K* near a cool star (*3000 K*) as well
+13.23¦Пусть β-частицы повернут по дуге радиусом *5 см*¦Ослабьте γ-лучи в *4 раза*: через преграду должно пройти меньше 25 %¦Bend the β particles along an arc of radius *5 cm*¦Weaken the γ rays *4 times*: less than 25 % should get through the barrier
 14.1¦Пусть на корабле пройдёт *5 лет*, а на Земле *20 лет*¦Долетите до звезды в *4,2 светового года*¦Let *5 years* pass on the ship and *20 years* on Earth¦Reach a star *4.2 light years* away
 14.2¦Сократите ракету в *2 раза*: γ = 2¦Уместите ракету *200 м* в туннель *50 м*¦Make the rocket *2 times* shorter: γ = 2¦Fit a *200 m* rocket into a *50 m* tunnel
 14.3¦Энергия покоя должна равняться *100 кт* тротила¦Кинетическая энергия должна *превысить* энергию покоя (γ > 2)¦Make the rest energy equal *100 kt* of TNT¦Make the kinetic energy *exceed* the rest energy (γ > 2)

@@ -382,5 +382,52 @@ Yo-yo o'yinchog'i aynan Maksvell mayatnigidir. O'yinchi har safar ipni ozgina to
         paramB: { key: 'R', label: 'Disk radiusi R', unit: 'cm', min: 3, max: 15, step: 0.5, value: 6 },
       },
     },
+    {
+      code: '5.10',
+      slug: 'oberbek-mayatnigi',
+      order: 10,
+      titleUz: 'Oberbek mayatnigi',
+      titleEn: 'Oberbeck Pendulum',
+      difficulty: 'ORTA',
+      summary:
+        "Yukchalar o'qdan uzoqlashsa, krestovina og'irlashmasa ham sekinroq aylanadi: aylanma harakatning asosiy qonuni tajribada.",
+      keywords: [
+        'Oberbek mayatnigi',
+        'inersiya momenti',
+        'kuch momenti',
+        'krestovina',
+        'burchak tezlanish',
+        'Oberbeck pendulum',
+      ],
+      theory: `Oberbek mayatnigi aylanma harakat qonunlarini tekshiradigan asbob. Gorizontal o'qqa shkiv va xochsimon to'rt sterjen (krestovina) mahkamlangan, sterjenlarda esa to'rtta bir xil yukcha suriladi. Shkivga o'ralgan ip uchiga yuk osiladi: u pastga tushib, krestovinani aylantiradi.
+
+Aylanma harakatda massaning o'rnini **inersiya momenti** egallaydi. Yukchalar o'qdan uzoqlashsa, ularning massasi o'zgarmasa ham inersiya momenti masofa kvadratiga mutanosib ortadi va krestovina sekinroq tezlashadi. Kuchning o'rnini **kuch momenti** egallaydi: shkiv radiusi katta bo'lsa, o'sha yukning o'zi kuchliroq buradi.
+
+Yuk tezlanish bilan tushgani uchun ipning tarangligi uning og'irligidan biroz kichik. Tajribada tushish balandligi h va vaqti t o'lchanadi, tezlanish a = 2h/t² dan topiladi, so'ng burchak tezlanish ε = a/r va inersiya momenti hisoblanadi.
+
+### Hayotiy misol
+Figurali uchuvchi qo'llarini yig'sa tez, yoysa sekin aylanadi: massa o'qqa yaqinlashganda inersiya momenti kamayadi. Muhandislar maxovik, avtomobil g'ildiragi va dron parragining inersiya momentini ham shu usulga o'xshab, tushayotgan yuk yordamida o'lchaydi.`,
+      formulas: [
+        { latex: 'M = I \\varepsilon', label: 'Aylanma harakatning asosiy tenglamasi' },
+        { latex: 'I = I_0 + 4 m_0 R^2', label: 'Krestovinaning inersiya momenti' },
+        { latex: 'T = m (g - a)', label: 'Ip tarangligi' },
+        { latex: 'a = \\frac{2 h}{t^2}', label: 'Tushish vaqtidan topilgan tezlanish' },
+      ],
+      sim: {
+        demoType: 'motion',
+        accent: ACCENT,
+        formula: 'I = I_0 + 4 m_0 R^2',
+        paramA: { key: 'm', label: 'Yuk massasi m', unit: 'kg', min: 0.1, max: 2, step: 0.05, value: 0.5 },
+        paramB: {
+          key: 'R',
+          label: "Yukchalarning o'qdan masofasi R",
+          unit: 'cm',
+          min: 5,
+          max: 25,
+          step: 0.5,
+          value: 16,
+        },
+      },
+    },
   ],
 };

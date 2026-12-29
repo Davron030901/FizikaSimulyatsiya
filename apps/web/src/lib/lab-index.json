@@ -250,6 +250,11 @@
     "section": "aylanma-harakat"
   },
   {
+    "slug": "oberbek-mayatnigi",
+    "title": "Oberbek mayatnigi",
+    "section": "aylanma-harakat"
+  },
+  {
     "slug": "matematik-mayatnik",
     "title": "Matematik mayatnik",
     "section": "tebranish-tolqinlar"
@@ -630,6 +635,21 @@
     "section": "termodinamika"
   },
   {
+    "slug": "barometrik-formula",
+    "title": "Barometrik formula",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "ichki-yonuv-dvigateli",
+    "title": "Ichki yonuv dvigateli",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "avgust-psixrometri",
+    "title": "Avgust psixrometri",
+    "section": "termodinamika"
+  },
+  {
     "slug": "kulon-qonuni",
     "title": "Elektr zaryadi va Kulon qonuni",
     "section": "elektr-va-magnetizm"
@@ -740,6 +760,71 @@
     "section": "elektr-va-magnetizm"
   },
   {
+    "slug": "potensial-relyefi",
+    "title": "Nuqtaviy zaryadlar potensiali",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "elektron-nuri",
+    "title": "Elektronning elektr maydonidagi harakati",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "yassi-kondensator",
+    "title": "Yassi kondensator",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "dielektriklar",
+    "title": "Dielektriklarning qutblanishi",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "kondensatorlarni-ulash",
+    "title": "Kondensatorlarni ulash",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "eyuk-va-ichki-qarshilik",
+    "title": "EYuK va ichki qarshilik",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "lampochka-qarshiligi",
+    "title": "Cho'g'lanma lampochka qarshiligi",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "uitston-koprigi",
+    "title": "Uitston ko'prigi",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "termopara",
+    "title": "Termopara",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "parallel-toklar",
+    "title": "Parallel toklarning o'zaro ta'siri",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "tangens-galvanometr",
+    "title": "Tangens galvanometr",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "magnit-va-galtak",
+    "title": "Magnit va g'altak: Faradey tajribasi",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "ozinduksiya",
+    "title": "O'zinduksiya",
+    "section": "elektr-va-magnetizm"
+  },
+  {
     "slug": "yoruglikning-togri-chiziqli-tarqalishi",
     "title": "Yorug'likning to'g'ri chiziqli tarqalishi",
     "section": "optika"
@@ -812,6 +897,16 @@
   {
     "slug": "nyuton-halqalari",
     "title": "Nyuton halqalari",
+    "section": "optika"
+  },
+  {
+    "slug": "fotometriya-qonunlari",
+    "title": "Fotometriya qonunlari",
+    "section": "optika"
+  },
+  {
+    "slug": "tuyulma-qalinlik",
+    "title": "Tuyulma qalinlik va sindirish ko'rsatkichi",
     "section": "optika"
   },
   {
@@ -912,6 +1007,21 @@
   {
     "slug": "siklotron",
     "title": "Siklotron",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "qora-jism-modeli",
+    "title": "Qora jism modeli: kovak",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "sayyora-harorati",
+    "title": "Sayyora harorati",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "alfa-beta-gamma-nurlari",
+    "title": "Alfa, beta va gamma nurlari",
     "section": "atom-va-yadro-fizikasi"
   },
   {

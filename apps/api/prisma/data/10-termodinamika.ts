@@ -596,5 +596,146 @@ Ko'priklarda kengayish choklari qoldiriladi, elektr simlari yozda osilib, qishda
         paramB: { key: 'alpha', label: 'Kengayish koeffitsiyenti α', unit: '10⁻⁶ K⁻¹', min: 1, max: 30, step: 0.5, value: 12 },
       },
     },
+    {
+      code: '10.19',
+      slug: 'barometrik-formula',
+      order: 19,
+      titleUz: 'Barometrik formula',
+      titleEn: 'Barometric Formula',
+      difficulty: 'ORTA',
+      summary:
+        "Balandlikka chiqqan sari havo bosimi avval tez, keyin sekin kamayadi. Bu gazning massasiga, temperaturaga va sayyoraga qanday bog'liq?",
+      keywords: [
+        'barometrik formula',
+        'atmosfera bosimi',
+        'balandlik',
+        'Bolsman taqsimoti',
+        'barometr',
+        'barometric formula',
+      ],
+      theory: `Havoning har bir qatlami o'zidan yuqoridagi havoning og'irligini ko'tarib turadi. Yuqoriga chiqqan sari tepada qolgan havo kamayadi, shuning uchun bosim ham pasayadi. Havo siqiluvchan bo'lgani uchun bu pasayish bir tekis emas: pastda havo zich va bosim tez kamayadi, yuqorida esa siyrak va sekin kamayadi. Natijada **eksponensial qonun** hosil bo'ladi.
+
+Qonunning qulay o'lchovi — bosim ikki marta kamayadigan balandlik. Yer havosi uchun 290 K da u taxminan **5,9 km**. Demak, 5,9 km da bosimning yarmi, 11,8 km da choragi qoladi.
+
+Issiq atmosfera «shishadi» va bosim sekinroq kamayadi. Gaz molekulalari og'irroq bo'lsa yoki sayyora kuchliroq tortsa, atmosfera sirtga bosilib qoladi. Buni **Bolsman taqsimoti** tushuntiradi: molekulaning potensial energiyasi issiqlik energiyasi kT ga nisbatan qancha katta bo'lsa, u yerda molekulalar shuncha kam.
+
+### Hayotiy misol
+Samolyotdagi balandlik o'lchagich aslida barometr: u bosimni o'lchab, balandlikni shu formula asosida ko'rsatadi. Everest cho'qqisida havo bosimi dengiz sathidagidan qariyb uch marta kichik, shu sabab alpinistlar kislorod balloni olib yuradi.`,
+      formulas: [
+        { latex: 'p = p_0 e^{-\\frac{M g h}{R T}}', label: 'Barometrik formula' },
+        { latex: 'h_{1/2} = \\frac{R T \\ln 2}{M g}', label: 'Bosim ikki marta kamayadigan balandlik' },
+        { latex: '\\rho = \\frac{p M}{R T}', label: 'Gaz zichligi' },
+        { latex: 'n = n_0 e^{-\\frac{m_0 g h}{k T}}', label: 'Bolsman taqsimoti' },
+      ],
+      sim: {
+        demoType: 'particles',
+        accent: ACCENT,
+        formula: 'p = p_0 e^{-\\frac{M g h}{R T}}',
+        paramA: { key: 'h', label: 'Balandlik h', unit: 'km', min: 0, max: 24, step: 0.05, value: 3 },
+        paramB: {
+          key: 'T',
+          label: 'Atmosfera temperaturasi T',
+          unit: 'K',
+          min: 150,
+          max: 500,
+          step: 5,
+          value: 290,
+        },
+      },
+    },
+    {
+      code: '10.20',
+      slug: 'ichki-yonuv-dvigateli',
+      order: 20,
+      titleUz: 'Ichki yonuv dvigateli',
+      titleEn: 'Internal Combustion Engine',
+      difficulty: 'ORTA',
+      summary:
+        "To'rt taktli benzinli dvigatelning ichiga qarang: siqish darajasi va yonish issiqligi FIK bilan quvvatni qanday belgilaydi.",
+      keywords: [
+        'ichki yonuv dvigateli',
+        'Otto sikli',
+        'siqish darajasi',
+        'porshen',
+        'takt',
+        'detonatsiya',
+        'internal combustion engine',
+      ],
+      theory: `Ichki yonuv dvigatelida yoqilg'i silindrning o'zida yonadi va qizigan gaz porshenni itaradi. Ish to'rt **taktda** bajariladi: so'rish (havo va benzin aralashmasi kiradi), siqish, ish yo'li (uchqun aralashmani yondiradi va gaz kengayadi) hamda chiqarish. Foydali ishni faqat uchinchi takt beradi, qolgan paytda valni maxovik aylantirib turadi.
+
+Ideal holda bu jarayon **Otto sikli** deyiladi: ikki adiabata va ikki izoxora. Uning FIK faqat **siqish darajasiga** bog'liq, ya'ni silindrdagi hajm necha marta kichrayishiga. ε = 8 da nazariy FIK 56 %, ε = 12 da 63 %. Haqiqiy motorlarda ishqalanish va devorlarga ketgan issiqlik sabab 25–40 % qoladi.
+
+Siqish darajasini cheksiz oshirib bo'lmaydi: aralashma siqilganda qiziydi va uchqunsiz o'zi yonib ketishi mumkin. Bu hodisa **detonatsiya** deyiladi, u porshenga zarba beradi. Dizel dvigateli esa aynan shundan foydalanadi: unda sof havo 15–20 marta siqiladi va purkalgan yoqilg'i o'zi alanga oladi.
+
+### Hayotiy misol
+Benzinning oktan soni uning detonatsiyaga chidamliligini bildiradi: siqish darajasi yuqori motorga AI-95 yoki AI-98 kerak. Shuning uchun past oktanli benzin quyilgan mashina tog' yo'lida «taqillaydi».`,
+      formulas: [
+        { latex: '\\eta = 1 - \\varepsilon^{1 - \\gamma}', label: 'Otto siklining FIK' },
+        { latex: '\\varepsilon = \\frac{V_1}{V_2}', label: 'Siqish darajasi' },
+        { latex: 'T_2 = T_1 \\varepsilon^{\\gamma - 1}', label: 'Siqish oxiridagi temperatura' },
+        { latex: 'p_3 = p_1 \\varepsilon \\frac{T_3}{T_1}', label: 'Yonishdagi eng katta bosim' },
+      ],
+      sim: {
+        demoType: 'particles',
+        accent: ACCENT,
+        formula: '\\eta = 1 - \\varepsilon^{1 - \\gamma}',
+        paramA: { key: 'eps', label: 'Siqish darajasi ε', unit: '', min: 4, max: 14, step: 0.5, value: 8 },
+        paramB: {
+          key: 'dT',
+          label: 'Yonishdagi qizish ΔT',
+          unit: 'K',
+          min: 800,
+          max: 2200,
+          step: 50,
+          value: 1600,
+        },
+      },
+    },
+    {
+      code: '10.21',
+      slug: 'avgust-psixrometri',
+      order: 21,
+      titleUz: 'Avgust psixrometri',
+      titleEn: 'August Psychrometer',
+      difficulty: 'OSON',
+      summary: "Biri quruq, biri ho'l termometr: ularning farqidan xonadagi havo namligi qanday topiladi.",
+      keywords: ['psixrometr', 'namlik', "ho'l termometr", "bug'lanish", 'mutlaq namlik', 'psychrometer'],
+      theory: `Psixrometr ikkita bir xil termometrdan iborat. Birining uchi quruq, ikkinchisiniki esa ho'l doka bilan o'ralgan. Dokadagi suv bug'lanadi va bunga issiqlik sarflaydi, shuning uchun ho'l termometr **pastroq** temperaturani ko'rsatadi.
+
+Havo qancha quruq bo'lsa, bug'lanish shuncha tez boradi va termometrlar farqi katta bo'ladi. Havo bug'ga to'yingan bo'lsa (namlik 100 %), suv miqdori o'zgarmaydi va ikkala termometr bir xil ko'rsatadi. Farqni o'lchab, **psixrometrik jadvaldan** nisbiy namlik topiladi.
+
+Avgust psixrometrida havo tinch turadi. Shamol bo'lsa bug'lanish tezlashadi va tinch havo uchun tuzilgan jadval xato beradi: bu farqni psixrometr doimiysi A hisobga oladi. Assman psixrometrida kichik ventilyator havoni doim bir xil tezlikda haydaydi, shuning uchun u aniqroq.
+
+### Hayotiy misol
+Odam uchun 40–60 % namlik qulay. Quruq Toshkent yozida 40 °C issiqqa terlash yordam beradi, dengiz bo'yidagi nam shaharda esa ter bug'lanmaydi va 32 °C ham og'ir tuyuladi. Muzey, issiqxona va inkubatorlarda namlik shunday asboblar bilan kuzatib boriladi.`,
+      formulas: [
+        { latex: '\\varphi = \\frac{e}{E_1} \\cdot 100\\%', label: 'Nisbiy namlik' },
+        { latex: 'e = E_2 - A (t_1 - t_2) H', label: 'Psixrometrik formula' },
+        { latex: 'a = \\frac{e M}{R T}', label: 'Mutlaq namlik' },
+      ],
+      sim: {
+        demoType: 'particles',
+        accent: ACCENT,
+        formula: 'e = E_2 - A (t_1 - t_2) H',
+        paramA: {
+          key: 't1',
+          label: 'Quruq termometr t₁',
+          unit: '°C',
+          min: 10,
+          max: 45,
+          step: 0.5,
+          value: 25,
+        },
+        paramB: {
+          key: 'phi',
+          label: 'Havoning nisbiy namligi φ',
+          unit: '%',
+          min: 10,
+          max: 100,
+          step: 1,
+          value: 50,
+        },
+      },
+    },
   ],
 };
