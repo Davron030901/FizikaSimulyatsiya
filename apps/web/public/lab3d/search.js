@@ -16,28 +16,30 @@ function typos(a,b,limit){
  for(let i=1;i<=a.length;i++){const q=[i];let low=i;for(let j=1;j<=b.length;j++){const c=a[i-1]===b[j-1]?0:1;let v=Math.min(p[j]+1,q[j-1]+1,p[j-1]+c);if(p2&&i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])v=Math.min(v,p2[j-2]+1);q.push(v);low=Math.min(low,v);}if(low>limit)return limit+1;p2=p;p=q;}
  return p[b.length];
 }
-/** Bitta so'z maydondagi so'zlarga qanchalik mos: 1 — aynan, 0 — mos emas. */
-function match(w,list){
- let best=0;const n=w.length;
- for(const x of list){
-  let s=0;if(x===w)return 1;
-  if(x.startsWith(w))s=.6+.3*n/x.length;
-  else if(n>=4&&x.length>=4&&n-x.length<=5&&w.startsWith(x))s=.55;       // «tezlikni» → «tezlik»
-  else if(n>=3&&x.includes(w))s=.42;
-  else if(n>=4&&/\p{L}/u.test(w)){const lim=n>=8?2:1,d=Math.min(typos(w,x,lim),x.length>n?typos(w,x.slice(0,n),lim):9);if(d<=lim)s=.42-.1*d;}
-  if(s>best)best=s;
- }
- return best;
+/** So'zdagi harflar to'plami, 32 bit. Izlangan so'zda bor, lug'atdagida yo'q har bir harf kamida bitta xato degani. */
+const bits=w=>{let b=0;for(let i=0;i<w.length;i++)b|=1<<(w.charCodeAt(i)&31);return b;},count=b=>{let n=0;for(;b;b&=b-1)n++;return n;};
+/** Izlangan so'z lug'atdagi x so'ziga qanchalik mos: 1 — aynan, 0 — mos emas. */
+function match(w,x,extra){
+ const n=w.length;if(x===w)return 1;
+ if(x.startsWith(w))return .6+.3*n/x.length;
+ if(n>=4&&x.length>=4&&n-x.length<=5&&w.startsWith(x))return .55;       // «tezlikni» → «tezlik»
+ if(n>=3&&x.includes(w))return .42;
+ if(n<4||!/\p{L}/u.test(w))return 0;
+ const lim=n>=8?2:1;if(count(extra)>lim)return 0;const d=Math.min(typos(w,x,lim),x.length>n?typos(w,x.slice(0,n),lim):9);return d<=lim?.42-.1*d:0;
 }
 /** Qidiruvchi: over(mavzular, modellar) → matn → eng mosidan boshlab saralangan mavzular. */
 function over(topics,models){
+ // Har bir so'z lug'atda bir marta turadi: yozilgan har harfda hamma mavzu matni emas, faqat shu lug'at tekshiriladi.
+ const book=new Map(),index=list=>[...new Set(list)].map(w=>{if(!book.has(w))book.set(w,book.size);return book.get(w);});
  const X=globalThis.PHYSICS_SEARCH||{topics:{},sections:{}},all=topics.map((t,i)=>{const q=X.topics[t.code]||['',[],'',[]],s=t.section,h=X.sections[s.code]||[];
-  return {t,i,formula:norm(models[t.code]?models[t.code].formula:'').replace(/\s/g,''),fields:[[100,words([t.titleUz,t.titleEn,q[0],q[2]].join(' '))],[62,words([...t.keywords,...q[1],...q[3]].join(' '))],[26,words([s.titleUz,s.titleEn,...h].join(' '))],[20,words(t.summary)]]};});
+  return {t,i,formula:norm(models[t.code]?models[t.code].formula:'').replace(/\s/g,''),fields:[[100,index(words([t.titleUz,t.titleEn,q[0],q[2]].join(' ')))],[62,index(words([...t.keywords,...q[1],...q[3]].join(' ')))],[26,index(words([s.titleUz,s.titleEn,...h].join(' ')))],[20,index(words(t.summary))]]};});
+ const known=[...book.keys()],letters=known.map(bits),rate=w=>{const b=bits(w);return known.map((x,i)=>match(w,x,b&~letters[i]));};
  return query=>{
   const code=norm(query).trim(),raw=split(query),big=raw.filter(w=>!SMALL.has(w)),list=big.length?big:raw,compact=code.replace(/\s/g,''),out=[];if(!code)return topics.slice();
+  const marks=list.map(w=>{const a=rate(norm(w)),l=latin(w);return l===w?a:rate(l).map((v,i)=>Math.max(a[i],.95*v));});
   for(const e of all){
    let score=0,ok=list.length>0;
-   for(const w of list){let best=e.t.code===w?200:/^\d+(\.\d*)?$/.test(w)&&e.t.code.startsWith(w)?120:0;for(const [weight,f] of e.fields){let m=match(norm(w),f);if(w!==latin(w))m=Math.max(m,.95*match(latin(w),f));best=Math.max(best,weight*m);}if(!best){ok=false;break;}score+=best;}
+   for(const [k,w] of list.entries()){const m=marks[k];let best=e.t.code===w?200:/^\d+(\.\d*)?$/.test(w)&&e.t.code.startsWith(w)?120:0;for(const [weight,f] of e.fields)for(const i of f)if(weight*m[i]>best)best=weight*m[i];if(!best){ok=false;break;}score+=best;}
    if(!ok)score=0;else score/=list.length;
    if(/[=·/²^]|\d[a-z]|[a-z]\d/.test(compact)&&compact.length>1&&e.formula.includes(compact))score=Math.max(score,90);
    if(score>0)out.push([score,e]);
