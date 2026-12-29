@@ -84,7 +84,7 @@ Ko'zgudagi aksingiz o'ng va chapni almashtirgandek ko'rinadi, lekin aslida ko'zg
       slug: 'yoruglikning-sinishi',
       order: 3,
       titleUz: "Yorug'likning sinish qonuni",
-      titleEn: 'Refraction and Snell law',
+      titleEn: 'Refraction and Snell’s law',
       difficulty: 'ORTA',
       summary: "Snellius qonuni va sindirish ko'rsatkichi.",
       keywords: ['sinish', 'Snellius', 'sindirish korsatkichi', 'optik zichlik'],

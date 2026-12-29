@@ -160,7 +160,7 @@ Yerga yaqin masofalarda umumiy formula mgh ga aylanadi — maktabda o'rganiladig
       slug: 'birinchi-kosmik-tezlik',
       order: 4,
       titleUz: 'Birinchi kosmik tezlik',
-      titleEn: 'First cosmic velocity',
+      titleEn: 'Orbital velocity',
       difficulty: 'ORTA',
       summary: "Doiraviy orbitada aylanish uchun zarur bo'lgan minimal tezlik.",
       keywords: ['kosmik tezlik', 'orbital tezlik', 'sun\u2019iy yoldosh', 'orbital velocity'],

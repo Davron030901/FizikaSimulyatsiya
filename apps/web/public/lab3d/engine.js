@@ -2,19 +2,19 @@
 (function(){'use strict';
 const C={g:9.8,R:8.314462618,kB:1.380649e-23,k:8.9875517923e9,mu0:4e-7*Math.PI,e:1.602176634e-19,me:9.1093837015e-31,
  G:6.6743e-11,c:299792458,h:6.62607015e-34,AU:1.495978707e11,Msun:1.98847e30,year:3.15576e7,u:1.66053906660e-27,Ry:1.0973731568e7};
-const models={};
+const models={},{tr,unit:local}=globalThis.PhysicsI18n||{tr:x=>x,unit:x=>x};
 const rad=x=>x*Math.PI/180,deg=x=>x*180/Math.PI,clamp=(x,a,b)=>Math.min(b,Math.max(a,x));
 /** Yaxlitlash qoldig'ini nolga keltiradi: ref ga nisbatan 10⁻¹² dan kichik son — aslida nol. */
 const tidy=(x,ref=1)=>Math.abs(x)<=1e-12*Math.abs(ref)?0:x;
 /** Gradusdagi burchak uchun: sin 180° va cos 90° aynan nol chiqadi. */
 const sind=x=>tidy(Math.sin(rad(x))),cosd=x=>tidy(Math.cos(rad(x)));
-const param=(key,label,unit,min,max,step,value)=>({key,label,unit,min,max,step,value});
-const metric=(label,value,unit='')=>({label,value,unit});
+const param=(key,label,unit,min,max,step,value)=>({key,label:tr(label),unit:local(unit),min,max,step,value});
+const metric=(label,value,unit='')=>({label:tr(label),value,unit:local(unit)});
 const result=(scene,...metrics)=>({scene,metrics});
 /** opts: extra (qo'shimcha parametrlar), dynamic (vaqtga bog'liq), timeUnit, duration(p), once, integer (butun son bo'lishi shart parametrlar kaliti) */
 function define(code,kind,formula,assumptions,evaluate,opts={}){
  if(models[code])throw Error('Takroriy model: '+code);
- models[code]={code,kind,formula,assumptions,evaluate:(p,t=0)=>evaluate(p,t),extra:opts.extra||[],parameters:opts.parameters||null,
+ models[code]={code,kind,formula:tr(formula),assumptions:tr(assumptions),evaluate:(p,t=0)=>evaluate(p,t),extra:opts.extra||[],parameters:opts.parameters||null,
   integer:opts.integer||[],dynamic:!!opts.dynamic,once:!!opts.once,timeUnit:opts.timeUnit||'s',duration:p=>opts.duration?opts.duration(p):10};
 }
 /** Bir o'lchovli to'qnashish; e — tiklanish koeffitsiyenti. */

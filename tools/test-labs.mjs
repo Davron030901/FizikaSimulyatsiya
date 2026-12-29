@@ -8,7 +8,7 @@ import vm from 'node:vm';
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'../apps/web/public/lab3d');
 const require=createRequire(import.meta.url);
 // Skriptlar ro'yxati shell.html da: brauzerga bog'liq qismlardan tashqari hammasi Node'da ham ishlaydi.
-const scripts=[...readFileSync(resolve(root,'shell.html'),'utf8').matchAll(/src="([\w-]+)\.js"/g)].map(m=>m[1]).filter(f=>!['catalog','sound','viewer','hands','app'].includes(f));
+const scripts=[...readFileSync(resolve(root,'shell.html'),'utf8').matchAll(/src="([\w-]+)\.js"/g)].map(m=>m[1]).filter(f=>!['catalog','sound','viewer','hands','search','app'].includes(f));
 vm.runInThisContext(readFileSync(resolve(root,'vendor/three.min.js'),'utf8'));
 for(const file of scripts)require(resolve(root,file+'.js'));
 const {models,collision,damped,kepler}=globalThis.PhysicsEngine;
@@ -180,5 +180,5 @@ test('Every topic has its picture on the catalog card',()=>{
  for(const f of files){const b=readFileSync(resolve(root,'thumbs',f));assert.equal(b.toString('latin1',0,4)+b.toString('latin1',8,12),'RIFFWEBP',f);assert.ok(b.length>1500&&b.length<60000,f+': '+b.length+' B');}
 });
 test('Every local script and stylesheet reference resolves',()=>{
- const html=readFileSync(resolve(root,'index.html'),'utf8');for(const match of html.matchAll(/(?:src|href)="([^"#?]+\.(?:js|css))"/g))assert.ok(existsSync(resolve(root,match[1])),match[1]);
+ const html=readFileSync(resolve(root,'index.html'),'utf8');for(const match of html.matchAll(/(?:src|href)="([^"#?']+\.(?:js|css))"/g))assert.ok(existsSync(resolve(root,match[1])),match[1]);
 });

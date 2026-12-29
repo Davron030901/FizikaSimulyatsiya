@@ -4,6 +4,7 @@ import {resolve,dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import vm from 'node:vm';
 import {createRequire} from 'node:module';
+import {compile} from './i18n/compile.mjs';
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 const dir=resolve(root,'apps/api/prisma/data');
 const out=resolve(root,'apps/web/public/lab3d');
@@ -20,7 +21,7 @@ console.log('TOTAL',sections.reduce((n,s)=>n+s.topics.length,0));
 if(process.argv.includes('--list'))for(const s of sections)for(const t of s.topics)console.log(t.code+' '+t.slug+' '+JSON.stringify([t.sim.paramA,t.sim.paramB]));
 const require=createRequire(import.meta.url);
 // Fayllar ro'yxati bitta joyda: shell.html. Brauzerga bog'liq qismlar Node'da kerak emas.
-const scripts=[...readFileSync(resolve(out,'shell.html'),'utf8').matchAll(/src="([\w-]+)\.js"/g)].map(m=>m[1]).filter(f=>!['catalog','sound','viewer','hands','app'].includes(f));
+const scripts=[...readFileSync(resolve(out,'shell.html'),'utf8').matchAll(/src="([\w-]+)\.js"/g)].map(m=>m[1]).filter(f=>!['catalog','sound','viewer','hands','search','app'].includes(f));
 for(const file of scripts)require(resolve(out,file+'.js'));
 const topics=sections.flatMap(s=>s.topics.map(t=>({...t,sectionSlug:s.slug,sectionTitle:s.titleUz})));
 const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -54,6 +55,11 @@ topics.forEach((t,i)=>{
  writeFileSync(resolve(out,t.slug+'.html'),html);
 });
 writeFileSync(resolve(out,'index.html'),shell);
+// Rus va ingliz lug'atlari, uch tilli qidiruv ro'yxati.
+const {search,...languages}=compile(sections);mkdirSync(resolve(out,'i18n'),{recursive:true});
+const note='/* tools/build-labs.mjs yaratadi. Manba: tools/i18n */\n';
+for(const [lang,data] of Object.entries(languages))writeFileSync(resolve(out,'i18n',lang+'.js'),note+'globalThis.PHYSICS_LANG='+JSON.stringify(data)+';\n');
+writeFileSync(resolve(out,'i18n/search.js'),note+'globalThis.PHYSICS_SEARCH='+JSON.stringify(search)+';\n');
 writeFileSync(resolve(root,'apps/web/src/lib/lab-index.json'),JSON.stringify(topics.map(t=>({slug:t.slug,title:t.titleUz,section:t.sectionSlug})),null,2));
 writeFileSync(resolve(out,'coverage.json'),JSON.stringify(sections.map(s=>({section:s.titleUz,code:s.code,topics:s.topics.map(t=>({code:t.code,slug:t.slug,title:t.titleUz,scene:globalThis.PhysicsEngine.models[t.code].kind,formula:globalThis.PhysicsEngine.models[t.code].formula}))})),null,2));
 console.log('Generated '+topics.length+' standalone topic pages and index.html');

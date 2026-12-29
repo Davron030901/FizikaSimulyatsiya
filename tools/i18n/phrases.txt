@@ -1,0 +1,1831 @@
+Tezlik butun yo‘l davomida o‘zgarmas; jism moddiy nuqta.¦Скорость на всём пути постоянна; тело считается материальной точкой.¦The speed stays constant all the way; the body is a point mass.
+Bosib o‘tilgan masofa¦Пройденный путь¦Distance travelled
+Yakuniy masofa¦Конечное расстояние¦Final distance
+Tezlanish¦Ускорение¦Acceleration
+O‘zgarmas tezlanish, 8 s kuzatuv. Manfiy tezlanishda jism to‘xtab, orqaga qaytishi mumkin.¦Постоянное ускорение, наблюдение 8 с. При отрицательном ускорении тело может остановиться и поехать назад.¦Constant acceleration, 8 s of observation. With negative acceleration the body may stop and move back.
+Tezlik¦Скорость¦Speed
+Ko‘chish¦Перемещение¦Displacement
+8 s dagi ko‘chish¦Перемещение за 8 с¦Displacement in 8 s
+Qattiq disk, o‘zgarmas burchak tezlik.¦Твёрдый диск, постоянная угловая скорость.¦Rigid disk, constant angular velocity.
+Chiziqli tezlik¦Линейная скорость¦Linear speed
+Burilish burchagi¦Угол поворота¦Rotation angle
+Aylanish davri¦Период вращения¦Rotation period
+Aylanish chastotasi¦Частота вращения¦Rotation rate
+ayl/min¦об/мин¦rpm
+O‘zgarmas burchak tezlanishi, radius 1 m.¦Постоянное угловое ускорение, радиус 1 м.¦Constant angular acceleration, radius 1 m.
+Burchak tezligi¦Угловая скорость¦Angular velocity
+Tangensial tezlanish¦Тангенциальное ускорение¦Tangential acceleration
+Normal tezlanish¦Нормальное ускорение¦Normal acceleration
+Havo qarshiligi yo‘q, g=9,8 m/s², otish va tushish bir xil balandlikda.¦Сопротивления воздуха нет, g=9,8 м/с², точки броска и падения на одной высоте.¦No air resistance, g=9.8 m/s², launch and landing at the same height.
+Uchish masofasi¦Дальность полёта¦Range
+Maksimal balandlik¦Максимальная высота¦Maximum height
+Uchish vaqti¦Время полёта¦Time of flight
+Hozirgi balandlik¦Текущая высота¦Current height
+Tezliklar yorug‘lik tezligidan juda kichik (Galiley qo‘shish qoidasi). Parallel yo‘llar.¦Скорости намного меньше скорости света (сложение скоростей по Галилею). Дороги параллельны.¦Speeds are far below the speed of light (Galilean velocity addition). The roads are parallel.
+A ning B ga nisbatan tezligi¦Скорость A относительно B¦Velocity of A relative to B
+Oralaridagi masofa¦Расстояние между ними¦Distance between them
+Fazoviy (3D) vektor. z o‘qi bo‘yicha komponent qo‘shimcha parametr sifatida berilgan; vz=0 da tekislikdagi formula.¦Пространственный (3D) вектор. Компонента по оси z задана дополнительным параметром; при vz=0 получается плоская формула.¦A vector in space (3D). The z component is an extra parameter; with vz=0 the formula becomes the planar one.
+Tezlik moduli¦Модуль скорости¦Speed (magnitude)
+Ko‘chish moduli¦Модуль перемещения¦Displacement (magnitude)
+Ko‘tarilish burchagi¦Угол подъёма¦Climb angle
+vz komponent¦Компонента vz¦Component vz
+Aylana bo‘ylab tekis harakat: tangensial tezlanish nolga teng.¦Равномерное движение по окружности: тангенциальное ускорение равно нулю.¦Uniform circular motion: the tangential acceleration is zero.
+g ga nisbatan¦В единицах g¦In units of g
+μ=0 — natijaviy kuch nol, tezlik saqlanadi. μ>0 — ishqalanish jismni to‘xtatadi.¦μ=0 — равнодействующая равна нулю, скорость сохраняется. μ>0 — трение останавливает тело.¦μ=0: the net force is zero and the speed is kept. μ>0: friction stops the body.
+Natijaviy kuch¦Равнодействующая сила¦Net force
+Boshlang‘ich tezlik v0¦Начальная скорость v0¦Initial speed v0
+Silliq gorizontal sirt, jism tinch holatdan boshlaydi, 5 s kuzatuv.¦Гладкая горизонтальная поверхность, тело стартует из состояния покоя, наблюдение 5 с.¦Smooth horizontal surface, the body starts from rest, 5 s of observation.
+Muz ustida ikki konkichi 1 s davomida bir-birini 40 N kuch bilan itaradi, so‘ng inersiya bilan sirpanadi.¦На льду два конькобежца 1 с отталкиваются друг от друга с силой 40 Н, затем скользят по инерции.¦On ice, two skaters push each other with 40 N for 1 s, then glide by inertia.
+Birinchi tezlanish¦Первое ускорение¦First acceleration
+Ikkinchi tezlanish¦Второе ускорение¦Second acceleration
+Birinchi tezlik¦Первая скорость¦First speed
+Ikkinchi tezlik¦Вторая скорость¦Second speed
+Tortish kuchi noldan 1,3·fs,max gacha tekis oshiriladi. Chegaradan so‘ng μk = 0,8μs deb olingan.¦Сила тяги равномерно растёт от нуля до 1,3·fs,max. После порога принято μk = 0,8μs.¦The pulling force grows evenly from zero to 1.3·fs,max. Beyond the threshold μk = 0.8μs is assumed.
+SIRPANMOQDA¦СКОЛЬЗИТ¦SLIDING
+TINCH TURIBDI¦ПОКОИТСЯ¦AT REST
+Maksimal statik ishqalanish¦Максимальное трение покоя¦Maximum static friction
+Tortish kuchi¦Сила тяги¦Pulling force
+Ishqalanish kuchi¦Сила трения¦Friction force
+Gorizontal sirt, faqat kinetik ishqalanish. Massa 1000 kg (tormoz yo‘li massaga bog‘liq emas).¦Горизонтальная поверхность, только трение скольжения. Масса 1000 кг (тормозной путь от массы не зависит).¦Horizontal surface, kinetic friction only. Mass 1000 kg (the braking distance does not depend on mass).
+To‘xtash masofasi¦Тормозной путь¦Stopping distance
+To‘xtash vaqti¦Время остановки¦Stopping time
+Chiziqli elastiklik chegarasi; prujina massasiz. Jism qo‘l bilan ushlab turilgan.¦Предел линейной упругости; пружина невесома. Тело удерживают рукой.¦Within linear elasticity; massless spring. The body is held by hand.
+Elastik kuch¦Сила упругости¦Elastic force
+Elastik energiya¦Энергия упругости¦Elastic energy
+Lift o‘zgarmas a bilan harakatlanadi (musbat — yuqoriga). a = −9,8 da vaznsizlik.¦Лифт движется с постоянным a (плюс — вверх). При a = −9,8 наступает невесомость.¦The lift moves with constant a (positive is up). At a = −9.8 there is weightlessness.
+Vazn (tayanch reaksiyasi)¦Вес (реакция опоры)¦Apparent weight (support force)
+Og‘irlik kuchi¦Сила тяжести¦Gravity force
+Tarozi ko‘rsatkichi¦Показание весов¦Scale reading
+Kuch stoli: F₁ va F₂ kuchlarni uchinchi kuch muvozanatlaydi. Bloklar ideal.¦Силовой стол: третья сила уравновешивает F₁ и F₂. Блоки идеальные.¦Force table: a third force balances F₁ and F₂. The pulleys are ideal.
+Muvozanatlovchi kuch F₃¦Уравновешивающая сила F₃¦Balancing force F₃
+Ikkinchi kuch F2¦Вторая сила F2¦Second force F2
+Yo‘l 10 m, o‘zgarmas kuch; jism 10 m ni 5 s da tekis bosib o‘tadi (qarshilik muvozanatlaydi).¦Путь 10 м, постоянная сила; тело равномерно проходит 10 м за 5 с (сопротивление уравновешивает).¦Path 10 m, constant force; the body covers 10 m evenly in 5 s (resistance balances the pull).
+Bajarilgan ish¦Совершённая работа¦Work done
+10 m dagi to‘liq ish¦Полная работа на 10 м¦Total work over 10 m
+Samarali kuch¦Эффективная сила¦Effective force
+Ilgarilanma harakat, v ≪ c.¦Поступательное движение, v ≪ c.¦Translational motion, v ≪ c.
+Kinetik energiya¦Кинетическая энергия¦Kinetic energy
+Impuls¦Импульс¦Momentum
+Bir jinsli maydon, nol sath — yer. Kran yukni h balandlikka 5 s da ko‘taradi.¦Однородное поле, нулевой уровень — земля. Кран поднимает груз на высоту h за 5 с.¦Uniform field, the ground is the zero level. The crane lifts the load to height h in 5 s.
+Potensial energiya (h da)¦Потенциальная энергия (на h)¦Potential energy (at h)
+Hozirgi energiya¦Текущая энергия¦Current energy
+Deformatsiyalangan prujina 1 kg jismni qo‘yib yuboradi; ishqalanish yo‘q.¦Деформированная пружина отпускает тело массой 1 кг; трения нет.¦The deformed spring releases a 1 kg body; no friction.
+Zaxiralangan energiya¦Запасённая энергия¦Stored energy
+Maksimal tezlik¦Максимальная скорость¦Maximum speed
+Hozirgi elastik energiya¦Текущая энергия упругости¦Current elastic energy
+Erkin tushish, havo qarshiligi yo‘q; g=9,8 m/s².¦Свободное падение без сопротивления воздуха; g=9,8 м/с².¦Free fall without air resistance; g=9.8 m/s².
+To‘liq energiya¦Полная энергия¦Total energy
+Potensial energiya¦Потенциальная энергия¦Potential energy
+O‘zgarmas tezlikda tortish kuchi qarshilik kuchiga teng.¦При постоянной скорости сила тяги равна силе сопротивления.¦At constant speed the driving force equals the resistance.
+Quvvat¦Мощность¦Power
+Ot kuchida¦В лошадиных силах¦In horsepower
+Impuls — vektor: yo‘nalishi tezlik yo‘nalishi bilan bir xil.¦Импульс — вектор: его направление совпадает с направлением скорости.¦Momentum is a vector: it points the same way as the velocity.
+O‘zgarmas kuch Δt davomida tinch turgan jismga ta’sir qiladi. Vaqt sekinlashtirib/tezlashtirib ko‘rsatiladi.¦Постоянная сила действует на покоящееся тело в течение Δt. Время показано замедленно или ускоренно.¦A constant force acts on a body at rest for Δt. Time is shown slowed down or sped up.
+Kuch impulsi¦Импульс силы¦Impulse of the force
+Yakuniy tezlik¦Конечная скорость¦Final speed
+Hozirgi impuls¦Текущий импульс¦Current momentum
+Jism massasi¦Масса тела¦Body mass
+Ikki arava orasidagi siqilgan prujina qo‘yib yuboriladi. Boshida tinch, tashqi kuch yo‘q.¦Отпускается сжатая пружина между двумя тележками. Вначале покой, внешних сил нет.¦A compressed spring between two carts is released. At rest at first, no external forces.
+Jami impuls¦Суммарный импульс¦Total momentum
+Prujina energiyasi¦Энергия пружины¦Spring energy
+e = 1; Σp va ΣEₖ saqlanadi¦e = 1; Σp и ΣEₖ сохраняются¦e = 1; Σp and ΣEₖ are conserved
+Markaziy elastik to‘qnashish; ikkinchi jism boshida tinch.¦Центральный упругий удар; второе тело вначале покоится.¦Head-on elastic collision; the second body is at rest at first.
+Birinchi jism (keyin)¦Первое тело (после)¦First body (after)
+Ikkinchi jism (keyin)¦Второе тело (после)¦Second body (after)
+Ikkinchi massa m2¦Вторая масса m2¦Second mass m2
+Mutlaq noelastik to‘qnashish: jismlar yopishib qoladi.¦Абсолютно неупругий удар: тела слипаются.¦Perfectly inelastic collision: the bodies stick together.
+Umumiy tezlik¦Общая скорость¦Common speed
+Yo‘qolgan energiya¦Потерянная энергия¦Energy lost
+v₁ ≤ v₂: birinchi jism ikkinchisiga yetib bormaydi, to‘qnashish yuz bermaydi.¦v₁ ≤ v₂: первое тело не догонит второе, столкновения не будет.¦v₁ ≤ v₂: the first body never catches the second, so there is no collision.
+Ikkinchi tezlik v2¦Вторая скорость v2¦Second speed v2
+Vertikal sakrash; havo qarshiligi yo‘q, zarba oniy.¦Вертикальные отскоки; без сопротивления воздуха, удар мгновенный.¦Vertical bouncing; no air resistance, instantaneous impact.
+Birinchi sakrash balandligi¦Высота первого отскока¦First bounce height
+Zarbada qolgan energiya¦Энергия после удара¦Energy left after impact
+Zarbalar soni¦Число ударов¦Number of impacts
+Massalari teng silliq sharlar, elastik zarba. θ — markazlar chizig‘i va v₁ orasidagi burchak.¦Гладкие шары равной массы, упругий удар. θ — угол между линией центров и v₁.¦Smooth balls of equal mass, elastic impact. θ is the angle between the line of centres and v₁.
+Birinchi shar (keyin)¦Первый шар (после)¦First ball (after)
+Ikkinchi shar (keyin)¦Второй шар (после)¦Second ball (after)
+Tarqalish burchaklari yig‘indisi¦Сумма углов разлёта¦Sum of scattering angles
+Gorizontal aylana, og‘irlik kuchi hisobga olinmaydi. Ip taranglik kuchi markazga yo‘nalgan.¦Горизонтальная окружность, сила тяжести не учитывается. Натяжение нити направлено к центру.¦Horizontal circle, gravity ignored. The string tension points to the centre.
+Markazga intiluvchi kuch¦Центростремительная сила¦Centripetal force
+Davr¦Период¦Period
+Aylanayotgan (noinersial) sanoq sistemasi. Sinov massasi 1 kg.¦Вращающаяся (неинерциальная) система отсчёта. Пробная масса 1 кг.¦Rotating (non-inertial) reference frame. Test mass 1 kg.
+Markazdan qochuvchi kuch¦Центробежная сила¦Centrifugal force
+Nisbiy yuklanish¦Относительная перегрузка¦Relative g-force
+Halqa, disk va shar bir xil m va r bilan. 15° qiyalikda sirpanmasdan dumalaydi, yo‘l 5 m.¦Обруч, диск и шар с одинаковыми m и r. Катятся без проскальзывания по склону 15°, путь 5 м.¦A hoop, a disk and a ball with the same m and r. They roll without slipping down a 15° slope, 5 m long.
+Halqa: mr²¦Обруч: mr²¦Hoop: mr²
+Disk: mr²/2¦Диск: mr²/2¦Disk: mr²/2
+Shar: 2mr²/5¦Шар: 2mr²/5¦Ball: 2mr²/5
+Qo‘zg‘almas o‘q atrofida aylanayotgan maxovik, ishqalanish yo‘q.¦Маховик вращается вокруг неподвижной оси, трения нет.¦A flywheel rotating about a fixed axis, no friction.
+Aylanma kinetik energiya¦Кинетическая энергия вращения¦Rotational kinetic energy
+Impuls momenti¦Момент импульса¦Angular momentum
+L vektori aylanish o‘qi bo‘ylab, o‘ng parma qoidasiga ko‘ra yo‘nalgan.¦Вектор L направлен вдоль оси вращения по правилу правого винта.¦The vector L points along the rotation axis by the right-hand rule.
+Tashqi kuch momenti yo‘q. Konkichi 2–4 s oralig‘ida qo‘llari holatini o‘zgartiradi.¦Внешнего момента сил нет. На 2–4 с фигурист меняет положение рук.¦No external torque. Between 2 and 4 s the skater changes the position of the arms.
+Yakuniy burchak tezlik¦Конечная угловая скорость¦Final angular velocity
+Hozirgi burchak tezlik¦Текущая угловая скорость¦Current angular velocity
+Energiya o‘zgarishi¦Изменение энергии¦Change in energy
+Boshlang‘ich ω1¦Начальная ω1¦Initial ω1
+Tez aylanuvchi giroskop, Ω ≪ ω. Rotor inersiya momenti qo‘shimcha parametr.¦Быстро вращающийся гироскоп, Ω ≪ ω. Момент инерции ротора — дополнительный параметр.¦Fast-spinning gyroscope, Ω ≪ ω. The rotor's moment of inertia is an extra parameter.
+Pretsessiya burchak tezligi¦Угловая скорость прецессии¦Precession angular velocity
+Pretsessiya davri¦Период прецессии¦Precession period
+Ω va ω yaqin: tez giroskop yaqinlashuvi bu yerda aniq emas.¦Ω и ω близки: приближение быстрого гироскопа здесь неточно.¦Ω and ω are close: the fast-gyroscope approximation is not accurate here.
+Rotor inersiya momenti¦Момент инерции ротора¦Rotor moment of inertia
+Kichik burchaklar yaqinlashuvi: davr amplitudaga bog‘liq emas deb olinadi. So‘nish yo‘q.¦Приближение малых углов: период считается не зависящим от амплитуды. Затухания нет.¦Small-angle approximation: the period is taken as independent of amplitude. No damping.
+Tebranish davri¦Период колебаний¦Oscillation period
+Chastota¦Частота¦Frequency
+Og‘ish burchagi¦Угол отклонения¦Deflection angle
+Og‘dirish burchagi¦Начальный угол отклонения¦Initial deflection angle
+Kichik burchaklar yaqinlashuvi. Shteyner teoremasiga ko‘ra I ≥ md² bo‘lishi shart.¦Приближение малых углов. По теореме Штейнера должно быть I ≥ md².¦Small-angle approximation. By the parallel axis theorem I ≥ md² must hold.
+Keltirilgan uzunlik¦Приведённая длина¦Equivalent length
+I < md²: bunday qattiq jism mavjud emas (Shteyner teoremasi).¦I < md²: такого твёрдого тела не существует (теорема Штейнера).¦I < md²: no such rigid body exists (parallel axis theorem).
+Ishqalanish yo‘q. Davr amplitudaga bog‘liq emas.¦Трения нет. Период не зависит от амплитуды.¦No friction. The period does not depend on amplitude.
+Amplituda A¦Амплитуда A¦Amplitude A
+Muvozanat holati atrofida tebranish, amplituda 0,5·x₀.¦Колебания около положения равновесия, амплитуда 0,5·x₀.¦Oscillation about equilibrium, amplitude 0.5·x₀.
+Statik cho‘zilish¦Статическое удлинение¦Static extension
+Qovushqoq muhitdagi yuk; γ ≥ ω₀ da tebranish bo‘lmaydi.¦Груз в вязкой среде; при γ ≥ ω₀ колебаний нет.¦A load in a viscous medium; for γ ≥ ω₀ there are no oscillations.
+Nisbiy ko‘chish x/A₀¦Относительное смещение x/A₀¦Relative displacement x/A₀
+So‘nuvchi chastota¦Частота с затуханием¦Damped frequency
+Amplituda o‘ramasi¦Огибающая амплитуды¦Amplitude envelope
+Barqaror rejim; γ=0,05ω₀ (Q=10). Osma nuqta x₀ amplituda bilan tebranadi.¦Установившийся режим; γ=0,05ω₀ (Q=10). Точка подвеса колеблется с амплитудой x₀.¦Steady state; γ=0.05ω₀ (Q=10). The suspension point oscillates with amplitude x₀.
+Kuchayish A/x₀¦Усиление A/x₀¦Gain A/x₀
+Faza kechikishi¦Отставание по фазе¦Phase lag
+Chastotalar nisbati¦Отношение частот¦Frequency ratio
+Tebranuvchi stolda xususiy chastotasi 2–8 rad/s bo‘lgan sterjenlar. ω₀=5 rad/s sterjen ajratilgan.¦На вибрирующем столе — стержни с собственными частотами 2–8 рад/с. Выделен стержень с ω₀=5 рад/с.¦On a vibrating table stand rods with natural frequencies of 2–8 rad/s. The rod with ω₀=5 rad/s is highlighted.
+Kuchayish (ω₀=5)¦Усиление (ω₀=5)¦Gain (ω₀=5)
+Rezonans kengligi ω₀/Q¦Ширина резонанса ω₀/Q¦Resonance width ω₀/Q
+Yassi garmonik to‘lqin, so‘nmaydi, dispersiyasiz muhit.¦Плоская гармоническая волна без затухания, среда без дисперсии.¦Plane harmonic wave without damping in a non-dispersive medium.
+To‘lqin tezligi¦Скорость волны¦Wave speed
+To‘lqin soni k¦Волновое число k¦Wave number k
+Muhitdagi tezlik o‘zgarmas: v=6 m/s. Yuqorida ko‘ndalang, pastda bo‘ylama to‘lqin.¦Скорость в среде постоянна: v=6 м/с. Сверху поперечная волна, снизу продольная.¦The speed in the medium is constant: v=6 m/s. Transverse wave above, longitudinal below.
+To‘lqin uzunligi¦Длина волны¦Wavelength
+Zarraning maks. tezligi¦Макс. скорость частицы¦Max. particle speed
+δ = mλ — kuchayish; δ = (m+½)λ — susayish¦δ = mλ — усиление; δ = (m+½)λ — ослабление¦δ = mλ: reinforcement; δ = (m+½)λ: cancellation
+Ikki kogerent nuqtaviy manba, orasi 6 m, tarqalish tezligi 3 m/s; amplituda masofaga bog‘liq emas deb olingan.¦Два когерентных точечных источника на расстоянии 6 м, скорость волны 3 м/с; амплитуда считается не зависящей от расстояния.¦Two coherent point sources 6 m apart, wave speed 3 m/s; the amplitude is taken as independent of distance.
+Markaziy chiziqdagi amplituda¦Амплитуда на центральной линии¦Amplitude on the central line
+Markaziy intensivlik¦Интенсивность в центре¦Central intensity
+Ikki uchi mahkamlangan tor, to‘lqin tezligi 100 m/s.¦Струна закреплена с обоих концов, скорость волны 100 м/с.¦A string fixed at both ends, wave speed 100 m/s.
+Tugunlar soni¦Число узлов¦Number of nodes
+Sferik jismlar, r — markazlar orasidagi masofa. Tasvirdagi o‘lchamlar shartli.¦Сферические тела, r — расстояние между центрами. Размеры на рисунке условны.¦Spherical bodies, r is the distance between centres. Sizes in the picture are not to scale.
+Tortishish kuchi¦Сила притяжения¦Gravitational force
+Birinchi jism tezlanishi¦Ускорение первого тела¦Acceleration of the first body
+Ikkinchi jism tezlanishi¦Ускорение второго тела¦Acceleration of the second body
+Ikkinchi massa¦Вторая масса¦Second mass
+Sferik simmetrik sayyora, r — markazdan masofa (sayyoradan tashqarida).¦Сферически симметричная планета, r — расстояние от центра (вне планеты).¦Spherically symmetric planet, r is the distance from the centre (outside the planet).
+Maydon kuchlanganligi¦Напряжённость поля¦Field strength
+Yerdagi g ga nisbati¦Отношение к земному g¦Ratio to Earth's g
+Potensial¦Потенциал¦Potential
+Yer (M=5,97×10²⁴ kg) maydoni. Nol sath cheksizlikda; shuning uchun U doim manfiy.¦Поле Земли (M=5,97×10²⁴ кг). Нулевой уровень — на бесконечности, поэтому U всегда отрицательна.¦Earth's field (M=5.97×10²⁴ kg). The zero level is at infinity, so U is always negative.
+Cheksizlikka chiqarish ishi¦Работа для удаления на бесконечность¦Work to carry it to infinity
+Yer sirtidagi energiya¦Энергия на поверхности Земли¦Energy at Earth's surface
+Aylanma orbita, sayyora massasi sun’iy yo‘ldoshnikidan juda katta. R — markazdan masofa.¦Круговая орбита, масса планеты намного больше массы спутника. R — расстояние от центра.¦Circular orbit; the planet is far more massive than the satellite. R is the distance from the centre.
+Orbital tezlik¦Орбитальная скорость¦Orbital speed
+min¦мин¦min
+Markazga intiluvchi tezlanish¦Центростремительное ускорение¦Centripetal acceleration
+Atmosfera va boshqa jismlar hisobga olinmaydi. Raketa aynan v₂ bilan radial uchiriladi.¦Атмосфера и другие тела не учитываются. Ракета стартует радиально ровно с v₂.¦The atmosphere and other bodies are ignored. The rocket is launched radially at exactly v₂.
+Ikkinchi kosmik tezlik¦Вторая космическая скорость¦Escape velocity
+Birinchi kosmik tezlik¦Первая космическая скорость¦First cosmic (circular) velocity
+Hozirgi tezlik¦Текущая скорость¦Current speed
+Markazdan masofa¦Расстояние от центра¦Distance from the centre
+Tezlik yorug‘lik tezligiga yaqin: relyativistik tuzatish kerak.¦Скорость близка к скорости света: нужна релятивистская поправка.¦The speed is close to the speed of light: a relativistic correction is needed.
+Ikki jism masalasi; Quyosh ellips fokusida, massasi 1 M☉.¦Задача двух тел; Солнце в фокусе эллипса, его масса 1 M☉.¦Two-body problem; the Sun is at a focus of the ellipse, its mass is 1 M☉.
+Perigeliy¦Перигелий¦Perihelion
+Afeliy¦Афелий¦Aphelion
+Hozirgi masofa¦Текущее расстояние¦Current distance
+yil¦лет¦yr
+Teng vaqtlarda (T/8) radius-vektor teng yuzalarni chizadi.¦За равные времена (T/8) радиус-вектор описывает равные площади.¦In equal times (T/8) the radius vector sweeps out equal areas.
+Sektor tezligi¦Секторная скорость¦Areal velocity
+a.b.²/yil¦а.е.²/год¦AU²/yr
+Perigeliy/afeliy tezliklari nisbati¦Отношение скоростей в перигелии и афелии¦Perihelion to aphelion speed ratio
+T² = a³/M (yil, a.b., M☉)¦T² = a³/M (год, а.е., M☉)¦T² = a³/M (yr, AU, M☉)
+Aylanma orbita. Solishtirish uchun a=1 a.b., M=1 M☉ li Yer orbitasi ko‘rsatilgan.¦Круговая орбита. Для сравнения показана орбита Земли: a=1 а.е., M=1 M☉.¦Circular orbit. Earth's orbit with a=1 AU, M=1 M☉ is shown for comparison.
+yil²/a.b.³¦год²/а.е.³¦yr²/AU³
+Ekvatorial aylanma orbita; davr sayyora aylanish davriga teng, yo‘ldosh bir nuqta ustida turadi.¦Круговая экваториальная орбита; период равен периоду вращения планеты, спутник висит над одной точкой.¦Circular equatorial orbit; its period equals the planet's rotation period, so the satellite hangs over one point.
+Orbita radiusi¦Радиус орбиты¦Orbit radius
+Sirtdan balandlik (R=6371 km)¦Высота над поверхностью (R=6371 км)¦Height above the surface (R=6371 km)
+Yer zichligidagi sayyora uchun bu orbita sirt ostida qoladi — bunday yo‘ldosh mumkin emas.¦Для планеты с плотностью Земли такая орбита окажется под поверхностью — такой спутник невозможен.¦For a planet with Earth's density this orbit would lie below the surface, so such a satellite is impossible.
+soat¦ч¦h
+Oyning (M=7,35×10²² kg) Yerga suv ko‘tarilish ta’siri. Bo‘rtiqlik tasvirda juda kattalashtirilgan.¦Приливное действие Луны (M=7,35×10²² кг) на Землю. Приливной горб на рисунке сильно увеличен.¦Tidal effect of the Moon (M=7.35×10²² kg) on the Earth. The bulge in the picture is greatly exaggerated.
+Suv ko‘tarilish tezlanishi¦Приливное ускорение¦Tidal acceleration
+1 kg ga farq kuchi¦Разностная сила на 1 кг¦Differential force on 1 kg
+Oyning o‘rtacha tortishi¦Среднее притяжение Луны¦Mean pull of the Moon
+Δr r ga nisbatan kichik emas: chiziqli yaqinlashuv aniq emas.¦Δr не мало по сравнению с r: линейное приближение неточно.¦Δr is not small compared with r: the linear approximation is not accurate.
+Yuk ikki bir xil taranglikdagi (F₁) simmetrik arqonda osilgan; α — arqonlar orasidagi burchak.¦Груз висит на двух симметричных тросах с одинаковым натяжением (F₁); α — угол между тросами.¦The load hangs on two symmetric ropes with equal tension (F₁); α is the angle between the ropes.
+Muvozanatdagi yuk og‘irligi¦Вес груза в равновесии¦Load weight at equilibrium
+Yuk massasi¦Масса груза¦Load mass
+Gorizontal tashkil etuvchi¦Горизонтальная составляющая¦Horizontal component
+Vaznsiz 2 m li to‘sin; tayanch muvozanat nuqtasiga qo‘yilgan.¦Невесомая балка длиной 2 м; опора стоит в точке равновесия.¦Weightless 2 m beam; the support stands at the balance point.
+d₁ masofa¦Расстояние d₁¦Distance d₁
+d₂ masofa¦Расстояние d₂¦Distance d₂
+Tayanch reaksiyasi¦Реакция опоры¦Support reaction
+Moment aylanish o‘qi bo‘ylab yo‘nalgan; θ — dasta va kuch orasidagi burchak.¦Момент направлен вдоль оси вращения; θ — угол между рукояткой и силой.¦The torque points along the rotation axis; θ is the angle between the handle and the force.
+Kuch momenti¦Момент силы¦Torque
+Moment qo‘li (kuch yelkasi)¦Плечо силы¦Lever arm
+Dasta uzunligi r¦Длина рукоятки r¦Handle length r
+To‘sin vaznsiz, ikkinchi yelka qo‘shimcha parametr. F₂ muvozanat uchun hisoblanadi.¦Балка невесома, второе плечо — дополнительный параметр. F₂ вычисляется из равновесия.¦Weightless beam, the second arm is an extra parameter. F₂ is calculated from equilibrium.
+Muvozanat kuchi F₂¦Уравновешивающая сила F₂¦Balancing force F₂
+Moment¦Момент¦Torque
+Masofa d2¦Расстояние d2¦Distance d2
+MA = d_kuch/d_yuk¦MA = d_силы/d_груза¦MA = d_effort/d_load
+Birinchi tur richag (tayanch o‘rtada). Yuk 100 N, ishqalanish yo‘q.¦Рычаг первого рода (опора посередине). Груз 100 Н, трения нет.¦First-class lever (support in the middle). Load 100 N, no friction.
+Mexanik foyda¦Выигрыш в силе¦Mechanical advantage
+Kerakli kuch¦Необходимая сила¦Required force
+Yo‘ldagi yutqazish¦Проигрыш в пути¦Loss in distance
+Vaznsiz 2 m li sterjen uchlaridagi nuqtaviy massalar; x birinchi massadan o‘lchanadi.¦Точечные массы на концах невесомого стержня длиной 2 м; x отсчитывается от первой массы.¦Point masses at the ends of a weightless 2 m rod; x is measured from the first mass.
+Og‘irlik markazi (x)¦Центр тяжести (x)¦Centre of gravity (x)
+Ikkinchi massagacha¦До второй массы¦To the second mass
+Umumiy massa¦Общая масса¦Total mass
+Bir jinsli to‘g‘ri burchakli jism chekkasi atrofida og‘adi. Og‘irlik markazi tayanch chizig‘idan chiqsa — ag‘dariladi.¦Однородное прямоугольное тело наклоняется вокруг ребра. Если центр тяжести выходит за линию опоры, оно опрокидывается.¦A uniform rectangular body tilts about its edge. If the centre of gravity passes the support line, it tips over.
+Kritik burchak¦Критический угол¦Critical angle
+Zaxira burchak¦Запас по углу¦Angle margin
+Og‘ish burchagi kritik qiymatdan oshdi: jism ag‘dariladi.¦Угол наклона превысил критический: тело опрокидывается.¦The tilt exceeds the critical value: the body tips over.
+Hozirgi og‘ish¦Текущий наклон¦Current tilt
+F = mg/n; s_arqon = n·h¦F = mg/n; s_троса = n·h¦F = mg/n; s_rope = n·h
+Ideal bloklar: ishqalanish va blok og‘irligi yo‘q. Yuk 1 m ko‘tariladi.¦Идеальные блоки: без трения и веса. Груз поднимается на 1 м.¦Ideal pulleys: no friction, no weight. The load rises by 1 m.
+Yuk og‘irligi¦Вес груза¦Load weight
+Tortilgan arqon¦Вытянутый трос¦Rope pulled
+Silliq qiyalik, yo‘l 4 m, jism tinch holatdan sirpanadi.¦Гладкий склон, путь 4 м, тело скользит из состояния покоя.¦Smooth slope, 4 m long, the body slides from rest.
+Qiyalik bo‘ylab kuch¦Сила вдоль склона¦Force along the slope
+Normal reaksiya¦Нормальная реакция¦Normal force
+Ideal (ishqalanishsiz) vint domkrat, dastaga 50 N kuch qo‘yilgan.¦Идеальный (без трения) винтовой домкрат, к рукоятке приложена сила 50 Н.¦Ideal (frictionless) screw jack with a 50 N force on the handle.
+Ko‘tarila oladigan yuk¦Поднимаемый груз¦Load it can lift
+Ko‘tarilish¦Подъём¦Rise
+havo¦воздух¦air
+penoplast¦пенопласт¦foam
+po‘kak¦пробка¦cork
+qarag‘ay yog‘ochi¦сосна¦pine wood
+eman yog‘ochi¦дуб¦oak wood
+muz¦лёд¦ice
+suv¦вода¦water
+g‘isht¦кирпич¦brick
+alyuminiy¦алюминий¦aluminium
+titan¦титан¦titanium
+po‘lat¦сталь¦steel
+mis¦медь¦copper
+qo‘rg‘oshin¦свинец¦lead
+simob¦ртуть¦mercury
+oltin¦золото¦gold
+osmiy¦осмий¦osmium
+Bir jinsli kub; yonida xuddi shu massadagi suv kubi.¦Однородный куб; рядом куб воды такой же массы.¦A uniform cube; next to it a cube of water of the same mass.
+Zichlik¦Плотность¦Density
+Solishtirma og‘irlik¦Удельный вес¦Specific weight
+Nisbiy zichlik (suvga)¦Относительная плотность (к воде)¦Relative density (to water)
+Yerdagi eng zich modda — osmiy, 22 590 kg/m³. Bundan katta zichlik oddiy moddalarda uchramaydi.¦Самое плотное вещество на Земле — осмий, 22 590 кг/м³. Большей плотности у обычных веществ не бывает.¦The densest substance on Earth is osmium, 22,590 kg/m³. Ordinary matter is never denser than this.
+Siqilmaydigan tinch suyuqlik; ortiqcha (gidrostatik) bosim, atmosfera bosimi alohida.¦Несжимаемая покоящаяся жидкость; избыточное (гидростатическое) давление, атмосферное показано отдельно.¦Incompressible fluid at rest; gauge (hydrostatic) pressure, with atmospheric pressure given separately.
+Gidrostatik bosim¦Гидростатическое давление¦Hydrostatic pressure
+To‘liq bosim¦Полное давление¦Total pressure
+1 dm² ga kuch¦Сила на 1 дм²¦Force on 1 dm²
+Ideal gidravlik press, porshenlar bir balandlikda. A₁ = 10 cm².¦Идеальный гидравлический пресс, поршни на одной высоте. A₁ = 10 см².¦Ideal hydraulic press, pistons at the same height. A₁ = 10 cm².
+Katta porshen kuchi¦Сила большого поршня¦Large piston force
+Suyuqlik bosimi¦Давление жидкости¦Fluid pressure
+Yo‘llar nisbati¦Отношение ходов¦Ratio of strokes
+Aralashmaydigan suyuqliklar, ikkala tomon atmosferaga ochiq. h₁ = 0,5 m — chegara sathidan yuqorida.¦Несмешивающиеся жидкости, обе трубки открыты в атмосферу. h₁ = 0,5 м — выше границы раздела.¦Immiscible liquids, both sides open to the atmosphere. h₁ = 0.5 m above the interface.
+Ikkinchi ustun balandligi¦Высота второго столба¦Second column height
+Sathlar farqi h₁ − h₂¦Разность уровней h₁ − h₂¦Level difference h₁ − h₂
+Chegaradagi bosim¦Давление на границе¦Pressure at the interface
+Jism to‘liq botgan, V — botgan hajm, jism zichligi qo‘shimcha parametr.¦Тело полностью погружено, V — погружённый объём, плотность тела — дополнительный параметр.¦The body is fully submerged, V is the submerged volume, the body density is an extra parameter.
+Arximed kuchi¦Сила Архимеда¦Buoyant force
+Natijaviy kuch (yuqoriga +)¦Равнодействующая (вверх +)¦Net force (up +)
+Jism zichligi¦Плотность тела¦Body density
+V_bot/V = ρ_j/ρ_s¦V_погр/V = ρ_т/ρ_ж¦V_sub/V = ρ_b/ρ_f
+Bir jinsli jism, hajmi 0,05 m³, sirt tarangligi hisobga olinmaydi.¦Однородное тело объёмом 0,05 м³, поверхностное натяжение не учитывается.¦A uniform body of volume 0.05 m³; surface tension is ignored.
+Botgan ulush¦Погружённая доля¦Submerged fraction
+Uch xil shakldagi idish: tub yuzasi va suv balandligi bir xil, suv miqdori har xil.¦Сосуды трёх разных форм: площадь дна и высота воды одинаковы, количество воды разное.¦Vessels of three different shapes: same base area and water height, different amounts of water.
+Tubdagi bosim¦Давление на дно¦Pressure at the bottom
+Tubga bosim kuchi¦Сила давления на дно¦Force on the bottom
+To‘g‘ri idishdagi suv og‘irligi¦Вес воды в прямом сосуде¦Water weight in the straight vessel
+Gorizontal quvur, ideal suyuqlik, P₁=300 kPa, toraygan joyda yuza 1,5 marta kichik.¦Горизонтальная труба, идеальная жидкость, P₁=300 кПа, в сужении площадь в 1,5 раза меньше.¦Horizontal pipe, ideal fluid, P₁=300 kPa, the narrow part has 1.5 times less area.
+Dinamik bosim ρv²/2¦Динамическое давление ρv²/2¦Dynamic pressure ρv²/2
+Toraygan joy tezligi¦Скорость в сужении¦Speed in the narrow part
+Toraygan joy bosimi¦Давление в сужении¦Pressure in the narrow part
+Bosim to‘yingan bug‘ bosimidan past: haqiqatda kavitatsiya boshlanadi, model ishlamaydi.¦Давление ниже давления насыщенного пара: в реальности начинается кавитация, модель не работает.¦The pressure is below the saturated vapour pressure: in reality cavitation starts and the model fails.
+Suv, ρ=1000 kg/m³, ideal oqim; P₁=300 kPa.¦Вода, ρ=1000 кг/м³, идеальное течение; P₁=300 кПа.¦Water, ρ=1000 kg/m³, ideal flow; P₁=300 kPa.
+Tor joydagi tezlik¦Скорость в узком месте¦Speed in the throat
+Bosimlar farqi¦Разность давлений¦Pressure difference
+Tor joydagi bosim¦Давление в узком месте¦Pressure in the throat
+Bosim to‘yingan bug‘ bosimidan past: kavitatsiya, ideal model ishlamaydi.¦Давление ниже давления насыщенного пара: кавитация, идеальная модель не работает.¦The pressure is below the saturated vapour pressure: cavitation, the ideal model fails.
+Ideal suyuqlik, kichik teshik, sath o‘zgarmaydi. Teshik yerdan H=1 m balandda.¦Идеальная жидкость, малое отверстие, уровень не меняется. Отверстие на высоте H=1 м над землёй.¦Ideal fluid, small hole, constant level. The hole is H=1 m above the ground.
+Oqib chiqish tezligi¦Скорость истечения¦Outflow speed
+Hajmiy sarf¦Объёмный расход¦Volume flow rate
+Oqim tushish masofasi¦Дальность струи¦Jet range
+Po‘lat shar (7800 kg/m³) glitserin zichligidagi (1260 kg/m³) suyuqlikda chegaraviy tezlik bilan cho‘kadi. Faqat Re < 1 da to‘g‘ri.¦Стальной шар (7800 кг/м³) тонет с предельной скоростью в жидкости с плотностью глицерина (1260 кг/м³). Верно только при Re < 1.¦A steel ball (7800 kg/m³) sinks at terminal speed in a liquid with the density of glycerine (1260 kg/m³). Valid only for Re < 1.
+Chegaraviy tezlik¦Предельная скорость¦Terminal speed
+Qarshilik kuchi¦Сила сопротивления¦Drag force
+Reynolds soni¦Число Рейнольдса¦Reynolds number
+Re > 1: Stoks qonuni bu yerda qo‘llanmaydi, haqiqiy tezlik ancha kichik bo‘ladi.¦Re > 1: закон Стокса здесь неприменим, реальная скорость намного меньше.¦Re > 1: Stokes' law does not apply here, the real speed is much lower.
+Suv, 20°C: ρ=1000 kg/m³, η=0,001 Pa·s. Re<2300 — laminar, Re>4000 — turbulent.¦Вода, 20°C: ρ=1000 кг/м³, η=0,001 Па·с. Re<2300 — ламинарное, Re>4000 — турбулентное.¦Water, 20°C: ρ=1000 kg/m³, η=0.001 Pa·s. Re<2300 is laminar, Re>4000 is turbulent.
+LAMINAR¦ЛАМИНАРНОЕ¦LAMINAR
+O‘TISH REJIMI¦ПЕРЕХОДНЫЙ РЕЖИМ¦TRANSITION
+TURBULENT¦ТУРБУЛЕНТНОЕ¦TURBULENT
+Laminar chegarasi tezligi¦Предельная скорость ламинарности¦Laminar limit speed
+Bir atomli ideal gaz, hajm o‘zgarmas. T₀ = 273,15 K. Issiqlik va temperatura turli kattaliklar.¦Одноатомный идеальный газ, объём постоянен. T₀ = 273,15 К. Теплота и температура — разные величины.¦Monatomic ideal gas at constant volume. T₀ = 273.15 K. Heat and temperature are different quantities.
+Selsiy temperaturasi¦Температура по Цельсию¦Celsius temperature
+Berilgan issiqlik¦Переданная теплота¦Heat supplied
+Ichki energiya¦Внутренняя энергия¦Internal energy
+1 mol ideal gaz. Zarralar tasviri sifatli; devor va zarra to‘qnashuvlari statistik bosimga aylantirilmaydi.¦1 моль идеального газа. Частицы показаны качественно; их удары о стенки не пересчитываются в давление.¦1 mol of ideal gas. The particles are only illustrative; their wall hits are not converted into pressure.
+Bosim¦Давление¦Pressure
+Izotermik: pV = const; izobarik: V/T = const; izoxorik: p/T = const¦Изотермический: pV = const; изобарный: V/T = const; изохорный: p/T = const¦Isothermal: pV = const; isobaric: V/T = const; isochoric: p/T = const
+1 mol gaz. V₀=20 l, T₀=300 K; uch jarayon yonma-yon solishtiriladi.¦1 моль газа. V₀=20 л, T₀=300 К; три процесса сравниваются рядом.¦1 mol of gas. V₀=20 L, T₀=300 K; three processes are compared side by side.
+Izotermik bosim (T₀=300 K)¦Давление при изотерме (T₀=300 К)¦Isothermal pressure (T₀=300 K)
+Izoxorik bosim (V₀=20 l)¦Давление при изохоре (V₀=20 л)¦Isochoric pressure (V₀=20 L)
+Izobarik hajm¦Объём при изобаре¦Isobaric volume
+Azot molekulasi massasi 4,65×10⁻²⁶ kg. Molekulalar ko‘rinishi sifat modeli.¦Масса молекулы азота 4,65×10⁻²⁶ кг. Вид молекул — качественная модель.¦Mass of a nitrogen molecule 4.65×10⁻²⁶ kg. The look of the molecules is a qualitative model.
+O‘rtacha kinetik energiya¦Средняя кинетическая энергия¦Mean kinetic energy
+O‘rtacha kvadratik tezlik¦Средняя квадратичная скорость¦Root-mean-square speed
+Bir atomli ideal gaz; faqat ilgarilanma erkinlik darajalari hisoblanadi.¦Одноатомный идеальный газ; учитываются только поступательные степени свободы.¦Monatomic ideal gas; only translational degrees of freedom are counted.
+Gazning issiqlik sig‘imi (V = const)¦Теплоёмкость газа (V = const)¦Heat capacity of the gas (V = const)
+O‘zgarmas tashqi bosim p=100 kPa. Gaz bajargan ish musbat; siqishda manfiy.¦Постоянное внешнее давление p=100 кПа. Работа газа положительна; при сжатии отрицательна.¦Constant external pressure p=100 kPa. Work done by the gas is positive; it is negative in compression.
+Gaz bajargan ish¦Работа газа¦Work done by the gas
+Ichki energiya o‘zgarishi¦Изменение внутренней энергии¦Change in internal energy
+Q = cmΔT; Q_erish = λm; Q_bug‘ = Lm¦Q = cmΔT; Q_пл = λm; Q_пар = Lm¦Q = cmΔT; Q_melt = λm; Q_vap = Lm
+Suv 1 atm da. Boshlanish −50°C muz; c_muz=2100, c_suv=4200, c_bug‘=2000 J/(kg·K); λ=334 kJ/kg; L=2256 kJ/kg.¦Вода при 1 атм. Начало — лёд при −50°C; c_льда=2100, c_воды=4200, c_пара=2000 Дж/(кг·К); λ=334 кДж/кг; L=2256 кДж/кг.¦Water at 1 atm. Start: ice at −50°C; c_ice=2100, c_water=4200, c_steam=2000 J/(kg·K); λ=334 kJ/kg; L=2256 kJ/kg.
+erish¦плавление¦melting
+qaynash¦кипение¦boiling
+bug‘¦пар¦steam
+Jami berilgan issiqlik¦Всего передано теплоты¦Total heat supplied
+Temperatura¦Температура¦Temperature
+Faza almashgan ulush (0/100°C da)¦Доля, сменившая фазу (при 0/100°C)¦Fraction that changed phase (at 0/100°C)
+Uchta alohida ideal holat: 1 — o‘tkazuvchanlik, 2 — konveksiya, 3 — nurlanish. T₀=293,15 K, λ=0,5 W/(m·K), d=0,1 m, h=10 W/(m²·K), ε=0,9.¦Три отдельных идеальных случая: 1 — теплопроводность, 2 — конвекция, 3 — излучение. T₀=293,15 К, λ=0,5 Вт/(м·К), d=0,1 м, h=10 Вт/(м²·К), ε=0,9.¦Three separate ideal cases: 1 conduction, 2 convection, 3 radiation. T₀=293.15 K, λ=0.5 W/(m·K), d=0.1 m, h=10 W/(m²·K), ε=0.9.
+O‘tkazuvchanlik¦Теплопроводность¦Conduction
+Konveksiya¦Конвекция¦Convection
+Nurlanish¦Излучение¦Radiation
+Dvigatel rejimida 0 ≤ Q₂ < Q₁. Manfiy ish tashqi ish talab etilishini bildiradi.¦В режиме двигателя 0 ≤ Q₂ < Q₁. Отрицательная работа означает, что нужна внешняя работа.¦In engine mode 0 ≤ Q₂ < Q₁. Negative work means that external work is required.
+Sikl ishi¦Работа за цикл¦Work per cycle
+FIK¦КПД¦Efficiency
+Q₂ > Q₁: bu issiqlik dvigateli rejimi emas, tashqi ish kerak.¦Q₂ > Q₁: это не режим теплового двигателя, нужна внешняя работа.¦Q₂ > Q₁: this is not a heat engine, external work is needed.
+1 mol bir atomli ideal gaz, γ=5/3. Ikki izoterma va ikki adiabata. V₁=1 l, V₂=2 l.¦1 моль одноатомного идеального газа, γ=5/3. Две изотермы и две адиабаты. V₁=1 л, V₂=2 л.¦1 mol of monatomic ideal gas, γ=5/3. Two isotherms and two adiabats. V₁=1 L, V₂=2 L.
+Ideal maksimal FIK¦Идеальный максимальный КПД¦Ideal maximum efficiency
+Isitgichdan issiqlik¦Теплота от нагревателя¦Heat from the hot reservoir
+Isitgich temperaturasi sovutgichnikidan yuqori bo‘lishi kerak.¦Температура нагревателя должна быть выше температуры холодильника.¦The hot reservoir must be hotter than the cold one.
+Q issiqlik T+100 K temperaturali issiq rezervuardan T temperaturali sovuq rezervuarga o‘tadi.¦Теплота Q переходит от горячего резервуара с температурой T+100 К к холодному с температурой T.¦Heat Q passes from a hot reservoir at T+100 K to a cold reservoir at T.
+Sovuq rezervuar ΔS¦ΔS холодного резервуара¦Cold reservoir ΔS
+Issiq rezervuar ΔS¦ΔS горячего резервуара¦Hot reservoir ΔS
+Jami entropiya o‘sishi¦Общий рост энтропии¦Total entropy increase
+Magnus yaqinlashuvi, T — °C da; p₀ — suv ustidagi to‘yingan bug‘ bosimi. φ=0 da shudring nuqtasi chekli emas.¦Приближение Магнуса, T в °C; p₀ — давление насыщенного пара над водой. При φ=0 точка росы не конечна.¦Magnus approximation, T in °C; p₀ is the saturated vapour pressure over water. At φ=0 the dew point is not finite.
+To‘yingan bug‘ bosimi¦Давление насыщенного пара¦Saturated vapour pressure
+Bug‘ parsial bosimi¦Парциальное давление пара¦Partial vapour pressure
+Shudring nuqtasi¦Точка росы¦Dew point
+Ikki nuqtaviy zaryad, vakuum. Musbat F — itarilish; manfiy F — tortishish.¦Два точечных заряда в вакууме. Положительная F — отталкивание, отрицательная — притяжение.¦Two point charges in vacuum. Positive F is repulsion, negative F is attraction.
+Kulon kuchi¦Сила Кулона¦Coulomb force
+Ikkinchi zaryad¦Второй заряд¦Second charge
++q va −q dan iborat dipol. Son qiymati dipol o‘rtasida: E=8kq/d². Chiziqlar normallangan.¦Диполь из +q и −q. Значение дано в середине диполя: E=8kq/d². Линии нормированы.¦A dipole of +q and −q. The value is given at its midpoint: E=8kq/d². The lines are normalised.
+Markazdagi maydon¦Поле в центре¦Field at the centre
+Dipol momenti¦Дипольный момент¦Dipole moment
+Parallel plastinalar orasidagi bir jinsli maydon. Chekka effektlar yo‘q; sinov zaryadi +1 nC.¦Однородное поле между параллельными пластинами. Краевых эффектов нет; пробный заряд +1 нКл.¦Uniform field between parallel plates. No edge effects; the test charge is +1 nC.
+1 nC zaryad ishi¦Работа для заряда 1 нКл¦Work on a 1 nC charge
+Ideal to‘liq zaryadlangan kondensator; C mikrofaradda kiritiladi.¦Идеальный полностью заряженный конденсатор; C вводится в микрофарадах.¦Ideal fully charged capacitor; C is entered in microfarads.
+Plastinadagi zaryad¦Заряд на пластине¦Charge on a plate
+Elektr energiyasi¦Электрическая энергия¦Electric energy
+O‘zgarmas tok. Belgilar an’anaviy musbat tok yo‘nalishini ko‘rsatadi.¦Постоянный ток. Метки показывают условное направление тока от плюса.¦Direct current. The markers show the conventional direction of positive current.
+Tok kuchi¦Сила тока¦Current
+Har sekunddagi elektronlar¦Электронов в секунду¦Electrons per second
+Ideal rezistor; temperatura va manbaning ichki qarshiligi e’tiborga olinmaydi.¦Идеальный резистор; температура и внутреннее сопротивление источника не учитываются.¦Ideal resistor; temperature and the source's internal resistance are ignored.
+Ketma-ket: R = R₁+R₂; parallel: R = R₁R₂/(R₁+R₂)¦Последовательно: R = R₁+R₂; параллельно: R = R₁R₂/(R₁+R₂)¦Series: R = R₁+R₂; parallel: R = R₁R₂/(R₁+R₂)
+12 V ideal manba. Ikki zanjir bir vaqtda taqqoslanadi.¦Идеальный источник 12 В. Две цепи сравниваются одновременно.¦Ideal 12 V source. Two circuits are compared at once.
+Ketma-ket qarshilik¦Последовательное сопротивление¦Series resistance
+Parallel qarshilik¦Параллельное сопротивление¦Parallel resistance
+Ketma-ket tok¦Последовательный ток¦Series current
+Parallel jami tok¦Общий параллельный ток¦Total parallel current
+O‘zgarmas tok va kuchlanish; elektr energiyasi issiqlik/ishga aylanadi.¦Постоянные ток и напряжение; электрическая энергия превращается в тепло или работу.¦Constant current and voltage; electric energy turns into heat or work.
+Sarflangan energiya¦Израсходованная энергия¦Energy used
+Cheksiz uzun to‘g‘ri sim, vakuum. B yo‘nalishi o‘ng qo‘l qoidasi bilan.¦Бесконечно длинный прямой провод в вакууме. Направление B — по правилу правой руки.¦Infinitely long straight wire in vacuum. The direction of B follows the right-hand rule.
+Magnit induksiya¦Магнитная индукция¦Magnetic field B
+Bir jinsli maydon, l=1 m, B=0,1 T; burchak sim va maydon orasida.¦Однородное поле, l=1 м, B=0,1 Тл; угол между проводом и полем.¦Uniform field, l=1 m, B=0.1 T; the angle is between the wire and the field.
+Amper kuchi¦Сила Ампера¦Ampère force
+Elektron, v ⟂ B. Elektr maydon yo‘q. Klassik model (v ≤ 0,067c). Vaqt ns bilan.¦Электрон, v ⟂ B. Электрического поля нет. Классическая модель (v ≤ 0,067c). Время в нс.¦Electron, v ⟂ B. No electric field. Classical model (v ≤ 0.067c). Time in ns.
+Lorens kuchi moduli¦Модуль силы Лоренца¦Lorentz force (magnitude)
+Siklotron davri¦Циклотронный период¦Cyclotron period
+Uzunligi 1 m sterjen, R=10 Ω; bir jinsli maydon. Lens qoidasiga ko‘ra tok oqim o‘zgarishiga qarshilik qiladi.¦Стержень длиной 1 м, R=10 Ом; однородное поле. По правилу Ленца ток противодействует изменению потока.¦A 1 m rod, R=10 Ω; uniform field. By Lenz's law the current opposes the change in flux.
+Induksiya EYK¦ЭДС индукции¦Induced EMF
+Induksion tok¦Индукционный ток¦Induced current
+Magnit oqim¦Магнитный поток¦Magnetic flux
+Yuqorida vakuum, pastda n ko‘rsatkichli bir jinsli muhit; ikki impuls bir vaqtda yuboriladi. α — nurlar yo‘nalishi.¦Сверху вакуум, снизу однородная среда с показателем n; два импульса посылаются одновременно. α — направление лучей.¦Vacuum above, a uniform medium with index n below; two pulses are sent at the same time. α is the direction of the rays.
+Muhitdagi tezlik¦Скорость в среде¦Speed in the medium
+3 m yo‘l uchun vaqt¦Время на путь 3 м¦Time for a 3 m path
+Vakuumga nisbatan kechikish¦Запаздывание относительно вакуума¦Delay relative to vacuum
+Yassi ideal ko‘zgu, geometrik optika. Qaytish burchagi muhit n iga bog‘liq emas.¦Плоское идеальное зеркало, геометрическая оптика. Угол отражения не зависит от n среды.¦Ideal flat mirror, geometrical optics. The angle of reflection does not depend on the medium's n.
+Qaytish burchagi¦Угол отражения¦Angle of reflection
+Nurlar orasidagi burchak¦Угол между лучами¦Angle between the rays
+Yorug‘lik tezligi¦Скорость света¦Speed of light
+Yorug‘lik havodan (n₁=1) n₂ muhitga o‘tadi. Qaytgan ulush — Frenel, qutblanmagan nur.¦Свет переходит из воздуха (n₁=1) в среду n₂. Отражённая доля — по Френелю, свет неполяризованный.¦Light passes from air (n₁=1) into medium n₂. The reflected share follows Fresnel for unpolarised light.
+Sinish burchagi¦Угол преломления¦Angle of refraction
+Qaytgan ulush¦Отражённая доля¦Reflected share
+Nur n muhitdan havoga (n₂=1) chiqmoqchi. α > α₀ da to‘liq ichki qaytish.¦Луч выходит из среды n в воздух (n₂=1). При α > α₀ — полное внутреннее отражение.¦The ray tries to leave medium n into air (n₂=1). For α > α₀ there is total internal reflection.
+Chegaraviy burchak α₀¦Предельный угол α₀¦Critical angle α₀
+Yupqa simmetrik qavariq linza, R=20 cm. Parallel nurlar α burchak ostida tushadi.¦Тонкая симметричная выпуклая линза, R=20 см. Параллельные лучи падают под углом α.¦Thin symmetric convex lens, R=20 cm. Parallel rays arrive at angle α.
+Fokus masofasi¦Фокусное расстояние¦Focal length
+Optik kuch¦Оптическая сила¦Optical power
+dptr¦дптр¦D
+Tasvir siljishi F·tanα¦Смещение изображения F·tanα¦Image shift F·tanα
+α > 20°: paraksial yaqinlashuv aniq emas, haqiqiy linzada kuchli aberratsiya bo‘ladi.¦α > 20°: параксиальное приближение неточно, у реальной линзы будет сильная аберрация.¦α > 20°: the paraxial approximation is not accurate, a real lens would show strong aberration.
+Yupqa yig‘uvchi linza, paraksial nurlar. f < 0 — mavhum tasvir.¦Тонкая собирающая линза, параксиальные лучи. f < 0 — мнимое изображение.¦Thin converging lens, paraxial rays. f < 0 means a virtual image.
+Tasvir masofasi f¦Расстояние до изображения f¦Image distance f
+Kattalashtirish¦Увеличение¦Magnification
+n(λ) = A + B/λ² (Koshi); δ = α₁+α₂−60°¦n(λ) = A + B/λ² (Коши); δ = α₁+α₂−60°¦n(λ) = A + B/λ² (Cauchy); δ = α₁+α₂−60°
+Teng tomonli (60°) prizma; n — 589 nm uchun, B=0,0042 μm². Dispersiya tasvirda 4 marta kuchaytirilgan.¦Равносторонняя (60°) призма; n — для 589 нм, B=0,0042 мкм². Дисперсия на рисунке усилена в 4 раза.¦Equilateral (60°) prism; n is given for 589 nm, B=0.0042 μm². The dispersion is exaggerated 4 times in the picture.
+Og‘ish (qizil 700 nm)¦Отклонение (красный 700 нм)¦Deviation (red 700 nm)
+Og‘ish (binafsha 400 nm)¦Отклонение (фиолетовый 400 нм)¦Deviation (violet 400 nm)
+Ikkinchi yoqda to‘liq ichki qaytish: nur prizmadan bu tomondan chiqmaydi. Tushish burchagini oshiring.¦Полное внутреннее отражение на второй грани: луч не выйдет из призмы с этой стороны. Увеличьте угол падения.¦Total internal reflection at the second face: the ray does not leave the prism on this side. Increase the angle of incidence.
+Yung tajribasi: L=1 m, juda tor tirqishlar, monoxromatik kogerent nur. Ekrandagi yo‘laklar masshtabi moslashadi.¦Опыт Юнга: L=1 м, очень узкие щели, монохроматический когерентный свет. Масштаб полос на экране подстраивается.¦Young's experiment: L=1 m, very narrow slits, monochromatic coherent light. The scale of the fringes on the screen adapts.
+Yo‘laklar oralig‘i¦Расстояние между полосами¦Fringe spacing
+Birinchi maksimum burchagi¦Угол первого максимума¦First maximum angle
+1 cm dagi yo‘laklar¦Полос на 1 см¦Fringes per 1 cm
+Nur panjaraga tik tushadi; davr d = 1/N.¦Свет падает на решётку перпендикулярно; период d = 1/N.¦Light hits the grating at right angles; the period is d = 1/N.
+Panjara davri¦Период решётки¦Grating period
+1-tartib burchagi¦Угол 1-го порядка¦1st order angle
+Eng yuqori tartib¦Наивысший порядок¦Highest order
+Malyus qonuni: I₀ — birinchi polyarizatordan chiqqan chiziqli qutblangan nur, ideal analizator.¦Закон Малюса: I₀ — линейно поляризованный свет после первого поляризатора, анализатор идеальный.¦Malus's law: I₀ is linearly polarised light after the first polariser; the analyser is ideal.
+O‘tgan intensivlik¦Прошедшая интенсивность¦Transmitted intensity
+O‘tgan ulush¦Прошедшая доля¦Transmitted share
+Monoxromatik manba, N — sekundiga chiqqan fotonlar.¦Монохроматический источник, N — число фотонов в секунду.¦Monochromatic source, N is the number of photons per second.
+Foton energiyasi¦Энергия фотона¦Photon energy
+Foton impulsi¦Импульс фотона¦Photon momentum
+Nurlanish quvvati¦Мощность излучения¦Radiated power
+Bitta foton — bitta elektron. Eₖ — maksimal kinetik energiya, norelyativistik.¦Один фотон — один электрон. Eₖ — максимальная кинетическая энергия, нерелятивистская.¦One photon, one electron. Eₖ is the maximum kinetic energy, non-relativistic.
+Elektron kinetik energiyasi¦Кинетическая энергия электрона¦Electron kinetic energy
+Qizil chegara¦Красная граница¦Threshold wavelength
+To‘xtatuvchi kuchlanish¦Задерживающее напряжение¦Stopping voltage
+Vodorodsimon ion (bitta elektron), Bor modeli. Orbitalar masshtabi shartli.¦Водородоподобный ион (один электрон), модель Бора. Масштаб орбит условный.¦Hydrogen-like ion (one electron), Bohr model. The orbits are not to scale.
+Sath energiyasi¦Энергия уровня¦Level energy
+Elektron tezligi¦Скорость электрона¦Electron speed
+Vodorod atomi, elektron n sathdan m sathga o‘tib foton chiqaradi.¦Атом водорода: электрон переходит с уровня n на уровень m и испускает фотон.¦Hydrogen atom: the electron drops from level n to level m and emits a photon.
+Seriya raqami m¦Номер серии m¦Series number m
+Nurlanish uchun yuqori sath n quyi sath m dan katta bo‘lishi kerak.¦Для излучения верхний уровень n должен быть больше нижнего m.¦For emission the upper level n must be greater than the lower level m.
+Norelyativistik formula. v=0,1c da xato 0,5% atrofida.¦Нерелятивистская формула. При v=0,1c ошибка около 0,5%.¦Non-relativistic formula. At v=0.1c the error is about 0.5%.
+De-Broyl to‘lqin uzunligi¦Длина волны де Бройля¦De Broglie wavelength
+Nuklonlar joylashuvi shartli; bog‘lanish energiyasi — Veyszekker yarim empirik formulasi (yengil yadrolarda taxminiy).¦Расположение нуклонов условно; энергия связи — по полуэмпирической формуле Вайцзеккера (для лёгких ядер приблизительно).¦The arrangement of nucleons is schematic; the binding energy comes from the semi-empirical Weizsäcker formula (approximate for light nuclei).
+Massa soni A¦Массовое число A¦Mass number A
+Yadro radiusi¦Радиус ядра¦Nuclear radius
+Taxminiy bog‘lanish energiyasi¦Приближённая энергия связи¦Approximate binding energy
+Bu Z va N nisbati barqarorlik yo‘lagidan uzoq: bunday yadro mavjud bo‘lmasligi yoki tez yemirilishi mumkin.¦Это соотношение Z и N далеко от полосы стабильности: такого ядра может не существовать или оно быстро распадётся.¦This Z to N ratio is far from the valley of stability: such a nucleus may not exist or may decay quickly.
+E = Δm·c²; 1 a.m.b. = 931,494 MeV¦E = Δm·c²; 1 а.е.м. = 931,494 МэВ¦E = Δm·c²; 1 u = 931.494 MeV
+Δm mustaqil parametr sifatida beriladi. Nuklonlar yig‘ilganda Δm energiya bo‘lib ajraladi.¦Δm задаётся независимым параметром. При сборке нуклонов Δm выделяется в виде энергии.¦Δm is set as an independent parameter. When the nucleons come together, Δm is released as energy.
+Bog‘lanish energiyasi¦Энергия связи¦Binding energy
+Bir nuklonga¦На один нуклон¦Per nucleon
+Joulda¦В джоулях¦In joules
+Bir nuklonga 8,8 MeV dan katta: tabiatda bunday yadro yo‘q (maksimum Fe/Ni atrofida).¦Больше 8,8 МэВ на нуклон: таких ядер в природе нет (максимум около Fe/Ni).¦More than 8.8 MeV per nucleon: no such nucleus exists in nature (the maximum is near Fe/Ni).
+Statistik qonun, N juda katta. Tasvirda 216 yadro namunasi.¦Статистический закон, N очень велико. На рисунке образец из 216 ядер.¦A statistical law, N is very large. The picture shows a sample of 216 nuclei.
+Boshlang‘ich aktivlik¦Начальная активность¦Initial activity
+Hozirgi aktivlik¦Текущая активность¦Current activity
+Yarim yemirilish davri¦Период полураспада¦Half-life
+sut¦сут¦d
+Qolgan yadrolar¦Оставшиеся ядра¦Nuclei left
+T=5730 yil — uglerod-14. Animatsiya tanlangan t vaqtgacha boradi.¦T=5730 лет — углерод-14. Анимация идёт до выбранного времени t.¦T=5730 years is carbon-14. The animation runs up to the chosen time t.
+Hozir qolgan ulush¦Оставшаяся сейчас доля¦Share left now
+t vaqtdan keyin qoladi¦Останется через время t¦Share left after time t
+Yarim davrlar soni¦Число периодов полураспада¦Number of half-lives
+N_g = N₀k^g; Q ≈ 200 MeV/bo‘linish¦N_g = N₀k^g; Q ≈ 200 МэВ/деление¦N_g = N₀k^g; Q ≈ 200 MeV/fission
+U-235 bo‘linishi, g — neytron avlodi (0–6). k<1 so‘nadi, k=1 barqaror, k>1 ortadi.¦Деление U-235, g — поколение нейтронов (0–6). k<1 затухает, k=1 стабильно, k>1 растёт.¦Fission of U-235, g is the neutron generation (0–6). k<1 dies out, k=1 is steady, k>1 grows.
+Joriy avloddagi bo‘linishlar¦Делений в текущем поколении¦Fissions in this generation
+Jami ajralgan energiya¦Всего выделено энергии¦Total energy released
+Ortiqcha ko‘payish k − 1¦Избыток размножения k − 1¦Excess multiplication k − 1
+avlod¦поколение¦generation
+Jism tinch holatdan, vakuumda tushadi. g butun yo‘lda o‘zgarmas.¦Тело падает из состояния покоя в вакууме. g на всём пути постоянно.¦The body falls from rest in vacuum. g is constant all the way.
+Tushish vaqti¦Время падения¦Fall time
+Urilish tezligi¦Скорость удара¦Impact speed
+Bosib o‘tilgan yo‘l¦Пройденное расстояние¦Distance covered
+Havo qarshiligi yo‘q, g = 9,8 m/s². Musbat yo‘nalish — yuqoriga.¦Сопротивления воздуха нет, g = 9,8 м/с². Положительное направление — вверх.¦No air resistance, g = 9.8 m/s². The positive direction is up.
+Ko‘tarilish vaqti¦Время подъёма¦Rise time
+Tezlik moduli o‘zgarmas. Kabinalar bir xil davr bilan aylanadi.¦Модуль скорости постоянен. Кабины вращаются с одинаковым периодом.¦The speed is constant. All cabins turn with the same period.
+Burchak tezlik¦Угловая скорость¦Angular velocity
+Tezlanish o‘zgarmas, x₀ = 0, kuzatish 6 s.¦Ускорение постоянно, x₀ = 0, наблюдение 6 с.¦Constant acceleration, x₀ = 0, 6 s of observation.
+Koordinata¦Координата¦Position
+To‘xtash payti¦Момент остановки¦Moment of stopping
+6 s dagi ko‘chish¦Перемещение за 6 с¦Displacement in 6 s
+Platforma radiusi 2 m, u soat miliga teskari aylanadi. Shar markazdan ishqalanishsiz, o‘zgarmas v bilan ketadi.¦Радиус платформы 2 м, она вращается против часовой стрелки. Шар уходит из центра без трения с постоянной v.¦The platform radius is 2 m and it turns anticlockwise. The ball leaves the centre without friction at constant v.
+Koriolis tezlanishi¦Ускорение Кориолиса¦Coriolis acceleration
+Chetga yetish vaqti¦Время до края¦Time to reach the edge
+Chetdagi og‘ish yoyi¦Дуга отклонения на краю¦Deflection arc at the edge
+Hozirgi og‘ish burchagi¦Текущий угол отклонения¦Current deflection angle
+C = 1, havo zichligi 1,2 kg/m³ (yer yaqinida). Jism tinch holatdan tik tushadi.¦C = 1, плотность воздуха 1,2 кг/м³ (у земли). Тело падает вертикально из состояния покоя.¦C = 1, air density 1.2 kg/m³ (near the ground). The body falls straight down from rest.
+Havo qarshiligi¦Сопротивление воздуха¦Air resistance
+Lift 2 s tezlanadi, 3 s tekis ko‘tariladi, 2 s tormozlanadi. Tezlanish moduli ikkala holda bir xil.¦Лифт 2 с разгоняется, 3 с поднимается равномерно, 2 с тормозит. Модуль ускорения в обоих случаях одинаков.¦The lift speeds up for 2 s, rises steadily for 3 s and brakes for 2 s. The acceleration has the same magnitude in both cases.
+TEZLANADI¦РАЗГОН¦SPEEDING UP
+TEKIS HARAKAT¦РАВНОМЕРНОЕ ДВИЖЕНИЕ¦STEADY MOTION
+VAZNSIZLIK¦НЕВЕСОМОСТЬ¦WEIGHTLESS
+TORMOZLANADI¦ТОРМОЖЕНИЕ¦BRAKING
+TO‘XTADI¦ОСТАНОВКА¦STOPPED
+Hozirgi vazn¦Текущий вес¦Weight now
+Qo‘zg‘alishdagi vazn¦Вес при старте¦Weight at the start
+Tormozlashdagi vazn¦Вес при торможении¦Weight while braking
+Ip cho‘zilmaydi va vaznsiz, blok yengil va ishqalanishsiz. Yo‘l 1 m. Musbat a — ikkinchi yuk pastga.¦Нить нерастяжима и невесома, блок лёгкий и без трения. Путь 1 м. Положительное a — второй груз вниз.¦The string is inextensible and weightless, the pulley light and frictionless. Path 1 m. Positive a means the second load goes down.
+Ip tarangligi¦Натяжение нити¦String tension
+Avtomobil moddiy nuqta, ag‘darilish hisobga olinmaydi. θ — yo‘lning markazga qiyaligi.¦Автомобиль — материальная точка, опрокидывание не учитывается. θ — наклон дороги к центру.¦The car is a point mass, rolling over is ignored. θ is the bank of the road towards the centre.
+Markazga intilma tezlanish¦Центростремительное ускорение¦Centripetal acceleration
+Kerakli ishqalanish koeffitsiyenti¦Необходимый коэффициент трения¦Required friction coefficient
+Ishqalanish kerak bo‘lmaydigan tezlik¦Скорость, при которой трение не нужно¦Speed at which no friction is needed
+Ishqalanish yetmaydi: avtomobil burilishning tashqi tomoniga sirpanadi.¦Трения не хватает: автомобиль сносит к внешнему краю поворота.¦Not enough friction: the car slides to the outside of the turn.
+Tezlik bunday qiyalik uchun juda kichik: avtomobil ichkariga sirpanadi.¦Скорость слишком мала для такого наклона: автомобиль сползает внутрь.¦The speed is too low for this bank: the car slides inwards.
+Ishqalanish koeffitsiyenti μ¦Коэффициент трения μ¦Friction coefficient μ
+Yo‘l qiyaligi θ¦Наклон дороги θ¦Road bank θ
+Boshlang‘ich massa 100 t, yoqilg‘i 60 s da tekis yonadi. Tashqi kuchlar (og‘irlik, havo) yo‘q.¦Начальная масса 100 т, топливо равномерно сгорает за 60 с. Внешних сил (тяжести, воздуха) нет.¦Initial mass 100 t, the fuel burns evenly in 60 s. No external forces (gravity, air).
+Oxirgi tezlik¦Конечная скорость¦Final speed
+Beshta bir xil shar (50 g), ip uzunligi 20 sm. Zarba mutlaq elastik va oniy, tebranish garmonik deb ko‘rsatilgan.¦Пять одинаковых шаров (50 г), длина нити 20 см. Удар абсолютно упругий и мгновенный, колебания показаны гармоническими.¦Five identical balls (50 g), string length 20 cm. The impact is perfectly elastic and instantaneous; the swing is shown as harmonic.
+Uzatiladigan impuls¦Передаваемый импульс¦Momentum transferred
+Uzatiladigan energiya¦Передаваемая энергия¦Energy transferred
+Qarshi tomonda ko‘tariladigan sharlar¦Поднимающихся шаров с другой стороны¦Balls rising on the other side
+Ip uzunligi 2 m, zarba oniy. O‘qning zarbagacha uchishi sekinlashtirib ko‘rsatiladi.¦Длина нити 2 м, удар мгновенный. Полёт пули до удара показан замедленно.¦String length 2 m, instantaneous impact. The bullet's flight is shown in slow motion.
+Zarbadan keyingi tezlik V¦Скорость после удара V¦Speed after impact V
+Ko‘tarilish balandligi¦Высота подъёма¦Rise height
+Eng katta og‘ish burchagi¦Наибольший угол отклонения¦Largest deflection angle
+Issiqlikka aylangan energiya¦Энергия, ушедшая в тепло¦Energy turned into heat
+Bo‘lak massasi M¦Масса бруска M¦Block mass M
+Yo‘l 3 m. Birinchi jism sirpanmasdan dumalaydi, ikkinchisi ishqalanishsiz sirpanadi.¦Путь 3 м. Первое тело катится без проскальзывания, второе скользит без трения.¦Path 3 m. The first body rolls without slipping, the second slides without friction.
+Dumalashdagi tezlanish¦Ускорение при качении¦Rolling acceleration
+Pastdagi tezlik¦Скорость внизу¦Speed at the bottom
+Aylanish energiyasining ulushi¦Доля энергии вращения¦Share of rotational energy
+Sirpanmaslik uchun eng kichik μ¦Наименьшее μ для качения без проскальзывания¦Smallest μ for no slipping
+Massa 0,5 kg, ip uzunligi 1 m, o‘q yengil. Ishqalanish yo‘q, pastda burilish oniy.¦Масса 0,5 кг, длина нити 1 м, ось лёгкая. Трения нет, поворот внизу мгновенный.¦Mass 0.5 kg, string length 1 m, light axle. No friction, instant turnaround at the bottom.
+Tushish tezlanishi¦Ускорение опускания¦Descent acceleration
+Pastga tushish vaqti¦Время опускания¦Descent time
+Pastdagi burchak tezlik¦Угловая скорость внизу¦Angular velocity at the bottom
+Mayatniklar massasi 1 kg, og‘ish 10° (kichik burchaklar). Boshida faqat birinchisi og‘dirilgan, so‘nish yo‘q.¦Массы маятников 1 кг, отклонение 10° (малые углы). Вначале отклонён только первый, затухания нет.¦Pendulum masses 1 kg, deflection 10° (small angles). Only the first is displaced at the start, no damping.
+Sinfaz tebranish davri¦Период синфазных колебаний¦In-phase oscillation period
+Qarama-qarshi tebranish davri¦Период противофазных колебаний¦Antiphase oscillation period
+Energiya to‘liq ko‘chadigan vaqt¦Время полного перехода энергии¦Time of full energy transfer
+Birinchi mayatnik energiyasi¦Энергия первого маятника¦Energy of the first pendulum
+Ikkala sterjen 1 m va vaznsiz, sharlar 1 kg dan. Ishqalanish yo‘q. Ikkinchi nusxa birinchisidan θ₁ bo‘yicha 0,1° farq bilan boshlaydi. Harakat sonli usulda hisoblanadi.¦Оба стержня по 1 м и невесомы, шары по 1 кг. Трения нет. Вторая копия стартует с отличием 0,1° по θ₁. Движение считается численно.¦Both rods are 1 m long and weightless, the balls are 1 kg each. No friction. A second copy starts with θ₁ different by 0.1°. The motion is computed numerically.
+Ikki nusxa orasidagi masofa¦Расстояние между двумя копиями¦Distance between the two copies
+Pastki shar tezligi¦Скорость нижнего шара¦Lower ball speed
+Ikki tebranish amplitudasi teng, a va b — butun sonlar (Hz).¦Амплитуды двух колебаний равны, a и b — целые числа (Гц).¦The two oscillations have equal amplitudes, a and b are whole numbers (Hz).
+Chastotalar nisbati a/b¦Отношение частот a/b¦Frequency ratio a/b
+Shakl takrorlanadigan davr¦Период повторения фигуры¦Repeat period of the figure
+Gorizontal siljish x/A¦Горизонтальное смещение x/A¦Horizontal displacement x/A
+Vertikal siljish y/A¦Вертикальное смещение y/A¦Vertical displacement y/A
+Fazalar farqi δ¦Разность фаз δ¦Phase difference δ
+Shamol yo‘q, to‘siq tekis va tovushni to‘liq qaytaradi. Quloq kamida 0,1 s farqni ajratadi deb olingan.¦Ветра нет, преграда ровная и полностью отражает звук. Считается, что ухо различает разрыв не менее 0,1 с.¦No wind; the obstacle is flat and reflects all the sound. The ear is assumed to resolve gaps of at least 0.1 s.
+Sadoning qaytish vaqti¦Время возвращения эха¦Echo return time
+Tovush tezligi¦Скорость звука¦Speed of sound
+Tovush bosib o‘tgan yo‘l¦Путь, пройденный звуком¦Distance travelled by the sound
+Sado alohida eshitiladigan eng kichik masofa¦Наименьшее расстояние для отдельного эха¦Smallest distance for a separate echo
+Uchta garmonika qo‘shiladi, asosiy ton amplitudasi 1. Tovush tezligi 343 m/s.¦Складываются три гармоники, амплитуда основного тона 1. Скорость звука 343 м/с.¦Three harmonics are added; the fundamental has amplitude 1. Speed of sound 343 m/s.
+Ikkinchi garmonika chastotasi¦Частота второй гармоники¦Second harmonic frequency
+Oniy siljish y¦Мгновенное смещение y¦Instantaneous displacement y
+Uchinchi garmonika ulushi¦Доля третьей гармоники¦Third harmonic share
+Havo tinch, c = 343 m/s. Kuzatuvchi yo‘ldan 10 m chetda turadi, tovushning yetib kelish vaqti hisobga olinmagan.¦Воздух неподвижен, c = 343 м/с. Наблюдатель стоит в 10 м от пути, время прихода звука не учитывается.¦Still air, c = 343 m/s. The observer stands 10 m from the track; the travel time of the sound is ignored.
+Manba oldidagi chastota¦Частота перед источником¦Frequency ahead of the source
+Manba orqasidagi chastota¦Частота за источником¦Frequency behind the source
+Kuzatuvchi hozir eshitadigan chastota¦Частота, которую слышит наблюдатель сейчас¦Frequency the observer hears now
+Manba oldidagi to‘lqin uzunligi¦Длина волны перед источником¦Wavelength ahead of the source
+Bir jinsli tinch havo, manba nuqtaviy. Kechikish 5 km balandlikda gorizontal uchayotgan samolyot uchun.¦Однородный неподвижный воздух, источник точечный. Запаздывание — для самолёта, летящего горизонтально на высоте 5 км.¦Uniform still air, point source. The delay is for an aircraft flying level at 5 km.
+Max soni¦Число Маха¦Mach number
+Max konusining yarim burchagi¦Половинный угол конуса Маха¦Half-angle of the Mach cone
+Gumburlash kechikishi (5 km balandlikdan)¦Задержка хлопка (с высоты 5 км)¦Sonic boom delay (from 5 km)
+Orbitalar doiraviy va bir tekislikda. a — astronomik birlikda, T — yilda. Sayyoralar kattaligi va orbitalar oralig‘i sahnada siqib ko‘rsatilgan.¦Орбиты круговые и в одной плоскости. a — в астрономических единицах, T — в годах. Размеры планет и расстояния между орбитами в сцене сжаты.¦The orbits are circular and coplanar. a is in astronomical units, T in years. Planet sizes and orbit spacing are compressed in the scene.
+Quyoshdan masofa¦Расстояние от Солнца¦Distance from the Sun
+Orbita davri¦Период обращения¦Orbital period
+Shu paytgacha aylanishlar¦Оборотов к этому моменту¦Revolutions so far
+d = r·sinβ; R_s = R_Y − r(R_Q − R_Y)/D¦d = r·sinβ; R_s = R_З − r(R_С − R_З)/D¦d = r·sinβ; R_s = R_E − r(R_S − R_E)/D
+Bir sinodik oy (29,53 sutka). β — yangi oy va to‘lin oy paytida Oyning Yer orbitasi tekisligidan og‘ishi, tutilish turi Yer markaziga nisbatan taxminiy aniqlanadi.¦Один синодический месяц (29,53 суток). β — отклонение Луны от плоскости земной орбиты в новолуние и полнолуние; тип затмения определяется приближённо, относительно центра Земли.¦One synodic month (29.53 days). β is the Moon's offset from the plane of Earth's orbit at new and full moon; the eclipse type is found approximately, for the centre of the Earth.
+to‘liq¦полное¦total
+halqasimon¦кольцеобразное¦annular
+qisman¦частное¦partial
+yarim soyali¦полутеневое¦penumbral
+Oyning soya o‘qidan uzoqligi¦Расстояние Луны от оси тени¦Moon's distance from the shadow axis
+Oy diskining yoritilgan ulushi¦Освещённая доля лунного диска¦Lit share of the Moon's disk
+Oyning burchak diametri (Quyosh: 32′)¦Угловой диаметр Луны (Солнце: 32′)¦Angular diameter of the Moon (Sun: 32′)
+Yer soyasining radiusi¦Радиус земной тени¦Radius of Earth's shadow
+kun¦сут¦d
+Doiraviy va bir tekislikdagi orbitalar, turtkilar oniy. Sayyoralarning o‘z tortishishi hisobga olinmaydi.¦Орбиты круговые и в одной плоскости, импульсы мгновенные. Собственное притяжение планет не учитывается.¦Circular coplanar orbits, instantaneous burns. The planets' own gravity is ignored.
+Birinchi turtki Δv₁¦Первый импульс Δv₁¦First burn Δv₁
+Ikkinchi turtki Δv₂¦Второй импульс Δv₂¦Second burn Δv₂
+Jami Δv¦Суммарная Δv¦Total Δv
+G = 1, birinchi va ikkinchi massa 1 ga teng, birliklar shartli. Boshlang‘ich holat — «sakkizlik» orbita, massalar markazi tinch. Harakat sonli hisoblanadi, 0,01 dan yaqin masofada tortishish yumshatilgan.¦G = 1, первая и вторая массы равны 1, единицы условные. Начальное состояние — орбита-«восьмёрка», центр масс неподвижен. Движение считается численно, ближе 0,01 притяжение сглажено.¦G = 1, the first and second masses are 1, the units are arbitrary. The initial state is the figure-eight orbit with the centre of mass at rest. The motion is computed numerically, with gravity softened below 0.01.
+shartli¦усл. ед.¦arb. u.
+Eng yaqin ikki jism orasi¦Между двумя ближайшими телами¦Between the two closest bodies
+Eng uzoq ikki jism orasi¦Между двумя самыми далёкими телами¦Between the two farthest bodies
+Sovun pardasining ikki sirti bor. Sim 3 cm ga sekin tortiladi va qo‘yib yuboriladi, simning og‘irligi hisobga olinmaydi.¦У мыльной плёнки две поверхности. Проволоку медленно вытягивают на 3 см и отпускают, её вес не учитывается.¦A soap film has two surfaces. The wire is slowly pulled out by 3 cm and released; its weight is ignored.
+Pardaning tortish kuchi¦Сила натяжения плёнки¦Pull of the film
+Uni muvozanatlaydigan yuk¦Уравновешивающий груз¦Load that balances it
+Cho‘zishda bajarilgan ish¦Работа при растяжении¦Work done in stretching
+Qo‘shilgan sirt yuzasi¦Добавленная площадь поверхности¦Surface area added
+Naycha tik va ingichka, menisk sferik. θ < 90° da suyuqlik ho‘llaydi, θ > 90° da ho‘llamaydi.¦Трубка вертикальная и тонкая, мениск сферический. При θ < 90° жидкость смачивает, при θ > 90° — нет.¦The tube is vertical and narrow, the meniscus spherical. For θ < 90° the liquid wets the wall, for θ > 90° it does not.
+Menisk ostidagi bosim farqi¦Перепад давления под мениском¦Pressure drop under the meniscus
+Ko‘tarilgan suyuqlik massasi¦Масса поднявшейся жидкости¦Mass of liquid raised
+Sirt taranglik σ¦Поверхностное натяжение σ¦Surface tension σ
+Suyuqlik zichligi ρ¦Плотность жидкости ρ¦Liquid density ρ
+Po‘lat sharlar (7800 kg/m³), glitserin zichligi 1260 kg/m³, balandlik 20 cm. Ikkinchi shar radiusi ikki marta katta, idish devori ta’sir qilmaydi.¦Стальные шары (7800 кг/м³), плотность глицерина 1260 кг/м³, высота 20 см. Радиус второго шара вдвое больше, стенки сосуда не влияют.¦Steel balls (7800 kg/m³), glycerine density 1260 kg/m³, height 20 cm. The second ball has twice the radius; the vessel walls have no effect.
+Kichik shar tezligi¦Скорость малого шара¦Small ball speed
+Katta shar tezligi (2r)¦Скорость большого шара (2r)¦Large ball speed (2r)
+Kichik sharga Stoks kuchi¦Сила Стокса на малый шар¦Stokes force on the small ball
+Katta shar uchun Reynolds soni¦Число Рейнольдса для большого шара¦Reynolds number for the large ball
+Re > 1: katta shar uchun Stoks qonuni aniq emas, haqiqiy tezlik kichikroq bo‘ladi.¦Re > 1: для большого шара закон Стокса неточен, реальная скорость меньше.¦Re > 1: Stokes' law is not accurate for the large ball, the real speed is lower.
+Havo zichligi 1,225 kg/m³. C_y — kichik burchaklarda chiziqli, 15° dan keyin oqim uzilishi bilan kamayadigan taxminiy model.¦Плотность воздуха 1,225 кг/м³. C_y линейно при малых углах, после 15° уменьшается из-за срыва потока (приближённая модель).¦Air density 1.225 kg/m³. C_y is linear at small angles and falls after 15° because of flow separation (approximate model).
+Ko‘tarish kuchi¦Подъёмная сила¦Lift force
+Ko‘tarish koeffitsiyenti C_y¦Коэффициент подъёмной силы C_y¦Lift coefficient C_y
+Ko‘tara oladigan massa¦Масса, которую можно поднять¦Mass it can lift
+Pastki va ustki bosim farqi¦Разность давлений снизу и сверху¦Pressure difference, below minus above
+Hujum burchagi 15° dan katta: oqim qanot ustidan uziladi va ko‘tarish kuchi kamayadi.¦Угол атаки больше 15°: поток срывается с крыла, и подъёмная сила падает.¦Angle of attack above 15°: the flow separates from the wing and the lift drops.
+Qanot yuzasi S¦Площадь крыла S¦Wing area S
+Sharsimon zarracha (1050 kg/m³) suvda, qovushqoqlik 1 mPa·s deb olingan (haqiqatda u temperaturaga bog‘liq). Ko‘rsatilgan yo‘l — bitta tasodifiy namuna.¦Сферическая частица (1050 кг/м³) в воде, вязкость принята 1 мПа·с (на деле она зависит от температуры). Показанный путь — один случайный пример.¦A spherical particle (1050 kg/m³) in water, viscosity taken as 1 mPa·s (in reality it depends on temperature). The path shown is one random example.
+Diffuziya koeffitsiyenti¦Коэффициент диффузии¦Diffusion coefficient
+O‘rtacha kvadratik siljish¦Среднеквадратичное смещение¦Root-mean-square displacement
+Zarrachaning issiqlik tezligi¦Тепловая скорость частицы¦Thermal speed of the particle
+Ikki gaz bir xil temperatura va bosimda, konveksiya yo‘q. Boshida to‘siq idishni teng ikkiga bo‘ladi.¦Два газа при одинаковых температуре и давлении, конвекции нет. Вначале перегородка делит сосуд пополам.¦Two gases at the same temperature and pressure, no convection. At first a partition divides the vessel in half.
+Aralashish vaqti τ¦Время перемешивания τ¦Mixing time τ
+O‘ng yarmiga o‘tgan ulush¦Доля, перешедшая в правую половину¦Share in the right half
+Zarrachaning o‘rtacha siljishi √(2Dt)¦Среднее смещение частицы √(2Dt)¦Mean particle displacement √(2Dt)
+Muvozanatdagi ideal gaz, relyativistik effektlar yo‘q.¦Идеальный газ в равновесии, релятивистских эффектов нет.¦Ideal gas in equilibrium, no relativistic effects.
+Eng ehtimoliy tezlik¦Наиболее вероятная скорость¦Most probable speed
+O‘rtacha tezlik¦Средняя скорость¦Mean speed
+1000 m/s dan tez molekulalar¦Молекулы быстрее 1000 м/с¦Molecules faster than 1000 m/s
+1 mol ideal gaz, boshida 300 K va 100 kPa. Jarayon muvozanatli va issiqlik almashmasdan boradi.¦1 моль идеального газа, вначале 300 К и 100 кПа. Процесс равновесный и без теплообмена.¦1 mol of ideal gas, at first 300 K and 100 kPa. The process is quasi-static with no heat exchange.
+Oxirgi temperatura¦Конечная температура¦Final temperature
+Oxirgi bosim¦Конечное давление¦Final pressure
+Hozirgi temperatura¦Текущая температура¦Current temperature
+1 mol karbonat angidrid: a = 0,364 Pa·m⁶/mol², b = 4,27·10⁻⁵ m³/mol, kritik temperatura 304 K.¦1 моль углекислого газа: a = 0,364 Па·м⁶/моль², b = 4,27·10⁻⁵ м³/моль, критическая температура 304 К.¦1 mol of carbon dioxide: a = 0.364 Pa·m⁶/mol², b = 4.27·10⁻⁵ m³/mol, critical temperature 304 K.
+Van-der-Vaals bosimi¦Давление Ван-дер-Ваальса¦Van der Waals pressure
+Ideal gaz bosimi¦Давление идеального газа¦Ideal gas pressure
+Siqiluvchanlik koeffitsiyenti Z¦Коэффициент сжимаемости Z¦Compressibility factor Z
+Bu holatda bir jinsli gaz beqaror: u suyuqlik va bug‘ga ajraladi, formuladagi bosim haqiqiy emas.¦В этом состоянии однородный газ неустойчив: он разделяется на жидкость и пар, давление по формуле не настоящее.¦A uniform gas is unstable in this state: it separates into liquid and vapour, and the pressure from the formula is not real.
+α temperaturaga bog‘liq emas. Kuchlanish — ikki uchi mahkam qisilgan po‘lat (E = 200 GPa) uchun, elastiklik chegarasidan o‘tmaydi deb olingan.¦α не зависит от температуры. Напряжение — для стали (E = 200 ГПа), зажатой с двух концов; предел упругости считается не превышенным.¦α does not depend on temperature. The stress is for steel (E = 200 GPa) clamped at both ends, assumed to stay elastic.
+Uzayish¦Удлинение¦Expansion
+Yangi uzunlik¦Новая длина¦New length
+Qisilgan holdagi kuchlanish¦Напряжение в зажатом состоянии¦Stress when clamped
+Boshlang‘ich uzunlik l0¦Начальная длина l0¦Initial length l0
+Neytral, yakkalangan metall shar radiusi a = 5 cm; tayoqcha uchidagi zaryad nuqtaviy deb olingan.¦Нейтральный изолированный металлический шар радиуса a = 5 см; заряд на конце палочки считается точечным.¦A neutral insulated metal ball of radius a = 5 cm; the charge at the tip of the rod is taken as a point.
+Neytral sharning tortilish kuchi¦Сила притяжения нейтрального шара¦Attraction of the neutral ball
+Yaqin tomondagi zaryad zichligi¦Плотность заряда на ближней стороне¦Charge density on the near side
+Uzoq tomondagi zaryad zichligi¦Плотность заряда на дальней стороне¦Charge density on the far side
+Shar potensiali¦Потенциал шара¦Ball potential
+Manbalar tarmog‘ida R₁ = R₂ = 2 Ω (ichki qarshilik bilan birga). Manfiy tok — batareya zaryadlanmoqda.¦В ветвях источников R₁ = R₂ = 2 Ом (вместе с внутренним сопротивлением). Отрицательный ток — батарея заряжается.¦In the source branches R₁ = R₂ = 2 Ω (including internal resistance). A negative current means the battery is charging.
+Birinchi tarmoq toki I₁¦Ток первой ветви I₁¦First branch current I₁
+Ikkinchi tarmoq toki I₂¦Ток второй ветви I₂¦Second branch current I₂
+Yuklamadagi tok I₃¦Ток нагрузки I₃¦Load current I₃
+Yuklamadagi kuchlanish¦Напряжение на нагрузке¦Load voltage
+Yuklama qarshiligi R3¦Сопротивление нагрузки R3¦Load resistance R3
+Manba 10 V. Birinchi 5τ da kondensator zaryadlanadi, keyingi 5τ da shu rezistor orqali razryadlanadi.¦Источник 10 В. Первые 5τ конденсатор заряжается, следующие 5τ разряжается через тот же резистор.¦10 V source. For the first 5τ the capacitor charges, for the next 5τ it discharges through the same resistor.
+Vaqt doimiysi τ¦Постоянная времени τ¦Time constant τ
+Kondensator kuchlanishi¦Напряжение конденсатора¦Capacitor voltage
+Kondensator energiyasi¦Энергия конденсатора¦Capacitor energy
+Sinusoidal kuchlanish, yuklama — 100 Ω rezistor.¦Синусоидальное напряжение, нагрузка — резистор 100 Ом.¦Sinusoidal voltage, the load is a 100 Ω resistor.
+Ta’sir etuvchi kuchlanish¦Действующее напряжение¦RMS voltage
+Oniy kuchlanish¦Мгновенное напряжение¦Instantaneous voltage
+O‘rtacha quvvat¦Средняя мощность¦Average power
+Ketma-ket zanjir, manba 10 V (ta’sir etuvchi), L = 0,1 H. G‘altakning o‘z qarshiligi R ga qo‘shilgan.¦Последовательная цепь, источник 10 В (действующее), L = 0,1 Гн. Собственное сопротивление катушки включено в R.¦Series circuit, 10 V source (RMS), L = 0.1 H. The coil's own resistance is included in R.
+To‘liq qarshilik¦Полное сопротивление¦Impedance
+Fazalar siljishi¦Сдвиг фаз¦Phase shift
+Rezonans chastotasi¦Резонансная частота¦Resonant frequency
+Sig‘im C¦Ёмкость C¦Capacitance C
+Ideal transformator (isrofsiz), chastota 50 Hz, yuklama 100 Ω. Kuchlanish va tok — ta’sir etuvchi qiymatlar.¦Идеальный трансформатор (без потерь), частота 50 Гц, нагрузка 100 Ом. Напряжение и ток — действующие значения.¦Ideal transformer (no losses), 50 Hz, load 100 Ω. Voltage and current are RMS values.
+Ikkilamchi kuchlanish U₂¦Вторичное напряжение U₂¦Secondary voltage U₂
+Ikkilamchi tok I₂¦Вторичный ток I₂¦Secondary current I₂
+Birlamchi tok I₁¦Первичный ток I₁¦Primary current I₁
+Uzatilgan quvvat¦Переданная мощность¦Power transferred
+Birlamchi o‘ramlar N1¦Витки первичной обмотки N1¦Primary turns N1
+Ramka yuzasi 100 cm², maydon bir jinsli. Dvigatel ramkasi generatornikidek, undan alohida tok o‘tadi.¦Площадь рамки 100 см², поле однородное. Рамка двигателя такая же, как у генератора, по ней идёт отдельный ток.¦Loop area 100 cm², uniform field. The motor loop is the same as the generator's and carries its own current.
+EYuK amplitudasi¦Амплитуда ЭДС¦EMF amplitude
+Oniy EYuK¦Мгновенная ЭДС¦Instantaneous EMF
+Dvigatelning eng katta momenti¦Наибольший момент двигателя¦Maximum motor torque
+O‘ramlar soni N¦Число витков N¦Number of turns N
+Dvigatel toki I¦Ток двигателя I¦Motor current I
+Bo‘shliqdagi yassi, chiziqli qutblangan to‘lqin.¦Плоская линейно поляризованная волна в вакууме.¦Plane linearly polarised wave in vacuum.
+Magnit maydon amplitudasi¦Амплитуда магнитного поля¦Magnetic field amplitude
+O‘rtacha intensivlik¦Средняя интенсивность¦Average intensity
+Temperatura 300 K, diodning to‘yinish toki 10⁻¹³ A. Tranzistor faol rejimda, kollektor kuchlanishi yetarli deb olingan.¦Температура 300 К, ток насыщения диода 10⁻¹³ А. Транзистор в активном режиме, напряжение коллектора считается достаточным.¦Temperature 300 K, diode saturation current 10⁻¹³ A. The transistor is in active mode with sufficient collector voltage.
+Diod toki¦Ток диода¦Diode current
+Kollektor toki I_K¦Ток коллектора I_К¦Collector current I_C
+Emitter toki I_E¦Ток эмиттера I_Э¦Emitter current I_E
+Kuchaytirish koeffitsiyenti β¦Коэффициент усиления β¦Gain β
+Mis kuporosi eritmasi, elektrodlar misdan: M = 63,5 g/mol, n = 2. Butun tok faqat mis ajralishiga ketadi.¦Раствор медного купороса, электроды из меди: M = 63,5 г/моль, n = 2. Весь ток идёт только на выделение меди.¦Copper sulphate solution, copper electrodes: M = 63.5 g/mol, n = 2. All the current goes into depositing copper.
+Ajralgan mis massasi¦Масса выделившейся меди¦Mass of copper deposited
+O‘tgan zaryad¦Прошедший заряд¦Charge passed
+Ajralgan atomlar soni¦Число выделившихся атомов¦Number of atoms deposited
+Shu paytgacha ajralgani¦Выделилось к этому моменту¦Deposited so far
+O‘qqa yaqin (paraksial) nurlar. f > 0 — haqiqiy tasvir ko‘zgu oldida, f < 0 — mavhum tasvir ko‘zgu orqasida.¦Лучи вблизи оси (параксиальные). f > 0 — действительное изображение перед зеркалом, f < 0 — мнимое за зеркалом.¦Rays near the axis (paraxial). f > 0: real image in front of the mirror; f < 0: virtual image behind it.
+Tasvirgacha masofa f¦Расстояние до изображения f¦Image distance f
+Kattalashtirish Γ¦Увеличение Γ¦Magnification Γ
+Fokus masofasi F¦Фокусное расстояние F¦Focal length F
+Ko‘zgu turi: 1 — botiq, −1 — qavariq¦Тип зеркала: 1 — вогнутое, −1 — выпуклое¦Mirror type: 1 concave, −1 convex
+D_um = D_ko‘z + D_linza¦D_общ = D_глаза + D_линзы¦D_total = D_eye + D_lens
+Uzoqdagi buyum, ko‘z tinch holatda (akkomodatsiyasiz). Sog‘lom ko‘z 58,8 dioptriya, to‘r parda 17 mm masofada; ko‘zoynak ko‘zga tegib turibdi deb olingan.¦Далёкий предмет, глаз в покое (без аккомодации). Здоровый глаз 58,8 дптр, сетчатка на расстоянии 17 мм; считается, что очки вплотную к глазу.¦Distant object, relaxed eye (no accommodation). A healthy eye has 58.8 dioptres with the retina at 17 mm; the glasses are taken to touch the eye.
+Tasvirning to‘r pardadan siljishi¦Смещение изображения от сетчатки¦Image offset from the retina
+Tuzatilmagan qoldiq¦Нескорректированный остаток¦Remaining error
+Taqilgan linzaning fokusi¦Фокус надетой линзы¦Focal length of the lens worn
+Eng uzoq aniq ko‘rinadigan nuqta¦Самая дальняя чётко видимая точка¦Farthest point seen clearly
+Yupqa linzalar. Mikroskop tubusining optik uzunligi Δ = 16 cm, eng yaxshi ko‘rish masofasi 25 cm.¦Тонкие линзы. Оптическая длина тубуса микроскопа Δ = 16 см, расстояние наилучшего зрения 25 см.¦Thin lenses. Optical tube length of the microscope Δ = 16 cm, near point distance 25 cm.
+Teleskop kattalashtirishi¦Увеличение телескопа¦Telescope magnification
+Teleskop uzunligi¦Длина телескопа¦Telescope length
+Mikroskop kattalashtirishi¦Увеличение микроскопа¦Microscope magnification
+Mikroskop obyektivi fokusi¦Фокус объектива микроскопа¦Microscope objective focal length
+Yorug‘lik panjaraga tik tushadi, uzoqdagi ekran. Oq yorug‘lik 380–780 nm deb olingan.¦Свет падает на решётку перпендикулярно, экран далеко. Белый свет принят как 380–780 нм.¦Light hits the grating at right angles, the screen is far away. White light is taken as 380–780 nm.
+Panjara doimiysi d¦Постоянная решётки d¦Grating constant d
+Birinchi tartib burchagi (λ uchun)¦Угол первого порядка (для λ)¦First order angle (for λ)
+Birinchi spektr kengligi¦Ширина первого спектра¦Width of the first spectrum
+Eng katta tartib m¦Наибольший порядок m¦Highest order m
+Qaytgan yorug‘lik, linza va shisha orasida havo, linza shishaga nuqtada tegadi.¦Отражённый свет, между линзой и стеклом воздух, линза касается стекла в одной точке.¦Reflected light, air between the lens and the glass, the lens touches the glass at one point.
+Birinchi qorong‘i halqa radiusi¦Радиус первого тёмного кольца¦Radius of the first dark ring
+Beshinchi qorong‘i halqa radiusi¦Радиус пятого тёмного кольца¦Radius of the fifth dark ring
+10-halqadagi havo qatlami¦Воздушный слой у 10-го кольца¦Air gap at the 10th ring
+9- va 10-halqa orasi¦Между 9-м и 10-м кольцами¦Between the 9th and 10th rings
+Absolyut qora jism, issiqlik muvozanati. Sahnadagi rang va spektr balandligi har bir temperaturada qayta masshtablanadi.¦Абсолютно чёрное тело в тепловом равновесии. Цвет и высота спектра в сцене перемасштабируются для каждой температуры.¦An ideal black body in thermal equilibrium. The colour and spectrum height are rescaled for each temperature.
+Spektr maksimumi λ_max¦Максимум спектра λ_max¦Spectrum peak λ_max
+Nurlanish zichligi M¦Плотность излучения M¦Radiant exitance M
+Ko‘rinadigan yorug‘lik ulushi¦Доля видимого света¦Visible light share
+Elektron boshida tinch va erkin deb olingan.¦Электрон вначале считается неподвижным и свободным.¦The electron is taken to be free and at rest at first.
+Sochilgan foton to‘lqin uzunligi¦Длина волны рассеянного фотона¦Scattered photon wavelength
+To‘lqin uzunligi o‘zgarishi¦Изменение длины волны¦Change in wavelength
+Elektron olgan energiya¦Энергия, полученная электроном¦Energy gained by the electron
+Elektronning uchish burchagi¦Угол вылета электрона¦Electron recoil angle
+Elektron, to‘g‘ri burchakli to‘siq. Metrikalar aniq formula bilan hisoblanadi, yuqoridagi ifoda — qalin to‘siq uchun yaqinlashuv.¦Электрон, прямоугольный барьер. Значения считаются по точной формуле, выражение выше — приближение для толстого барьера.¦Electron, rectangular barrier. The values use the exact formula; the expression above is the thick-barrier approximation.
+O‘tish ehtimoli T¦Вероятность прохождения T¦Transmission probability T
+Qaytish ehtimoli R¦Вероятность отражения R¦Reflection probability R
+To‘siqqa kirish chuqurligi 1/κ¦Глубина проникновения в барьер 1/κ¦Penetration depth 1/κ
+Elektron to‘lqin uzunligi¦Длина волны электрона¦Electron wavelength
+To‘siq kengligi a¦Ширина барьера a¦Barrier width a
+Gauss to‘lqin paketi (eng kichik noaniqlik) va erkin zarra: vaqt o‘tishi bilan paket yoyiladi, impuls noaniqligi esa o‘zgarmaydi.¦Гауссов волновой пакет (минимальная неопределённость) и свободная частица: со временем пакет расплывается, а неопределённость импульса не меняется.¦Gaussian wave packet (minimum uncertainty) and a free particle: the packet spreads with time, while the momentum uncertainty stays the same.
+Impuls noaniqligi Δp¦Неопределённость импульса Δp¦Momentum uncertainty Δp
+Tezlik noaniqligi Δv¦Неопределённость скорости Δv¦Velocity uncertainty Δv
+Paketning hozirgi kengligi¦Текущая ширина пакета¦Current packet width
+Eng kichik kinetik energiya¦Наименьшая кинетическая энергия¦Smallest kinetic energy
+Yadro qo‘zg‘almas va nuqtaviy, elektronlar ta’siri yo‘q. b — nishonga olish masofasi.¦Ядро неподвижно и точечное, влияния электронов нет. b — прицельный параметр.¦The nucleus is fixed and point-like, electrons have no effect. b is the impact parameter.
+Markaziy zarbadagi eng yaqin masofa¦Наименьшее расстояние при лобовом ударе¦Closest distance in a head-on hit
+Sochilish burchagi θ¦Угол рассеяния θ¦Scattering angle θ
+Shu b uchun eng yaqin masofa¦Наименьшее расстояние для этого b¦Closest distance for this b
+90° dan ko‘p og‘ish uchun b¦b для отклонения больше 90°¦b for deflection above 90°
+Alfa-zarra yadroga tegadi: yadro kuchlari ishga tushadi, Rezerford formulasi aniq emas.¦Альфа-частица касается ядра: включаются ядерные силы, формула Резерфорда неточна.¦The alpha particle touches the nucleus: nuclear forces come into play and Rutherford's formula is not accurate.
+Nishonga olish masofasi b¦Прицельный параметр b¦Impact parameter b
+Shartli lazer: damlash chegarasi 3 W, chegaradan yuqoridagi samaradorlik 40%.¦Условный лазер: порог накачки 3 Вт, КПД выше порога 40%.¦A notional laser: pump threshold 3 W, efficiency above threshold 40%.
+Nur quvvati¦Мощность луча¦Beam power
+Damlash / chegara¦Накачка / порог¦Pump / threshold
+Bir sekunddagi fotonlar¦Фотонов в секунду¦Photons per second
+Mozli qonuni og‘ir elementlarda bir necha foiz xato beradi. K-qobiqni ionlash energiyasi 13,6(Z − 1)² eV deb olingan.¦Для тяжёлых элементов закон Мозли даёт ошибку в несколько процентов. Энергия ионизации K-оболочки принята 13,6(Z − 1)² эВ.¦Moseley's law is off by a few per cent for heavy elements. The K-shell ionisation energy is taken as 13.6(Z − 1)² eV.
+Eng qisqa to‘lqin uzunligi¦Наименьшая длина волны¦Shortest wavelength
+K_α chizig‘i energiyasi¦Энергия линии K_α¦K_α line energy
+Elektron tezligi (yorug‘lik tezligiga nisbatan)¦Скорость электрона (в долях скорости света)¦Electron speed (relative to the speed of light)
+Nurga aylanadigan energiya¦Энергия, переходящая в излучение¦Energy turned into radiation
+Shartli reaktor: 3% boyitish va 50% kiritilgan sterjenda k = 1. Avlodning o‘rtacha vaqti kechikkan neytronlar bilan τ = 0,1 s deb olingan, issiqlik teskari aloqasi yo‘q.¦Условный реактор: при обогащении 3% и стержнях, введённых на 50%, k = 1. Среднее время поколения с запаздывающими нейтронами τ = 0,1 с, тепловой обратной связи нет.¦A notional reactor: k = 1 at 3% enrichment with rods 50% in. The mean generation time with delayed neutrons is τ = 0.1 s; there is no thermal feedback.
+Ko‘payish koeffitsiyenti k¦Коэффициент размножения k¦Multiplication factor k
+Quvvat (boshlang‘ichga nisbatan)¦Мощность (относительно начальной)¦Power (relative to the initial)
+Ikkilanish vaqti¦Время удвоения¦Doubling time
+k > 1,0065: haqiqiy reaktorda quvvat kechikkan neytronlarsiz ham, juda tez o‘sib ketardi. Bu — avariya holati.¦k > 1,0065: в реальном реакторе мощность росла бы очень быстро даже без запаздывающих нейтронов. Это авария.¦k > 1.0065: in a real reactor the power would surge even without delayed neutrons. This is an accident.
+Deyteriy va tritiy teng miqdorda. ⟨σv⟩ — Bosch–Hale yaqinlashuvi.¦Дейтерий и тритий поровну. ⟨σv⟩ — приближение Боша–Хейла.¦Equal parts of deuterium and tritium. ⟨σv⟩ is the Bosch–Hale approximation.
+Uchlik ko‘paytma nTτ¦Тройное произведение nTτ¦Triple product nTτ
+Louson shartiga nisbati¦Отношение к критерию Лоусона¦Ratio to the Lawson criterion
+Sintez quvvati¦Мощность синтеза¦Fusion power
+Temperatura energiya birligida¦Температура в единицах энергии¦Temperature in energy units
+Energiyani saqlash vaqti τ¦Время удержания энергии τ¦Energy confinement time τ
+Proton, tezlik yorug‘liknikidan ancha kichik deb olingan. Sahnada aylanishlar soni kamaytirib ko‘rsatiladi.¦Протон, скорость считается намного меньше скорости света. Число оборотов в сцене уменьшено.¦Proton, with a speed far below that of light. The number of turns is reduced in the scene.
+Siklotron chastotasi¦Циклотронная частота¦Cyclotron frequency
+Chiqishdagi energiya¦Энергия на выходе¦Exit energy
+To‘liq aylanishlar soni¦Число полных оборотов¦Number of full turns
+Energiya 50 MeV dan katta: nisbiylik tufayli davr ortadi va oddiy siklotron sinxronlikni yo‘qotadi.¦Энергия больше 50 МэВ: из-за относительности период растёт, и простой циклотрон теряет синхронность.¦Energy above 50 MeV: relativity lengthens the period and a simple cyclotron loses synchronism.
+Duant radiusi R¦Радиус дуанта R¦Dee radius R
+Kema o‘zgarmas tezlikda, to‘g‘ri uchadi. Tezlanish va gravitatsiya hisobga olinmaydi.¦Корабль летит прямо с постоянной скоростью. Ускорение и гравитация не учитываются.¦The ship flies straight at constant speed. Acceleration and gravity are ignored.
+Yerda o‘tgan vaqt¦Прошло времени на Земле¦Time passed on Earth
+Lorens koeffitsiyenti γ¦Лоренц-фактор γ¦Lorentz factor γ
+Kema soati hozir¦Часы корабля сейчас¦Ship clock now
+yorug‘lik yili¦св. лет¦ly
+Yerdagi kuzatuvchi raketaning ikki uchini bir vaqtda belgilaydi. Bu o‘lchangan uzunlik: ko‘zga ko‘rinishi nurning kechikishi tufayli boshqacha bo‘lardi.¦Земной наблюдатель отмечает оба конца ракеты одновременно. Это измеренная длина: на вид из-за запаздывания света всё было бы иначе.¦An observer on Earth marks both ends of the rocket at the same time. This is the measured length: it would look different to the eye because of light delay.
+O‘lchangan uzunlik l¦Измеренная длина l¦Measured length l
+Qisqarish¦Сокращение¦Contraction
+Bitta nuqta yonidan o‘tish vaqti¦Время пролёта мимо одной точки¦Time to pass one point
+Trotil ekvivalenti: 1 kt = 4,184·10¹² J.¦Тротиловый эквивалент: 1 кт = 4,184·10¹² Дж.¦TNT equivalent: 1 kt = 4.184·10¹² J.
+Tinchlikdagi energiya E₀¦Энергия покоя E₀¦Rest energy E₀
+To‘liq energiya E¦Полная энергия E¦Total energy E
+E₀ ning trotil ekvivalenti¦Тротиловый эквивалент E₀¦TNT equivalent of E₀
+Aylanmaydigan (Shvarsshild) qora tuynuk. Soat r masofada muallaq ushlab turiladi. Nurning egilishi shu maydon uchun hisoblab chiziladi, diskning rangi va yorqinligi shartli, 5r_s dan uzoq masofa tasvirda qisqartirilgan.¦Невращающаяся чёрная дыра (Шварцшильда). Часы удерживаются неподвижно на расстоянии r. Искривление света рассчитано для этого поля, цвет и яркость диска условны, расстояния больше 5r_s на рисунке сжаты.¦A non-rotating (Schwarzschild) black hole. The clock is held still at distance r. The bending of light is calculated for this field; the disk's colour and brightness are schematic, and distances beyond 5r_s are compressed in the picture.
+Gorizont radiusi r_s¦Радиус горизонта r_s¦Horizon radius r_s
+Vaqt sekinlashishi Δτ/Δt¦Замедление времени Δτ/Δt¦Time dilation Δτ/Δt
+Yaqindagi soat ko‘rsatishi¦Показание ближних часов¦Reading of the nearby clock
+Soatgacha masofa r¦Расстояние до часов r¦Distance to the clock r
+Kengayish yaqin 5 milliard yilda o‘zgarmas tezlikda deb olingan. Galaktikalarning o‘z harakati yo‘q.¦Скорость расширения в ближайшие 5 миллиардов лет считается постоянной. Собственного движения галактик нет.¦The expansion rate is taken as constant over the next 5 billion years. The galaxies have no motion of their own.
+Uzoqlashish tezligi v¦Скорость удаления v¦Recession speed v
+Qizilga siljish z ≈ v/c¦Красное смещение z ≈ v/c¦Redshift z ≈ v/c
+Shu paytdagi masofa¦Расстояние в этот момент¦Distance at this moment
+Habbl vaqti 1/H₀¦Хаббловское время 1/H₀¦Hubble time 1/H₀
+mlrd yil¦млрд лет¦Gyr
+Fizika¦Физика¦Physics
+D. I. Mendeleyev davriy jadvali¦Периодическая таблица Д. И. Менделеева¦Mendeleev's periodic table
+Fizik doimiylar¦Физические постоянные¦Physical constants
+Mars¦Марс¦Mars
+Yer¦Земля¦Earth
+Yupiter¦Юпитер¦Jupiter
+buramani burang: {}{}¦поверните ручку: {}{}¦turn the knob: {}{}
+START¦СТАРТ¦START
+MARRA¦ФИНИШ¦FINISH
+Tezlanish (gaz va tormoz)¦Ускорение (газ и тормоз)¦Acceleration (gas and brake)
+Haydash vaqti¦Время в пути¦Driving time
+yashil strelkani torting: boshlang‘ich tezlik¦потяните зелёную стрелку: начальная скорость¦drag the green arrow: initial speed
+yashil strelkani torting: tezlik¦потяните зелёную стрелку: скорость¦drag the green arrow: speed
+sariq strelkani torting: tezlanish¦потяните жёлтую стрелку: ускорение¦drag the yellow arrow: acceleration
+mashinani bosing: yo‘lga chiqadi¦нажмите на машину: она поедет¦tap the car: it sets off
+karuselni qo‘lingiz bilan aylantirib yuboring¦раскрутите карусель рукой¦spin the merry-go-round by hand
+odamni torting: markazdan uzoqligi¦потяните человека: расстояние от центра¦drag the person: distance from the centre
+Burchak tezlanishi (motor va tormoz)¦Угловое ускорение (мотор и тормоз)¦Angular acceleration (motor and brake)
+yashil strelkani torting: tezlik va burchak¦потяните зелёную стрелку: скорость и угол¦drag the green arrow: speed and angle
+stvolni torting: burchak¦потяните ствол: угол¦drag the barrel: angle
+to‘pni bosing: otiladi¦нажмите на мяч: выстрел¦tap the ball: it is launched
+A mashinaning strelkasini torting¦потяните стрелку машины A¦drag the arrow of car A
+B mashinaning strelkasini torting¦потяните стрелку машины B¦drag the arrow of car B
+A mashinani bosing: uning ichidan kuzatasiz¦нажмите на машину A: вид изнутри¦tap car A: watch from inside it
+B mashinani bosing: uning ichidan kuzatasiz¦нажмите на машину B: вид изнутри¦tap car B: watch from inside it
+odamni bosing: yerdan kuzatasiz¦нажмите на человека: вид с земли¦tap the person: watch from the ground
+Yerdan kuzatyapsiz¦Вы смотрите с земли¦You are watching from the ground
+A ichidan: A tinch, yo‘l yuradi¦Из A: A стоит, движется дорога¦From A: A is at rest, the road moves
+B ichidan: B tinch, yo‘l yuradi¦Из B: B стоит, движется дорога¦From B: B is at rest, the road moves
+{} strelkasini torting: {}¦потяните стрелку {}: {}¦drag the {} arrow: {}
+mashinani torting: burilish radiusi¦потяните машину: радиус поворота¦drag the car: turn radius
+aₙ > g: shinalar chiyillayapti!¦aₙ > g: шины визжат!¦aₙ > g: the tyres are screeching!
+Ideal muz¦Идеальный лёд¦Ideal ice
+Muz¦Лёд¦Ice
+yashil strelkani torting: tosh tezligi¦потяните зелёную стрелку: скорость камня¦drag the green arrow: speed of the stone
+toshni yuqoriga torting: massa¦потяните камень вверх: масса¦drag the stone up: mass
+odamni bosing: toshni itarib yuboradi¦нажмите на человека: он толкнёт камень¦tap the person: they push the stone
+Nishonda!¦В цель!¦On target!
+To‘xtadi: {} m¦Остановка: {} m¦Stopped: {} m
+qizil strelkani torting: dvigatel kuchi¦потяните красную стрелку: сила двигателя¦drag the red arrow: engine force
+tarozi toshini yuqoriga torting: massa¦потяните гирю вверх: масса¦drag the weight up: mass
+aravachani bosing: dvigatel yonadi¦нажмите на тележку: двигатель включится¦tap the cart: the engine fires
+surgichni suring: sirt g‘adir-budurligi μs¦двигайте ползунок: шероховатость поверхности μs¦move the slider: surface roughness μs
+silliq¦гладко¦smooth
+g‘adir-budur¦шероховато¦rough
+chig‘irni bosing: ip asta-sekin tortiladi¦нажмите на лебёдку: трос натягивается постепенно¦tap the winch: the rope tightens slowly
+yashil strelkani torting: tormozdan oldingi tezlik¦потяните зелёную стрелку: скорость до торможения¦drag the green arrow: speed before braking
+Ho‘l asfalt¦Мокрый асфальт¦Wet asphalt
+Quruq asfalt¦Сухой асфальт¦Dry asphalt
+Yo‘l bilan ishqalanish μk¦Трение о дорогу μk¦Road friction μk
+mashinani bosing: tormoz beriladi¦нажмите на машину: торможение¦tap the car: it brakes
+To‘siqqa urildi!¦Столкновение с преградой!¦Hit the obstacle!
+yashil konkichini yuqoriga torting: massasi¦потяните зелёного конькобежца вверх: его масса¦drag the green skater up: mass
+to‘q sariq konkichini yuqoriga torting: massasi¦потяните оранжевого конькобежца вверх: его масса¦drag the orange skater up: mass
+qizil strelkani bosing: ikkalasi itarishadi¦нажмите на красную стрелку: они оттолкнутся¦tap the red arrow: they push off
+aravachani torting yoki siqing: x¦тяните или сжимайте тележку: x¦pull or push the cart: x
+aravachani torting va qo‘yib yuboring¦потяните тележку и отпустите¦pull the cart and let go
+Prujina bikrligi k¦Жёсткость пружины k¦Spring stiffness k
+dastakni suring: lift tezlanishi (yuqoriga yoki pastga)¦двигайте рычаг: ускорение лифта (вверх или вниз)¦move the lever: lift acceleration (up or down)
+odamni yuqoriga torting: massasi¦потяните человека вверх: его масса¦drag the person up: mass
+tarozini bosing: lift yuradi¦нажмите на весы: лифт поедет¦tap the scale: the lift moves
+qizil toshni pastga torting: F₁¦потяните красную гирю вниз: F₁¦pull the red weight down: F₁
+ko‘k toshni pastga torting: F₂¦потяните синюю гирю вниз: F₂¦pull the blue weight down: F₂
+ko‘k blokni stol cheti bo‘ylab suring: burchak¦двигайте синий блок по краю стола: угол¦move the blue pulley along the table edge: angle
+F₁ va F₂ bir-birini muvozanatladi¦F₁ и F₂ уравновесили друг друга¦F₁ and F₂ balance each other
+qizil strelkani torting: kuch va burchak¦потяните красную стрелку: сила и угол¦drag the red arrow: force and angle
+dronni suring: arqon burchagi¦двигайте дрон: угол троса¦move the drone: rope angle
+chanani bosing: dron tortib ketadi¦нажмите на санки: дрон потянет их¦tap the sled: the drone tows it
+Kuch harakatga qarshi: ish manfiy¦Сила против движения: работа отрицательна¦Force against the motion: negative work
+Kuch yo‘lga tik: ish nolga teng¦Сила перпендикулярна пути: работа равна нулю¦Force at right angles to the path: zero work
+yukni yuqoriga torting: massa¦потяните груз вверх: масса¦drag the load up: mass
+shu energiya yukni {} m ga ko‘tara oladi¦эта энергия подняла бы груз на {} m¦this energy could lift the load by {} m
+yukni ko‘tarib, qo‘yib yuboring: kran shu balandlikka ko‘taradi¦поднимите груз и отпустите: кран поднимет его на эту высоту¦lift the load and let go: the crane raises it to that height
+Yuk massasi m¦Масса груза m¦Load mass m
+sharni ko‘tarib, qo‘yib yuboring: balandlik¦поднимите шар и отпустите: высота¦lift the ball and let go: height
+Shar massasi m¦Масса шара m¦Ball mass m
+qizil strelkani torting: tortish kuchi¦потяните красную стрелку: сила тяги¦drag the red arrow: driving force
+{} ot kuchi¦{} л. с.¦{} hp
+yashil strelkani torting: tezlik va yo‘nalish¦потяните зелёную стрелку: скорость и направление¦drag the green arrow: speed and direction
+sharni yuqoriga torting: massa¦потяните шар вверх: масса¦drag the ball up: mass
+oyoqni orqaga torting va qo‘yib yuboring: zarba kuchi F¦отведите ногу назад и отпустите: сила удара F¦pull the leg back and let go: kick force F
+burchakni torting: kuch va ta’sir vaqti¦потяните угол: сила и время действия¦drag the corner: force and duration
+futbol 0,4 kg¦футбольный 0,4 кг¦football 0.4 kg
+to‘ldirma 5 kg¦набивной 5 кг¦medicine ball 5 kg
+bouling 7 kg¦боулинг 7 кг¦bowling ball 7 kg
+tosh 16 kg¦камень 16 кг¦stone 16 kg
+To‘p massasi m¦Масса мяча m¦Ball mass m
+yuza = F·Δt = {} N·s¦площадь = F·Δt = {} N·s¦area = F·Δt = {} N·s
+o‘ng aravani chapga suring: prujina siqiladi, qo‘yib yuborsangiz ip kuyadi¦сдвиньте правую тележку влево: пружина сожмётся, отпустите — нить сгорит¦push the right cart left: the spring is squeezed; let go and the string burns
+toshni yuqoriga torting: birinchi massa¦потяните камень вверх: первая масса¦drag the stone up: first mass
+toshni yuqoriga torting: ikkinchi massa¦потяните камень вверх: вторая масса¦drag the stone up: second mass
+gugurtni bosing: ipni kuydirish¦нажмите на спичку: она пережжёт нить¦tap the match: it burns the string
+dastakni chapga torting va qo‘yib yuboring: tezlik v₁¦отведите рычаг влево и отпустите: скорость v₁¦pull the lever left and let go: speed v₁
+oltin yukni yuqoriga torting: birinchi massa¦потяните золотой груз вверх: первая масса¦drag the gold weight up: first mass
+oltin yukni yuqoriga torting: ikkinchi massa¦потяните золотой груз вверх: вторая масса¦drag the gold weight up: second mass
+birinchi yashil strelkani torting: v₁¦потяните первую зелёную стрелку: v₁¦drag the first green arrow: v₁
+ikkinchi yashil strelkani torting: v₂ (yo‘nalishi ham o‘zgaradi)¦потяните вторую зелёную стрелку: v₂ (меняется и направление)¦drag the second green arrow: v₂ (the direction changes too)
+ko‘mirni yuqoriga torting: birinchi massa¦потяните уголь вверх: первая масса¦drag the coal up: first mass
+ko‘mirni yuqoriga torting: ikkinchi massa¦потяните уголь вверх: вторая масса¦drag the coal up: second mass
+issiqlik = {} J¦тепло = {} J¦heat = {} J
+to‘pni ko‘taring va qo‘yib yuboring: balandlik h₀¦поднимите мяч и отпустите: высота h₀¦lift the ball and let go: height h₀
+sariq belgini suring: to‘p qayergacha sakraydi (e)¦двигайте жёлтую метку: до какой высоты отскочит мяч (e)¦move the yellow mark: how high the ball bounces (e)
+plastilin¦пластилин¦clay
+yog‘och¦дерево¦wood
+koptok¦мяч¦ball
+sakrovchi¦попрыгунчик¦super ball
+{}-zarba¦{}-й удар¦impact {}
+kiyni orqaga torting va qo‘yib yuboring: tezlik v₁¦отведите кий назад и отпустите: скорость v₁¦pull the cue back and let go: speed v₁
+oq sharni yon tomonga suring: urilish burchagi θ¦сдвиньте белый шар в сторону: угол удара θ¦move the white ball sideways: impact angle θ
+sharlar 90° ostida tarqaldi¦шары разлетелись под углом 90°¦the balls scattered at 90°
+sharni qo‘lingiz bilan aylantiring: tezlik v¦раскрутите шар рукой: скорость v¦spin the ball by hand: speed v
+sariq halqani sim bo‘ylab suring: radius r¦двигайте жёлтое кольцо по проволоке: радиус r¦move the yellow ring along the wire: radius r
+rotorni qo‘lingiz bilan aylantiring: burchak tezligi ω¦раскрутите ротор рукой: угловая скорость ω¦spin the rotor by hand: angular velocity ω
+Probirka radiusi r¦Радиус пробирки r¦Tube radius r
+{} ayl/min¦{} об/мин¦{} rpm
+Halqa¦Обруч¦Hoop
+Disk¦Диск¦Disk
+Shar¦Шар¦Ball
+halqani yuqoriga torting: radius r (uchala jism bir xil)¦потяните обруч вверх: радиус r (одинаков для трёх тел)¦drag the hoop up: radius r (same for all three)
+to‘siqni bosing: poyga boshlanadi¦нажмите на барьер: гонка начнётся¦tap the gate: the race starts
+Uchala jism massasi m¦Масса каждого тела m¦Mass of each body m
+{}-o‘rin¦{}-е место¦place {}
+g‘ildirakni qo‘lingiz bilan aylantiring: ω¦раскрутите колесо рукой: ω¦spin the wheel by hand: ω
+yengil 0,5¦лёгкий 0,5¦light 0.5
+{} kg yukni 1 m ga ko‘tara oladi¦может поднять груз {} kg на 1 м¦could lift {} kg by 1 m
+qo‘lni yozing yoki yig‘ing: boshlang‘ich I₁¦разведите или сведите руки: начальный I₁¦spread or fold the arms: initial I₁
+konkichini aylantirib yuboring: ω₁¦раскрутите фигуриста: ω₁¦spin the skater: ω₁
+yashil nishonni suring: qo‘llar 2-soniyada shu yerga boradi (I₂)¦двигайте зелёную метку: сюда придут руки на 2-й секунде (I₂)¦move the green mark: the arms reach it at 2 s (I₂)
+qo‘llar yig‘ilmoqda¦руки складываются¦arms folding in
+qo‘llar yozilmoqda¦руки разводятся¦arms spreading out
+tezroq aylanmoqda¦вращается быстрее¦spinning faster
+sekinroq aylanmoqda¦вращается медленнее¦spinning slower
+rotorni qo‘lingiz bilan tez aylantiring: ω¦быстро раскрутите ротор рукой: ω¦spin the rotor fast by hand: ω
+toshni pastga torting: kuch momenti M¦потяните гирю вниз: момент силы M¦pull the weight down: torque M
+yengil 0,02¦лёгкий 0,02¦light 0.02
+DAVR¦ПЕРИОД¦PERIOD
+sharni chetga torting va qo‘yib yuboring: og‘dirish burchagi¦отведите шар в сторону и отпустите: угол отклонения¦pull the ball aside and let go: deflection angle
+sariq halqani pastga yoki yuqoriga suring: ip uzunligi l¦двигайте жёлтое кольцо вверх или вниз: длина нити l¦move the yellow ring up or down: string length l
+taxtaning pastki uchini chetga torting va qo‘yib yuboring¦отведите нижний конец доски в сторону и отпустите¦pull the lower end of the board aside and let go
+massa markazini suring: o‘qqacha masofa d¦двигайте центр масс: расстояние до оси d¦move the centre of mass: distance to the axis d
+yuklarni markazdan uzoqlashtiring: inersiya momenti I¦отодвиньте грузы от центра: момент инерции I¦move the weights away from the centre: moment of inertia I
+Massa m¦Масса m¦Mass m
+yukni pastga torting: massa m¦потяните груз вниз: масса m¦pull the load down: mass m
+moy¦масло¦oil
+asal¦мёд¦honey
+Xususiy chastota ω₀¦Собственная частота ω₀¦Natural frequency ω₀
+yukni bosing: tebranish qaytadan boshlanadi¦нажмите на груз: колебания начнутся заново¦tap the load: the oscillation restarts
+motor g‘ildiragini qo‘lingiz bilan aylantiring: ωₑ¦раскрутите колесо мотора рукой: ωₑ¦spin the motor wheel by hand: ωₑ
+Motor chastotasi ωₑ¦Частота мотора ωₑ¦Motor frequency ωₑ
+tebranmaydi: qovushqoqlik katta¦колебаний нет: вязкость велика¦no oscillation: too viscous
+REZONANS!¦РЕЗОНАНС!¦RESONANCE!
+g‘ildirakni qo‘lingiz bilan aylantiring: silkinish chastotasi ωₑ¦раскрутите колесо рукой: частота тряски ωₑ¦spin the wheel by hand: shaking frequency ωₑ
+Silkinish chastotasi ωₑ¦Частота тряски ωₑ¦Shaking frequency ωₑ
+Sifat faktori Q¦Добротность Q¦Quality factor Q
+rezonans: ω₀ = {} rad/s¦резонанс: ω₀ = {} rad/s¦resonance: ω₀ = {} rad/s
+sariq strelkani torting: to‘lqin uzunligi λ¦потяните жёлтую стрелку: длина волны λ¦drag the yellow arrow: wavelength λ
+Chastota f¦Частота f¦Frequency f
+ko‘ndalang to‘lqin¦поперечная волна¦transverse wave
+bo‘ylama to‘lqin¦продольная волна¦longitudinal wave
+sariq strelkani torting: amplituda A¦потяните жёлтую стрелку: амплитуда A¦drag the yellow arrow: amplitude A
+yashil strelkani torting: to‘lqin uzunligi λ¦потяните зелёную стрелку: длина волны λ¦drag the green arrow: wavelength λ
+Fazalar farqi φ¦Разность фаз φ¦Phase difference φ
+markazda: {}A¦в центре: {}A¦at the centre: {}A
+ko‘prikchani suring: tor uzunligi L¦двигайте порожек: длина струны L¦move the bridge: string length L
+Garmonika raqami n¦Номер гармоники n¦Harmonic number n
+buramani burang: garmonika raqami n (tor nechta bo‘lakka bo‘linadi)¦поверните ручку: номер гармоники n (на сколько частей делится струна)¦turn the knob: harmonic number n (how many parts the string splits into)
+tebratgichni bosing: tor tovush chiqaradi¦нажмите на вибратор: струна зазвучит¦tap the vibrator: the string sounds
+VAKUUM¦ВАКУУМ¦VACUUM
+sharni ko‘taring va qo‘yib yuboring: balandlik¦поднимите шар и отпустите: высота¦lift the ball and let go: height
+elektromagnitni bosing: ikkalasi birga tushadi¦нажмите на электромагнит: оба упадут вместе¦tap the electromagnet: both fall together
+maydonchani ko‘taring: otish balandligi¦поднимите площадку: высота броска¦raise the platform: launch height
+to‘pni bosing: yuqoriga otiladi¦нажмите на мяч: он полетит вверх¦tap the ball: it is thrown up
+g‘ildirakni qo‘lingiz bilan aylantiring: davr¦вращайте колесо рукой: период¦turn the wheel by hand: period
+yashil kabinani torting: radius¦потяните зелёную кабину: радиус¦drag the green cabin: radius
+mashinani bosing: yo‘lga tushadi¦нажмите на машину: она поедет¦tap the car: it sets off
+platformani aylantirib yuboring: burchak tezligi¦раскрутите платформу: угловая скорость¦spin the platform: angular velocity
+yashil strelkani torting: shar tezligi¦потяните зелёную стрелку: скорость шара¦drag the green arrow: ball speed
+sharni bosing: chetdagi odam tomon dumalaydi¦нажмите на шар: он покатится к человеку на краю¦tap the ball: it rolls towards the person on the edge
+platformadagi iz¦след на платформе¦trace on the platform
+Shar odamga yetib bormadi¦Шар не долетел до человека¦The ball missed the person
+Ushlab oldi!¦Поймал!¦Caught it!
+parashyut chetini torting: yuzasi¦потяните край парашюта: площадь¦drag the edge of the parachute: area
+chegara: {} m/s¦предел: {} m/s¦limit: {} m/s
+dastakni yuqoriga suring: lift tezlanishi¦двигайте рычаг вверх: ускорение лифта¦move the lever up: lift acceleration
+ko‘k toshni yuqoriga torting: m₁¦потяните синюю гирю вверх: m₁¦drag the blue weight up: m₁
+ikkinchi toshni yuqoriga torting: m₂¦потяните вторую гирю вверх: m₂¦drag the second weight up: m₂
+blokni bosing: yuklar qo‘yib yuboriladi¦нажмите на блок: грузы отпустятся¦tap the pulley: the loads are released
+to‘siqni yuqoriga torting: yo‘l qiyaligi¦потяните барьер вверх: наклон дороги¦drag the barrier up: road bank
+Shina bilan yo‘l ishqalanishi μ¦Трение шин о дорогу μ¦Tyre-road friction μ
+TASHQARIGA SIRPANADI¦СНОСИТ НАРУЖУ¦SLIDING OUTWARDS
+ICHKARIGA SIRPANADI¦СПОЛЗАЕТ ВНУТРЬ¦SLIDING INWARDS
+7,9 km/s: Yer yo‘ldoshi¦7,9 км/с: спутник Земли¦7.9 km/s: Earth satellite
+11,2 km/s: Yerdan ketish¦11,2 км/с: уход от Земли¦11.2 km/s: leaving Earth
+yoqilg‘i sathini suring: massalar nisbati m₀/m¦двигайте уровень топлива: отношение масс m₀/m¦move the fuel level: mass ratio m₀/m
+gaz strelkasini torting: gaz chiqish tezligi u¦потяните стрелку газа: скорость истечения u¦drag the gas arrow: exhaust speed u
+raketani bosing: dvigatel yonadi¦нажмите на ракету: двигатель включится¦tap the rocket: the engine fires
+yoqilg‘i: {} %¦топливо: {} %¦fuel: {} %
+chetdagi sharni chetga tortib, qo‘yib yuboring: burchak α¦отведите крайний шар и отпустите: угол α¦pull the end ball aside and let go: angle α
+{} ta shar¦шаров: {}¦balls: {}
+SINOV STVOLI¦ИСПЫТАТЕЛЬНЫЙ СТВОЛ¦TEST BARREL
+zatvorni orqaga torting va qo‘yib yuboring: o‘q tezligi¦отведите затвор назад и отпустите: скорость пули¦pull the bolt back and let go: bullet speed
+taxta bo‘lagini yuqoriga torting: massa M¦потяните брусок вверх: масса M¦drag the block up: mass M
+muz: sirpanadi¦лёд: скользит¦ice: slides
+qizil dastani ko‘taring va qo‘yib yuboring: qiyalik burchagi θ¦поднимите красную ручку и отпустите: угол наклона θ¦raise the red handle and let go: slope angle θ
+oltin yuklarni o‘qdan chetga suring: β (yuk chetda bo‘lsa, sekin dumalaydi)¦отодвиньте золотые грузы от оси: β (если груз на краю, катится медленно)¦move the gold weights off the axis: β (weights at the rim roll slowly)
+shar¦шар¦ball
+silindr¦цилиндр¦cylinder
+halqa¦обруч¦hoop
+ (shar)¦ (шар)¦ (ball)
+ (silindr)¦ (цилиндр)¦ (cylinder)
+ (halqa)¦ (обруч)¦ (hoop)
+dumalaydi¦катится¦rolls
+diskning chetini torting: radius R¦потяните край диска: радиус R¦drag the edge of the disk: radius R
+O‘q radiusi r¦Радиус оси r¦Axle radius r
+g‘ildirakni bosing: qo‘yib yuborish¦нажмите на колесо: отпустить¦tap the wheel: release it
+ip yozilyapti¦нить разматывается¦string unwinding
+ip o‘ralyapti¦нить наматывается¦string winding up
+sariq halqani yoki ikkinchi sharni pastga torting: mayatniklar uzunligi l¦потяните жёлтое кольцо или второй шар вниз: длина маятников l¦pull the yellow ring or the second ball down: pendulum length l
+juda yumshoq¦очень мягкая¦very soft
+yumshoq¦мягкая¦soft
+o‘rta¦средняя¦medium
+qattiq¦жёсткая¦stiff
+birinchi sharni bosing: tajriba qaytadan boshlanadi¦нажмите на первый шар: опыт начнётся заново¦tap the first ball: the experiment restarts
+yuqori sharni torting va qo‘yib yuboring: θ₁¦отведите верхний шар и отпустите: θ₁¦pull the upper ball and let go: θ₁
+pastki sharni torting va qo‘yib yuboring: θ₂¦отведите нижний шар и отпустите: θ₂¦pull the lower ball and let go: θ₂
+ikkala mayatnik birga harakatlanyapti¦оба маятника движутся вместе¦both pendulums move together
+xaos: orasi {} m bo‘ldi¦хаос: разошлись на {} m¦chaos: now {} m apart
+soya mayatnik: θ₁ + 0,1°¦маятник-тень: θ₁ + 0,1°¦shadow pendulum: θ₁ + 0.1°
+Gorizontal chastota a¦Горизонтальная частота a¦Horizontal frequency a
+Vertikal chastota b¦Вертикальная частота b¦Vertical frequency b
+aylana¦окружность¦circle
+to‘g‘ri chiziq¦прямая¦straight line
+ellips¦эллипс¦ellipse
+odamni qoyadan uzoqlashtiring va qo‘yib yuboring: u qichqiradi¦отодвиньте человека от скалы и отпустите: он крикнет¦move the person away from the cliff and let go: they shout
+termometr belgisini suring: havo temperaturasi¦двигайте метку термометра: температура воздуха¦move the thermometer mark: air temperature
+qoyani bosing: qichqirish¦нажмите на скалу: крик¦tap the cliff: shout
+sado alohida eshitildi!¦эхо слышно отдельно!¦the echo is heard separately!
+sado tovushga qo‘shilib ketdi¦эхо слилось со звуком¦the echo merged with the sound
+tovush ketyapti¦звук уходит¦sound going out
+sado qaytyapti¦эхо возвращается¦echo coming back
+HEEEY!¦ЭЭЭЙ!¦HEEEY!
+heeey...¦эээй...¦heeey...
+Sol¦Соль¦Sol
+Lya¦Ля¦La
+{} notasi: {} Hz¦нота {}: {} Hz¦note {}: {} Hz
+surgichni torting: 2-garmonika (2ν) ulushi¦потяните ползунок: доля 2-й гармоники (2ν)¦drag the slider: share of the 2nd harmonic (2ν)
+surgichni torting: 3-garmonika (3ν) ulushi¦потяните ползунок: доля 3-й гармоники (3ν)¦drag the slider: share of the 3rd harmonic (3ν)
+Asosiy chastota ν¦Основная частота ν¦Fundamental frequency ν
+yig‘indi¦сумма¦sum
+{} notasi¦нота {}¦note {}
+yashil strelkani torting: poyezd tezligi v¦потяните зелёную стрелку: скорость поезда v¦drag the green arrow: train speed v
+Signal chastotasi ν₀¦Частота сигнала ν₀¦Signal frequency ν₀
+poyezdni bosing: u signal berib o‘tib ketadi¦нажмите на поезд: он проедет с гудком¦tap the train: it passes with its horn on
+eshitiladi: {} Hz¦слышно: {} Hz¦heard: {} Hz
+yonidan o‘tyapti¦проезжает мимо¦passing by
+yaqinlashyapti: tovush baland¦приближается: звук выше¦approaching: higher pitch
+uzoqlashyapti: tovush past¦удаляется: звук ниже¦receding: lower pitch
+yashil strelkani torting: samolyot tezligi v¦потяните зелёную стрелку: скорость самолёта v¦drag the green arrow: aircraft speed v
+termometr belgisini suring: havo temperaturasi (tovush tezligi o‘zgaradi)¦двигайте метку термометра: температура воздуха (меняется скорость звука)¦move the thermometer mark: air temperature (the speed of sound changes)
+GUMBUR!¦ГРОХОТ!¦BOOM!
+tovush to‘sig‘i¦звуковой барьер¦sound barrier
+tovushdan sekin¦медленнее звука¦slower than sound
+Oydek¦как Луна¦like the Moon
+Merkuriydek¦как Меркурий¦like Mercury
+Marsdek¦как Марс¦like Mars
+Veneradek¦как Венера¦like Venus
+Yerdek¦как Земля¦like Earth
+Yer va Oy¦Земля и Луна¦Earth and Moon
+ikki Yer¦две Земли¦two Earths
+Mars va mitti oy¦Марс и мини-луна¦Mars and a tiny moon
+ikkinchi sayyorani suring: masofa r¦двигайте вторую планету: расстояние r¦move the second planet: distance r
+yashil tutqichni yuqoriga torting: birinchi massa¦потяните зелёную ручку вверх: первая масса¦drag the green handle up: first mass
+sariq tutqichni yuqoriga torting: ikkinchi massa¦потяните жёлтую ручку вверх: вторая масса¦drag the yellow handle up: second mass
+kosmonavtni suring: sayyoradan masofa r¦двигайте космонавта: расстояние от планеты r¦move the astronaut: distance from the planet r
+yashil tutqichni yuqoriga torting: sayyora massasi¦потяните зелёную ручку вверх: масса планеты¦drag the green handle up: planet mass
+{} sayyora¦планета: {}¦planet: {}
+U = 0: cheksiz uzoqda¦U = 0: бесконечно далеко¦U = 0: infinitely far away
+Jism massasi m¦Масса тела m¦Body mass m
+yo‘ldoshni voronka devori bo‘ylab suring: masofa r¦двигайте спутник по стенке воронки: расстояние r¦move the satellite along the funnel wall: distance r
+yo‘ldoshni suring: chetga — radius R, orbita bo‘ylab — vaqt¦двигайте спутник: наружу — радиус R, вдоль орбиты — время¦move the satellite: outwards for radius R, along the orbit for time
+yashil tutqichni torting: sayyora massasi¦потяните зелёную ручку: масса планеты¦drag the green handle: planet mass
+sayyorani bosing: yo‘ldosh uchadi yoki to‘xtaydi¦нажмите на планету: спутник полетит или остановится¦tap the planet: the satellite flies or stops
+Sayyora massasi M¦Масса планеты M¦Planet mass M
+sariq halqani torting: sayyora radiusi R¦потяните жёлтое кольцо: радиус планеты R¦drag the yellow ring: planet radius R
+raketani bosing: ikkinchi kosmik tezlik bilan uchadi¦нажмите на ракету: старт со второй космической скоростью¦tap the rocket: launch at escape velocity
+perigeliy¦перигелий¦perihelion
+afeliy¦афелий¦aphelion
+ikkinchi fokus F₂¦второй фокус F₂¦second focus F₂
+Merkuriy¦Меркурий¦Mercury
+Neptun¦Нептун¦Neptune
+{} orbitasi¦орбита: {}¦orbit: {}
+Enke kometasi¦комета Энке¦Encke's comet
+Galley kometasi¦комета Галлея¦Halley's comet
+sariq munchoqni suring: orbitaning kattaligi a¦двигайте жёлтую бусину: размер орбиты a¦move the yellow bead: orbit size a
+ikkinchi fokusni suring: ekssentriklik e¦двигайте второй фокус: эксцентриситет e¦move the second focus: eccentricity e
+sayyorani orbitasi bo‘ylab suring: tezligi va masofasi qanday o‘zgaradi¦ведите планету по орбите: как меняются скорость и расстояние¦move the planet along its orbit: see how speed and distance change
+Yer: 1 yil¦Земля: 1 год¦Earth: 1 year
+T, yil¦T, лет¦T, yr
+Mer¦Мер¦Mer
+Nep¦Неп¦Nep
+sayyorani suring: chetga — orbita kattaligi a, orbita bo‘ylab — vaqt¦двигайте планету: наружу — размер орбиты a, вдоль орбиты — время¦move the planet: outwards for orbit size a, along the orbit for time
+yashil tutqichni torting: yulduz massasi M¦потяните зелёную ручку: масса звезды M¦drag the green handle: star mass M
+yulduzni bosing: harakat to‘xtaydi yoki boshlanadi¦нажмите на звезду: движение остановится или начнётся¦tap the star: the motion stops or starts
+T = {} yil¦T = {} лет¦T = {} yr
+Orbita sirt ostida: bunday yo‘ldosh bo‘lmaydi¦Орбита под поверхностью: такого спутника не бывает¦The orbit is below the surface: no such satellite
+stansiya¦станция¦station
+yo‘ldoshni suring: chetga — aylanish davri T, orbita bo‘ylab — vaqt¦двигайте спутник: наружу — период вращения T, вдоль орбиты — время¦move the satellite: outwards for rotation period T, along the orbit for time
+sayyorani bosing: aylanish to‘xtaydi yoki boshlanadi¦нажмите на планету: вращение остановится или начнётся¦tap the planet: the rotation stops or starts
+Oyni suring: masofa r¦двигайте Луну: расстояние r¦move the Moon: distance r
+yashil tutqichni torting: sayyora radiusi Δr¦потяните зелёную ручку: радиус планеты Δr¦drag the green handle: planet radius Δr
+suv ko‘tarildi¦прилив¦high tide
+suv qaytdi¦отлив¦low tide
+Venera¦Венера¦Venus
+Saturn¦Сатурн¦Saturn
+Uran¦Уран¦Uranus
+Kuzatish muddati, yil¦Время наблюдения, лет¦Observation time, years
+Sayyora raqami¦Номер планеты¦Planet number
+{}ni bosing yoki orbitasi bo‘ylab suring¦{}: нажмите или двигайте по орбите¦{}: tap or move along the orbit
+teleskopda¦в телескоп¦through a telescope
+Oyni suring: orbita bo‘ylab — vaqt, chetga — masofa r¦двигайте Луну: вдоль орбиты — время, наружу — расстояние r¦move the Moon: along the orbit for time, outwards for distance r
+sariq dastakni ko‘taring: orbita og‘maligi β¦поднимите жёлтую ручку: наклон орбиты β¦raise the yellow handle: orbit tilt β
+Quyosh tutilishi: {}¦Солнечное затмение: {}¦Solar eclipse: {}
+Oy tutilishi: {}¦Лунное затмение: {}¦Lunar eclipse: {}
+yangi oy: soya Yerga tushmaydi¦новолуние: тень не попадает на Землю¦new moon: the shadow misses the Earth
+to‘lin oy: Oy soyadan chetda¦полнолуние: Луна вне тени¦full moon: the Moon is outside the shadow
+Quyosh diski¦Диск Солнца¦Disk of the Sun
+Oyning {} foizi yorug‘¦освещено {} % Луны¦{} % of the Moon is lit
+ko‘k munchoqni suring: boshlang‘ich orbita r₁¦двигайте синюю бусину: начальная орбита r₁¦move the blue bead: starting orbit r₁
+sariq munchoqni suring: manzil orbitasi r₂¦двигайте жёлтую бусину: целевая орбита r₂¦move the yellow bead: target orbit r₂
+raketani bosing: uchish boshlanadi¦нажмите на ракету: полёт начнётся¦tap the rocket: the flight begins
+{}ni bosing: manzil orbitasi shu bo‘ladi¦{}: нажмите, чтобы сделать целевой орбитой¦{}: tap to make it the target orbit
+{} kun¦{} сут¦{} days
+sariq tutqichni yuqoriga torting: uchinchi jism massasi¦потяните жёлтую ручку вверх: масса третьего тела¦drag the yellow handle up: mass of the third body
+jismlardan birini bosing: harakat boshlanadi yoki to‘xtaydi¦нажмите на любое тело: движение начнётся или остановится¦tap any body: the motion starts or stops
+{} uchib ketdi¦{}: тело улетело¦{} flew away
+olma¦яблоко¦apple
+tarvuz¦арбуз¦watermelon
+bola¦ребёнок¦child
+katta odam¦взрослый¦adult
+pianino¦пианино¦piano
+avtomobil¦автомобиль¦car
+ko‘k blokni relsda suring: arqonlar orasidagi burchak α¦двигайте синий блок по рельсу: угол между тросами α¦move the blue pulley along the rail: angle between the ropes α
+yon toshni pastga torting: kuch F₁¦потяните боковую гирю вниз: сила F₁¦pull the side weight down: force F₁
+yuk 0 N¦груз 0 Н¦load 0 N
+o‘ng chelakka suv quying (yuqoriga torting): F₂¦налейте воду в правое ведро (тяните вверх): F₂¦pour water into the right bucket (drag up): F₂
+o‘ng chelakka suv quying (yuqoriga torting): F₁¦налейте воду в правое ведро (тяните вверх): F₁¦pour water into the right bucket (drag up): F₁
+chap chelakka suv quying (yuqoriga torting): F₂¦налейте воду в левое ведро (тяните вверх): F₂¦pour water into the left bucket (drag up): F₂
+chap chelakka suv quying (yuqoriga torting): F₁¦налейте воду в левое ведро (тяните вверх): F₁¦pour water into the left bucket (drag up): F₁
+chapdagi yukni suring: yoniga — masofa d₁, yuqoriga — og‘irlik F₁¦двигайте левый груз: вбок — расстояние d₁, вверх — вес F₁¦move the left load: sideways for distance d₁, up for weight F₁
+o‘ngdagi yukni taxta bo‘ylab suring: masofa d₂¦двигайте правый груз по доске: расстояние d₂¦move the right load along the board: distance d₂
+I tur: lom¦I род: лом¦Class I: crowbar
+II tur: g‘altak arava¦II род: тачка¦Class II: wheelbarrow
+III tur: qarmoq¦III род: удочка¦Class III: fishing rod
+toshni lom bo‘ylab suring: yuk qo‘li¦двигайте камень вдоль лома: плечо груза¦move the stone along the bar: load arm
+odamni lom bo‘ylab suring: kuch qo‘li¦двигайте человека вдоль лома: плечо силы¦move the person along the bar: effort arm
+yuk {} N¦груз {} N¦load {} N
+yuk qo‘li {} m¦плечо груза {} m¦load arm {} m
+kuch qo‘li {} m¦плечо силы {} m¦effort arm {} m
+qizil strelkani torting: kuch va burchak θ¦потяните красную стрелку: сила и угол θ¦drag the red arrow: force and angle θ
+qizil dastani uzoqroqqa suring: dasta uzunligi r¦отодвиньте красную ручку: длина рукоятки r¦move the red grip out: handle length r
+yelka {} m¦плечо {} m¦arm {} m
+yelka 0¦плечо 0¦arm 0
+gayka bo‘shadi: M ≥ 60 N·m¦гайка сорвалась: M ≥ 60 Н·м¦the nut is loose: M ≥ 60 N·m
+gayka qimirlamaydi: M < 60 N·m¦гайка не двигается: M < 60 Н·м¦the nut will not move: M < 60 N·m
+ko‘k toshni yuqoriga torting: massa m₂¦потяните синий камень вверх: масса m₂¦drag the blue stone up: mass m₂
+ko‘k toshni yuqoriga torting: massa m₁¦потяните синий камень вверх: масса m₁¦drag the blue stone up: mass m₁
+qizil toshni yuqoriga torting: massa m₂¦потяните красный камень вверх: масса m₂¦drag the red stone up: mass m₂
+qizil toshni yuqoriga torting: massa m₁¦потяните красный камень вверх: масса m₁¦drag the red stone up: mass m₁
+sariq dastakni ko‘taring: platforma qiyalanadi¦поднимите жёлтую ручку: платформа наклонится¦raise the yellow handle: the platform tilts
+og‘irlik markazini suring: balandligi h¦двигайте центр тяжести: высота h¦move the centre of gravity: height h
+avtobusning yon devorini suring: tayanch yarim kengligi d¦двигайте боковую стенку автобуса: половина ширины опоры d¦move the side of the bus: half the base width d
+SINOV¦ИСПЫТАНИЕ¦TEST
+BARQAROR¦УСТОЙЧИВО¦STABLE
+AG‘DARILDI¦ОПРОКИНУЛОСЬ¦TIPPED OVER
+kritik burchak {}°¦критический угол {}°¦critical angle {}°
+Tarmoqlar soni n¦Число ветвей троса n¦Number of rope strands n
+qizil halqani torting: yuk ko‘tariladi¦потяните красное кольцо: груз поднимется¦pull the red ring: the load rises
+yashikni yuqoriga torting: massa m¦потяните ящик вверх: масса m¦drag the crate up: mass m
+{} ta tarmoq¦ветвей: {}¦strands: {}
+arqon {} m¦трос {} m¦rope {} m
+sariq uchini ko‘taring: qiyalik burchagi θ¦поднимите жёлтый конец: угол наклона θ¦raise the yellow end: slope angle θ
+muz bo‘lagini yuqoriga torting: massa m¦потяните кусок льда вверх: масса m¦drag the block of ice up: mass m
+qor uyumini bosing: muz qo‘yib yuboriladi¦нажмите на снег: лёд отпустится¦tap the snow pile: the ice is released
+yengil avtomobil¦легковой автомобиль¦car
+yuk mashinasi¦грузовик¦truck
+yuk vagoni¦грузовой вагон¦freight wagon
+Vint qadami p¦Шаг винта p¦Screw pitch p
+qizil dastakni aylantiring: yuk ko‘tariladi; uzoqqa torting: dasta uzunligi r¦вращайте красную ручку: груз поднимется; тяните дальше: длина ручки r¦turn the red handle: the load rises; pull it out: handle length r
+ko‘taradi: {} N ({})¦поднимет: {} N ({})¦can lift: {} N ({})
+ko‘tarildi {} mm¦поднято на {} mm¦raised by {} mm
+benzin¦бензин¦petrol
+spirt¦спирт¦alcohol
+dengiz suvi¦морская вода¦sea water
+O‘lik dengiz suvi¦вода Мёртвого моря¦Dead Sea water
+glitserin¦глицерин¦glycerine
+sulfat kislota¦серная кислота¦sulphuric acid
+brom¦бром¦bromine
+suyuqlik¦жидкость¦liquid
+aerogel¦аэрогель¦aerogel
+plastik¦пластик¦plastic
+kubning burchagini torting: hajm V¦потяните угол куба: объём V¦drag the corner of the cube: volume V
+suv kubini kattalashtiring: ikkala pallaga bir xil massa m qo‘yiladi¦увеличьте куб воды: на обе чаши кладётся одинаковая масса m¦enlarge the water cube: both pans get the same mass m
+suv: {} l¦вода: {} l¦water: {} L
+suzadi¦плавает¦floats
+cho‘kadi¦тонет¦sinks
+suvda muallaq¦висит в воде¦hovers in water
+atm¦атм¦atm
+g‘avvosni pastga torting: chuqurlik h¦потяните водолаза вниз: глубина h¦pull the diver down: depth h
+shar hajmi {}%¦объём шарика {}%¦balloon volume {}%
+qizil tutqichni bosing: porshen tushadi, katta porshen ko‘tariladi¦нажмите на красную ручку: поршень опустится, большой поршень поднимется¦press the red handle: the piston goes down, the large piston rises
+qizil strelkani torting: bosish kuchi F₁¦потяните красную стрелку: сила нажатия F₁¦drag the red arrow: pressing force F₁
+katta porshenni kengaytiring: yuzalar nisbati A₂/A₁¦расширьте большой поршень: отношение площадей A₂/A₁¦widen the large piston: area ratio A₂/A₁
+ko‘taradi: {}¦поднимет: {}¦can lift: {}
+o‘ng ustun sathini suring: ikkinchi suyuqlik zichligi ρ₂¦двигайте уровень правого столба: плотность второй жидкости ρ₂¦move the level of the right column: density of the second liquid ρ₂
+chap suyuqlikni torting: zichligi ρ₁¦потяните левую жидкость: плотность ρ₁¦drag the left liquid: density ρ₁
+chegara sathi¦уровень границы¦interface level
+jismning burchagini torting: hajm V¦потяните угол тела: объём V¦drag the corner of the body: volume V
+siqib chiqdi: {} l¦вытеснено: {} l¦displaced: {} L
+{}, arqon ushlab turibdi¦{}, держит трос¦{}, held by the rope
+kubni bosing yoki ko‘taring: jism zichligi¦нажмите или поднимите куб: плотность тела¦press or lift the cube: body density
+o‘rdakni bosing¦нажмите на утку¦tap the duck
+cho‘kdi¦утонуло¦sunk
+{}% botgan¦погружено {}%¦{}% submerged
+kengayuvchi¦расширяющийся¦widening
+ingichka naychali¦с узким горлом¦narrow-necked
+suv sathini torting: balandlik h¦потяните уровень воды: высота h¦drag the water level: height h
+idish tubini kengaytiring: yuza S¦расширьте дно сосуда: площадь S¦widen the base of the vessel: area S
+tubda P = {} kPa¦на дне P = {} kPa¦at the bottom P = {} kPa
+jo‘mrakni burang: oqim tezligi¦поверните кран: скорость потока¦turn the tap: flow speed
+tor joyni qising yoki kengaytiring: A₁/A₂¦сузьте или расширьте горло: A₁/A₂¦narrow or widen the throat: A₁/A₂
+kavitatsiya¦кавитация¦cavitation
+jo‘mrakni burang: teshik yuzasi A¦поверните кран: площадь отверстия A¦turn the tap: hole area A
+o‘rdakchani ko‘taring: suv sathi h¦поднимите уточку: уровень воды h¦lift the duck: water level h
+shampun¦шампунь¦shampoo
+sharni yon tomonga torting: radius r; pastga suring: harakat; bosing: qo‘yib yuborish¦потяните шар вбок: радиус r; ведите вниз: движение; нажмите: отпустить¦drag the ball sideways: radius r; down: motion; tap: release
+jo‘mrakni burang: oqim tezligi v¦поверните кран: скорость потока v¦turn the tap: flow speed v
+quvur devorini torting: diametr D¦потяните стенку трубы: диаметр D¦drag the pipe wall: diameter D
+pufakni yoring¦лопните пузырёк¦pop the bubble
+sovunli suv¦мыльная вода¦soapy water
+simni pastga torting: parda cho‘ziladi¦потяните проволоку вниз: плёнка растянется¦pull the wire down: the film stretches
+yon simni suring: uzunlik l¦двигайте боковую проволоку: длина l¦move the side wire: length l
+suv, mumli naycha¦вода, трубка с воском¦water, waxed tube
+Chegara burchagi θ¦Краевой угол θ¦Contact angle θ
+Zichlik ρ¦Плотность ρ¦Density ρ
+naycha devorini torting: radius r¦потяните стенку трубки: радиус r¦drag the tube wall: radius r
+tosh moyi¦керосин¦kerosene
+qizil tugma: ikkala shar birga qo‘yib yuboriladi¦красная кнопка: оба шара отпускаются вместе¦red button: both balls are released together
+kichik sharni yon tomonga torting: radius r¦потяните малый шар вбок: радиус r¦drag the small ball sideways: radius r
+katta sharni yon tomonga torting: radius 2r¦потяните большой шар вбок: радиус 2r¦drag the large ball sideways: radius 2r
+katta shar 4 marta tez keldi¦большой шар пришёл в 4 раза быстрее¦the large ball arrived 4 times faster
+katta shar yutdi!¦большой шар победил!¦the large ball won!
+OQIM UZILDI¦СРЫВ ПОТОКА¦FLOW SEPARATED
+qizil sharchani torting: hujum burchagi α¦потяните красный шарик: угол атаки α¦drag the red ball: angle of attack α
+yashil strelkani torting: uchish tezligi v¦потяните зелёную стрелку: скорость полёта v¦drag the green arrow: flight speed v
+qanot uchini torting: qanot yuzasi S¦потяните конец крыла: площадь крыла S¦drag the wing tip: wing area S
+past bosim¦низкое давление¦low pressure
+yuqori bosim¦высокое давление¦high pressure
+termometr ustunini suring: temperatura¦двигайте столбик термометра: температура¦move the thermometer column: temperature
+jo‘mrakni burang: temperatura¦поверните кран: температура¦turn the tap: temperature
+gaz jo‘mragini burang: temperatura T¦поверните газовый кран: температура T¦turn the gas tap: temperature T
+nasosni bosing: idishga ko‘proq gaz kiradi¦нажмите на насос: в сосуд войдёт больше газа¦press the pump: more gas enters the vessel
+porshenni bosing yoki torting: hajm V¦нажимайте или тяните поршень: объём V¦push or pull the piston: volume V
+nasosni bosing: molekulalar ko‘payadi (konsentratsiya n)¦нажмите на насос: молекул станет больше (концентрация n)¦press the pump: more molecules (concentration n)
+Izotermik¦Изотермический¦Isothermal
+Izoxorik¦Изохорный¦Isochoric
+Izobarik¦Изобарный¦Isobaric
+birinchi porshenni suring: hajm V¦двигайте первый поршень: объём V¦move the first piston: volume V
+gaz jo‘mragini burang: berilgan issiqlik Q¦поверните газовый кран: переданная теплота Q¦turn the gas tap: heat supplied Q
+boshlang‘ich hajm¦начальный объём¦initial volume
+porshenni torting yoki bosing: hajm o‘zgarishi ΔV¦тяните или нажимайте поршень: изменение объёма ΔV¦pull or push the piston: change in volume ΔV
+qiziydi¦нагревается¦warming up
+soviydi¦остывает¦cooling down
+T o‘zgarmaydi¦T не меняется¦T stays the same
+Qizdirish chizig‘i¦Кривая нагревания¦Heating curve
+muz yoki suvni yuqoriga torting: massa m¦потяните лёд или воду вверх: масса m¦drag the ice or water up: mass m
+yonga torting: erigan yoki bug‘langan ulush¦потяните вбок: доля, что расплавилась или испарилась¦drag sideways: fraction melted or evaporated
+MUZ (qattiq)¦ЛЁД (твёрдый)¦ICE (solid)
+ERIYAPTI¦ПЛАВИТСЯ¦MELTING
+SUV (suyuq)¦ВОДА (жидкая)¦WATER (liquid)
+QAYNAYAPTI¦КИПИТ¦BOILING
+BUG‘ (gaz)¦ПАР (газ)¦STEAM (gas)
+termometr ustunini suring: plita temperaturasi T¦двигайте столбик термометра: температура плиты T¦move the thermometer column: plate temperature T
+Plita temperaturasi¦Температура плиты¦Plate temperature
+plitaning burchagini torting: yuza S¦потяните угол плиты: площадь S¦drag the corner of the plate: area S
+qizil strelkani torting: isitgich bergan issiqlik Q₁¦потяните красную стрелку: теплота от нагревателя Q₁¦drag the red arrow: heat from the hot reservoir Q₁
+ko‘k strelkani torting: sovutgichga ketgan issiqlik Q₂¦потяните синюю стрелку: теплота холодильнику Q₂¦drag the blue arrow: heat to the cold reservoir Q₂
+FIK = {}%¦КПД = {}%¦Efficiency = {}%
+ish bajarilmaydi¦работа не совершается¦no work is done
+tashqi ish kerak: poyezd yurmaydi¦нужна внешняя работа: поезд не поедет¦external work needed: the train will not move
+isitgich¦нагреватель¦heater
+izolyator¦изолятор¦insulator
+sovutgich¦холодильник¦cooler
+Karno sikli¦Цикл Карно¦Carnot cycle
+qizil termometr: isitgich temperaturasi T₁¦красный термометр: температура нагревателя T₁¦red thermometer: heater temperature T₁
+ko‘k termometr: sovutgich temperaturasi T₂¦синий термометр: температура холодильника T₂¦blue thermometer: cooler temperature T₂
+Izotermik kengayish¦Изотермическое расширение¦Isothermal expansion
+Adiabatik kengayish¦Адиабатное расширение¦Adiabatic expansion
+Izotermik siqilish¦Изотермическое сжатие¦Isothermal compression
+Adiabatik siqilish¦Адиабатное сжатие¦Adiabatic compression
+T₁ > T₂ bo‘lishi kerak¦нужно T₁ > T₂¦T₁ > T₂ is required
+sovuq idish termometrini suring: temperatura T¦двигайте термометр холодного сосуда: температура T¦move the cold vessel's thermometer: temperature T
+strelkani torting: o‘tgan issiqlik Q¦потяните стрелку: переданная теплота Q¦drag the arrow: heat transferred Q
+namlik φ, %¦влажность φ, %¦humidity φ, %
+gigrometr strelkasini buring: nisbiy namlik φ¦поверните стрелку гигрометра: относительная влажность φ¦turn the hygrometer needle: relative humidity φ
+stakan “terladi”¦стакан «запотел»¦the glass has misted up
+stakan quruq¦стакан сухой¦the glass is dry
+shudring nuqtasi yo‘q¦точки росы нет¦no dew point
+shudring nuqtasi {} °C¦точка росы {} °C¦dew point {} °C
+bug‘ bosimi {} Pa¦давление пара {} Pa¦vapour pressure {} Pa
+Temperatura T¦Температура T¦Temperature T
+zarrachani yon tomonga torting: radius r; bosing: kuzatuv boshlanadi¦потяните частицу вбок: радиус r; нажмите: начать наблюдение¦drag the particle sideways: radius r; tap: start watching
+chap¦слева¦left
+aseton¦ацетон¦acetone
+suv bug‘i¦водяной пар¦water vapour
+vodorod¦водород¦hydrogen
+to‘siqni yuqoriga torting: gazlar aralasha boshlaydi¦потяните перегородку вверх: газы начнут смешиваться¦pull the partition up: the gases start mixing
+o‘ng devorni suring: idish uzunligi L¦двигайте правую стенку: длина сосуда L¦move the right wall: vessel length L
+o‘ng yarmiga o‘tdi: {}%¦перешло направо: {}%¦in the right half: {}%
+to‘siqni ko‘taring¦поднимите перегородку¦lift the partition
+cho‘qqini o‘ngga suring: temperatura T oshadi¦сдвиньте пик вправо: температура T растёт¦move the peak right: temperature T rises
+1000 m/s dan tez: {}%¦быстрее 1000 м/с: {}%¦faster than 1000 m/s: {}%
+Adiabata va izoterma¦Адиабата и изотерма¦Adiabat and isotherm
+argon¦аргон¦argon
+qizil tutqichni bosing: havo tez siqiladi yoki kengayadi¦нажмите на красную ручку: воздух быстро сожмётся или расширится¦press the red handle: the air is compressed or expands fast
+yashil halqani suring: oxirgi hajm V₂¦двигайте зелёное кольцо: конечный объём V₂¦move the green ring: final volume V₂
+paxta yondi! T > 505 K¦вата загорелась! T > 505 К¦the cotton caught fire! T > 505 K
+siqilish: Q = 0, gaz qiziydi¦сжатие: Q = 0, газ нагревается¦compression: Q = 0, the gas heats up
+kengayish: Q = 0, gaz soviydi¦расширение: Q = 0, газ охлаждается¦expansion: Q = 0, the gas cools
+hajm o‘zgarmaydi¦объём не меняется¦the volume does not change
+kritik nuqta¦критическая точка¦critical point
+real gaz¦реальный газ¦real gas
+ideal gaz¦идеальный газ¦ideal gas
+oltin sharni sirt bo‘ylab suring: hajm V va temperatura T¦двигайте золотой шарик по поверхности: объём V и температура T¦move the gold ball over the surface: volume V and temperature T
+termometr ustunini suring: temperatura o‘zgarishi ΔT¦двигайте столбик термометра: изменение температуры ΔT¦move the thermometer column: temperature change ΔT
+invar¦инвар¦invar
+sariq uchni suring: relsning boshlang‘ich uzunligi l₀¦двигайте жёлтый конец: начальная длина рельса l₀¦move the yellow end: initial rail length l₀
+tirqish yopildi¦зазор закрылся¦the gap has closed
+tirqish {} mm¦зазор {} mm¦gap {} mm
+ikki uchi qisilgan rels: σ = {} MPa, egildi!¦рельс зажат с двух концов: σ = {} MPa, согнулся!¦rail clamped at both ends: σ = {} MPa, it buckled!
+ikki uchi qisilgan rels: σ = {} MPa¦рельс зажат с двух концов: σ = {} MPa¦rail clamped at both ends: σ = {} MPa
+ikki uchi qisilgan rels, egildi!¦рельс зажат с двух концов, согнулся!¦rail clamped at both ends, it buckled!
+ikki uchi qisilgan rels¦рельс зажат с двух концов¦rail clamped at both ends
+Zaryad q₁¦Заряд q₁¦Charge q₁
+Zaryad q₂¦Заряд q₂¦Charge q₂
+o‘ng sharni suring: masofa r¦двигайте правый шар: расстояние r¦move the right ball: distance r
+Zaryad q¦Заряд q¦Charge q
+manfiy zaryadni suring: masofa d¦двигайте отрицательный заряд: расстояние d¦move the negative charge: distance d
+markazda E = {} kV/m¦в центре E = {} kV/m¦at the centre E = {} kV/m
+Kuchlanish manbai U¦Источник напряжения U¦Voltage source U
+o‘ng plastinani suring: masofa d¦двигайте правую пластину: расстояние d¦move the right plate: distance d
+1 nC zaryadga ish: {} nJ¦работа для заряда 1 нКл: {} nJ¦work on a 1 nC charge: {} nJ
+Kuchlanish U¦Напряжение U¦Voltage U
+plastinalarni yuqoriga cho‘zing: sig‘im C¦растяните пластины вверх: ёмкость C¦stretch the plates up: capacitance C
+qizil tugmani bosing: chaqnoq kondensator energiyasini yorug‘likka aylantiradi¦нажмите красную кнопку: вспышка превратит энергию конденсатора в свет¦press the red button: the flash turns the capacitor's energy into light
+elektronlar oqimi¦поток электронов¦electron flow
+O‘tgan zaryad q¦Прошедший заряд q¦Charge passed q
+sekundomer milini aylantiring: vaqt t¦вращайте стрелку секундомера: время t¦turn the stopwatch hand: time t
+reostat surgichini suring: qarshilik R¦двигайте ползунок реостата: сопротивление R¦move the rheostat slider: resistance R
+hisoblagich¦счётчик¦meter
+Tok kuchi I¦Сила тока I¦Current I
+ketma-ket: R = R₁ + R₂¦последовательно: R = R₁ + R₂¦series: R = R₁ + R₂
+parallel: 1/R = 1/R₁ + 1/R₂¦параллельно: 1/R = 1/R₁ + 1/R₂¦parallel: 1/R = 1/R₁ + 1/R₂
+{} qarshiligi: surgichni suring¦сопротивление {}: двигайте ползунок¦resistance {}: move the slider
+ketma-ket: R = {} Ω¦последовательно: R = {} Ω¦series: R = {} Ω
+parallel: R = {} Ω¦параллельно: R = {} Ω¦parallel: R = {} Ω
+kompasni suring: simgacha masofa r¦двигайте компас: расстояние до провода r¦move the compass: distance to the wire r
+magnitni buring: sim va maydon orasidagi burchak α¦поверните магнит: угол между проводом и полем α¦turn the magnet: angle between wire and field α
+Tezlik v¦Скорость v¦Speed v
+G‘altak maydoni B¦Поле катушки B¦Coil field B
+elektronni aylana bo‘ylab suring¦двигайте электрон по окружности¦move the electron along the circle
+Magnit induksiyasi B¦Магнитная индукция B¦Magnetic field B
+sterjenni qo‘lingiz bilan suring: tok qo‘l tezligiga bog‘liq¦двигайте стержень рукой: ток зависит от скорости руки¦move the rod by hand: the current depends on your speed
+tezlik strelkasini cho‘zib, qo‘yib yuboring: v¦растяните стрелку скорости и отпустите: v¦stretch the speed arrow and let go: v
+shar neytral: umumiy zaryadi 0¦шар нейтрален: общий заряд 0¦the ball is neutral: total charge 0
+Tayoqcha zaryadi Q¦Заряд палочки Q¦Rod charge Q
+jun mato¦шерсть¦wool
+tayoqchani jun mato bilan ishqalang: zaryad ortadi¦потрите палочку шерстью: заряд растёт¦rub the rod with wool: the charge grows
+tayoqchani suring: shargacha masofa d¦двигайте палочку: расстояние до шара d¦move the rod: distance to the ball d
+− yaqin tomon¦− ближняя сторона¦− near side
++ yaqin tomon¦+ ближняя сторона¦+ near side
++ uzoq tomon¦+ дальняя сторона¦+ far side
+− uzoq tomon¦− дальняя сторона¦− far side
+Batareya ε₁¦Батарея ε₁¦Battery ε₁
+Batareya ε₂¦Батарея ε₂¦Battery ε₂
+yuklama qarshiligi R₃: surgichni suring¦сопротивление нагрузки R₃: двигайте ползунок¦load resistance R₃: move the slider
+batareya zaryadlanmoqda¦батарея заряжается¦the battery is charging
+kalitni bosing: zaryadlash, keyin lampa orqali bo‘shatish¦нажмите на ключ: зарядка, затем разрядка через лампу¦tap the switch: charge, then discharge through the lamp
+qarshilik R: surgichni suring¦сопротивление R: двигайте ползунок¦resistance R: move the slider
+kondensatorni kattalashtiring: sig‘im C¦увеличьте конденсатор: ёмкость C¦enlarge the capacitor: capacitance C
+grafik nuqtasini suring: vaqt¦двигайте точку графика: время¦move the point on the graph: time
+kalit ochiq¦ключ разомкнут¦the switch is open
+zaryadlanmoqda¦заряжается¦charging
+lampa orqali razryad¦разрядка через лампу¦discharging through the lamp
+vektor uchini torting: Um, aylantiring: vaqt¦потяните конец вектора: Um, вращайте: время¦drag the tip of the vector: Um; rotate it: time
+Chastota ν¦Частота ν¦Frequency ν
+rozetka¦розетка¦mains socket
+qo‘ng‘iroq¦звонок¦bell
+radio murvatini burang: chastota ν¦поверните ручку радио: частота ν¦turn the radio knob: frequency ν
+kondensator plastinalarini burang: sig‘im C¦поверните пластины конденсатора: ёмкость C¦turn the capacitor plates: capacitance C
+Rezonans egri chizig‘i¦Резонансная кривая¦Resonance curve
+REZONANS! ν = ν₀¦РЕЗОНАНС! ν = ν₀¦RESONANCE! ν = ν₀
+g‘altak¦катушка¦coil
+Tarmoq U₁¦Сеть U₁¦Mains U₁
+ikkilamchi N₂ o‘ramlarini ko‘paytiring yoki kamaytiring¦добавьте или уберите витки вторичной обмотки N₂¦add or remove secondary turns N₂
+birlamchi N₁ o‘ramlarini ko‘paytiring yoki kamaytiring¦добавьте или уберите витки первичной обмотки N₁¦add or remove primary turns N₁
+kuchaytiruvchi: U₂ = {} V¦повышающий: U₂ = {} V¦step-up: U₂ = {} V
+pasaytiruvchi: U₂ = {} V¦понижающий: U₂ = {} V¦step-down: U₂ = {} V
+dastani aylantiring: chastota ν¦вращайте ручку: частота ν¦turn the crank: frequency ν
+generator¦генератор¦generator
+dvigatel¦двигатель¦motor
+Magnit induksiya B¦Магнитная индукция B¦Magnetic field B
+ε = {} V (amplituda)¦ε = {} V (амплитуда)¦ε = {} V (amplitude)
+to‘lqin cho‘qqisini suring: to‘lqin uzunligi (chastota)¦двигайте гребень волны: длина волны (частота)¦move the wave crest: wavelength (frequency)
+maydon strelkasini cho‘zing: E₀¦растяните стрелку поля: E₀¦stretch the field arrow: E₀
+radio 1 MHz¦радио 1 МГц¦radio 1 MHz
+mobil 1800¦мобильный 1800¦mobile 1800
+o‘rta to‘lqinli radio¦средневолновое радио¦medium-wave radio
+qisqa to‘lqinli radio¦коротковолновое радио¦short-wave radio
+metrli to‘lqinlar¦метровые волны¦metre waves
+FM radio¦FM-радио¦FM radio
+metrli va detsimetrli to‘lqin¦метровые и дециметровые волны¦metre and decimetre waves
+raqamli TV¦цифровое ТВ¦digital TV
+mobil aloqa¦мобильная связь¦mobile phones
+mikroto‘lqinli pech va Wi‑Fi¦микроволновка и Wi‑Fi¦microwave oven and Wi‑Fi
+santimetrli to‘lqinlar¦сантиметровые волны¦centimetre waves
+Diod tavsifi¦Характеристика диода¦Diode characteristic
+Baza toki I_B¦Ток базы I_Б¦Base current I_B
+Kuchaytirish β¦Усиление β¦Gain β
+to‘siq yupqalashdi: tok o‘tadi¦барьер сузился: ток идёт¦the barrier is thin: current flows
+to‘siq kengaydi: tok yo‘q¦барьер расширился: тока нет¦the barrier is wide: no current
+to‘siq: tok deyarli yo‘q¦барьер: тока почти нет¦barrier: almost no current
+Cu²⁺ ionlari¦ионы Cu²⁺¦Cu²⁺ ions
+soat milini burang: elektroliz vaqti t¦поверните стрелку часов: время электролиза t¦turn the clock hand: electrolysis time t
+kalitni bosing: tok ulanadi¦нажмите на ключ: ток включится¦tap the switch: the current turns on
+milni aylantiring: vaqt¦вращайте стрелку: время¦turn the hand: time
+qurilmani burang: nurlar yo‘nalishi¦поверните установку: направление лучей¦turn the device: direction of the rays
+chaqnoqni suring: vaqt; bosing: poyga boshlanadi¦двигайте вспышку: время; нажмите: гонка начнётся¦move the flash: time; tap: the race starts
+vakuum¦вакуум¦vacuum
+shisha¦стекло¦glass
+olmos¦алмаз¦diamond
+vakuum: c = 300 ming km/s¦вакуум: c = 300 тыс. км/с¦vacuum: c = 300 thousand km/s
+n = {}: v = c/n = {} ming km/s¦n = {}: v = c/n = {} тыс. км/с¦n = {}: v = c/n = {} thousand km/s
+orqada: {} m¦отстаёт на {} m¦behind by {} m
+lazerni yoy bo‘ylab suring: tushish burchagi¦двигайте лазер по дуге: угол падения¦move the laser along the arc: angle of incidence
+v = c/n = {} ming km/s¦v = c/n = {} тыс. км/с¦v = c/n = {} thousand km/s
+suv ostidagi lazerni yoy bo‘ylab suring: tushish burchagi¦двигайте подводный лазер по дуге: угол падения¦move the underwater laser along the arc: angle of incidence
+ lazerni yoy bo‘ylab suring: tushish burchagi¦ двигайте лазер по дуге: угол падения¦ move the laser along the arc: angle of incidence
+og‘ir moy¦тяжёлое масло¦heavy oil
+qaytadi: {}%¦отражается: {}%¦reflected: {}%
+TO‘LIQ ICHKI QAYTISH¦ПОЛНОЕ ВНУТРЕННЕЕ ОТРАЖЕНИЕ¦TOTAL INTERNAL REFLECTION
+yoritgichni yoy bo‘ylab suring: nur burchagi α¦двигайте осветитель по дуге: угол лучей α¦move the light along the arc: ray angle α
+flint shisha¦флинт¦flint glass
+og‘ir flint¦тяжёлый флинт¦dense flint
+siljish: {} cm¦смещение: {} cm¦shift: {} cm
+nurlar bir nuqtada: qog‘oz tutayapti¦лучи в одной точке: бумага дымится¦the rays meet at one point: the paper is smoking
+shamni suring: jism masofasi d¦двигайте свечу: расстояние до предмета d¦move the candle: object distance d
+linzani yuqoriga cho‘zing: qavariqroq bo‘ladi (F kamayadi)¦растяните линзу вверх: она станет выпуклее (F меньше)¦stretch the lens up: it gets more convex (F decreases)
+tasvir cheksizlikda¦изображение на бесконечности¦image at infinity
+f = {} cm (stoldan uzoqda)¦f = {} cm (далеко от стола)¦f = {} cm (far from the table)
+nurlar parallel ketadi¦лучи идут параллельно¦the rays run parallel
+haqiqiy, teskari, kattalashgan ({}×)¦действительное, перевёрнутое, увеличенное ({}×)¦real, inverted, magnified ({}×)
+haqiqiy, teskari, kichiklashgan ({}×)¦действительное, перевёрнутое, уменьшенное ({}×)¦real, inverted, reduced ({}×)
+haqiqiy, teskari, o‘ziga teng ({}×)¦действительное, перевёрнутое, в натуральную величину ({}×)¦real, inverted, same size ({}×)
+mavhum, to‘g‘ri, kattalashgan ({}×)¦мнимое, прямое, увеличенное ({}×)¦virtual, upright, magnified ({}×)
+mavhum, to‘g‘ri, kichiklashgan ({}×)¦мнимое, прямое, уменьшенное ({}×)¦virtual, upright, reduced ({}×)
+mavhum, to‘g‘ri, o‘ziga teng ({}×)¦мнимое, прямое, в натуральную величину ({}×)¦virtual, upright, same size ({}×)
+shamni suring: buyum masofasi d¦двигайте свечу: расстояние до предмета d¦move the candle: object distance d
+egrilik markazi C ni suring: radius R¦двигайте центр кривизны C: радиус R¦move the centre of curvature C: radius R
+ko‘zguni bosing: botiq yoki qavariq tomoniga aylantiring¦нажмите на зеркало: вогнутое или выпуклое¦tap the mirror: concave or convex
+f = {} cm (uzoqda)¦f = {} cm (далеко)¦f = {} cm (far away)
+qavariq ko‘zgu: nurlar parallel¦выпуклое зеркало: лучи параллельны¦convex mirror: rays are parallel
+qavariq ko‘zgu: haqiqiy, teskari, {}×¦выпуклое зеркало: действительное, перевёрнутое, {}×¦convex mirror: real, inverted, {}×
+qavariq ko‘zgu: mavhum, to‘g‘ri, {}×¦выпуклое зеркало: мнимое, прямое, {}×¦convex mirror: virtual, upright, {}×
+botiq ko‘zgu: nurlar parallel¦вогнутое зеркало: лучи параллельны¦concave mirror: rays are parallel
+botiq ko‘zgu: haqiqiy, teskari, {}×¦вогнутое зеркало: действительное, перевёрнутое, {}×¦concave mirror: real, inverted, {}×
+botiq ko‘zgu: mavhum, to‘g‘ri, {}×¦вогнутое зеркало: мнимое, прямое, {}×¦concave mirror: virtual, upright, {}×
+lampani yoy bo‘ylab suring: tushish burchagi¦двигайте лампу по дуге: угол падения¦move the lamp along the arc: angle of incidence
+suvli¦водяная¦water-filled
+kron shisha¦крон¦crown glass
+qizil: og‘ish {}°¦красный: отклонение {}°¦red: deviation {}°
+binafsha: og‘ish {}°¦фиолетовый: отклонение {}°¦violet: deviation {}°
+to‘liq ichki qaytish: burchakni oshiring¦полное внутреннее отражение: увеличьте угол¦total internal reflection: increase the angle
+binafsha¦фиолетовый¦violet
+yashil¦зелёный¦green
+sariq¦жёлтый¦yellow
+qizil¦красный¦red
+murvatni torting: tirqishlar orasidagi masofa d¦потяните винт: расстояние между щелями d¦drag the screw: slit separation d
+Panjara: 1 mm da chiziq¦Решётка: штрихов на 1 мм¦Grating: lines per 1 mm
+panjarani zichlang yoki siyraklang: N¦сгустите или разредите решётку: N¦make the grating denser or sparser: N
+1-tartib yo‘q¦1-го порядка нет¦no 1st order
+N = {} chiziq/mm¦N = {} штр./мм¦N = {} lines/mm
+belgini kamalak bo‘ylab suring: to‘lqin uzunligi λ¦двигайте метку по радуге: длина волны λ¦move the mark along the rainbow: wavelength λ
+ikkinchi polyarizatorni burang: burchak φ¦поверните второй поляризатор: угол φ¦turn the second polariser: angle φ
+Yorug‘lik I₀¦Свет I₀¦Light I₀
+qorong‘i: polyarizatorlar kesishgan¦темно: поляризаторы скрещены¦dark: the polarisers are crossed
+mikroskopda: maydon 16 mm¦в микроскоп: поле 16 мм¦under the microscope: field 16 mm
+simob 436¦ртуть 436¦mercury 436
+simob 546¦ртуть 546¦mercury 546
+natriy 589¦натрий 589¦sodium 589
+lazer 633¦лазер 633¦laser 633
+linzani yassilang yoki qavariqlang: egrilik radiusi R¦сделайте линзу площе или выпуклее: радиус кривизны R¦make the lens flatter or rounder: radius of curvature R
+r₁ = {} mm (birinchi qorong‘i halqa)¦r₁ = {} mm (первое тёмное кольцо)¦r₁ = {} mm (first dark ring)
+uzoqdagi buyumdan nurlar¦лучи от далёкого предмета¦rays from a distant object
+bemor shunday ko‘radi¦так видит пациент¦what the patient sees
+ko‘z olmasini cho‘zing yoki siqing: yaqindan yoki uzoqdan ko‘rish¦вытяните или сожмите глаз: близорукость или дальнозоркость¦stretch or squeeze the eyeball: short or long sight
+Linza, dptr¦Линза, дптр¦Lens, D
+linza: +{} dptr (yig‘uvchi)¦линза: +{} дптр (собирающая)¦lens: +{} D (converging)
+linza: +{} dptr (sochuvchi)¦линза: +{} дптр (рассеивающая)¦lens: +{} D (diverging)
+linza: −{} dptr (yig‘uvchi)¦линза: −{} дптр (собирающая)¦lens: −{} D (converging)
+linza: −{} dptr (sochuvchi)¦линза: −{} дптр (рассеивающая)¦lens: −{} D (diverging)
+ko‘zoynaksiz¦без очков¦no glasses
+fokus to‘r pardada¦фокус на сетчатке¦focus on the retina
+fokus to‘r pardadan oldinda: {} mm¦фокус перед сетчаткой: {} mm¦focus in front of the retina: {} mm
+fokus to‘r parda ortida: {} mm¦фокус за сетчаткой: {} mm¦focus behind the retina: {} mm
+sog‘lom ko‘z¦здоровый глаз¦healthy eye
+yaqindan ko‘radigan ko‘z¦близорукий глаз¦short-sighted eye
+uzoqdan ko‘radigan ko‘z¦дальнозоркий глаз¦long-sighted eye
+aniq ko‘rinyapti!¦видно чётко!¦clear view!
+teleskopda: Oy¦в телескоп: Луна¦through the telescope: the Moon
+mikroskopda: piyoz po‘sti¦в микроскоп: кожица лука¦under the microscope: onion skin
+Fob¦Fоб¦Fobj
+trubani uzaytiring: teleskop obyektivi fokusi¦удлините трубу: фокус объектива телескопа¦extend the tube: telescope objective focal length
+Fok¦Fок¦Feye
+okulyarlar¦окуляры¦eyepieces
+mikroskop obyektivlari¦объективы микроскопа¦microscope objectives
+truba: {} cm¦труба: {} cm¦tube: {} cm
+ultrabinafsha¦ультрафиолет¦ultraviolet
+infraqizil¦инфракрасный¦infrared
+fotonlar sanagichi¦счётчик фотонов¦photon counter
+Fotonlar oqimi N¦Поток фотонов N¦Photon flux N
+quvvat P = N·E = {} mW¦мощность P = N·E = {} mW¦power P = N·E = {} mW
+har bir foton impulsi p = {} kg·m/s¦импульс каждого фотона p = {} kg·m/s¦momentum of each photon p = {} kg·m/s
+seziy¦цезий¦caesium
+kaliy¦калий¦potassium
+rux¦цинк¦zinc
+platina¦платина¦platinum
+tok bor¦ток есть¦current flows
+foton: hν = {} eV¦фотон: hν = {} eV¦photon: hν = {} eV
+{}: chiqish ishi A = {} eV¦{}: работа выхода A = {} eV¦{}: work function A = {} eV
+elektron: Eₖ = {} eV¦электрон: Eₖ = {} eV¦electron: Eₖ = {} eV
+fotoeffekt yo‘q: hν < A¦фотоэффекта нет: hν < A¦no photoelectric effect: hν < A
+qizil chegara {} nm¦красная граница {} nm¦threshold {} nm
+Energiya sathlari¦Уровни энергии¦Energy levels
+elektronni boshqa orbitaga olib o‘ting: n¦перенесите электрон на другую орбиту: n¦move the electron to another orbit: n
+yutildi: {} eV, λ = {} nm¦поглощено: {} eV, λ = {} nm¦absorbed: {} eV, λ = {} nm
+chiqdi: {} eV, λ = {} nm¦испущено: {} eV, λ = {} nm¦emitted: {} eV, λ = {} nm
+orbitada {} ta de-Broyl to‘lqini, r = {} Å¦на орбите {} волн де Бройля, r = {} Å¦{} de Broglie waves on the orbit, r = {} Å
+sariq sharni suring: yuqori sath n¦двигайте жёлтый шарик: верхний уровень n¦move the yellow ball: upper level n
+yashil sharni suring: quyi sath m¦двигайте зелёный шарик: нижний уровень m¦move the green ball: lower level m
+n > m bo‘lishi kerak¦нужно n > m¦n > m is required
+Layman seriyasi (ultrabinafsha)¦Серия Лаймана (ультрафиолет)¦Lyman series (ultraviolet)
+Balmer seriyasi (ko‘rinadigan)¦Серия Бальмера (видимая)¦Balmer series (visible)
+Pashen seriyasi (infraqizil)¦Серия Пашена (инфракрасная)¦Paschen series (infrared)
+Brekett seriyasi (infraqizil)¦Серия Брэкета (инфракрасная)¦Brackett series (infrared)
+Pfund seriyasi (infraqizil)¦Серия Пфунда (инфракрасная)¦Pfund series (infrared)
+kristall¦кристалл¦crystal
+tezlik strelkasini cho‘zing: v¦растяните стрелку скорости: v¦stretch the speed arrow: v
+elektron¦электрон¦electron
+myuon¦мюон¦muon
+proton¦протон¦proton
+to‘lqin juda qisqa: halqalar qo‘shilib ketadi¦волна слишком короткая: кольца сливаются¦the wave is too short: the rings merge
+difraksiya halqalari¦дифракционные кольца¦diffraction rings
+Barqarorlik yo‘lagi¦Полоса стабильности¦Valley of stability
++ proton¦+ протон¦+ proton
++ neytron¦+ нейтрон¦+ neutron
+− nuklon¦− нуклон¦− nucleon
+savatdan proton qo‘shing: Z + 1¦добавьте протон из корзины: Z + 1¦add a proton from the basket: Z + 1
+savatdan neytron qo‘shing: N + 1¦добавьте нейтрон из корзины: N + 1¦add a neutron from the basket: N + 1
+bitta nuklonni olib tashlang¦уберите один нуклон¦remove one nucleon
+E ≈ {} MeV ({} har nuklonga)¦E ≈ {} MeV ({} на нуклон)¦E ≈ {} MeV ({} per nucleon)
+barqaror sohada¦в области стабильности¦in the stable region
+neytron ko‘p: β⁻ yemiriladi¦много нейтронов: распад β⁻¦too many neutrons: β⁻ decay
+proton ko‘p: β⁺ yemiriladi¦много протонов: распад β⁺¦too many protons: β⁺ decay
+alohida nuklonlar¦отдельные нуклоны¦separate nucleons
+yadro (yengilroq!)¦ядро (легче!)¦nucleus (lighter!)
+E/A, MeV¦E/A, МэВ¦E/A, MeV
+nuklonlar sonini tanlang: A¦выберите число нуклонов: A¦choose the number of nucleons: A
+massa defektini tanlang: Δm¦выберите дефект масс: Δm¦choose the mass defect: Δm
+nuklonni torting: yadroni ajrating yoki yig‘ing¦потяните нуклон: разберите или соберите ядро¦drag a nucleon: take the nucleus apart or build it
+bir nuklonga {} MeV¦на нуклон {} MeV¦per nucleon {} MeV
+imp/s¦имп/с¦counts/s
+Geyger sanagichi¦Счётчик Гейгера¦Geiger counter
+t, sut¦t, сут¦t, d
+Namuna, N·10¹⁸¦Образец, N·10¹⁸¦Sample, N·10¹⁸
+yod‑131¦йод‑131¦iodine‑131
+radon‑222¦радон‑222¦radon‑222
+lantan‑140¦лантан‑140¦lanthanum‑140
+natriy‑24¦натрий‑24¦sodium‑24
+qo‘rg‘oshin qopqoqni oching: kuzatish boshlanadi¦откройте свинцовую крышку: наблюдение начнётся¦open the lead lid: the observation starts
+T½ = {} sutka¦T½ = {} сут¦T½ = {} d
+qoldi: {}·10¹⁸ yadro ({}%)¦осталось: {}·10¹⁸ ядер ({}%)¦left: {}·10¹⁸ nuclei ({}%)
+tuproq¦почва¦soil
+qum¦песок¦sand
+gil¦глина¦clay
+shag‘al¦гравий¦gravel
+qadimgi qatlam¦древний слой¦ancient layer
+tangalar¦монеты¦coins
+mamont tishi¦бивень мамонта¦mammoth tusk
+odam suyagi¦человеческая кость¦human bone
+{} ≈ {} yil¦{} ≈ {} лет¦{} ≈ {} yr
+Uglerod-14 qoldig‘i¦Остаток углерода-14¦Carbon-14 left
+arqonli platformani pastga tushiring: qancha chuqur bo‘lsa, shuncha qadimgi¦опустите платформу на тросе: чем глубже, тем древнее¦lower the platform on the rope: the deeper, the older
+radiy‑226¦радий‑226¦radium‑226
+uglerod‑14¦углерод‑14¦carbon‑14
+argon‑39¦аргон‑39¦argon‑39
+namunani tekshiring: atomlar yemirilishi¦проверьте образец: распад атомов¦test the sample: decay of atoms
+{} yil oldin¦{} лет назад¦{} years ago
+hozir namunada {}% qoldi¦сейчас в образце осталось {}%¦{}% left in the sample now
+t vaqtda qoladi: {}%¦за время t останется: {}%¦left after time t: {}%
+bo‘linishlar soni¦число делений¦number of fissions
+bor sterjenlarini ko‘taring yoki tushiring: ko‘payish koeffitsiyenti k¦поднимите или опустите борные стержни: коэффициент размножения k¦raise or lower the boron rods: multiplication factor k
+Boshlang‘ich yadrolar¦Начальные ядра¦Initial nuclei
+neytronni suring: avlodlar; bosing: boshlash¦двигайте нейтрон: поколения; нажмите: старт¦move the neutron: generations; tap: start
+k = {}: reaksiya o‘sadi¦k = {}: реакция нарастает¦k = {}: the reaction grows
+k = {}: reaksiya so‘nadi¦k = {}: реакция затухает¦k = {}: the reaction dies out
+k = {}: barqaror¦k = {}: стабильно¦k = {}: steady
+ajralgan energiya {} GJ¦выделено энергии {} GJ¦energy released {} GJ
+Nurlanish spektri¦Спектр излучения¦Emission spectrum
+spektr cho‘qqisini suring: temperatura T¦двигайте пик спектра: температура T¦move the spectrum peak: temperature T
+halqani torting: nurlanuvchi yuza S¦потяните кольцо: излучающая площадь S¦drag the ring: radiating area S
+Pech, T¦Печь, T¦Oven, T
+cho‘g‘¦уголь¦embers
+sham¦свеча¦candle
+lampochka¦лампочка¦light bulb
+Quyosh¦Солнце¦Sun
+Sirius¦Сириус¦Sirius
+radiometr¦радиометр¦radiometer
+λ_max = {} nm (ultrabinafsha)¦λ_max = {} nm (ультрафиолет)¦λ_max = {} nm (ultraviolet)
+λ_max = {} nm (infraqizil)¦λ_max = {} nm (инфракрасный)¦λ_max = {} nm (infrared)
+λ_max = {} nm (ko‘rinadigan)¦λ_max = {} nm (видимый)¦λ_max = {} nm (visible)
+quvvat {} W, ko‘rinadigani {}%¦мощность {} W, видимого {}%¦power {} W, {}% visible
+rentgen manbai¦рентгеновская трубка¦X-ray source
+grafit¦графит¦graphite
+detektor¦детектор¦detector
+Detektor spektri¦Спектр детектора¦Detector spectrum
+detektorni aylantiring: sochilish burchagi θ¦поверните детектор: угол рассеяния θ¦turn the detector: scattering angle θ
+Foton λ, pm¦λ фотона, пм¦Photon λ, pm
+elektron: {} keV¦электрон: {} keV¦electron: {} keV
+elektron qo‘zg‘almadi¦электрон не сдвинулся¦the electron did not move
+|ψ|²: topilish ehtimoli¦|ψ|²: вероятность обнаружения¦|ψ|²: probability of finding it
+qaytdi¦отразился¦reflected
+o‘tdi¦прошёл¦passed
+devorni balandroq yoki pastroq qiling: U¦сделайте стену выше или ниже: U¦make the wall higher or lower: U
+devorni qalin yoki yupqa qiling: a¦сделайте стену толще или тоньше: a¦make the wall thicker or thinner: a
+po‘kakni ko‘taring: elektron energiyasi E¦поднимите поплавок: энергия электрона E¦raise the float: electron energy E
+o‘tish ehtimoli T = {} %¦вероятность прохождения T = {} %¦transmission probability T = {} %
+Qayerda? (koordinata)¦Где? (координата)¦Where? (position)
+Qanday tez? (impuls)¦Как быстро? (импульс)¦How fast? (momentum)
+porshenlarni siqib, qo‘yib yuboring: Δx kichraysa, Δp ortadi¦сожмите поршни и отпустите: Δx меньше — Δp больше¦squeeze the pistons and let go: smaller Δx, larger Δp
+porshenlarni qo‘yib yuboring: zarra yoyiladi¦отпустите поршни: частица расплывётся¦release the pistons: the particle spreads out
+α manba¦источник α¦α source
+to‘pni ko‘taring: nishonga olish masofasi b¦поднимите пушку: прицельный параметр b¦raise the gun: impact parameter b
+alfa-zarrani trayektoriya bo‘ylab suring¦двигайте альфа-частицу по траектории¦move the alpha particle along its path
+Energiya E¦Энергия E¦Energy E
+eng yaqin masofa {} fm¦ближайшее расстояние {} fm¦closest distance {} fm
+qisman shaffof ko‘zgu¦полупрозрачное зеркало¦partly transparent mirror
+ko‘zgu 100%¦зеркало 100%¦100% mirror
+Damlash, W¦Накачка, Вт¦Pump, W
+lazer yondi: {} W¦лазер зажёгся: {} W¦the laser is on: {} W
+hali nur yo‘q: damlash chegaradan past¦луча пока нет: накачка ниже порога¦no beam yet: the pump is below threshold
+damlashni oshiring¦увеличьте накачку¦increase the pump
+damlash / chegara = {}¦накачка / порог = {}¦pump / threshold = {}
+damlash / chegara = {} (1 dan katta bo‘lishi kerak)¦накачка / порог = {} (должно быть больше 1)¦pump / threshold = {} (must be above 1)
+infraqizil: ko‘zga ko‘rinmaydi, foton {} eV¦инфракрасный: глазом не виден, фотон {} eV¦infrared: invisible to the eye, photon {} eV
+foton {} eV¦фотон {} eV¦photon {} eV
+Kuchlanish, kV¦Напряжение, кВ¦Voltage, kV
+spektr chegarasini suring: kuchlanish U¦двигайте границу спектра: напряжение U¦move the edge of the spectrum: voltage U
+juda oq: nur o‘tolmadi¦слишком бледно: лучи не прошли¦too pale: the rays did not pass
+kontrast past¦низкий контраст¦low contrast
+tasvir aniq¦снимок чёткий¦clear image
+eng qisqa λ = {} pm¦кратчайшая λ = {} pm¦shortest λ = {} pm
+elektron v = {}c¦электрон v = {}c¦electron v = {}c
+Kα chizig‘i yo‘q: U yetarli emas¦линии Kα нет: U недостаточно¦no Kα line: U is too low
+Boyitish e, %¦Обогащение e, %¦Enrichment e, %
+quvvat¦мощность¦power
+Quvvat N(t)¦Мощность N(t)¦Power N(t)
+sterjenlarni tushiring yoki ko‘taring: neytronlarni yutadi¦опустите или поднимите стержни: они поглощают нейтроны¦lower or raise the rods: they absorb neutrons
+operatorni bosing: reaktor ishga tushadi¦нажмите на оператора: реактор запустится¦tap the operator: the reactor starts
+sterjenlar {} %¦стержни {} %¦rods {} %
+AVARIYA XAVFI: sterjenlarni tushiring!¦ОПАСНОСТЬ АВАРИИ: опустите стержни!¦DANGER: lower the rods!
+quvvat oshmoqda, 2 baravar {} s da¦мощность растёт, вдвое за {} s¦power rising, doubles in {} s
+quvvat oshmoqda¦мощность растёт¦power rising
+reaksiya so‘nmoqda¦реакция затухает¦the reaction is dying out
+barqaror ish: quvvat o‘zgarmaydi¦стабильная работа: мощность не меняется¦steady operation: constant power
+shahar: elektr yetishmayapti¦город: электричества не хватает¦city: not enough electricity
+shahar: kuchlanish juda yuqori!¦город: слишком высокое напряжение!¦city: voltage too high!
+shahar: elektr yetarli¦город: электричества хватает¦city: enough electricity
+me’yor¦норма¦normal
+Qizdirish T, mln K¦Нагрев T, млн К¦Heating T, MK
+Zichlik n, 10²⁰¦Плотность n, 10²⁰¦Density n, 10²⁰
+Ushlab turish τ, s¦Удержание τ, с¦Confinement τ, s
+magnit g‘altagini ko‘taring: plazma uzoqroq ushlanadi, τ¦поднимите магнитную катушку: плазма удержится дольше, τ¦raise the magnet coil: the plasma is held longer, τ
+Louson sharti¦критерий Лоусона¦Lawson criterion
+plazma o‘zini o‘zi yondiradi: {}×¦плазма горит сама: {}×¦the plasma sustains itself: {}×
+hali yonmaydi: shartning {} %¦пока не горит: {} % критерия¦not burning yet: {} % of the criterion
+sintez quvvati {} MW/m³¦мощность синтеза {} MW/m³¦fusion power {} MW/m³
+nishon¦мишень¦target
+duant chetini torting: radius R¦потяните край дуанта: радиус R¦drag the edge of the dee: radius R
+protonni spiral bo‘ylab suring¦двигайте протон по спирали¦move the proton along the spiral
+Magnit maydon B, T¦Магнитное поле B, Тл¦Magnetic field B, T
+Kuchlanish U, kV¦Напряжение U, кВ¦Voltage U, kV
+aslida {} marta aylanadi¦на деле {} оборотов¦really {} turns
+Yerdagi soat¦часы на Земле¦clock on Earth
+kemadagi soat¦часы на корабле¦clock on the ship
+Kemadagi vaqt t₀¦Время на корабле t₀¦Ship time t₀
+tezlik strelkasini cho‘zing: v/c¦растяните стрелку скорости: v/c¦stretch the speed arrow: v/c
+raketachani yulduz tomon suring: sayohat vaqti¦двигайте ракету к звезде: время полёта¦move the rocket towards the star: travel time
+kemani bosing: sayohat boshlanadi¦нажмите на корабль: полёт начнётся¦tap the ship: the journey starts
+{} yil¦{} лет¦{} yr
+γ = {}: Yerda {} yil o‘tadi¦γ = {}: на Земле пройдёт {} лет¦γ = {}: {} years pass on Earth
+yulduzgacha {} yorug‘lik yili¦до звезды {} св. лет¦{} light years to the star
+tinch turgan raketaning burnini torting: xususiy uzunlik l₀¦потяните нос покоящейся ракеты: собственная длина l₀¦drag the nose of the rocket at rest: proper length l₀
+uchayotgan raketani chizg‘ich bo‘ylab suring¦двигайте летящую ракету вдоль линейки¦move the flying rocket along the ruler
+dokda turgan raketa¦ракета в доке¦rocket in the dock
+uchayotganda l = {} m¦в полёте l = {} m¦in flight l = {} m
+γ = {}: {} marta qisqaradi¦γ = {}: короче в {} раз¦γ = {}: {} times shorter
+γ = {}: qisqarish yo‘q¦γ = {}: сокращения нет¦γ = {}: no contraction
+tilla kubning burchagini torting: massa m¦потяните угол золотого куба: масса m¦drag the corner of the gold cube: mass m
+nuqtani egri chiziq bo‘ylab suring: tezlik v/c¦двигайте точку по кривой: скорость v/c¦move the point along the curve: speed v/c
+zarrani tezlatish: v/c¦разгоните частицу: v/c¦accelerate the particle: v/c
+qisqich¦скрепка¦paper clip
+tennis to‘pi¦теннисный мяч¦tennis ball
+tanga¦монета¦coin
+qalam¦карандаш¦pencil
+kinetik energiya {} J¦кинетическая энергия {} J¦kinetic energy {} J
+jism tinch turibdi: Eₖ = 0¦тело покоится: Eₖ = 0¦the body is at rest: Eₖ = 0
+trotil hisobida {} kt¦в тротиле {} кт¦in TNT {} kt
+shu energiya {} xonadonga 1 yillik elektr¦этой энергии хватит {} домам на год¦enough to power {} homes for a year
+olisdagi soat¦далёкие часы¦distant clock
+gorizont¦горизонт¦horizon
+zondni qora tuynukka yaqinlashtiring: r/r_s¦приблизьте зонд к чёрной дыре: r/r_s¦move the probe towards the black hole: r/r_s
+soat milini buring: vaqt¦поверните стрелку часов: время¦turn the clock hand: time
+Oqqush X‑1¦Лебедь X‑1¦Cygnus X‑1
+gorizont r_s = {} km¦горизонт r_s = {} km¦horizon r_s = {} km
+vaqt deyarli to‘xtadi: {} marta sekin¦время почти остановилось: в {} раз медленнее¦time has almost stopped: {} times slower
+zond soati {} marta sekin yuradi¦часы зонда идут в {} раз медленнее¦the probe clock runs {} times slower
+Biz (Somon yo‘li)¦Мы (Млечный Путь)¦Us (Milky Way)
+Habbl doimiysi H₀¦Постоянная Хаббла H₀¦Hubble constant H₀
+hozir¦сейчас¦now
+5 mlrd yil¦5 млрд лет¦5 Gyr
+vaqt surgichini torting: kelajakka 5 milliard yil¦потяните ползунок времени: 5 миллиардов лет в будущее¦drag the time slider: 5 billion years into the future
+galaktikani uzoqroqqa suring: masofa d¦отодвиньте галактику: расстояние d¦move the galaxy away: distance d
+koinot {} marta kattalashdi¦Вселенная выросла в {} раз¦the universe has grown {} times
+hamma galaktikalar bizdan uzoqlashadi¦все галактики удаляются от нас¦all galaxies are moving away from us
+laboratoriyadagi spektr¦спектр в лаборатории¦spectrum in the lab
+galaktika spektri: z = {}¦спектр галактики: z = {}¦galaxy spectrum: z = {}
+Yo‘lga chiqish¦Поехали¦Drive
+Aylantirish¦Вращать¦Spin
+Otish¦Выстрелить¦Launch
+Uchirish¦Запустить¦Fly
+Haydash¦Ехать¦Drive
+Qo‘yib yuborish¦Отпустить¦Release
+Boshlash¦Начать¦Start
+Dumalatish¦Катить¦Roll
+Turtish¦Толкнуть¦Push
+Tortish¦Тянуть¦Pull
+Itarishish¦Оттолкнуться¦Push off
+Tormozlash¦Тормозить¦Brake
+Liftni yurgizish¦Пустить лифт¦Run the lift
+Sakrash¦Прыгнуть¦Jump
+Ko‘tarish¦Поднять¦Lift
+Tashlash¦Бросить¦Drop
+Zarba¦Удар¦Kick
+Zarba berish¦Ударить¦Strike
+Aylanish¦Вращаться¦Spin
+Tebratish¦Раскачать¦Shake
+To‘lqin yuborish¦Пустить волну¦Send a wave
+Torni chertish¦Дёрнуть струну¦Pluck
+Chizish¦Рисовать¦Draw
+Baqirish¦Крикнуть¦Shout
+Chalish¦Играть¦Play
+Kuzatish¦Наблюдать¦Watch
+Sirpantirish¦Пустить¦Slide
+Burash¦Крутить¦Turn
+Bosish¦Нажать¦Press
+Cho‘zish¦Растянуть¦Stretch
+To‘siqni olish¦Убрать перегородку¦Remove the wall
+Siqish¦Сжать¦Compress
+Tokni ulash¦Включить ток¦Switch on
+Harakatlantirish¦Двигать¦Move
+Zaryadlash¦Зарядить¦Charge
+Nur yuborish¦Пустить луч¦Send light
+Birlashtirish¦Соединить¦Fuse
+Qopqoqni ochish¦Открыть крышку¦Open the lid
+Tekshirish¦Проверить¦Test
+Neytron yuborish¦Пустить нейтрон¦Send a neutron
+Ishga tushirish¦Запустить¦Start up
+Tezlatish¦Разогнать¦Accelerate
+Yo‘lni ichkariga qiyalating¦Наклоните дорогу внутрь¦Bank the road inwards
+Halqani tanlang¦Выберите обруч¦Choose the hoop
+Uchinchi jismni 10–20 % yengillashtirib ko‘ring¦Попробуйте облегчить третье тело на 10–20 %¦Try making the third body 10–20 % lighter
+Massani atigi 1–3 % oshiring¦Увеличьте массу всего на 1–3 %¦Increase the mass by only 1–3 %
+Simobni sinab ko‘ring¦Попробуйте ртуть¦Try mercury
+Simobning sirt tarangligi juda katta¦У ртути очень большое поверхностное натяжение¦Mercury has a very high surface tension
+Gazni siqing¦Сожмите газ¦Compress the gas
+Issiqlik yuqori temperaturada o‘tsin¦Передавайте тепло при высокой температуре¦Transfer the heat at a high temperature
+Siyrak va issiq gaz ideal gazga yaqin¦Разреженный горячий газ близок к идеальному¦A thin, hot gas is close to ideal
+Kengayish koeffitsiyenti kichik qotishmani tanlang¦Выберите сплав с малым коэффициентом расширения¦Choose an alloy with a small expansion coefficient
+Tayoqchani manfiy zaryadlang¦Зарядите палочку отрицательно¦Charge the rod negatively
+daqiqa¦мин¦min
+Yo‘l¦Путь¦Distance
+Oy¦Луна¦Moon
+Yer {}¦Земля {}¦Earth {}
+Yupiter {}¦Юпитер {}¦Jupiter {}
+Mars {}¦Марс {}¦Mars {}
+Oy {}¦Луна {}¦Moon {}
+{}-qavat¦{}-й этаж¦Floor {}
+og‘ir {}¦тяжёлый {}¦heavy {}
+yengil {}¦лёгкий {}¦light {}
+tugunlar: {},  do‘ngliklar: {}¦узлов: {},  пучностей: {}¦nodes: {},  antinodes: {}
+to‘g‘ri¦прямая¦straight
+o‘ng¦правая¦right
+binafsha {}¦фиолетовый {}¦violet {}
+ko‘k {}¦синий {}¦blue {}
+yashil {}¦зелёный {}¦green {}
+sariq {}¦жёлтый {}¦yellow {}
+qizil {}¦красный {}¦red {}
+ko‘za¦кувшин¦jug
+{} mln K¦{} млн К¦{} million K
+Muz¦Лёд¦Ice
+Yup¦Юп¦Jup
+Qum¦Песок¦Sand
+Qor¦Снег¦Snow
+flint¦флинт¦flint
+tanθ_kr = d/h¦tgθ_кр = d/h¦tanθ_cr = d/h
+mln K¦млн К¦million K
+01 F 123 AA¦01 F 123 AA¦01 F 123 AA
+Do¦До¦Do
+Re¦Ре¦Re
+Mi¦Ми¦Mi
+Fa¦Фа¦Fa
+Si¦Си¦Ti
+port¦порт¦port
+a.b.¦а.е.¦AU
+a.m.b.¦а.е.м.¦u

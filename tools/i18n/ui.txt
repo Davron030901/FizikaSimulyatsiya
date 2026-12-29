@@ -1,0 +1,197 @@
+PhysicsLab — {} interaktiv tajriba¦PhysicsLab — {} интерактивных опытов¦PhysicsLab — {} interactive experiments
+{} bo‘lim, {} mavzu: o‘zbekcha 3D interaktiv fizika laboratoriyasi. Modellar, grafiklar va boshqariladigan tajribalar.¦{} разделов, {} тем: интерактивная 3D-лаборатория физики. Модели, графики и управляемые опыты.¦{} sections, {} topics: an interactive 3D physics laboratory. Models, graphs and hands-on experiments.
+Asosiy mazmunga o‘tish¦Перейти к содержанию¦Skip to the main content
+FIZIKANI KO‘RIB TUSHUNING¦ФИЗИКА, КОТОРУЮ ВИДНО¦SEE PHYSICS, UNDERSTAND IT
+Barcha tajribalar¦Все опыты¦All experiments
+FIZIKA BO‘LIMLARI¦РАЗДЕЛЫ ФИЗИКИ¦PHYSICS SECTIONS
+Fizika bo‘limlari¦Разделы физики¦Physics sections
+Savoldan kashfiyotga.¦От вопроса к открытию.¦From question to discovery.
+Taxmin qiling. Parametrni o‘zgartiring. Natijani solishtiring.¦Предположите. Измените параметр. Сравните результат.¦Make a guess. Change a parameter. Compare the result.
+● Internetsiz ham ishlaydi¦● Работает и без интернета¦● Works offline too
+Laboratoriya¦Лаборатория¦Laboratory
+Oldingi va keyingi mavzu¦Предыдущая и следующая тема¦Previous and next topic
+Oldingi mavzu: {}¦Предыдущая тема: {}¦Previous topic: {}
+Keyingi mavzu: {}¦Следующая тема: {}¦Next topic: {}
+Keyingi mavzu →¦Следующая тема →¦Next topic →
+TASAVVUR QILING. TAJRIBA QILING. TUSHUNING.¦ПРЕДСТАВЬТЕ. ПОПРОБУЙТЕ. ПОЙМИТЕ.¦IMAGINE. EXPERIMENT. UNDERSTAND.
+Butun bir fizika olami.¦Целый мир физики.¦A whole world of physics.
+Har bir mavzu — alohida tajriba.¦Каждая тема — отдельный опыт.¦Every topic is an experiment.
+Mexanikadan atom yadrosigacha: jismlarni qo‘lingiz bilan ushlang, otib yuboring, burang va natijani o‘lchang. Topshiriqlarni bajarib, yulduz yig‘ing.¦От механики до атомного ядра: берите тела рукой, запускайте, вращайте и измеряйте результат. Выполняйте задания и собирайте звёзды.¦From mechanics to the atomic nucleus: grab objects by hand, launch them, turn them and measure the result. Complete missions and collect stars.
+bo‘lim¦разделов¦sections
+mavzu¦тем¦topics
+ta 3D tajriba¦3D-опытов¦3D experiments
+Mavzu, formula yoki hodisani qidiring…¦Найдите тему, формулу или явление…¦Search a topic, formula or phenomenon…
+Mavzu qidirish¦Поиск темы¦Search topics
+Bo‘lim¦Раздел¦Section
+Barcha bo‘limlar¦Все разделы¦All sections
+Ro‘yxat turi¦Вид списка¦List type
+Barcha mavzular¦Все темы¦All topics
+Saqlanganlar¦Сохранённые¦Saved
+O‘rganilganlar¦Изученные¦Learned
+Kashfiyotni boshlang¦Начните открывать¦Start exploring
+Qidiruv natijalari¦Результаты поиска¦Search results
+Bu qidiruvda mavzu topilmadi. Qidiruv yoki filtrni o‘zgartiring.¦По этому запросу тем не найдено. Измените запрос или фильтр.¦No topics found. Change the search or the filter.
+Hech narsa topilmadi. Boshqa so‘z bilan qidirib ko‘ring.¦Ничего не найдено. Попробуйте другое слово.¦Nothing found. Try another word.
+Barcha natijalar: {}¦Все результаты: {}¦All results: {}
+Topildi: {}¦Найдено: {}¦Found: {}
+Qidiruvni yopish¦Закрыть поиск¦Close search
+Tilni tanlash¦Выбор языка¦Choose a language
+Saqlash¦Сохранить¦Save
+Saqlangan¦Сохранено¦Saved
+O‘rgandim¦Изучил(а)¦Learned
+O‘rganildi¦Изучено¦Done
+O‘rganilgan¦Изучено¦Learned
+{} ta yulduz¦Звёзд: {}¦Stars: {}
+{} / {} yulduz¦{} / {} звёзд¦{} / {} stars
+· keyingi darajaga {} ta¦· до следующего уровня: {}¦· {} to the next level
+Bugungi tajriba¦Опыт дня¦Experiment of the day
+{} ta tajriba¦Опытов: {}¦Experiments: {}
+Kuzatuvchi¦Наблюдатель¦Observer
+Shogird¦Ученик¦Apprentice
+Laborant¦Лаборант¦Lab assistant
+Tajribachi¦Экспериментатор¦Experimenter
+Tadqiqotchi¦Исследователь¦Researcher
+Olim¦Учёный¦Scientist
+Professor¦Профессор¦Professor
+Akademik¦Академик¦Academician
+Fizik tajribaning 3D tasviri. Strelka tugmalari bilan aylantiring, Shift va strelkalar bilan suring, + va − bilan yaqinlashtiring, bo‘sh joy tugmasi bilan boshlang yoki to‘xtating.¦3D-изображение физического опыта. Вращайте стрелками, сдвигайте с Shift и стрелками, приближайте клавишами + и −, запускайте и останавливайте пробелом.¦3D view of the physics experiment. Rotate with the arrow keys, pan with Shift and the arrows, zoom with + and −, start or stop with the space bar.
+3D tasvir uchun WebGL kerak. Brauzerni yangilang yoki apparat tezlatishni yoqing. Hisoblash va grafiklar quyida ishlayveradi.¦Для 3D нужен WebGL. Обновите браузер или включите аппаратное ускорение. Расчёты и графики ниже продолжают работать.¦The 3D view needs WebGL. Update your browser or turn on hardware acceleration. The calculations and graphs below keep working.
+3D tasvir fayllaridan biri yuklanmadi. Hisoblash va grafiklar quyida ishlayveradi.¦Один из файлов 3D не загрузился. Расчёты и графики ниже продолжают работать.¦One of the 3D files did not load. The calculations and graphs below keep working.
+3D tasvir to‘xtab qoldi.¦3D-изображение остановилось.¦The 3D view has stopped.
+Qayta yuklash¦Перезагрузить¦Reload
+Jism ortidan kuzatilmoqda ✕¦Камера следует за телом ✕¦Following the object ✕
+Belgilangan jismni ushlab torting. Bo‘sh joyni suring — aylanadi, g‘ildirak — yaqinlashadi¦Потяните отмеченное тело. Тяните пустое место — вращение, колёсико — масштаб¦Drag the marked object. Drag empty space to rotate, scroll to zoom
+Belgilangan jismni ushlab torting. Bir barmoq — aylantirish, ikki barmoq — yaqinlashtirish¦Потяните отмеченное тело. Один палец — вращение, два пальца — масштаб¦Drag the marked object. One finger rotates, two fingers zoom
+Kuzatish joyi¦Точка обзора¦Viewpoint
+Old¦Спереди¦Front
+Orqa¦Сзади¦Back
+Chap¦Слева¦Left
+O‘ng¦Справа¦Right
+Tepa¦Сверху¦Top
+Past¦Снизу¦Below
+Burchak¦Под углом¦Corner
+Yaqinlashtirish¦Приблизить¦Zoom in
+Uzoqlashtirish¦Отдалить¦Zoom out
+Kuzatish joyini tanlash¦Выбрать точку обзора¦Choose a viewpoint
+Kamerani boshlang‘ich holatga qaytarish¦Вернуть камеру в начальное положение¦Reset the camera
+Ovoz¦Звук¦Sound
+Parametrlar oynasini ko‘rsatish yoki yashirish¦Показать или скрыть панель параметров¦Show or hide the parameter panel
+Simulyatsiyani to‘liq ekranga chiqarish¦Развернуть симуляцию на весь экран¦Show the simulation full screen
+Boshlash¦Начать¦Start
+To‘xtatish¦Пауза¦Pause
+Yana bir bor¦Ещё раз¦Once more
+Davom ettirish¦Продолжить¦Continue
+Qayta boshlash¦Начать заново¦Restart
+Tajriba vaqti¦Время опыта¦Experiment time
+Tezlik¦Скорость¦Speed
+Parametrlar va natijalar¦Параметры и результаты¦Parameters and results
+Parametrlar¦Параметры¦Parameters
+Sahnadagi jismni torting yoki qiymatni shu yerda kiriting.¦Тяните тело на сцене или введите значение здесь.¦Drag the object in the scene or enter a value here.
+Natijalar¦Результаты¦Results
+Ko‘rinish¦Вид¦View
+Yozuvlar¦Подписи¦Labels
+To‘r¦Сетка¦Grid
+Dastlabki qiymatlar¦Исходные значения¦Default values
+Kuzatish topshirig‘i¦Задание на наблюдение¦Observation task
+Qo‘lingiz bilan¦Своими руками¦With your hands
+Model chegarasi¦Границы модели¦Limits of the model
+Tasvirdagi geometrik o‘lchamlar moslashtirilgan. Aniq qiymatlar natijalar va grafik o‘qlarida beriladi.¦Геометрические размеры на сцене условны. Точные значения даны в результатах и на осях графика.¦Sizes in the scene are adapted. Exact values are given in the results and on the graph axes.
+BOG‘LANISHLARNI KO‘RING¦УВИДЬТЕ ЗАВИСИМОСТИ¦SEE THE RELATIONS
+Grafik laboratoriyasi¦Лаборатория графиков¦Graph lab
+CSV yuklash¦Скачать CSV¦Download CSV
+CSV fayl yuklandi¦Файл CSV скачан¦CSV file downloaded
+Gorizontal o‘q¦Горизонтальная ось¦Horizontal axis
+Vertikal o‘q¦Вертикальная ось¦Vertical axis
+Natijani solishtirishga qo‘shish¦Добавить результат к сравнению¦Add the result to the comparison
+Tanlangan fizik kattaliklar grafigi¦График выбранных физических величин¦Graph of the chosen quantities
+Solishtirish daftari¦Тетрадь сравнений¦Comparison notebook
+Tozalash¦Очистить¦Clear
+O‘quv materiallari¦Учебные материалы¦Study materials
+Tushuntirish¦Объяснение¦Explanation
+Formula¦Формула¦Formula
+Mustaqil tajriba¦Самостоятельный опыт¦Your own experiment
+PhysicsLab · Har bir savol — yangi kashfiyot.¦PhysicsLab · Каждый вопрос — новое открытие.¦PhysicsLab · Every question is a new discovery.
+Modellar va manbalar ↗¦Модели и источники ↗¦Models and sources ↗
+Laboratoriyani ishlatish uchun brauzeringizda JavaScript yoqilgan bo‘lishi kerak.¦Для работы лаборатории в браузере должен быть включён JavaScript.¦JavaScript must be enabled in your browser to use the laboratory.
+Brauzer xotirasi mavjud emas¦Память браузера недоступна¦Browser storage is not available
+Boshqa qiymatlarni o‘zgartirmay, «{}» ni ikki marta oshiring. Natija qanday o‘zgaradi? Avval taxmin qiling, keyin «{}» bilan ham takrorlang.¦Не меняя остальных значений, увеличьте «{}» вдвое. Как изменится результат? Сначала предположите, потом повторите с «{}».¦Keep the other values and double “{}”. How does the result change? Guess first, then repeat with “{}”.
+{} qiymati¦{}: значение¦{}: value
+Muvozanat holati¦Равновесие¦Equilibrium
+(real vaqt)¦(реальное время)¦(real time)
+Vaqt, {}¦Время, {}¦Time, {}
+Mavzu¦Тема¦Topic
+Bu shartlarda qiymat aniqlanmagan¦При этих условиях значение не определено¦The value is undefined under these conditions
+Qizil nuqta — hozirgi holat. Parametrlar o‘zgarmas.¦Красная точка — текущее состояние. Параметры неизменны.¦The red dot is the current state. The parameters are constant.
+Qizil nuqta — hozirgi holat. Qolgan parametrlar va vaqt o‘zgarmas deb olingan.¦Красная точка — текущее состояние. Остальные параметры и время считаются постоянными.¦The red dot is the current state. The other parameters and time are held constant.
+Taxmin.¦Предположение.¦Guess.
+Tajriba.¦Опыт.¦Experiment.
+Grafik.¦График.¦Graph.
+Fazoda ko‘ring.¦Посмотрите в пространстве.¦Look in space.
+Xulosa.¦Вывод.¦Conclusion.
+«{}» ortganda «{}» ortadimi yoki kamayadimi?¦Если «{}» растёт, то «{}» растёт или уменьшается?¦When “{}” grows, does “{}” grow or fall?
+Uch xil qiymatni tanlab, har safar «Natijani solishtirishga qo‘shish» tugmasini bosing.¦Выберите три разных значения и каждый раз нажимайте «Добавить результат к сравнению».¦Choose three different values and press “Add the result to the comparison” each time.
+Gorizontal o‘qqa «{}» ni qo‘ying: bog‘lanish chiziqlimi, kvadratikmi yoki teskarimi?¦Поставьте на горизонтальную ось «{}»: зависимость линейная, квадратичная или обратная?¦Put “{}” on the horizontal axis: is the relation linear, quadratic or inverse?
+Sahnani yon va tepadan aylantirib, vektorlar yo‘nalishini tushuntiring.¦Поверните сцену сбоку и сверху и объясните направление векторов.¦Rotate the scene to see it from the side and from above, and explain the directions of the vectors.
+Natijani formuladan hisoblab tekshiring. Model chegarasini ham yozing.¦Проверьте результат расчётом по формуле. Запишите и границы модели.¦Check the result by calculating it from the formula. Write down the limits of the model too.
+{}-topshiriq¦Задание {}¦Mission {}
+{}-topshiriq, bajarildi¦Задание {}, выполнено¦Mission {}, done
+Hammasi bajarildi!¦Всё выполнено!¦All done!
+Ajoyib!¦Отлично!¦Great!
+Savol¦Вопрос¦Question
+Topshiriq¦Задание¦Mission
+Topshiriqni yig‘ish yoki ochish¦Свернуть или развернуть задание¦Fold or unfold the mission
+Uchala yulduz ham sizniki. Endi erkin tajriba qiling.¦Все три звезды ваши. Теперь экспериментируйте свободно.¦All three stars are yours. Now experiment freely.
+Unday emas. Qiymatni o‘zgartirib, natijani kuzating.¦Не так. Измените значение и посмотрите на результат.¦Not quite. Change the value and watch the result.
+Maslahat¦Подсказка¦Hint
+Hozir: {}¦Сейчас: {}¦Now: {}
+ildiz ostida¦под корнем¦square root of
+4 marta ortadi¦Увеличится в 4 раза¦Increases 4 times
+4 marta kamayadi¦Уменьшится в 4 раза¦Decreases 4 times
+1,4 marta ortadi¦Увеличится в 1,4 раза¦Increases 1.4 times
+1,4 marta kamayadi¦Уменьшится в 1,4 раза¦Decreases 1.4 times
+O‘zgarmaydi¦Не изменится¦Does not change
+2 marta kamayadi¦Уменьшится в 2 раза¦Decreases 2 times
+2 marta ortadi¦Увеличится в 2 раза¦Increases 2 times
+8 marta ortadi¦Увеличится в 8 раз¦Increases 8 times
+8 marta kamayadi¦Уменьшится в 8 раз¦Decreases 8 times
+Ortadi¦Увеличится¦Increases
+Kamayadi¦Уменьшится¦Decreases
+«{}» 2 marta oshirilsa, «{}» qanday o‘zgaradi?¦Если увеличить «{}» в 2 раза, как изменится «{}»?¦If “{}” is doubled, how does “{}” change?
+«{}» oshirilsa, «{}» qanday o‘zgaradi?¦Если увеличить «{}», как изменится «{}»?¦If “{}” is increased, how does “{}” change?
+«{}» o‘zgarganda natija nimaga bog‘liq?¦От чего зависит результат, когда меняется «{}»?¦What does the result depend on when “{}” changes?
+Formuladagi bog‘lanishga¦От зависимости в формуле¦The relation in the formula
+Kamera joyiga¦От положения камеры¦The camera position
+Tasodifga¦От случая¦Chance
+«{}» ni {} dan oshiring.¦Увеличьте «{}»: нужно больше {}.¦Raise “{}” above {}.
+«{}» ni {} dan kamaytiring.¦Уменьшите «{}»: нужно меньше {}.¦Lower “{}” below {}.
+«{}» ni {} ga keltiring.¦Установите «{}» на {}.¦Set “{}” to {}.
+Qiymat to‘g‘ri. Tajribani oxirigacha o‘tkazing.¦Значение верное. Доведите опыт до конца.¦The value is right. Run the experiment to the end.
+«{}» ni oshiring.¦Увеличьте «{}».¦Increase “{}”.
+«{}» ni kamaytiring.¦Уменьшите «{}».¦Decrease “{}”.
+Ikkita kattalikni birga o‘zgartirib ko‘ring.¦Попробуйте изменить две величины вместе.¦Try changing two quantities together.
+Modellar va manbalar — PhysicsLab¦Модели и источники — PhysicsLab¦Models and sources — PhysicsLab
+← Laboratoriya¦← Лаборатория¦← Laboratory
+Modellar va manbalar¦Модели и источники¦Models and sources
+3D sahna qanday o‘qiladi¦Как читать 3D-сцену¦How to read the 3D scene
+Metrikalar, grafiklar va CSV fayldagi sonlar har bir mavzu formulasidan hisoblanadi. 3D sahna shu natijalar bilan boshqariladi, lekin o‘lchamlar ko‘rinadigan bo‘lishi uchun moslashtiriladi: masalan, atom yadrosi va orbita bir masshtabda chizilmaydi. Bitta sahnadagi bir xil turdagi strelkalar odatda o‘zaro proporsional; juda keng diapazonli kattaliklarda uzunlik shartli. Jismni qo‘l bilan surganda ham shu qoida ishlaydi: qiymat jismning modeldagi yo‘lidan olinadi.¦Числа в результатах, на графиках и в файле CSV вычисляются по формуле каждой темы. 3D-сцена управляется этими результатами, но размеры подобраны так, чтобы всё было видно: например, атомное ядро и орбита нарисованы не в одном масштабе. Стрелки одного вида на одной сцене обычно пропорциональны друг другу; у величин с очень широким диапазоном длина условна. То же правило действует, когда вы двигаете тело рукой: значение берётся из пути тела в модели.¦The numbers in the results, graphs and CSV file are calculated from the formula of each topic. The 3D scene is driven by these results, but sizes are adapted so that everything can be seen: for example, an atomic nucleus and an orbit are not drawn to one scale. Arrows of the same kind in one scene are usually proportional to one another; for quantities with a very wide range the length is conventional. The same rule applies when you move an object by hand: the value is taken from the object's path in the model.
+Fizik doimiylar¦Физические постоянные¦Physical constants
+c, h, e, k¦c, h, e, k¦c, h, e, k
+— SI ta’rifidagi aniq qiymatlar. G, mₑ, Ridberg doimiysi va atom massa birligi — CODATA qiymatlari, yaxlitlangan. Erkin tushish tezlanishi g = 9,8 m/s².¦— точные значения из определения СИ. G, mₑ, постоянная Ридберга и атомная единица массы — округлённые значения CODATA. Ускорение свободного падения g = 9,8 м/с².¦are the exact values from the SI definition. G, mₑ, the Rydberg constant and the atomic mass unit are rounded CODATA values. The free-fall acceleration is g = 9.8 m/s².
+Asosiy soddalashtirishlar¦Основные упрощения¦Main simplifications
+Mayatniklar — kichik burchak yaqinlashuvi. Qo‘sh mayatnik va uch jism masalasi to‘liq tenglamalar bo‘yicha Runge–Kutta usulida hisoblanadi.¦Маятники — приближение малых углов. Двойной маятник и задача трёх тел считаются по полным уравнениям методом Рунге–Кутты.¦Pendulums use the small-angle approximation. The double pendulum and the three-body problem are calculated from the full equations by the Runge–Kutta method.
+Suyuqliklar — siqilmaydigan; Bernulli modeli ideal oqim uchun, Stoks qonuni Re < 1 uchun.¦Жидкости несжимаемы; модель Бернулли — для идеального потока, закон Стокса — для Re < 1.¦Liquids are incompressible; the Bernoulli model is for ideal flow and Stokes' law for Re < 1.
+Gazlar — ideal; zarralar harakati sifat ko‘rinishi, bosim formuladan hisoblanadi.¦Газы идеальные; движение частиц показано качественно, давление вычисляется по формуле.¦Gases are ideal; the motion of particles is shown qualitatively and the pressure comes from the formula.
+Optika — geometrik va Fraungofer yaqinlashuvlari; prizma dispersiyasi tasvirda kuchaytirilgan.¦Оптика — геометрическое приближение и приближение Фраунгофера; дисперсия призмы на сцене усилена.¦Optics uses the geometrical and Fraunhofer approximations; the dispersion of the prism is exaggerated in the picture.
+Atom — Bor modeli; yadro bog‘lanish energiyasi — Veyszekker formulasi.¦Атом — модель Бора; энергия связи ядра — формула Вайцзеккера.¦The atom follows the Bohr model; nuclear binding energy follows the Weizsäcker formula.
+Qanot atrofidagi oqim shakli — Jukovskiy profili (ideal suyuqlik), 15° dan keyingi oqim uzilishi shartli ko‘rsatiladi.¦Форма потока у крыла — профиль Жуковского (идеальная жидкость), срыв потока после 15° показан условно.¦The flow round the wing uses a Joukowski profile (ideal fluid); stall beyond 15° is shown schematically.
+Real gaz — Van-der-Vaals tenglamasi; termoyadro reaksiyasi tezligi — Bosch–Hale yaqinlashuvi; tunnel effekti — to‘g‘ri burchakli to‘siq uchun aniq yechim.¦Реальный газ — уравнение Ван-дер-Ваальса; скорость термоядерной реакции — приближение Боша–Хейла; туннельный эффект — точное решение для прямоугольного барьера.¦Real gas: the van der Waals equation; fusion reaction rate: the Bosch–Hale approximation; tunnelling: the exact solution for a rectangular barrier.
+Nisbiylik — inersial sanoq sistemalari; qora tuynuk — aylanmaydigan (Shvarsshild), undagi nur yo‘li har bir nuqta uchun qadam-baqadam hisoblanadi, diskning rangi va yorqinligi esa shartli.¦Относительность — инерциальные системы отсчёта; чёрная дыра — невращающаяся (Шварцшильда), путь луча в ней считается пошагово для каждой точки, а цвет и яркость диска условны.¦Relativity uses inertial frames; the black hole is non-rotating (Schwarzschild), the path of light is calculated step by step for every point, while the colour and brightness of the disk are conventional.
+Atrof-muhit (xona, dala, ko‘cha, odamlar), jismlarning rangi va ovozlar — bezak: ular hisobga ta’sir qilmaydi.¦Окружение (комната, поле, улица, люди), цвет тел и звуки — оформление: на расчёт они не влияют.¦The surroundings (room, field, street, people), the colours of objects and the sounds are decoration and do not affect the calculation.
+«Shuncha uyga yetadi» kabi taqqoslashlar taxminiy: bitta xonadon yiliga 3000 kWh elektr sarflaydi deb olingan.¦Сравнения вроде «хватит на столько-то домов» приблизительны: принято, что одна семья расходует 3000 кВт·ч в год.¦Comparisons such as “enough for so many homes” are approximate: one household is assumed to use 3000 kWh of electricity a year.
+Har bir mavzu sahifasidagi «Model chegarasi» shu tajribaga tegishli farazlarni aytadi.¦Раздел «Границы модели» на странице каждой темы называет допущения этого опыта.¦“Limits of the model” on each topic page lists the assumptions of that experiment.
+Dasturiy ta’minot va xaritalar¦Программы и карты¦Software and maps
+3D tasvir¦3D-изображение построено библиотекой¦The 3D view is drawn with the
+kutubxonasida (MIT litsenziyasi) chizilgan.¦(лицензия MIT).¦library (MIT licence).
+Litsenziya matni¦Текст лицензии¦Licence text
+. Yer globusidagi quruqliklar¦. Суша на глобусе взята с карты¦. The land on the globe comes from the
+xaritasidan (jamoat mulki) olingan. Boshqa rasm, naqsh va ovozlar shu sahifaning o‘zida hosil qilinadi.¦(общественное достояние). Остальные картинки, узоры и звуки создаются прямо на странице.¦map (public domain). All other pictures, patterns and sounds are generated on the page itself.

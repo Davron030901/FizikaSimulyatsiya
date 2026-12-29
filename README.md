@@ -105,15 +105,35 @@ Samsung Internet 13+.
 | `hands.js` | Jismni ushlash, tortish, burash va bosish |
 | `play.js`, `game.js` | Topshiriqlar va savollar matni; ularni tekshirish, yulduz va daraja |
 | `viewer.js`, `app.js`, `lab.css`, `shell.html` | Kamera, sahifa mantig'i va ko'rinishi |
+| `i18n.js`, `i18n/ru.js`, `i18n/en.js` | Til qatlami va lug'atlar. Lug'atlarni `build-labs.mjs` `tools/i18n/` dan yig'adi |
+| `search.js`, `i18n/search.js` | Uch tilli qidiruv va uning ro'yxati |
 | `index.html`, `<mavzu>.html`, `catalog.*`, `coverage.json` | `build-labs.mjs` yaratadi, qo'lda tahrirlanmaydi |
 | `thumbs/<mavzu>.webp` | Katalog kartalaridagi rasmlar, `make-thumbs.mjs` yaratadi |
 
 ```bash
 node tools/build-labs.mjs     # mavzu ma'lumoti, play.js yoki shell.html o'zgarganda (Node 22.13+)
 node tools/serve-labs.mjs     # http://127.0.0.1:4173/lab3d/index.html
-node --test tools/test-labs.mjs tools/test-lab-ui.mjs
+node --test tools/test-labs.mjs tools/test-lab-ui.mjs tools/test-lab-i18n.mjs
 node tools/make-thumbs.mjs 1.5  # 1.5-mavzu sahnasi o'zgargan bo'lsa, rasmini yangilash (server va Playwright kerak)
 ```
+
+**Tillar.** Sahifa o'zbekcha, ruscha va inglizcha ochiladi; foydalanuvchi tilni yuqoridagi
+«O'z / Рус / Eng» tugmasidan tanlaydi va tanlov brauzerda saqlanadi. `?til=ru` yoki `?til=en` qo'shilgan
+havola shu tilda ochiladi. Kodda va bazada matn o'zbekcha yoziladi, tarjimasi `tools/i18n/` da turadi:
+
+| Fayl | Mazmuni |
+|------|---------|
+| `ui.txt`, `phrases.txt` | Sahifa matnlari; modellar va sahnalardagi yozuvlar: `o'zbekcha¦ruscha¦inglizcha`, `{}` — son yoki o'zgaruvchi qism |
+| `topics.txt`, `theory/<bo'lim>.<til>.md` | Mavzu va bo'lim nomi, tavsifi, kalit so'zlari, formula va parametr yozuvlari; nazariya |
+| `missions.txt`, `quiz.txt`, `latex.txt` | Topshiriqlar, savollar, formulalardagi so'zli indekslar |
+
+Yangi matn yoki mavzu qo'shilganda tarjimasini ham yozib, `build-labs.mjs` ni ishga tushiring: mavzu
+tarjimasi yetishmasa, yig'ish to'xtaydi; sahna, topshiriq yoki tugmada o'zbekcha yozuv qolsa, test
+aytadi. Birliklarni (m/s → м/с) va kasr belgisini `i18n.js` o'zi almashtiradi.
+
+**Qidiruv.** Har bir mavzu sahifasining tepasida va katalogda bor («/» tugmasi ham ochadi). Sahifa qaysi
+tilda bo'lmasin, o'zbekcha (lotin, kirill), ruscha va inglizcha so'z, mavzu raqami va formula topiladi,
+kichik imlo xatosi xalaqit bermaydi.
 
 **Sahna qo'shish yoki o'zgartirish.** Sahna `S.add('tur', (k, model) => { … return f => { … } })`
 ko'rinishida yoziladi: birinchi qism jismlarni bir marta quradi, qaytarilgan funksiya har kadrda

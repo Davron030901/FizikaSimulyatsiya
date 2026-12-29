@@ -4164,7 +4164,7 @@
         "slug": "birinchi-kosmik-tezlik",
         "order": 4,
         "titleUz": "Birinchi kosmik tezlik",
-        "titleEn": "First cosmic velocity",
+        "titleEn": "Orbital velocity",
         "difficulty": "ORTA",
         "summary": "Doiraviy orbitada aylanish uchun zarur bo'lgan minimal tezlik.",
         "keywords": [
@@ -8786,7 +8786,7 @@
         "slug": "yoruglikning-sinishi",
         "order": 3,
         "titleUz": "Yorug'likning sinish qonuni",
-        "titleEn": "Refraction and Snell law",
+        "titleEn": "Refraction and Snell’s law",
         "difficulty": "ORTA",
         "summary": "Snellius qonuni va sindirish ko'rsatkichi.",
         "keywords": [

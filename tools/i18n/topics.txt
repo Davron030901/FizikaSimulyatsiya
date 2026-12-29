@@ -1,3 +1,830 @@
+@@1¦Кинематика¦Раздел, изучающий движение без его причин: положение, скорость, ускорение и траектория.¦Motion studied without its causes: position, velocity, acceleration and trajectory.
+@1.1
+Равномерное прямолинейное движение
+Прямолинейное движение с постоянной скоростью и связь s = vt.
+равномерное движение, скорость, путь, расстояние, постоянная скорость
+Пройденный путь | Скорость | Уравнение координаты | Ускорение
+Скорость v | Время t
+Straight-line motion at constant velocity and the relation s = vt.
+uniform motion, velocity, speed, distance, constant velocity
+Distance travelled | Velocity | Position equation | Acceleration
+Velocity v | Time t
+@1.2
+Равноускоренное движение
+Движение с постоянным ускорением: v = v₀ + at и s = v₀t + at²/2.
+ускорение, равнопеременное движение, замедление, торможение, парабола
+Скорость | Путь | Формула без времени | Через среднюю скорость
+Начальная скорость v0 | Ускорение a
+Motion with constant acceleration: v = v₀ + at and s = v₀t + at²/2.
+acceleration, accelerated motion, deceleration, braking, parabola
+Velocity | Distance | Formula without time | Using the average velocity
+Initial velocity v0 | Acceleration a
+@1.3
+Угловая скорость
+Быстрота изменения угла при вращении и её связь с линейной скоростью.
+угловая скорость, омега, вращение, рад/с, об/мин
+Угловая скорость | Угол поворота | Линейная скорость | Через период и частоту
+Угловая скорость ω | Радиус r
+How fast the angle changes in rotation and how that relates to linear speed.
+angular velocity, omega, rotation, rad/s, RPM
+Angular velocity | Angle turned | Linear speed | Using period and frequency
+Angular velocity ω | Radius r
+@1.4
+Угловое ускорение
+Быстрота изменения угловой скорости и уравнения ускоренного вращения.
+угловое ускорение, альфа, тангенциальное ускорение, касательное ускорение
+Угловое ускорение | Угловая скорость | Угол поворота | Тангенциальное ускорение
+Начальная ω0 | Угловое ускорение α
+How fast the angular velocity changes, and the equations of accelerated rotation.
+angular acceleration, alpha, tangential acceleration
+Angular acceleration | Angular velocity | Angle turned | Tangential acceleration
+Initial ω0 | Angular acceleration α
+@1.5
+Движение тела, брошенного под углом
+Параболическая траектория тела, брошенного под углом, наибольшая высота и дальность полёта.
+бросок под углом, снаряд, парабола, угол броска, траектория, дальность полёта
+Горизонтальная координата | Вертикальная координата | Наибольшая высота | Дальность полёта | Время полёта
+Начальная скорость v0 | Угол броска θ
+The parabolic path of a body launched at an angle, its maximum height and range.
+projectile, parabola, launch angle, trajectory, range
+Horizontal position | Vertical position | Maximum height | Range | Time of flight
+Initial velocity v0 | Launch angle θ
+@1.6
+Относительное движение
+Как меняется скорость в разных системах отсчёта и вектор относительной скорости.
+относительная скорость, система отсчёта, разность векторов
+Относительная скорость | Сложение скоростей | Встречное движение | Движение в одну сторону
+Скорость тела A | Скорость тела B
+How velocity changes between reference frames, and the relative velocity vector.
+relative velocity, reference frame, vector difference
+Relative velocity | Adding velocities | Moving towards each other | Moving the same way
+Velocity of body A | Velocity of body B
+@1.7
+Вектор скорости
+Составляющие скорости, её модуль и угол направления.
+вектор скорости, составляющие, модуль, проекция
+Модуль скорости | Угол направления | Горизонтальная составляющая | Вертикальная составляющая
+Составляющая vx | Составляющая vy
+The components of velocity, its magnitude and direction angle.
+velocity vector, components, magnitude, projection
+Speed (magnitude) | Direction angle | Horizontal component | Vertical component
+Component vx | Component vy
+@1.8
+Вектор ускорения
+Нормальная и тангенциальная составляющие ускорения, криволинейное движение.
+вектор ускорения, нормальное ускорение, тангенциальное, радиус кривизны
+Среднее ускорение | Нормальное ускорение | Тангенциальное ускорение | Полное ускорение
+Скорость v | Радиус кривизны r
+Normal and tangential components of acceleration in curved motion.
+acceleration vector, normal acceleration, tangential, radius of curvature
+Average acceleration | Normal acceleration | Tangential acceleration | Total acceleration
+Speed v | Radius of curvature r
+@1.9
+Свободное падение
+Падение только под действием силы тяжести: скорость и путь не зависят от массы.
+свободное падение, ускорение свободного падения, Галилей, вакуум
+Пройденная высота | Время падения | Скорость удара о землю | Мгновенная скорость
+Высота h | Ускорение свободного падения g
+Falling under gravity alone: speed and distance do not depend on mass.
+free fall, acceleration of gravity, Galileo, vacuum
+Height fallen | Fall time | Impact speed | Instantaneous velocity
+Height h | Gravitational acceleration g
+@1.10
+Тело, брошенное вертикально вверх
+Тело поднимается с замедлением, останавливается и с ускорением падает обратно.
+вертикальный бросок, наибольшая высота, время подъёма, симметрия
+Мгновенная скорость | Высота | Наибольшая высота | Время подъёма
+Начальная скорость v0 | Высота броска h0
+The body slows as it rises, stops, then speeds up on the way back down.
+vertical throw, maximum height, rise time, symmetry, vertical motion
+Instantaneous velocity | Height | Maximum height | Rise time
+Initial velocity v0 | Launch height h0
+@1.11
+Равномерное движение по окружности
+Модуль скорости постоянен, а направление всё время меняется: период, частота и линейная скорость.
+период обращения, частота, линейная скорость, колесо обозрения, окружность
+Линейная скорость | Частота обращения | Угловая скорость | Нормальное ускорение
+Радиус r | Период обращения T
+The speed is constant while the direction keeps changing: period, frequency and linear speed.
+period, frequency, linear speed, Ferris wheel, circular motion
+Linear speed | Frequency of rotation | Angular velocity | Normal acceleration
+Radius r | Period T
+@1.12
+Графики движения
+Зависимость координаты, скорости и ускорения от времени: три графика одного движения.
+график, координата, наклон, площадь под графиком
+График координаты — парабола | График скорости — прямая | Наклон графика x(t) | Момент остановки
+Начальная скорость v0 | Ускорение a
+Position, velocity and acceleration against time: three graphs of one motion.
+graph, position, slope, area under the graph, motion graph
+Position graph — a parabola | Velocity graph — a straight line | Slope of the x(t) graph | Moment of stopping
+Initial velocity v0 | Acceleration a
+@1.13
+Эффект Кориолиса
+На вращающейся платформе прямо летящее тело кажется отклонившимся от пути.
+Кориолис, вращающаяся система отсчёта, сила инерции, циклон
+Ускорение Кориолиса (v перпендикулярна оси вращения) | Сила Кориолиса | Дуга отклонения на краю платформы | Время до края
+Угловая скорость ω | Скорость шара v
+On a rotating platform a body flying straight appears to curve off its path.
+Coriolis, rotating frame, inertial force, cyclone
+Coriolis acceleration (v perpendicular to the axis) | Coriolis force | Deflection arc at the platform edge | Time to reach the edge
+Angular velocity ω | Ball speed v
+@@2¦Динамика¦Раздел, изучающий причины движения: силы, масса, законы Ньютона и трение.¦The causes of motion: forces, mass, Newton's laws and friction.
+@2.1
+Первый закон Ньютона
+Закон инерции: если внешняя сила не действует, тело сохраняет своё состояние.
+инерция, Ньютон, инерциальная система, первый закон, равновесие
+Условие инерции | Ускорение равно нулю | Импульс сохраняется
+Масса m | Коэффициент трения μ
+The law of inertia: with no external force a body keeps its state of motion.
+inertia, Newton, inertial frame, first law, equilibrium
+Condition of inertia | Acceleration is zero | Momentum is conserved
+Mass m | Coefficient of friction μ
+@2.2
+Второй закон Ньютона
+Основная связь силы, массы и ускорения: F = ma.
+F=ma, сила, масса, ускорение, ньютон, второй закон
+Основное уравнение | Ускорение | Проекция на x | Через импульс
+Сила F | Масса m
+The basic link between force, mass and acceleration: F = ma.
+F=ma, force, mass, acceleration, newton, second law, free body diagram
+Basic equation | Acceleration | x component | Using momentum
+Force F | Mass m
+@2.3
+Третий закон Ньютона
+Силы действия и противодействия равны по величине и противоположны по направлению.
+действие, противодействие, ракета, пара сил, третий закон
+Действие и противодействие | Силы равны | Отношение ускорений
+Масса первого тела | Масса второго тела
+Action and reaction are equal in size and opposite in direction.
+action, reaction, rocket, force pair, third law
+Action and reaction | The forces are equal | Ratio of accelerations
+Mass of the first body | Mass of the second body
+@2.4
+Сила трения покоя
+Сила, мешающая сдвинуть с места неподвижное тело.
+трение покоя, статическое трение, мю, нормальная реакция
+Условие трения покоя | Наибольшее значение | Нормальная реакция на горизонтали | Сравнение с трением скольжения
+Масса m | Коэффициент μs
+The force that resists setting a resting body in motion.
+static friction, friction at rest, mu, normal force
+Condition for static friction | Maximum value | Normal force on level ground | Compared with kinetic friction
+Mass m | Coefficient μs
+@2.5
+Сила трения скольжения
+Сила, действующая на движущееся тело против его скорости.
+трение скольжения, кинетическое трение, скольжение, тормозной путь
+Трение скольжения | Замедление | Тормозной путь | Выделившееся тепло
+Начальная скорость | Коэффициент μk
+A force on a moving body directed against its velocity.
+kinetic friction, sliding, stopping distance, braking distance
+Kinetic friction | Deceleration | Stopping distance | Heat released
+Initial speed | Coefficient μk
+@2.6
+Закон Гука
+При упругой деформации возвращающая сила пропорциональна растяжению.
+закон Гука, пружина, жёсткость, деформация, сила упругости
+Возвращающая сила | Жёсткость | Потенциальная энергия | Статическое растяжение
+Жёсткость k | Растяжение x
+In elastic deformation the restoring force is proportional to the stretch.
+Hooke's law, spring, stiffness, deformation, elastic force
+Restoring force | Spring constant | Potential energy | Static stretch
+Stiffness k | Stretch x
+@2.7
+Сила тяжести и вес
+Чем отличаются масса, сила тяжести и давление на опору; как меняется вес в лифте.
+вес, сила тяжести, масса, лифт, невесомость
+Сила тяжести | Вес при ускорении вверх | Вес при ускорении вниз | Невесомость (a = g)
+Масса m | Ускорение лифта a
+How mass, gravity and the push on a support differ, and how weight changes in a lift.
+weight, gravity, mass, lift, elevator, weightlessness, apparent weight
+Force of gravity | Weight when accelerating up | Weight when accelerating down | Weightlessness (a = g)
+Mass m | Lift acceleration a
+@2.8
+Равновесие сил
+Условие, при котором сумма сил, приложенных в одной точке, равна нулю.
+равновесие, равнодействующая, многоугольник сил
+Условие равновесия | По оси x | По оси y | Равнодействующая
+Первая сила F1 | Угол между силами
+When the forces applied at one point add up to zero.
+equilibrium, resultant force, force polygon
+Equilibrium condition | Along the x axis | Along the y axis | Resultant force
+First force F1 | Angle between forces
+@2.9
+Сопротивление воздуха и предельная скорость
+С ростом скорости растёт сопротивление воздуха; когда оно сравняется с силой тяжести, падение становится равномерным.
+сопротивление воздуха, предельная скорость, парашют, коэффициент сопротивления
+Сила сопротивления воздуха | Предельная скорость | Уравнение движения
+Масса m | Площадь сечения S
+Air drag grows with speed; once it equals gravity the fall becomes uniform.
+air drag, terminal velocity, parachute, drag coefficient, air resistance
+Air drag force | Terminal speed | Equation of motion
+Mass m | Cross-section area S
+@2.10
+Вес в лифте и невесомость
+При разгоне лифта вес растёт, при торможении падает, а в свободном падении исчезает.
+вес, невесомость, перегрузка, лифт
+Ускорение вверх | Ускорение вниз | Условие невесомости | Перегрузка
+Масса груза m | Модуль ускорения a
+Weight grows as the lift speeds up, drops as it brakes and vanishes in free fall.
+weight, weightlessness, g-force, lift, elevator
+Acceleration upwards | Acceleration downwards | Condition for weightlessness | Load factor
+Mass of the load m | Magnitude of acceleration a
+@2.11
+Машина Атвуда
+Два груза на нити через блок: ускорение зависит от разности масс.
+машина Атвуда, натяжение нити, блок, два груза
+Ускорение грузов | Натяжение нити | Для опускающегося груза | Для поднимающегося груза
+Второй груз m2 | Первый груз m1
+Two loads on a string over a pulley: the acceleration depends on the mass difference.
+Atwood machine, string tension, pulley, two loads
+Acceleration of the loads | String tension | For the falling load | For the rising load
+Second load m2 | First load m1
+@2.12
+Движение автомобиля на повороте
+На повороте центростремительную силу дают трение и наклон дороги.
+поворот, трение, наклон дороги, безопасная скорость, занос
+Центростремительная сила | Предельная скорость на ровной дороге | Предельная скорость на наклонной дороге | Наклон, при котором трение не нужно
+Скорость v | Радиус поворота r
+On a bend, friction and the road's banking provide the centripetal force.
+turn, friction, banked road, safe speed, skid, banked curve
+Centripetal force | Maximum speed on a flat road | Maximum speed on a banked road | Banking that needs no friction
+Speed v | Radius of the turn r
+@@3¦Работа, энергия и мощность¦Механическая работа, кинетическая и потенциальная энергия, закон сохранения энергии и мощность.¦Mechanical work, kinetic and potential energy, conservation of energy, and power.
+@3.1
+Механическая работа
+Скалярное произведение силы и перемещения; положительная, отрицательная и нулевая работа.
+работа, джоуль, сила, перемещение, скалярное произведение
+Механическая работа | Векторная запись | Теорема о кинетической энергии | Единица
+Сила F | Угол θ
+The dot product of force and displacement; positive, negative and zero work.
+work, joule, force, displacement, dot product
+Mechanical work | Vector form | Work–energy theorem | Unit
+Force F | Angle θ
+@3.2
+Кинетическая энергия
+Энергия движения и её зависимость от квадрата скорости.
+кинетическая энергия, энергия движения, квадрат скорости
+Кинетическая энергия | Через импульс | Теорема о кинетической энергии | Скорость
+Масса m | Скорость v
+The energy of motion and how it grows with the square of speed.
+kinetic energy, energy of motion, speed squared
+Kinetic energy | Using momentum | Work–energy theorem | Speed
+Mass m | Speed v
+@3.3
+Потенциальная энергия тяготения
+Энергия тела на высоте вблизи поверхности Земли: Ep = mgh.
+потенциальная энергия, высота, mgh, нулевой уровень
+Потенциальная энергия | Её изменение | Работа силы тяжести | Высота
+Масса m | Высота h
+The energy of a raised body near the Earth's surface: Ep = mgh.
+potential energy, height, mgh, zero level
+Potential energy | Its change | Work done by gravity | Height
+Mass m | Height h
+@3.4
+Упругая потенциальная энергия
+Энергия, запасённая в деформированной пружине, и её квадратичная зависимость.
+энергия упругости, пружина, деформация, жёсткость
+Энергия упругости | Сила упругости | Работа деформации | Растяжение
+Жёсткость k | Деформация x
+The energy stored in a deformed spring and its quadratic dependence.
+elastic energy, spring, deformation, stiffness
+Elastic energy | Elastic force | Work of deformation | Stretch
+Stiffness k | Deformation x
+@3.5
+Закон сохранения энергии
+Полная механическая энергия постоянна, а её виды переходят друг в друга.
+закон сохранения, механическая энергия, маятник
+Полная энергия | Для двух точек | Скорость при падении с высоты | С учётом трения
+Начальная высота | Масса m
+Total mechanical energy stays constant while its forms turn into each other.
+conservation, mechanical energy, pendulum
+Total energy | For two points | Speed after falling from a height | With friction
+Initial height | Mass m
+@3.6
+Мощность
+Быстрота совершения работы, единица ватт и КПД.
+мощность, ватт, КПД, лошадиная сила
+Мощность | Через силу и скорость | КПД | Единица
+Сила F | Скорость v
+The rate of doing work, the watt and efficiency.
+power, watt, efficiency, horsepower
+Power | Using force and speed | Efficiency | Unit
+Force F | Speed v
+@@4¦Импульс и столкновения¦Импульс, импульс силы, закон сохранения импульса и разные виды столкновений.¦Momentum, impulse, conservation of momentum and the different kinds of collisions.
+@4.1
+Импульс тела
+Векторная величина, равная произведению массы и скорости.
+импульс, количество движения, вектор, кг м/с
+Импульс | Модуль импульса | Через кинетическую энергию | Единица
+Масса m | Скорость v
+A vector quantity equal to mass times velocity.
+momentum, quantity of motion, vector, kg m/s
+Momentum | Magnitude of momentum | Using kinetic energy | Unit
+Mass m | Velocity v
+@4.2
+Импульс силы
+Произведение силы и времени её действия и связь с изменением импульса.
+импульс силы, время действия, удар, подушка безопасности
+Импульс силы | Теорема об изменении импульса | Развёрнутая запись | Средняя сила
+Сила F | Время действия Δt
+Force times the time it acts, and its link to the change in momentum.
+impulse, contact time, impact, airbag
+Impulse | Impulse–momentum theorem | Expanded form | Average force
+Force F | Contact time Δt
+@4.3
+Закон сохранения импульса
+Общий импульс замкнутой системы не меняется.
+закон сохранения, замкнутая система, реактивное движение
+Закон сохранения | Для двух тел | По оси x | Взрыв (из состояния покоя)
+Первая масса m1 | Вторая масса m2
+The total momentum of a closed system does not change.
+conservation, closed system, recoil, momentum conservation
+Conservation law | For two bodies | Along the x axis | Explosion (from rest)
+First mass m1 | Second mass m2
+@4.4
+Упругое столкновение
+Столкновение, при котором сохраняются и импульс, и кинетическая энергия.
+упругий удар, бильярд, восстановление, упругое столкновение
+Сохранение импульса | Сохранение энергии | Скорость первого тела | Коэффициент восстановления
+Первая масса m1 | Первая скорость v1
+A collision that conserves both momentum and kinetic energy.
+elastic collision, billiards, restitution
+Conservation of momentum | Conservation of energy | Velocity of the first body | Coefficient of restitution
+First mass m1 | First velocity v1
+@4.5
+Неупругое столкновение
+Столкновение, при котором тела слипаются и часть кинетической энергии теряется.
+неупругий удар, слипание, потеря энергии
+Сохранение импульса | Общая скорость | Потерянная энергия | Коэффициент восстановления
+Первая масса m1 | Первая скорость v1
+A collision in which the bodies stick together and some kinetic energy is lost.
+inelastic collision, sticking together, energy loss
+Conservation of momentum | Common velocity | Lost energy | Coefficient of restitution
+First mass m1 | First velocity v1
+@4.6
+Частично упругое столкновение
+Реальные столкновения с коэффициентом восстановления между нулём и единицей.
+коэффициент восстановления, высота отскока, реальный удар
+Коэффициент восстановления | Условие частичной упругости | Через высоту отскока | Высота n-го отскока
+Коэффициент e | Начальная высота
+Real collisions with a coefficient of restitution between zero and one.
+restitution, coefficient of restitution, bounce height, real collision
+Coefficient of restitution | Condition for partial elasticity | Using the bounce height | Height of the n-th bounce
+Coefficient e | Initial height
+@4.7
+Двумерное столкновение
+Столкновения под углом и отдельное сохранение составляющих импульса.
+двумерный удар, удар под углом, бильярд, составляющие
+Сохранение по x | Сохранение по y | Разложение на составляющие | Для равных масс
+Скорость удара v1 | Угол удара
+Collisions at an angle, with each momentum component conserved separately.
+2D collision, oblique impact, billiards, components
+Conservation along x | Conservation along y | Splitting into components | For equal masses
+Impact speed v1 | Impact angle
+@4.8
+Реактивное движение и ракета
+Ракета разгоняется, выбрасывая газ назад: формула Циолковского.
+реактивное движение, ракета, Циолковский, сила тяги
+Формула Циолковского | Реактивная сила тяги | Сохранение импульса (для малой порции)
+Скорость истечения газа u | Отношение масс m0/m
+A rocket speeds up by throwing gas backwards: the Tsiolkovsky equation.
+jet propulsion, rocket, Tsiolkovsky, thrust, rocket equation
+Tsiolkovsky equation | Thrust | Conservation of momentum (for a small portion)
+Exhaust speed u | Mass ratio m0/m
+@4.9
+Колыбель Ньютона
+Сколько шаров ударило, столько и поднимется с другой стороны: сохраняются и импульс, и энергия.
+колыбель Ньютона, маятник Ньютона, упругий удар, импульс, энергия
+Сохранение импульса | Сохранение кинетической энергии | Скорость удара | Решение обоих условий
+Угол отклонения α | Число поднятых шаров n
+As many balls rise as strike: momentum and energy are conserved together.
+Newton's cradle, elastic impact, momentum, energy
+Conservation of momentum | Conservation of kinetic energy | Impact speed | Solution of both conditions
+Release angle α | Number of raised balls n
+@4.10
+Баллистический маятник
+Как найти скорость пули по высоте подъёма маятника.
+баллистический маятник, неупругий удар, скорость пули, сохранение импульса
+Удар: импульс сохраняется | Подъём: энергия сохраняется | Скорость пули | Доля, перешедшая в тепло
+Скорость пули v | Масса пули m
+Finding a bullet's speed from how high the pendulum rises.
+ballistic pendulum, inelastic impact, bullet speed, momentum conservation
+Impact: momentum is conserved | Rise: energy is conserved | Bullet speed | Share turned into heat
+Bullet speed v | Bullet mass m
+@@5¦Вращательное движение¦Центростремительная сила, момент инерции, энергия вращения и сохранение момента импульса.¦Centripetal force, moment of inertia, rotational energy and conservation of angular momentum.
+@5.1
+Центростремительная сила
+Сила к центру, удерживающая тело на окружности.
+центростремительная сила, окружность, поворот, натяжение нити
+Центростремительная сила | Через угловую скорость | Центростремительное ускорение | Наибольшая скорость на повороте
+Скорость v | Радиус r
+The force towards the centre that keeps a body moving in a circle.
+centripetal force, circle, turn, string tension
+Centripetal force | Using angular velocity | Centripetal acceleration | Maximum speed in a turn
+Speed v | Radius r
+@5.2
+Центробежная сила
+Фиктивная сила (инерции) во вращающейся системе отсчёта.
+центробежная сила, фиктивная сила, неинерциальная система, центрифуга
+Центробежная сила | Через скорость | Сравнение с центростремительной | Сила Кориолиса
+Угловая скорость ω | Радиус r
+A fictitious (inertial) force that appears in a rotating frame.
+centrifugal force, fictitious force, non-inertial frame, centrifuge
+Centrifugal force | Using speed | Compared with centripetal | Coriolis force
+Angular velocity ω | Radius r
+@5.3
+Момент инерции
+Мера инертности при вращении и её зависимость от распределения массы.
+момент инерции, распределение массы, теорема Штейнера
+Для точечных масс | Однородный диск | Тонкий обруч | Теорема Штейнера
+Масса m | Радиус r
+The measure of inertia in rotation and how it depends on the mass distribution.
+moment of inertia, mass distribution, parallel axis theorem, Steiner
+For point masses | Uniform disk | Thin hoop | Parallel axis (Steiner) theorem
+Mass m | Radius r
+@5.4
+Кинетическая энергия вращения
+Энергия вращающегося тела и полная энергия при качении.
+энергия вращения, качение, маховик
+Энергия вращения | Полная энергия (качение) | Условие качения без проскальзывания | Через момент импульса
+Момент инерции I | Угловая скорость ω
+The energy of a rotating body and the total energy of rolling.
+rotational energy, rolling, flywheel
+Rotational energy | Total energy (rolling) | Condition for rolling without slipping | Using angular momentum
+Moment of inertia I | Angular velocity ω
+@5.5
+Момент импульса
+«Импульс» вращательного движения и направление его вектора.
+момент импульса, правило правой руки, векторное произведение
+Для твёрдого тела | Для точечной массы | Скалярная запись | Связь с моментом силы
+Момент инерции I | Угловая скорость ω
+The momentum of rotation and the direction of its vector.
+angular momentum, right-hand rule, cross product
+For a rigid body | For a point mass | Scalar form | Link with torque
+Moment of inertia I | Angular velocity ω
+@5.6
+Сохранение момента импульса
+Без внешнего момента сил момент импульса не меняется.
+сохранение, фигурное катание, фигурист, пульсар
+Закон сохранения | Для двух состояний | Новая угловая скорость | Условие сохранения
+Начальный I1 | Новый I2
+Without an external torque the angular momentum stays constant.
+conservation, figure skating, skater, pulsar, angular momentum
+Conservation law | For two states | New angular velocity | Condition for conservation
+Initial I1 | New I2
+@5.7
+Гироскопический эффект
+Устойчивость быстро вращающегося тела и прецессия.
+гироскоп, прецессия, устойчивость, навигация, волчок
+Скорость прецессии | Момент силы | Основное уравнение | Момент импульса
+Скорость вращения ω | Момент силы M
+The stability of a fast-spinning body and its precession.
+gyroscope, precession, stability, navigation, spinning top
+Precession rate | Torque | Basic equation | Angular momentum
+Spin rate ω | Torque M
+@5.8
+Качение по наклонной плоскости
+Катящееся тело спускается медленнее скользящего: часть энергии уходит во вращение.
+качение, момент инерции, энергия вращения, наклонная плоскость
+Ускорение при качении | Момент инерции | Сохранение энергии | Условие отсутствия проскальзывания
+Угол наклона θ | Коэффициент формы β
+A rolling body descends more slowly than a sliding one: some energy goes into rotation.
+rolling, moment of inertia, rotational energy, incline
+Acceleration when rolling | Moment of inertia | Conservation of energy | No-slip condition
+Incline angle θ | Shape factor β
+@5.9
+Маятник Максвелла
+Диск на намотанной нити опускается очень медленно и снова поднимается: энергия переходит во вращение.
+маятник Максвелла, йо-йо, энергия вращения, натяжение нити
+Ускорение опускания | Момент инерции диска | Натяжение нити | Сохранение энергии
+Радиус оси r | Радиус диска R
+A disk on a wound string descends very slowly and climbs again: the energy goes into rotation.
+Maxwell's wheel, yo-yo, rotational energy, string tension
+Acceleration of descent | Moment of inertia of the disk | String tension | Conservation of energy
+Axle radius r | Disk radius R
+@@6¦Колебания и волны¦Гармонические колебания, маятники, затухание и резонанс, а также волновые явления.¦Harmonic oscillations, pendulums, damping and resonance, and wave phenomena.
+@6.1
+Математический маятник
+Колебания точечной массы на нити и зависимость периода от длины.
+маятник, период, колебание, гармонический
+Период колебаний | Циклическая частота | Частота | Уравнение движения
+Длина нити l | Ускорение g
+The swing of a point mass on a string and how the period depends on length.
+pendulum, period, oscillation, harmonic
+Period of oscillation | Angular frequency | Frequency | Equation of motion
+String length l | Acceleration g
+@6.2
+Физический маятник
+Колебания реального тела вокруг точки подвеса.
+физический маятник, момент инерции, приведённая длина
+Период колебаний | Приведённая длина | Теорема Штейнера | Возвращающий момент
+Момент инерции I | Расстояние до центра d
+A real body of finite size swinging about its point of suspension.
+physical pendulum, compound pendulum, moment of inertia, equivalent length
+Period of oscillation | Equivalent length | Parallel axis (Steiner) theorem | Restoring torque
+Moment of inertia I | Distance to the centre d
+@6.3
+Пружинный маятник (горизонтальный)
+Самая чистая модель гармонических колебаний и её уравнения.
+пружина, гармоническое колебание, амплитуда, фаза, пружинный маятник
+Уравнение движения | Период колебаний | Циклическая частота | Наибольшая скорость | Ускорение
+Масса m | Жёсткость k
+The purest model of harmonic oscillation and its equations.
+spring, harmonic oscillation, amplitude, phase, SHM
+Equation of motion | Period of oscillation | Angular frequency | Maximum speed | Acceleration
+Mass m | Stiffness k
+@6.4
+Пружинный маятник (вертикальный)
+Как сила тяжести смещает положение равновесия, не меняя периода.
+вертикальная пружина, положение равновесия, статическое растяжение, колебание
+Статическое растяжение | Период (такой же, как у горизонтального) | Через растяжение | Условие равновесия
+Масса m | Жёсткость k
+How gravity shifts the equilibrium position without changing the period.
+vertical spring, equilibrium position, static stretch, oscillation
+Static stretch | Period (same as horizontal) | Using the stretch | Equilibrium condition
+Mass m | Stiffness k
+@6.5
+Затухающие колебания
+Экспоненциальное уменьшение амплитуды из-за трения.
+затухающее колебание, затухание, уменьшение амплитуды, критическое затухание
+Уравнение движения | Уменьшение амплитуды | Частота затухающих колебаний | Добротность
+Коэффициент затухания γ | Собственная частота ω0
+The amplitude falls exponentially because of friction.
+damped oscillation, damping, amplitude decay, critical damping
+Equation of motion | Decay of the amplitude | Damped frequency | Quality factor
+Damping coefficient γ | Natural frequency ω0
+@6.6
+Вынужденные колебания
+Колебания под действием внешней периодической силы и установившийся режим.
+вынужденные колебания, вынуждающая частота, установившийся режим, сдвиг фазы
+Внешняя сила | Установившаяся амплитуда | Отставание по фазе | Установившийся режим
+Частота внешней силы ωe | Собственная частота ω0
+Oscillation under a periodic external force and its steady state.
+forced oscillation, driving frequency, steady state, phase lag
+External force | Steady amplitude | Phase lag | Steady state
+Driving frequency ωe | Natural frequency ω0
+@6.7
+Резонанс
+Резкий рост амплитуды при совпадении частот.
+резонанс, резонансная кривая, Такомский мост, добротность
+Условие резонанса | Точная резонансная частота | Наибольшая амплитуда | Добротность
+Частота внешней силы ωe | Добротность Q
+The sharp rise of amplitude when frequencies match.
+resonance, resonance curve, Tacoma bridge, quality factor
+Resonance condition | Exact resonance frequency | Maximum amplitude | Quality factor
+Driving frequency ωe | Quality factor Q
+@6.8
+Гармоническая волна
+Уравнение волны, длина волны и фазовая скорость.
+волна, длина волны, фазовая скорость, волновое число
+Уравнение волны | Длина волны | Фазовая скорость | Волновое число
+Длина волны λ | Частота f
+The wave equation, wavelength and phase velocity.
+wave, wavelength, phase velocity, wave number, harmonic wave
+Wave equation | Wavelength | Phase velocity | Wave number
+Wavelength λ | Frequency f
+@6.9
+Свойства волн
+Поперечные и продольные волны, основные параметры и перенос энергии.
+поперечная волна, продольная волна, энергия, интенсивность
+Основная связь | Период и частота | Энергия | Интенсивность
+Амплитуда A | Частота f
+Transverse and longitudinal waves, their main parameters and energy transfer.
+transverse wave, longitudinal wave, energy, intensity
+Basic relation | Period and frequency | Energy | Intensity
+Amplitude A | Frequency f
+@6.10
+Интерференция волн
+Сложение двух волн, области усиления и ослабления.
+интерференция, суперпозиция, разность хода, усиление, ослабление
+Принцип суперпозиции | Условие максимума | Условие минимума | Разность фаз
+Разность фаз | Длина волны λ
+Two waves adding up, with regions of reinforcement and cancellation.
+interference, superposition, path difference, constructive, destructive
+Superposition principle | Condition for a maximum | Condition for a minimum | Phase difference
+Phase difference | Wavelength λ
+@6.11
+Стоячая волна
+Интерференция с отражённой волной, узлы и пучности.
+стоячая волна, узел, пучность, гармоника, струна
+Уравнение стоячей волны | Узлы | Пучности | Частоты гармоник
+Длина струны L | Номер гармоники n
+Interference with the reflected wave, nodes and antinodes.
+standing wave, node, antinode, harmonic, string
+Equation of a standing wave | Nodes | Antinodes | Harmonic frequencies
+String length L | Harmonic number n
+@6.12
+Связанные маятники
+Два маятника, соединённые пружиной, поочерёдно передают энергию друг другу.
+связанные колебания, передача энергии, нормальные моды, биения
+Совместные колебания (синфазная мода) | Встречные колебания | Первый маятник | Время полной передачи энергии
+Длина маятника l | Жёсткость пружины k
+Two pendulums joined by a spring pass energy back and forth.
+coupled oscillators, energy transfer, normal modes, beats
+Swinging together (in-phase mode) | Swinging oppositely | First pendulum | Time for full energy transfer
+Pendulum length l | Spring stiffness k
+@6.13
+Двойной маятник и хаос
+Разница начального угла в 0,1° за несколько секунд приводит к совсем другому движению.
+хаос, двойной маятник, начальные условия, эффект бабочки
+Рост разницы (Ляпунов) | Сохраняющаяся полная энергия | Потенциальная энергия (равные массы и длины)
+Первый угол θ1 | Второй угол θ2
+A 0.1° difference in the starting angle leads to a completely different motion within seconds.
+chaos, double pendulum, initial conditions, butterfly effect
+Growth of the difference (Lyapunov) | Conserved total energy | Potential energy (equal masses and lengths)
+First angle θ1 | Second angle θ2
+@6.14
+Фигуры Лиссажу
+Замкнутые кривые от сложения двух перпендикулярных колебаний.
+Лиссажу, сложение колебаний, осциллограф, фаза
+Горизонтальное колебание | Вертикальное колебание | Отношение частот | Равные частоты, сдвиг фаз 90° — окружность
+Горизонтальная частота a | Вертикальная частота b
+Closed curves traced by two perpendicular oscillations added together.
+Lissajous, adding oscillations, oscilloscope, phase
+Horizontal oscillation | Vertical oscillation | Frequency ratio | Equal frequencies, 90° phase difference — a circle
+Horizontal frequency a | Vertical frequency b
+@6.15
+Эхо
+Звук, отражённый от преграды: как найти расстояние по времени возврата.
+эхо, отражение звука, скорость звука, эхолот
+Время возврата эха | Расстояние до преграды | Скорость звука в воздухе (T — в °C) | Предел раздельного слышания
+Расстояние до преграды d | Температура воздуха
+Sound reflected from an obstacle: finding the distance from the return time.
+echo, sound reflection, speed of sound, sonar
+Echo return time | Distance to the obstacle | Speed of sound in air (T in °C) | Limit for hearing it separately
+Distance to the obstacle d | Air temperature
+@6.16
+Высота и тембр звука
+Частота задаёт высоту звука, а набор обертонов — его тембр.
+высота звука, тембр, обертон, гармоника, камертон
+Период колебаний | Длина волны | Частоты обертонов | Сложный звук
+Основная частота ν | Доля второй гармоники
+Frequency sets the pitch, and the mix of overtones sets the timbre.
+pitch, timbre, overtone, harmonic, tuning fork
+Period of oscillation | Wavelength | Overtone frequencies | Complex sound
+Fundamental frequency ν | Share of the second harmonic
+@6.17
+Эффект Доплера
+Когда источник приближается, звук становится выше, когда удаляется — ниже.
+Доплер, сдвиг частоты, движущийся источник, звук, сирена
+Источник приближается | Источник удаляется | Длина волны перед источником
+Скорость источника v | Частота источника ν0
+The sound is higher when the source approaches and lower when it moves away.
+Doppler, frequency shift, moving source, sound, siren
+Source approaching | Source moving away | Wavelength ahead of the source
+Source speed v | Source frequency ν0
+@6.18
+Ударная волна
+За телом, летящим быстрее звука, возникает ударная волна в форме конуса.
+ударная волна, число Маха, конус Маха, сверхзвуковой, звуковой удар
+Число Маха | Половинный угол конуса Маха | Скорость звука в воздухе (T — в °C)
+Скорость самолёта v | Температура воздуха
+A body flying faster than sound trails a cone-shaped shock wave.
+shock wave, Mach number, Mach cone, supersonic, sonic boom
+Mach number | Half-angle of the Mach cone | Speed of sound in air (T in °C)
+Aircraft speed v | Air temperature
+@@7¦Гравитация¦Закон всемирного тяготения, гравитационное поле, космические скорости и законы Кеплера.¦The law of universal gravitation, gravitational fields, cosmic velocities and Kepler's laws.
+@7.1
+Закон всемирного тяготения
+Сила притяжения двух масс и её зависимость от расстояния.
+притяжение, тяготение, Ньютон, гравитационная постоянная, закон обратных квадратов
+Сила притяжения | Гравитационная постоянная | Ускорение на поверхности | Закон обратных квадратов
+Первая масса | Расстояние r
+The attraction between two masses and how it depends on distance.
+gravity, attraction, Newton, gravitational constant, inverse square law
+Force of attraction | Gravitational constant | Acceleration at the surface | Inverse square law
+First mass | Distance r
+@7.2
+Гравитационное поле
+Напряжённость поля, силовые линии и принцип суперпозиции.
+поле, напряжённость, силовые линии, суперпозиция
+Напряжённость поля | Определение | Суперпозиция | На высоте
+Масса планеты | Расстояние r
+Field strength, field lines and the superposition principle.
+field, field strength, field lines, superposition
+Field strength | Definition | Superposition | At altitude
+Mass of the planet | Distance r
+@7.3
+Потенциальная энергия тяготения (общий случай)
+Отрицательная потенциальная энергия, энергия связи и потенциальная яма.
+потенциальная энергия, отрицательная энергия, энергия связи, потенциальная яма
+Потенциальная энергия | Полная энергия | Условие связанной орбиты | Энергия связи
+Масса тела | Расстояние r
+Negative potential energy, binding energy and the potential well.
+potential energy, negative energy, binding energy, potential well
+Potential energy | Total energy | Condition for a bound orbit | Binding energy
+Mass of the body | Distance r
+@7.4
+Первая космическая скорость
+Наименьшая скорость для движения по круговой орбите.
+космическая скорость, орбитальная скорость, искусственный спутник
+Первая космическая скорость | Орбита у поверхности | Условие вывода | Период обращения
+Масса планеты | Радиус орбиты
+The minimum speed needed to move in a circular orbit.
+orbital velocity, cosmic velocity, satellite, orbit
+Orbital velocity | Orbit near the surface | Where it comes from | Orbital period
+Mass of the planet | Orbit radius
+@7.5
+Вторая космическая скорость
+Скорость, нужная, чтобы полностью покинуть притяжение планеты.
+скорость убегания, вторая космическая, чёрная дыра, параболическая траектория
+Вторая космическая скорость | Связь с орбитальной скоростью | Энергетическое условие | Через ускорение на поверхности
+Масса планеты | Радиус планеты
+The speed needed to escape a planet's gravity completely.
+escape velocity, black hole, parabolic trajectory
+Escape velocity | Link with orbital velocity | Energy condition | Using surface gravity
+Mass of the planet | Radius of the planet
+@7.6
+Первый закон Кеплера
+Эллиптические орбиты планет и эксцентриситет.
+Кеплер, эллипс, фокус, эксцентриситет, перигелий, афелий
+Эксцентриситет | Расстояние в перигелии | Расстояние в афелии | Малая полуось
+Большая полуось a | Эксцентриситет e
+The elliptical orbits of planets and their eccentricity.
+Kepler, ellipse, focus, eccentricity, perihelion, aphelion
+Eccentricity | Perihelion distance | Aphelion distance | Semi-minor axis
+Semi-major axis a | Eccentricity e
+@7.7
+Второй закон Кеплера
+Радиус-вектор за равные времена описывает равные площади.
+Кеплер, закон площадей, секторная скорость, момент импульса
+Секторная скорость | Момент импульса | Для перигелия и афелия | Через момент импульса
+Эксцентриситет e | Большая полуось a
+The radius vector sweeps out equal areas in equal times.
+Kepler, law of areas, areal velocity, angular momentum
+Areal velocity | Angular momentum | For perihelion and aphelion | Using angular momentum
+Eccentricity e | Semi-major axis a
+@7.8
+Третий закон Кеплера
+Квадрат периода обращения пропорционален кубу большой полуоси.
+Кеплер, гармонический закон, период, полуось, период обращения
+Гармонический закон | Полная запись | Для двух планет | Определение массы
+Большая полуось a | Масса звезды
+The square of the orbital period is proportional to the cube of the semi-major axis.
+Kepler, harmonic law, period, semi-major axis, orbital period
+Harmonic law | Full form | For two planets | Finding the mass
+Semi-major axis a | Mass of the star
+@7.9
+Геостационарная орбита
+Орбита, на которой спутник вращается вместе с Землёй и кажется неподвижным.
+геостационарная, спутник связи, синхронная орбита, 35786 км
+Период в сутки | Радиус орбиты | Высота | Орбитальная скорость
+Период обращения T | Масса планеты
+An orbit in step with the Earth, where a satellite seems to hang still in the sky.
+geostationary, communications satellite, synchronous orbit, 35786 km
+Period of one day | Orbit radius | Altitude | Orbital speed
+Orbital period T | Mass of the planet
+@7.10
+Приливные силы
+Градиент тяготения, приливы и отливы, предел Роша.
+приливная сила, прилив, отлив, предел Роша, Луна
+Приливная сила | Зависимость от расстояния | Предел Роша | Период приливов
+Расстояние r | Радиус тела Δr
+The gradient of gravity, ocean tides and the Roche limit.
+tidal force, tide, high tide, Roche limit, Moon
+Tidal force | Dependence on distance | Roche limit | Period of the tides
+Distance r | Body radius Δr
+@7.11
+Солнечная система
+Движение восьми планет: чем дальше от Солнца, тем длиннее год и меньше скорость.
+Солнечная система, планеты, астрономическая единица, период обращения
+Период (годы) и расстояние (а.е.) | Скорость на орбите | Скорость через расстояние | Астрономическая единица
+Номер планеты n | Время наблюдения
+The motion of eight planets: farther from the Sun the year is longer and the speed lower.
+Solar System, planets, astronomical unit, orbital period
+Period (years) and distance (AU) | Orbital speed | Speed from distance | Astronomical unit
+Planet number n | Observation time
+@7.12
+Солнечное и лунное затмения
+Тень Луны на Земле — солнечное затмение, тень Земли на Луне — лунное.
+затмение, тень, полутень, новолуние, полнолуние
+Удаление Луны от оси тени | Радиус тени Земли на расстоянии Луны | Освещённая доля диска Луны | Угловой диаметр Луны
+Отклонение Луны от оси тени β | Расстояние до Луны r
+The Moon's shadow on the Earth is a solar eclipse; the Earth's shadow on the Moon is a lunar one.
+eclipse, shadow, penumbra, new moon, full moon
+Distance of the Moon from the shadow axis | Radius of the Earth's shadow at the Moon | Lit share of the Moon's disk | Angular diameter of the Moon
+Moon's offset from the shadow axis β | Distance to the Moon r
+@7.13
+Межорбитальный перелёт
+Самый экономный путь — половина эллипса, касающегося обеих орбит.
+траектория Гомана, космический аппарат, приращение скорости, полёт на Марс
+Большая полуось переходного эллипса | Время полёта | Первый импульс | Второй импульс
+Орбита цели r2 | Начальная орбита r1
+The most economical route is half an ellipse that touches both orbits.
+Hohmann transfer, spacecraft, delta-v, flight to Mars
+Semi-major axis of the transfer ellipse | Flight time | First burn | Second burn
+Target orbit r2 | Starting orbit r1
+@7.14
+Задача трёх тел
+Три тела притягивают друг друга: общей формулы нет, а малое изменение ломает всё.
+задача трёх тел, хаос, численное решение, орбита-восьмёрка
+Сила, действующая на каждое тело | Сохраняющаяся полная энергия | Сохранение импульса
+Масса третьего тела m3 | Коэффициент начальной скорости
+Three bodies attract one another: there is no general formula, and a small change upsets everything.
+three-body problem, chaos, numerical solution, figure-eight orbit
+Force on each body | Conserved total energy | Conservation of momentum
+Mass of the third body m3 | Initial speed factor
 @@8¦Статика¦Условия равновесия, момент силы, центр тяжести, устойчивость и простые механизмы.¦Equilibrium conditions, torque, centre of gravity, stability and simple machines.
 @8.1
 Равновесие сходящихся сил

@@ -9,8 +9,9 @@ const root=resolve('apps/web/public/lab3d');
 const dec=x=>String(x).replace('.',','),num=x=>Number(x.replace(',','.'));
 const catalog=JSON.parse(readFileSync(resolve(root,'catalog.json'),'utf8'));
 // Skriptlar ro'yxati shell.html da; 3D ko'rinish (viewer, hands) va tovush brauzersiz ishlamaydi, app.js ularsiz ham ishlashi kerak.
-const scripts=[...readFileSync(resolve(root,'shell.html'),'utf8').matchAll(/src="([\w-]+)\.js"/g)].map(m=>m[1]).filter(f=>!['catalog','viewer','hands','sound'].includes(f)).map(f=>readFileSync(resolve(root,f+'.js'),'utf8'));
-function boot(slug){
+const scripts=[...readFileSync(resolve(root,'shell.html'),'utf8').matchAll(/src="((?:i18n\/)?[\w-]+)\.js"/g)].map(m=>m[1]).filter(f=>!['catalog','viewer','hands','sound'].includes(f)).map(f=>readFileSync(resolve(root,f+'.js'),'utf8'));
+const words=Object.fromEntries(['ru','en'].map(l=>[l,readFileSync(resolve(root,'i18n/'+l+'.js'),'utf8')]));
+function boot(slug,lang){
  const elements=new Map(),storage=new Map(),downloads=[];
  const canvas=new Proxy({}, {get:()=>()=>{},set:()=>true});
  function el(id){if(elements.has(id))return elements.get(id);const e={id,value:'',hidden:false,disabled:false,checked:true,dataset:{},textContent:'',attrs:{},events:{},options:[],getContext:()=>canvas,addEventListener(n,f){this.events[n]=f;},setAttribute(k,v){this.attrs[k]=v;},focus(){},click(){downloads.push(this.download);},get selectedOptions(){return this.options.filter(o=>o.value===this.value);},set innerHTML(html){this.html=html;this.options=[...html.matchAll(/<option value="([^"]*)"[^>]*>(.*?)<\/option>/g)].map(m=>({value:m[1],textContent:m[2]}));if(this.options.length)this.value=this.options[0].value;},get innerHTML(){return this.html||'';}};elements.set(id,e);return e;}
@@ -18,8 +19,9 @@ function boot(slug){
  const tabs=['explain','formula','practice'].map(x=>{const e=el('tab-'+x);e.dataset.tab=x;return e;});
  const doc={body:{dataset:{topic:slug}},hidden:false,getElementById:el,querySelectorAll:()=>tabs,createElement:()=>el('download'),addEventListener(){}};
  const context=vm.createContext({document:doc,location:{href:'http://localhost/lab3d/index.html'},URL,Blob,Intl,console,setTimeout:()=>0,clearTimeout(){},requestAnimationFrame(){},localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},PHYSICS_CATALOG:catalog});
+ if(lang)vm.runInContext(words[lang],context);
  for(const src of scripts)vm.runInContext(src,context,{timeout:5000});
- return {el,context,storage,downloads};
+ return {el,elements,context,storage,downloads};
 }
 for(const section of catalog)test(section.titleUz+' UI initialization, controls, graphs, snapshots and export',()=>{
  for(const topic of section.topics){const {el,context,storage,downloads}=boot(topic.slug);assert.equal(el('topic-title').textContent,topic.titleUz);assert.ok(el('metrics').innerHTML.includes('metric'));
@@ -62,4 +64,21 @@ test('Every LaTeX formula of the topics is drawn without leftovers',()=>{
  for(const [latex,text] of [['F \\sim \\frac{1}{r^2}','F ~ 1r2'],['\\Gamma = \\frac{f}{d}','Γ = fd'],['\\dot{\\theta}','θ'],['6{,}67\\ \\text{N}\\cdot\\text{m}^2','6,67 N·m2'],['-273{,}15\\,^\\circ\\text{C}','−273,15 °C'],['\\Delta = m\\lambda','Δ = mλ'],['\\Delta T','ΔT'],['0, \\pm 1','0, ±1'],['a \\pm b','a ± b'],['a\' = \\sin \\alpha','a′ = sinα']])assert.equal(shown(latex),text,latex);
  assert.match(tex('^{A}_{Z}X'),/class="nuclide"><sup>A<\/sup><sub>Z<\/sub><\/span>X$/);assert.match(tex('\\sqrt{\\frac{k}{m}}'),/class="root"><svg.*<\/svg><span class="frac"><span>k<\/span><span>m<\/span><\/span><\/span>$/);
  assert.match(tex('\\frac{1}{2} x^{\\notacommand}'),/<mark>\\notacommand<\/mark>/);
+});
+
+// Til: rus va ingliz sahifasida o'zbekcha yozuv qolmasligi kerak. Lug'atdagi o'zbekcha so'zlar (tarjimada uchramaydiganlari) sahifa matnidan qidiriladi.
+for(const lang of ['ru','en'])test('No Uzbek text is left on the '+lang+' pages',()=>{
+ const {context:c0}=boot('',lang),split=s=>s.toLowerCase().match(/[a-z‘]{3,}/g)||[],dict=c0.PHYSICS_LANG.text,to=new Set(split(JSON.stringify(c0.PHYSICS_LANG).replace(/"text":\{.*?\},"sections"/,'')+Object.values(dict).join(' '))),uz=new Set(Object.keys(dict).flatMap(split).filter(w=>!to.has(w)&&!['const','max','min'].includes(w)));
+ const clean=(e,where)=>{for(const s of [e.textContent,e.html,...Object.values(e.attrs)])if(typeof s==='string')for(const w of split(s.replace(/<[^>]*?(?:aria-label="([^"]*)")?[^>]*>/g,' $1 ')))assert.ok(!uz.has(w)&&!/[og]‘[a-z]/.test(w),where+' '+e.id+': «'+w+'» — '+s.slice(0,160));};
+ for(const topic of [null,...catalog.flatMap(s=>s.topics)]){const {elements,context,el}=boot(topic?topic.slug:'',lang),t=topic&&context.PHYSICS_LANG.topics[topic.code];
+  if(topic){assert.equal(el('topic-title').textContent,t.t);assert.ok(el('panel-explain').innerHTML.includes('<h3>'),topic.code+' example heading');for(let i=0;i<3;i++)context.PhysicsLab.game.open(i);}
+  for(const e of elements.values())if(!topic||e.id!=='section-select')clean(e,lang+' '+(topic?topic.code:'index'));
+  if(topic)for(const i of [0,1]){context.PhysicsLab.game.open(i);const html=el('mission').innerHTML;clean({id:'mission',html,attrs:{}},topic.code);assert.ok(context.PhysicsLab.game.help(context.PhysicsLab.values),topic.code);clean({id:'help',textContent:context.PhysicsLab.game.help(context.PhysicsLab.values),attrs:{}},topic.code);}}
+});
+test('Search finds topics in three languages, in Uzbek Cyrillic, with typos and by formula',()=>{
+ const {context}=boot(''),topics=catalog.flatMap(s=>s.topics.map(t=>({...t,section:s}))),find=context.PhysicsSearch.over(topics,context.PhysicsEngine.models),slugs=q=>find(q).map(t=>t.slug);
+ for(const [q,slug,place=1] of [['mayatnik','matematik-mayatnik',3],['маятник','matematik-mayatnik',3],['pendulum','matematik-mayatnik',3],['Кинетическая энергия','kinetik-energiya'],['kinetic energy','kinetik-energiya'],['yorug\'likning sinishi','yoruglikning-sinishi'],['yoruglik sinishi','yoruglikning-sinishi'],['ёруғлик синиши','yoruglikning-sinishi'],['қора туйнук','qora-tuynuk'],['black hole','qora-tuynuk'],['чёрная дыра','qora-tuynuk'],['черная дыра','qora-tuynuk'],['лазер','lazer'],['fotoefekt','fotoeffekt'],['pendulm','matematik-mayatnik',3],['закон ома','om-qonuni'],['Ohm','om-qonuni'],['13.9','yarim-yemirilish-davri'],['линзы','linzalar',2]]){const i=slugs(q).indexOf(slug);assert.ok(i>=0&&i<place,q+' → '+slugs(q).slice(0,4));}
+ for(const t of topics)for(const q of [t.titleUz,t.titleEn,context.PHYSICS_SEARCH.topics[t.code][0]])assert.ok(slugs(q).slice(0,3).includes(t.slug),t.code+' '+q+' → '+slugs(q).slice(0,3));
+ for(const q of ['xyz-no-match','qwertyuiop','щщщщ'])assert.equal(slugs(q).length,0,q);
+ assert.equal(slugs('').length,188);
 });
