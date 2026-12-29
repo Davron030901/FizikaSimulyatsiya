@@ -93,6 +93,34 @@
         "title": "Koriolis effekti",
         "scene": "coriolis",
         "formula": "a_K = 2ωv"
+      },
+      {
+        "code": "1.14",
+        "slug": "moddiy-nuqta",
+        "title": "Moddiy nuqta",
+        "scene": "pointMass",
+        "formula": "xato = L/(S + L)·100 %; t = S/v"
+      },
+      {
+        "code": "1.15",
+        "slug": "trayektoriya",
+        "title": "Trayektoriya",
+        "scene": "trajectory",
+        "formula": "x = vt − ρ·sin ωt; y = R − ρ·cos ωt; ω = v/R"
+      },
+      {
+        "code": "1.16",
+        "slug": "yol-va-kochish",
+        "title": "Yo'l va ko'chish",
+        "scene": "pathShift",
+        "formula": "s = 2πRn; |Δr| = 2R·|sin πn|"
+      },
+      {
+        "code": "1.17",
+        "slug": "gorizontal-otilgan-jism",
+        "title": "Gorizontal otilgan jism harakati",
+        "scene": "horizontalThrow",
+        "formula": "t = √(2h/g); L = v₀·t; v = √(v₀² + 2gh)"
       }
     ]
   },
@@ -183,6 +211,20 @@
         "title": "Avtomobilning burilishdagi harakati",
         "scene": "bankedTurn",
         "formula": "v_max = √(gr(μ + tgθ)/(1 − μ·tgθ))"
+      },
+      {
+        "code": "2.13",
+        "slug": "massa",
+        "title": "Massa va inertlik",
+        "scene": "inertBalance",
+        "formula": "T = 2π√(m/k); m = k·(T/2π)²"
+      },
+      {
+        "code": "2.14",
+        "slug": "tayanch-reaksiya-kuchi",
+        "title": "Tayanch reaksiya kuchi",
+        "scene": "normalForce",
+        "formula": "N = mg·cos α + F; N ≥ 0"
       }
     ]
   },
@@ -231,6 +273,13 @@
         "title": "Quvvat",
         "scene": "slide",
         "formula": "P = Fv"
+      },
+      {
+        "code": "3.7",
+        "slug": "foydali-ish-koeffitsiyenti",
+        "title": "Foydali ish koeffitsiyenti (FIK)",
+        "scene": "inclineEta",
+        "formula": "η = mgh/(F·l) = tg α/(tg α + μ); F = mg(sin α + μ·cos α)"
       }
     ]
   },
@@ -695,6 +744,27 @@
         "title": "Vint mexanizmi",
         "scene": "screw",
         "formula": "MA = 2πr/p"
+      },
+      {
+        "code": "8.11",
+        "slug": "deformatsiya-turlari",
+        "title": "Deformatsiya turlari",
+        "scene": "deformTypes",
+        "formula": "σ = F/S; ε = Δl/l; τ = F/S; φ = M·l/(G·J)"
+      },
+      {
+        "code": "8.12",
+        "slug": "mexanik-kuchlanish",
+        "title": "Mexanik kuchlanish",
+        "scene": "stressWire",
+        "formula": "σ = F/S = 4mg/(πd²); n = σ_m/σ"
+      },
+      {
+        "code": "8.13",
+        "slug": "yung-moduli",
+        "title": "Yung moduli",
+        "scene": "youngModulus",
+        "formula": "E = σ/ε = F·l₀/(S·Δl)"
       }
     ]
   },
@@ -813,6 +883,20 @@
         "title": "Qanotning ko'tarish kuchi",
         "scene": "airfoil",
         "formula": "F_y = C_y·ρv²S/2"
+      },
+      {
+        "code": "9.17",
+        "slug": "bosim",
+        "title": "Qattiq jismning bosimi",
+        "scene": "solidPressure",
+        "formula": "p = F/S = mg/S"
+      },
+      {
+        "code": "9.18",
+        "slug": "uzluksizlik-tenglamasi",
+        "title": "Uzluksizlik tenglamasi",
+        "scene": "continuity",
+        "formula": "S₁v₁ = S₂v₂; Q = Sv"
       }
     ]
   },

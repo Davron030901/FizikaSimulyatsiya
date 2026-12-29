@@ -704,5 +704,65 @@ Tik uchgan samolyot ham, teskari uchgan sport samolyoti ham hujum burchagi hisob
         paramB: { key: 'alpha', label: 'Hujum burchagi α', unit: '°', min: -5, max: 25, step: 0.5, value: 5 },
       },
     },
+    {
+      code: '9.17',
+      slug: 'bosim',
+      order: 17,
+      titleUz: 'Qattiq jismning bosimi',
+      titleEn: 'Pressure of a Solid',
+      difficulty: 'OSON',
+      summary: "Nega odam qorga botadi, chang'ida esa botmaydi? Og'irlik o'sha-o'sha, o'zgargani faqat tayanch yuzasi.",
+      keywords: ['bosim', 'bosim kuchi', 'tayanch yuzasi', 'paskal', "chang'i", 'pressure of a solid'],
+      theory: `**Bosim** — sirtga tik ta'sir qilayotgan kuchning shu sirt yuzasiga nisbati: p = F/S. Birligi — paskal: 1 Pa = 1 N/m². Bu juda kichik bosim, stol ustidagi bir varaq qog'oz taxminan shuncha bosadi.
+
+Bir xil kuch **kichik yuzaga** ta'sir qilsa, bosim katta bo'ladi, katta yuzaga ta'sir qilsa — kichik. 70 kg li odam botinkada qorga 17 kPa, chang'ida esa atigi 2 kPa bosim beradi va deyarli botmaydi.
+
+Bosimni oshirish kerak bo'lsa, yuza kichraytiriladi: pichoq charxlanadi, igna uchi ingichkalanadi. Kamaytirish kerak bo'lsa, yuza **kattalashtiriladi**: uyga keng poydevor quyiladi, traktorga zanjir kiydiriladi.
+
+### Hayotiy misol
+Ingichka poshnali tufli kiygan 60 kg li odam polga fildan ham ko'proq bosim beradi: filning tovoni keng, poshnaning yuzasi esa bir kvadrat santimetrcha. Shu sababli parket ustida poshnadan chuqurcha qoladi.`,
+      formulas: [
+        { latex: 'p = \\frac{F}{S}', label: 'Bosim' },
+        { latex: 'F = m g', label: 'Gorizontal sirtdagi bosim kuchi' },
+        { latex: '1 \\, \\mathrm{Pa} = 1 \\, \\frac{\\mathrm{N}}{\\mathrm{m}^2}', label: 'Bosim birligi' },
+      ],
+      sim: {
+        demoType: 'fluid',
+        accent: ACCENT,
+        formula: 'p = \\frac{F}{S}',
+        paramA: { key: 'm', label: 'Massa m', unit: 'kg', min: 20, max: 200, step: 1, value: 70 },
+        paramB: { key: 'S', label: 'Taglik yuzasi S', unit: 'cm²', min: 20, max: 5000, step: 10, value: 400 },
+      },
+    },
+    {
+      code: '9.18',
+      slug: 'uzluksizlik-tenglamasi',
+      order: 18,
+      titleUz: 'Uzluksizlik tenglamasi',
+      titleEn: 'Continuity Equation',
+      difficulty: 'OSON',
+      summary: 'Shlang uchini barmoq bilan qissangiz, suv nega uzoqroqqa otiladi? Uchlikni toraytiring va suvni chelakka tushiring.',
+      keywords: ['uzluksizlik tenglamasi', 'suv sarfi', 'oqim tezligi', 'kesim yuzasi', 'shlang', 'continuity equation'],
+      theory: `Suv deyarli siqilmaydi. Shuning uchun quvurning bir uchidan bir sekundda qancha suv kirsa, ikkinchi uchidan **aynan shuncha** suv chiqishi kerak. Bir sekundda o'tgan hajm Q = Sv suyuqlik sarfi deyiladi va u quvurning hamma joyida bir xil.
+
+Bundan **uzluksizlik tenglamasi** kelib chiqadi: S₁v₁ = S₂v₂. Kesim qayerda kichik bo'lsa, tezlik o'sha yerda katta. Diametr ikki marta torayganda yuza to'rt marta kamayadi, demak tezlik **to'rt marta** ortadi.
+
+Tenglama massa saqlanish qonunining suyuqlikdagi ko'rinishidir. U daryolarga ham to'g'ri keladi: tor darada suv shiddat bilan oqadi, keng joyda esa tinchlanadi.
+
+### Hayotiy misol
+Jo'mrakdan oqayotgan suv pastga tushgan sari ingichkalashadi: tortishish uni tezlashtiradi, sarf esa o'zgarmaydi, demak kesim torayishi shart. Qon tomirlarida ham shunday: aortada qon tez, minglab kapillyarlarda esa sekin oqadi.`,
+      formulas: [
+        { latex: 'S_1 v_1 = S_2 v_2', label: 'Uzluksizlik tenglamasi' },
+        { latex: 'v_2 = v_1 \\left( \\frac{d_1}{d_2} \\right)^2', label: 'Uchlikdagi tezlik' },
+        { latex: 'Q = S v', label: 'Suyuqlik sarfi' },
+      ],
+      sim: {
+        demoType: 'fluid',
+        accent: ACCENT,
+        formula: 'S_1 v_1 = S_2 v_2',
+        paramA: { key: 'v1', label: 'Shlangdagi tezlik v₁', unit: 'm/s', min: 0.1, max: 2, step: 0.05, value: 0.8 },
+        paramB: { key: 'd1', label: 'Shlang diametri d₁', unit: 'cm', min: 3, max: 5, step: 0.1, value: 3 },
+      },
+    },
   ],
 };

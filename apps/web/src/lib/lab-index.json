@@ -65,6 +65,26 @@
     "section": "kinematika"
   },
   {
+    "slug": "moddiy-nuqta",
+    "title": "Moddiy nuqta",
+    "section": "kinematika"
+  },
+  {
+    "slug": "trayektoriya",
+    "title": "Trayektoriya",
+    "section": "kinematika"
+  },
+  {
+    "slug": "yol-va-kochish",
+    "title": "Yo'l va ko'chish",
+    "section": "kinematika"
+  },
+  {
+    "slug": "gorizontal-otilgan-jism",
+    "title": "Gorizontal otilgan jism harakati",
+    "section": "kinematika"
+  },
+  {
     "slug": "nyuton-birinchi-qonuni",
     "title": "Nyutonning birinchi qonuni",
     "section": "dinamika"
@@ -125,6 +145,16 @@
     "section": "dinamika"
   },
   {
+    "slug": "massa",
+    "title": "Massa va inertlik",
+    "section": "dinamika"
+  },
+  {
+    "slug": "tayanch-reaksiya-kuchi",
+    "title": "Tayanch reaksiya kuchi",
+    "section": "dinamika"
+  },
+  {
     "slug": "mexanik-ish",
     "title": "Mexanik ish",
     "section": "ish-energiya-quvvat"
@@ -152,6 +182,11 @@
   {
     "slug": "quvvat",
     "title": "Quvvat",
+    "section": "ish-energiya-quvvat"
+  },
+  {
+    "slug": "foydali-ish-koeffitsiyenti",
+    "title": "Foydali ish koeffitsiyenti (FIK)",
     "section": "ish-energiya-quvvat"
   },
   {
@@ -465,6 +500,21 @@
     "section": "statika"
   },
   {
+    "slug": "deformatsiya-turlari",
+    "title": "Deformatsiya turlari",
+    "section": "statika"
+  },
+  {
+    "slug": "mexanik-kuchlanish",
+    "title": "Mexanik kuchlanish",
+    "section": "statika"
+  },
+  {
+    "slug": "yung-moduli",
+    "title": "Yung moduli",
+    "section": "statika"
+  },
+  {
     "slug": "zichlik",
     "title": "Zichlik va solishtirma og'irlik",
     "section": "suyuqlik-mexanikasi"
@@ -542,6 +592,16 @@
   {
     "slug": "qanotning-kotarish-kuchi",
     "title": "Qanotning ko'tarish kuchi",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "bosim",
+    "title": "Qattiq jismning bosimi",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "uzluksizlik-tenglamasi",
+    "title": "Uzluksizlik tenglamasi",
     "section": "suyuqlik-mexanikasi"
   },
   {

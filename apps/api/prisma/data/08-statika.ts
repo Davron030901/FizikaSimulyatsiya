@@ -444,5 +444,95 @@ Avtomobil domkrati, tiskilar va suv quvurlaridagi ventil — barchasi vint mexan
         },
       },
     },
+    {
+      code: '8.11',
+      slug: 'deformatsiya-turlari',
+      order: 11,
+      titleUz: 'Deformatsiya turlari',
+      titleEn: 'Types of Deformation',
+      difficulty: 'OSON',
+      summary: "Bitta brusni cho'zing, siqing, siljiting, eging va burang: bir xil kuch uni besh xil o'zgartiradi.",
+      keywords: ['deformatsiya', "cho'zilish", 'siqilish', 'siljish', 'egilish', 'buralish', 'types of deformation'],
+      theory: `**Deformatsiya** — kuch ta'sirida jism shakli yoki o'lchamining o'zgarishi. Kuch olingach jism avvalgi holiga qaytsa, deformatsiya **elastik**, qaytmasa **plastik** deyiladi.
+
+Beshta asosiy turi bor: cho'zilish, siqilish, siljish, egilish va buralish. Aslida asosiysi ikkitasi: egilgan brusning bir tomoni cho'ziladi, ikkinchi tomoni siqiladi, buralganda esa qatlamlar bir-biriga nisbatan **siljiydi**.
+
+Bir xil kuch turlicha natija beradi. Sahnadagi brusning uchi cho'zilganda millimetrning kichik bir qismiga, egilganda esa santimetrlab siljiydi. Egishga chidamlilik kesim shakliga bog'liq: material o'rtadan qancha uzoqda bo'lsa, brus shuncha bikr.
+
+### Hayotiy misol
+Ko'prik arqonlari cho'zilishga, ustunlar siqilishga, mashina vali buralishga, bolt siljishga, tokcha esa egilishga ishlaydi. Shuning uchun temir yo'l relsi va qurilish balkalarining kesimi qo'shtavr shaklida quyiladi.`,
+      formulas: [
+        { latex: '\\varepsilon = \\frac{\\Delta l}{l}', label: 'Nisbiy deformatsiya' },
+        { latex: '\\sigma = \\frac{F}{S}', label: "Cho'zilish va siqilishdagi kuchlanish" },
+        { latex: 'x = \\frac{F l^3}{3 E I}', label: 'Egilgan brus uchining siljishi' },
+      ],
+      sim: {
+        demoType: 'vector',
+        accent: ACCENT,
+        formula: '\\varepsilon = \\frac{\\Delta l}{l}',
+        paramA: { key: 'F', label: 'Kuch F', unit: 'N', min: 0, max: 500, step: 5, value: 200 },
+        paramB: { key: 'n', label: "Tur: 1 — cho'zilish, 2 — siqilish, 3 — siljish, 4 — egilish, 5 — buralish", unit: '', min: 1, max: 5, step: 1, value: 4 },
+      },
+    },
+    {
+      code: '8.12',
+      slug: 'mexanik-kuchlanish',
+      order: 12,
+      titleUz: 'Mexanik kuchlanish',
+      titleEn: 'Mechanical Stress',
+      difficulty: 'ORTA',
+      summary: "Ingichka sim ham, yo'g'on arqon ham uzilishi mumkin: hal qiluvchi narsa kuch emas, uning har bir kvadrat millimetrga to'g'ri kelgan ulushi.",
+      keywords: ['mexanik kuchlanish', 'mustahkamlik chegarasi', 'kesim yuzasi', 'zaxira koeffitsiyenti', 'mechanical stress'],
+      theory: `Simga yuk osilsa, uning ichida har bir kesimda elastiklik kuchi paydo bo'ladi. Shu kuchning kesim yuzasiga nisbati **mexanik kuchlanish** deyiladi: σ = F/S. Birligi — paskal, amalda megapaskal ishlatiladi: 1 MPa har bir mm² ga 1 N to'g'ri kelishini bildiradi.
+
+Diametr ikki marta oshirilsa, yuza to'rt marta ortadi va kuchlanish **to'rt marta kamayadi**. Shuning uchun simni ozgina yo'g'onlashtirish ham katta foyda beradi.
+
+Har bir materialning **mustahkamlik chegarasi** σ_m bor. Kuchlanish undan oshsa, jism uziladi. Konstruktorlar chegaraga yaqinlashmaydi: zaxira koeffitsiyenti n odatda 3 dan 12 gacha olinadi.
+
+### Hayotiy misol
+Lift trosi hisobdagidan kamida o'n ikki marta ko'p yukni ko'tara oladi. Uni bitta yo'g'on sterjendan emas, yuzlab ingichka simdan to'qishadi: bittasi uzilsa ham qolganlari yukni ushlab turadi.`,
+      formulas: [
+        { latex: '\\sigma = \\frac{F}{S}', label: 'Mexanik kuchlanish' },
+        { latex: 'S = \\frac{\\pi d^2}{4}', label: 'Simning kesim yuzasi' },
+        { latex: 'n = \\frac{\\sigma_m}{\\sigma}', label: 'Mustahkamlik zaxirasi' },
+      ],
+      sim: {
+        demoType: 'vector',
+        accent: ACCENT,
+        formula: '\\sigma = \\frac{F}{S}',
+        paramA: { key: 'm', label: 'Yuk massasi m', unit: 'kg', min: 0, max: 300, step: 1, value: 20 },
+        paramB: { key: 'd', label: 'Sim diametri d', unit: 'mm', min: 0.5, max: 5, step: 0.1, value: 2 },
+      },
+    },
+    {
+      code: '8.13',
+      slug: 'yung-moduli',
+      order: 13,
+      titleUz: 'Yung moduli',
+      titleEn: "Young's Modulus",
+      difficulty: 'QIYIN',
+      summary: "Po'lat sim ham rezinadek cho'ziladi, faqat ko'zga ko'rinmaydi. Mikrometr yordamida uzayishni o'lchab, material bikrligini toping.",
+      keywords: ['Yung moduli', 'elastiklik moduli', 'Guk qonuni', 'nisbiy uzayish', 'mikrometr', "young's modulus"],
+      theory: `**Yung moduli** E materialning cho'zilish yoki siqilishga qanchalik bikr qarshilik ko'rsatishini bildiradi. U kuchlanishning nisbiy uzayishga nisbatiga teng: E = σ/ε. Po'lat uchun 200 GPa, mis uchun 120, alyuminiy uchun 70, neylon uchun atigi 3 GPa.
+
+Prujinaning bikrligidan farqli ravishda E simning uzunligi va yo'g'onligiga bog'liq emas: u **materialning o'z xossasi**. Uzunroq yoki ingichkaroq sim ko'proq cho'ziladi, lekin σ/ε nisbati o'zgarmaydi.
+
+σ(ε) grafigida elastik qism to'g'ri chiziq bo'ladi va uning **tikligi** Yung moduliga teng. Shu qismda Guk qonuni bajariladi.
+
+### Hayotiy misol
+Gitara torini taranglaganda po'lat tor bir millimetrga yaqin cho'ziladi va tovushi yarim oktavaga ko'tariladi. Neylon torlar esa ancha ko'p cho'ziladi, shuning uchun yangi torlarni bir necha kun qayta-qayta sozlashga to'g'ri keladi.`,
+      formulas: [
+        { latex: 'E = \\frac{\\sigma}{\\varepsilon}', label: 'Yung moduli' },
+        { latex: '\\Delta l = \\frac{F l_0}{E S}', label: 'Simning uzayishi' },
+        { latex: '\\varepsilon = \\frac{\\Delta l}{l_0}', label: 'Nisbiy uzayish' },
+      ],
+      sim: {
+        demoType: 'vector',
+        accent: ACCENT,
+        formula: 'E = \\frac{\\sigma}{\\varepsilon}',
+        paramA: { key: 'm', label: 'Yuk massasi m', unit: 'kg', min: 0, max: 5, step: 0.1, value: 1 },
+        paramB: { key: 'l', label: 'Sim uzunligi l₀', unit: 'm', min: 0.5, max: 3, step: 0.1, value: 2 },
+      },
+    },
   ],
 };

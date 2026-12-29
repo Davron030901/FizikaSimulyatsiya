@@ -129,6 +129,46 @@ On a rotating platform a body flying straight appears to curve off its path.
 Coriolis, rotating frame, inertial force, cyclone
 Coriolis acceleration (v perpendicular to the axis) | Coriolis force | Deflection arc at the platform edge | Time to reach the edge
 Angular velocity ω | Ball speed v
+@1.14
+Материальная точка
+Можно ли считать поезд точкой? Всё зависит от длины пути: удлините мост и посмотрите, как исчезает ошибка.
+материальная точка, механическое движение, кинематика, размеры тела, модель
+Относительная ошибка модели точки | Время прохождения для точки | Время с учётом размеров тела
+Длина моста S | Тело: 1 — человек, 2 — автомобиль, 3 — поезд
+Can a train be treated as a point? It all depends on the length of the path: make the bridge longer and watch the error vanish.
+point mass, mechanical motion, kinematics, body size, model
+Relative error of the point model | Crossing time of a point | Crossing time with the size included
+Bridge length S | Body: 1 — person, 2 — car, 3 — train
+@1.15
+Траектория
+Одна и та же точка колеса для человека на дороге движется скачками, а для пассажира тележки — по окружности.
+траектория, циклоида, система отсчёта, колесо, относительность движения
+Горизонтальная координата точки | Высота точки | Условие качения без проскальзывания
+Удаление точки от центра ρ/R | Скорость тележки v
+One and the same point of a wheel hops along for a person on the road and draws a circle for a person on the cart.
+trajectory, path shape, cycloid, frame of reference, wheel
+Horizontal position of the point | Height of the point | Rolling without slipping
+Distance of the point from the axle ρ/R | Speed of the cart v
+@1.16
+Путь и перемещение
+Спортсмен обежал стадион и вернулся на старт. Путь пройден, а перемещение равно нулю: почему?
+путь, перемещение, вектор, скаляр, стадион
+Модуль перемещения по окружности | Пройденный путь | Перемещение не больше пути
+Число кругов n | Радиус дорожки R
+A runner goes round the stadium and comes back to the start. The distance is covered, yet the displacement is zero: why?
+distance, displacement, vector, scalar, running track
+Displacement along a circle | Distance covered | Displacement never exceeds distance
+Number of laps n | Track radius R
+@1.17
+Движение тела, брошенного горизонтально
+Один шар выстрелили, другой просто отпустили. Какой упадёт раньше? Ответ удивляет многих.
+горизонтальный бросок, парабола, свободное падение, дальность полёта, независимость движений
+Дальность полёта | Время полёта | Скорость в момент падения
+Начальная скорость v₀ | Высота h
+One ball is fired and the other is simply dropped. Which one lands first? The answer surprises most people.
+horizontal launch, parabola, free fall, range, independence of motions
+Range | Time of flight | Landing speed
+Initial speed v₀ | Height h
 @@2¦Динамика¦Раздел, изучающий причины движения: силы, масса, законы Ньютона и трение.¦The causes of motion: forces, mass, Newton's laws and friction.
 @2.1
 Первый закон Ньютона
@@ -250,6 +290,26 @@ On a bend, friction and the road's banking provide the centripetal force.
 turn, friction, banked road, safe speed, skid, banked curve
 Centripetal force | Maximum speed on a flat road | Maximum speed on a banked road | Banking that needs no friction
 Speed v | Radius of the turn r
+@2.13
+Масса и инертность
+На Луне весы показывают меньше, но гиря та же самая. Измерьте массу без веса — по колебаниям.
+масса, инертность, инерционные весы, сила тяжести, вес
+Период инерционных весов | Масса, найденная по периоду | Сила тяжести
+Масса гири m | Ускорение свободного падения g
+Scales read less on the Moon, yet the weight itself is the same. Measure mass without gravity, by its oscillations.
+mass, inertia, inertial balance, weight, gravity
+Period of the inertial balance | Mass found from the period | Weight
+Mass of the weight m | Gravitational acceleration g
+@2.14
+Сила реакции опоры
+С какой силой стол отталкивает ящик? Наклоните доску, прижмите ящик или приподнимите: опора каждый раз отвечает по-разному.
+реакция опоры, нормальная сила, наклонная плоскость, сила тяжести, сила давления
+Сила реакции опоры | Составляющая тяжести вдоль доски | Условие покоя
+Масса ящика m | Угол доски α
+How hard does a table push back on a box? Tilt the board, press the box or lift it: the support answers differently every time.
+normal force, support reaction, inclined plane, weight, contact force
+Normal force | Weight component along the board | Condition for no sliding
+Mass of the box m | Angle of the board α
 @@3¦Работа, энергия и мощность¦Механическая работа, кинетическая и потенциальная энергия, закон сохранения энергии и мощность.¦Mechanical work, kinetic and potential energy, conservation of energy, and power.
 @3.1
 Механическая работа
@@ -311,6 +371,16 @@ The rate of doing work, the watt and efficiency.
 power, watt, efficiency, horsepower
 Power | Using force and speed | Efficiency | Unit
 Force F | Speed v
+@3.7
+Коэффициент полезного действия (КПД)
+Втащить груз по наклонной доске легче, но часть работы уходит на трение. Какая доля оказалась полезной?
+КПД, полезная работа, затраченная работа, трение, наклонная плоскость
+Коэффициент полезного действия | Полезная работа | КПД наклонной плоскости
+Угол доски α | Коэффициент трения μ
+Hauling a load up a ramp is easier, but part of the work is lost to friction. How much of it was useful?
+efficiency, useful work, input work, friction, ramp
+Efficiency | Useful work | Efficiency of a ramp
+Angle of the board α | Friction coefficient μ
 @@4¦Импульс и столкновения¦Импульс, импульс силы, закон сохранения импульса и разные виды столкновений.¦Momentum, impulse, conservation of momentum and the different kinds of collisions.
 @4.1
 Импульс тела
@@ -936,6 +1006,36 @@ The screw as a wrapped-up incline with a large mechanical advantage.
 screw, pitch, spiral incline, jack, self-locking
 Mechanical advantage | Force needed | Turning torque | Lead angle
 Handle length r | Screw pitch p
+@8.11
+Виды деформации
+Растяните, сожмите, сдвиньте, согните и скрутите один брус: одна и та же сила меняет его пятью способами.
+деформация, растяжение, сжатие, сдвиг, изгиб, кручение
+Относительная деформация | Напряжение при растяжении и сжатии | Прогиб конца бруса
+Сила F | Вид: 1 — растяжение, 2 — сжатие, 3 — сдвиг, 4 — изгиб, 5 — кручение
+Stretch, squeeze, shear, bend and twist the same bar: one and the same force changes it in five different ways.
+deformation, tension, compression, shear, bending, torsion
+Strain | Stress in tension and compression | Deflection of the end of a bar
+Force F | Type: 1 — tension, 2 — compression, 3 — shear, 4 — bending, 5 — torsion
+@8.12
+Механическое напряжение
+Порваться может и тонкая проволока, и толстый трос: решает не сила, а её доля на каждый квадратный миллиметр.
+механическое напряжение, предел прочности, площадь сечения, запас прочности
+Механическое напряжение | Площадь сечения проволоки | Запас прочности
+Масса груза m | Диаметр проволоки d
+Both a thin wire and a thick cable can snap: what matters is not the force but its share on every square millimetre.
+stress, tensile strength, cross-section, safety factor
+Stress | Cross-section of the wire | Safety factor
+Mass of the load m | Wire diameter d
+@8.13
+Модуль Юнга
+Стальная проволока тянется, как резина, только незаметно. Измерьте удлинение микрометром и найдите жёсткость материала.
+модуль Юнга, модуль упругости, закон Гука, относительное удлинение, микрометр
+Модуль Юнга | Удлинение проволоки | Относительное удлинение
+Масса груза m | Длина проволоки l₀
+A steel wire stretches like rubber, only too little to see. Measure the extension with a micrometer and find the stiffness of the material.
+Young's modulus, elastic modulus, Hooke's law, strain, micrometer
+Young's modulus | Extension of the wire | Strain
+Mass of the load m | Wire length l₀
 @@9¦Механика жидкостей¦Плотность, давление, законы Архимеда и Паскаля, уравнение Бернулли и виды течений.¦Density, pressure, Archimedes' and Pascal's laws, Bernoulli's equation and types of flow.
 @9.1
 Плотность и удельный вес
@@ -1097,6 +1197,26 @@ A wing turns air downwards, and the air pushes the wing up.
 lift, angle of attack, wing, stall, aerodynamic lift, aircraft
 Lift force | Coefficient at small angles (model) | Bernoulli's equation | Condition for level flight
 Flight speed v | Angle of attack α
+@9.17
+Давление твёрдого тела
+Почему человек проваливается в снег, а на лыжах нет? Вес тот же, изменилась только площадь опоры.
+давление, сила давления, площадь опоры, паскаль, лыжи
+Давление | Сила давления на горизонтальную опору | Единица давления
+Масса m | Площадь опоры S
+Why does a person sink into snow but not on skis? The weight is the same; only the area of support has changed.
+pressure, force, contact area, pascal, skis
+Pressure | Force on a horizontal support | Unit of pressure
+Mass m | Area of support S
+@9.18
+Уравнение неразрывности
+Почему вода бьёт дальше, если прижать конец шланга пальцем? Сузьте наконечник и попадите струёй в ведро.
+уравнение неразрывности, расход воды, скорость потока, площадь сечения, шланг
+Уравнение неразрывности | Скорость в наконечнике | Расход жидкости
+Скорость в шланге v₁ | Диаметр шланга d₁
+Why does water shoot farther when you pinch the end of a hose? Narrow the nozzle and land the jet in the bucket.
+continuity equation, flow rate, flow speed, cross-section, hose
+Continuity equation | Speed in the nozzle | Flow rate
+Speed in the hose v₁ | Hose diameter d₁
 @@10¦Термодинамика¦Температура, идеальный газ, изопроцессы, внутренняя энергия и законы термодинамики.¦Temperature, ideal gas, isoprocesses, internal energy and the laws of thermodynamics.
 @10.1
 Температура и количество теплоты

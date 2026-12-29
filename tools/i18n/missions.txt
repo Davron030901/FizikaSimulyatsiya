@@ -11,6 +11,10 @@
 1.11¦Пусть пассажиры движутся со скоростью *3 м/с*¦Граница невесомости: нормальное ускорение *9,8 м/с²*¦Make the riders move at *3 m/s*¦Edge of weightlessness: normal acceleration *9.8 m/s²*
 1.12¦Пусть тело остановится через *3 с* и поедет назад¦К концу 6-й секунды тело должно быть на *30 м* впереди¦Make the body stop at *3 s* and turn back¦Have the body *30 m* ahead at the end of 6 s
 1.13¦Пусть шар дойдёт до края за *0,5 с*¦Пусть шар отклонится на краю на дугу *3 м*¦Make the ball reach the edge in *0.5 s*¦Make the ball deflect by a *3 m* arc at the edge
+1.14¦Сделайте поезд *материальной точкой*: ошибка меньше *1 %*¦Пусть и для автомобиля ошибка будет меньше *1 %*, но мост короче *600 м*¦Make the train a *point mass*: an error below *1%*¦Get an error below *1%* for the car too, on a bridge shorter than *600 m*
+1.15¦Пусть за оборот точка пройдёт *4 м* (8R), а её скорость достигнет *3 м/с*¦Пусть траектория станет *окружностью*, а точка будет в *R/2* от центра¦Let the point cover *4 m* per turn (8R) and reach a speed of *3 m/s*¦Turn the trajectory into a *circle*, with the point *R/2* from the axle
+1.16¦Сделайте перемещение *наибольшим*: *120 м*¦Пробегите больше *400 м*, но с *нулевым* перемещением¦Make the displacement as *large* as possible: *120 m*¦Run more than *400 m* with *zero* displacement
+1.17¦Попадите шаром на Земле в цель на расстоянии *50 м*¦Пусть шар упадёт под углом ровно *45°* со скоростью меньше *20 м/с*¦On Earth, land the ball on a target *50 m* away¦Make the ball land at exactly *45°* and slower than *20 m/s*
 2.1¦На льду без трения шайба должна пройти *120 м* за 10 с¦Остановите шайбу на *20 м*¦On frictionless ice make the puck travel *120 m* in 10 s¦Stop the puck at *20 m*
 2.2¦Дайте тележке ускорение *8 м/с²*¦Тележка тяжелее *30 кг* должна пройти *50 м* за 5 с¦Give the cart an acceleration of *8 m/s²*¦Make a cart heavier than *30 kg* travel *50 m* in 5 s
 2.3¦Пусть оба получат ускорение *2 м/с²*¦Второй должен почти не сдвинуться: ускорение меньше *0,5 м/с²*¦Give both an acceleration of *2 m/s²*¦Keep the second almost still: acceleration below *0.5 m/s²*
@@ -23,12 +27,15 @@
 2.10¦Пусть при старте вес будет *900 Н*¦Пусть при торможении пассажир станет *невесомым*¦Make the weight at the start *900 N*¦Make the passenger *weightless* while braking
 2.11¦Пусть грузы движутся с ускорением *4,9 м/с²* (половина g)¦Грузы *в равновесии*, а натяжение нити *49 Н*¦Make the loads accelerate at *4.9 m/s²* (half of g)¦Keep the loads *balanced* with a string tension of *49 N*
 2.12¦Дорога *обледенела* (μ = 0,1). Найдите скорость без заноса¦На той же ледяной дороге пройдите поворот на *15 м/с* без заноса¦The road is *icy* (μ = 0.1). Find a speed with no skid¦On the same icy road take the turn at *15 m/s* without skidding
+2.13¦Сделайте период ровно *1 с*¦В *невесомости* (g = 0) найдите гирю массой *5 кг*¦Make the period exactly *1 s*¦In *weightlessness* (g = 0) find a *5 kg* weight
+2.14¦При *0°* приподнимите ящик и уменьшите реакцию до *40 Н*¦Получите реакцию *100 Н* и на доске под углом *60°*¦At *0°* lift the box until the normal force drops to *40 N*¦Get a normal force of *100 N* on a board tilted by *60°* too
 3.1¦Совершите работу *1000 Дж* на 10 м¦Приложите силу больше *100 Н*, но пусть работа будет *ноль*¦Do *1000 J* of work over 10 m¦Apply more than *100 N* but do *zero* work
 3.2¦Кинетическая энергия должна быть *2000 Дж*¦Тело легче *5 кг* должно получить больше *3000 Дж*¦Reach a kinetic energy of *2000 J*¦Give a body lighter than *5 kg* more than *3000 J*
 3.3¦Дайте грузу *5000 Дж* потенциальной энергии¦Пусть и груз *2 кг* получит *900 Дж*¦Give the load *5000 J* of potential energy¦Give even a *2 kg* load *900 J*
 3.4¦Запасите в пружине *25 Дж*¦Пусть шар разгонится до *6 м/с*¦Store *25 J* in the spring¦Launch the ball at *6 m/s*
 3.5¦Пусть шар ударится о землю на *20 м/с*¦Полная энергия шара тяжелее *10 кг* должна быть *1000 Дж*¦Make the ball hit the ground at *20 m/s*¦Give a ball heavier than *10 kg* a total energy of *1000 J*
 3.6¦Пусть двигатель даёт *20 лошадиных сил*¦Теперь доведите мощность до *100 лошадиных сил*¦Get *20 horsepower* from the engine¦Now raise the power to *100 horsepower*
+3.7¦Добейтесь КПД *80 %*¦Пусть КПД будет выше *90 %*, а сила тяги меньше *200 Н* при грузе *40 кг*¦Reach an efficiency of *80%*¦Get above *90%* while pulling with less than *200 N* on a *40 kg* load
 4.1¦Пусть импульс направлен влево: *−100 кг·м/с*¦Импульс *50*, а энергия больше *500 Дж*¦Make the momentum point left: *−100 kg·m/s*¦Momentum *50* with energy above *500 J*
 4.2¦Дайте мячу импульс *100 Н·с*¦Пусть даже при ударе короче *10 мс* мяч наберёт *8 м/с*¦Give the ball an impulse of *100 N·s*¦Reach *8 m/s* even with a kick shorter than *10 ms*
 4.3¦Пусть тележки разъедутся по *5 м/с*¦Пусть вторая тележка едет быстрее *6 м/с*¦Send the carts apart at *5 m/s* each¦Make the second cart faster than *6 m/s*
@@ -91,6 +98,9 @@
 8.8¦Поднимите *200 кг* силой меньше *300 Н*¦Сила тяги должна быть *500 Н*¦Lift *200 kg* with less than *300 N*¦Make the pulling force *500 N*
 8.9¦Пусть сани скользят с ускорением *6 м/с²*¦Нормальная реакция должна быть *100 Н*¦Make the sled slide at *6 m/s²*¦Make the normal force *100 N*
 8.10¦Поднимите груз *50 000 Н*¦Даже с короткой ручкой *10 см* выиграйте в силе *400 раз*¦Lift a load of *50,000 N*¦Even with a short *10 cm* handle gain *400 times* in force
+8.11¦*Согните* брус: конец должен опуститься на *50 мм*¦*Скрутите* брус на угол больше *4°*¦*Bend* the bar until its end drops by *50 mm*¦*Twist* the bar by more than *4°*
+8.12¦Получите в медной проволоке напряжение *100 МПа*¦Подвесьте *100 кг* с *4-кратным* запасом на самую тонкую *стальную* проволоку: d < 3,6 мм¦Get a stress of *100 MPa* in the copper wire¦Hang *100 kg* with a *4-fold* margin on the thinnest *steel* wire: d < 3.6 mm
+8.13¦Растяните стальную проволоку на *1 мм*¦Растяните на *1 мм* и *медную*, но грузом легче *2 кг*¦Stretch the steel wire by *1 mm*¦Stretch the *copper* wire by *1 mm* too, with less than *2 kg*
 9.1¦Сделайте *лёд*: плотность *900 кг/м³*¦Отлейте слиток *золота*: *19 300 кг/м³*¦Make *ice*: density *900 kg/m³*¦Cast a *gold* bar: *19,300 kg/m³*
 9.2¦Полное давление в воде должно быть *3 атм* (≈304 кПа)¦На глубине всего *5 м* получите больше *500 кПа*¦Reach a total pressure of *3 atm* (≈304 kPa) in water¦At a depth of only *5 m* get more than *500 kPa*
 9.3¦Силой не больше *200 Н* поднимите груз *10 000 Н*¦Не превышая *100 кПа*, получите *8000 Н*¦With no more than *200 N* lift a *10,000 N* load¦Without exceeding *100 kPa* get *8000 N*
@@ -107,6 +117,8 @@
 9.14¦Пусть жидкость поднимется в трубке на *10 см*¦Как у *ртути*: уровень опустится больше чем на *5 мм*¦Make the liquid rise *10 cm* in the tube¦Like *mercury*: make the level drop by more than *5 mm*
 9.15¦Малый шар должен падать со скоростью *5 мм/с*¦Большой шар должен разогнаться выше *100 мм/с*¦Make the small ball fall at *5 mm/s*¦Make the large ball faster than *100 mm/s*
 9.16¦Удержите в воздухе самолёт массой *5 т*¦Не превышая *40 м/с*, поднимите больше *1500 кг*¦Keep a *5 t* aircraft in the air¦Without exceeding *40 m/s* lift more than *1500 kg*
+9.17¦Пусть человек массой *70 кг* провалится меньше чем на *5 см*¦Получите давление ровно *10 кПа* при массе больше *100 кг*¦Let a *70 kg* person sink less than *5 cm*¦Get a pressure of exactly *10 kPa* with a mass above *100 kg*
+9.18¦Попадите струёй в ведро на расстоянии *3 м*¦Достигните в наконечнике *20 м/с* при расходе меньше *0,6 л/с*¦Land the jet in a bucket *3 m* away¦Reach *20 m/s* in the nozzle with a flow rate below *0.6 L/s*
 10.1¦Температура кипения воды: около *100 °C*¦Внутренняя энергия должна быть *10 кДж*¦The boiling point of water: about *100 °C*¦Make the internal energy *10 kJ*
 10.2¦Доведите давление до *2 атм* (≈203 кПа)¦Не нагревая (300 К), поднимите давление выше *560 кПа*¦Raise the pressure to *2 atm* (≈203 kPa)¦Without heating (300 K) raise the pressure above *560 kPa*
 10.3¦Изотермическое сжатие: давление *250 кПа*¦Изобарное нагревание: объём *30 л*¦Isothermal compression: reach *250 kPa*¦Isobaric heating: volume *30 L*

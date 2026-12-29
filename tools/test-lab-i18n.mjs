@@ -13,7 +13,7 @@ function world(lang){
  const c=vm.createContext({console:{log(){},warn(){},error(){}},Uint8ClampedArray,Float32Array,Uint8Array,Uint16Array,Uint32Array,TextDecoder,AbortController,atob,performance,URL,setTimeout,navigator:{userAgent:''},PhysicsViewer(){},document:{createElement:canvas,createElementNS:canvas,body:{dataset:{}},addEventListener(){}},localStorage:{getItem:()=>null}});c.self=c;
  for(const f of ['vendor/three.min','i18n/'+lang,...scripts])vm.runInContext(read(f+'.js'),c,{filename:f+'.js'});I=c.PhysicsI18n;return c;
 }
-for(const lang of ['ru','en'])test('Every label, sign, screen and hint inside the 210 scenes is translated: '+lang,()=>{
+for(const lang of ['ru','en'])test('Every label, sign, screen and hint inside the 222 scenes is translated: '+lang,()=>{
  const c=world(lang),I=c.PhysicsI18n,dict=c.PHYSICS_LANG.text,to=new Set(Object.values(dict).flatMap(split)),uz=new Set(Object.keys(dict).flatMap(split).filter(w=>!to.has(w))),left=[];let seed=3;const rnd=()=>(seed=(seed*1103515245+12345)&0x7fffffff)/0x7fffffff;
  // Birlik va formula belgilari tarjima qilinmaydi (birliklarni i18n.js o'zi almashtiradi).
  const plain=new Set('const max min atm mol mln dptr nkt ohm li na dt da'.split(' '));I.missed.clear();

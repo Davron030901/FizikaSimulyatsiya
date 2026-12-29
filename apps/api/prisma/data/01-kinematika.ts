@@ -532,5 +532,125 @@ Shimoliy yarimsharda shamollar o'ngga og'adi, shuning uchun siklonlar soat milig
         paramB: { key: 'v', label: 'Shar tezligi v', unit: 'm/s', min: 0.5, max: 10, step: 0.1, value: 2 },
       },
     },
+    {
+      code: '1.14',
+      slug: 'moddiy-nuqta',
+      order: 14,
+      titleUz: 'Moddiy nuqta',
+      titleEn: 'Point Mass',
+      difficulty: 'OSON',
+      summary: "Poyezdni nuqta deb olsa bo'ladimi? Hammasi yo'lning uzunligiga bog'liq: ko'prikni uzaytirib, xato qanday yo'qolishini ko'ring.",
+      keywords: ['moddiy nuqta', 'mexanik harakat', 'kinematika', "o'lcham", 'model', 'point mass'],
+      theory: `**Moddiy nuqta** — o'lchami va shakli berilgan masalada ahamiyatsiz bo'lgan jism. Uning butun massasi bitta nuqtada to'plangan deb olinadi, harakati esa bitta koordinata bilan ifodalanadi. Bu haqiqiy jism emas, fizik model.
+
+Bir jismning o'zi bir masalada nuqta, boshqasida nuqta emas. 200 metrli poyezd 400 metrli ko'prikdan o'tayotganda uning uzunligini tashlab yuborsak, vaqtni uchdan birga kam topamiz. O'sha poyezd 20 km yo'l bosganda esa xato 1 % dan oshmaydi: endi u **moddiy nuqta**.
+
+Aylanayotgan yoki deformatsiyalanayotgan jismni nuqta deb bo'lmaydi, chunki uning qismlari turlicha harakatlanadi. Ilgarilanma harakatda barcha nuqtalar bir xil yo'l bosadi, shuning uchun bitta nuqtani kuzatish yetarli.
+
+### Hayotiy misol
+Xaritadagi navigator mashinangizni nuqta qilib ko'rsatadi va bu yo'lni hisoblash uchun yetarli. Garajga orqaga yurib kirayotganda esa nuqta modeli yaramaydi: endi har bir santimetr muhim.`,
+      formulas: [
+        { latex: '\\Delta = \\frac{L}{S + L}', label: 'Nuqta modelining nisbiy xatosi' },
+        { latex: 't = \\frac{S}{v}', label: "Nuqta uchun o'tish vaqti" },
+        { latex: 't = \\frac{S + L}{v}', label: "O'lchami hisobga olingan vaqt" },
+      ],
+      sim: {
+        demoType: 'motion',
+        accent: ACCENT,
+        formula: '\\Delta = \\frac{L}{S + L}',
+        paramA: { key: 'S', label: "Ko'prik uzunligi S", unit: 'm', min: 20, max: 20000, step: 10, value: 400 },
+        paramB: { key: 'n', label: 'Jism: 1 — odam, 2 — avtomobil, 3 — poyezd', unit: '', min: 1, max: 3, step: 1, value: 3 },
+      },
+    },
+    {
+      code: '1.15',
+      slug: 'trayektoriya',
+      order: 15,
+      titleUz: 'Trayektoriya',
+      titleEn: 'Trajectory',
+      difficulty: 'ORTA',
+      summary: "G'ildirakdagi bitta nuqta yo'ldagi odam uchun sakrab-sakrab, aravadagi odam uchun esa aylana chizib boradi.",
+      keywords: ['trayektoriya', 'sikloida', 'sanoq sistemasi', "g'ildirak", 'nisbiylik', 'trajectory'],
+      theory: `**Trayektoriya** — jism harakati davomida fazoda chizadigan chiziq. U to'g'ri yoki egri bo'lishi mumkin va harakat turini belgilaydi: to'g'ri chiziqli yoki egri chiziqli.
+
+Trayektoriyaning shakli **sanoq sistemasiga** bog'liq. Aravadagi odam uchun g'ildirak chetidagi nuqta oddiy aylana chizadi. Yo'l chetida turgan odam uchun aylanishga ilgarilanma harakat qo'shiladi va nuqta **sikloida** chizadi. Bu egri chiziqning bitta yoyi roppa-rosa 8R ga teng.
+
+Nuqta yerga tekkan paytda uning yo'ldagi kuzatuvchiga nisbatan tezligi nolga teng, eng yuqorida esa aravacha tezligidan ikki marta katta. Shuning uchun suratda g'ildirakning pastki kegaylari aniq, yuqorigilari yoyilib chiqadi.
+
+### Hayotiy misol
+Poyezd g'ildiragining gardishi relsdan pastga tushib turadi (ρ > R). Undagi nuqta har aylanishda bir lahza orqaga yuradi: poyezd oldinga uchib ketayotganda ham uning ba'zi nuqtalari orqaga harakatlanadi.`,
+      formulas: [
+        { latex: 'x = v t - \\rho \\sin \\omega t', label: 'Nuqtaning gorizontal koordinatasi' },
+        { latex: 'y = R - \\rho \\cos \\omega t', label: 'Nuqtaning balandligi' },
+        { latex: '\\omega = \\frac{v}{R}', label: 'Sirpanmasdan dumalash sharti' },
+      ],
+      sim: {
+        demoType: 'motion',
+        accent: ACCENT,
+        formula: 'x = v t - \\rho \\sin \\omega t',
+        paramA: { key: 'k', label: 'Nuqtaning markazdan uzoqligi ρ/R', unit: '', min: 0, max: 1.4, step: 0.05, value: 1 },
+        paramB: { key: 'v', label: 'Aravacha tezligi v', unit: 'm/s', min: 0.2, max: 3, step: 0.1, value: 1 },
+      },
+    },
+    {
+      code: '1.16',
+      slug: 'yol-va-kochish',
+      order: 16,
+      titleUz: "Yo'l va ko'chish",
+      titleEn: 'Distance and Displacement',
+      difficulty: 'OSON',
+      summary: "Sportchi stadionni aylanib, boshlagan joyiga qaytdi. Yo'l bosildi, ko'chish esa nol: nega shunday?",
+      keywords: ["yo'l", "ko'chish", 'vektor', 'skalyar kattalik', 'stadion', 'distance and displacement'],
+      theory: `**Yo'l** — trayektoriya uzunligi. U skalyar kattalik, faqat ortadi va hech qachon manfiy bo'lmaydi. **Ko'chish** — harakatning boshlanish nuqtasidan oxirgi nuqtasiga yo'nalgan vektor. Unga jism qanday egri-bugri yurgani emas, faqat ikki nuqtaning o'rni ta'sir qiladi.
+
+Aylana bo'ylab yarim aylanishda yo'l πR, ko'chish esa 2R ga teng va bu eng katta ko'chish. To'liq aylanishda yo'l 2πR ga yetadi, ko'chish yana **nolga** qaytadi.
+
+Ko'chishning moduli yo'lga faqat bitta holda teng: jism to'g'ri chiziq bo'ylab bir tomonga harakatlansa. Qolgan barcha hollarda u yo'ldan kichik.
+
+### Hayotiy misol
+Taksi hisoblagichi yo'lni, xaritadagi «to'g'ri chiziq bo'yicha masofa» esa ko'chishni ko'rsatadi. Uydan ishga va orqaga borib kelgan haydovchi kun oxirida nol ko'chish bilan ham to'liq bakni sarflab qo'yadi.`,
+      formulas: [
+        { latex: '|\\Delta \\vec{r}| = 2 R |\\sin \\pi n|', label: "Aylana bo'ylab ko'chish moduli" },
+        { latex: 's = 2 \\pi R n', label: "Bosib o'tilgan yo'l" },
+        { latex: '|\\Delta \\vec{r}| \\le s', label: "Ko'chish yo'ldan katta bo'lolmaydi" },
+      ],
+      sim: {
+        demoType: 'motion',
+        accent: ACCENT,
+        formula: '|\\Delta \\vec{r}| = 2 R |\\sin \\pi n|',
+        paramA: { key: 'n', label: 'Bosilgan davralar n', unit: '', min: 0, max: 3, step: 0.01, value: 0.3 },
+        paramB: { key: 'R', label: "Yo'lak radiusi R", unit: 'm', min: 5, max: 100, step: 1, value: 60 },
+      },
+    },
+    {
+      code: '1.17',
+      slug: 'gorizontal-otilgan-jism',
+      order: 17,
+      titleUz: 'Gorizontal otilgan jism harakati',
+      titleEn: 'Horizontally Launched Projectile',
+      difficulty: 'ORTA',
+      summary: "Biri otildi, ikkinchisi shunchaki tashlandi. Qaysi shar yerga oldin tushadi? Javob ko'pchilikni hayratga soladi.",
+      keywords: ['gorizontal otish', 'parabola', 'erkin tushish', 'uchish uzoqligi', 'mustaqil harakatlar', 'horizontally launched projectile'],
+      theory: `Gorizontal otilgan jism bir vaqtda ikkita **mustaqil** harakatda qatnashadi. Gorizontal yo'nalishda unga kuch ta'sir qilmaydi, shuning uchun v₀ tezligi o'zgarmaydi. Vertikal yo'nalishda esa u oddiy erkin tushadi: v_y = gt.
+
+Shu ikki harakat qo'shilib **parabola** hosil qiladi. Uchish vaqti faqat balandlik va g ga bog'liq, otish tezligiga bog'liq emas. Shuning uchun to'pdan otilgan shar ham, xuddi shu paytda tashlab yuborilgan shar ham yerga **bir vaqtda** tushadi.
+
+Tezlik oshirilsa, jism shu vaqt ichida uzoqroqqa uchib ulguradi: uzoqlik v₀ ga to'g'ri proporsional, balandlikka esa faqat uning kvadrat ildizi orqali bog'liq.
+
+### Hayotiy misol
+Yordam yukini tashlayotgan samolyot nishon ustiga yetmasdan oldin yukni qo'yib yuboradi. 500 m balandda 60 m/s tezlik bilan uchayotgan samolyot buni nishonga taxminan 600 m qolganda qilishi kerak.`,
+      formulas: [
+        { latex: 'L = v_0 \\sqrt{\\frac{2 h}{g}}', label: 'Uchish uzoqligi' },
+        { latex: 't = \\sqrt{\\frac{2 h}{g}}', label: 'Uchish vaqti' },
+        { latex: 'v = \\sqrt{v_0^2 + 2 g h}', label: 'Yerga urilish tezligi' },
+      ],
+      sim: {
+        demoType: 'motion',
+        accent: ACCENT,
+        formula: 'L = v_0 \\sqrt{\\frac{2 h}{g}}',
+        paramA: { key: 'v0', label: "Boshlang'ich tezlik v₀", unit: 'm/s', min: 0, max: 40, step: 0.5, value: 12 },
+        paramB: { key: 'h', label: 'Balandlik h', unit: 'm', min: 1, max: 100, step: 0.5, value: 20 },
+      },
+    },
   ],
 };

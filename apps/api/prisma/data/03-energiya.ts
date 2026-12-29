@@ -242,5 +242,35 @@ Real qurilmalarda foydali ish sarflangan ishdan doimo kichik. Ularning nisbati s
         paramB: { key: 'v', label: 'Tezlik v', unit: 'm/s', min: 0, max: 40, step: 0.5, value: 15 },
       },
     },
+    {
+      code: '3.7',
+      slug: 'foydali-ish-koeffitsiyenti',
+      order: 7,
+      titleUz: 'Foydali ish koeffitsiyenti (FIK)',
+      titleEn: 'Mechanical Efficiency',
+      difficulty: 'ORTA',
+      summary: "Yukni qiya taxta bo'ylab chiqarish osonroq, lekin ishning bir qismi ishqalanishga ketadi. Qanchasi foydali bo'ldi?",
+      keywords: ['FIK', 'foydali ish', 'sarflangan ish', 'ishqalanish', 'qiya tekislik', 'mechanical efficiency'],
+      theory: `Har qanday mexanizmda sarflangan ishning faqat bir qismi maqsadga xizmat qiladi. Yukni supaga chiqarishda **foydali ish** A_f = mgh ga teng: yuk shuncha energiya oldi. **Sarflangan ish** A_s = Fl esa kattaroq, chunki ishqalanishni ham yengish kerak. Ularning nisbati **foydali ish koeffitsiyenti** (FIK) deyiladi.
+
+FIK hech qachon 100 % dan oshmaydi. Aks holda mexanizm energiyani yo'qdan bor qilgan bo'lardi. Yo'qolgan qismi izsiz ketmaydi: u issiqlikka aylanadi, taxta va yuk qiziydi.
+
+Qiziq tomoni: FIK yukning massasiga bog'liq emas, faqat burchak va ishqalanishga bog'liq. Tik taxtaning FIK kattaroq, lekin **tortish kuchi ham katta**: yengillik bilan tejamkorlik orasida tanlash kerak.
+
+### Hayotiy misol
+Yuk tashuvchilar taxta ustiga g'altak yoki g'ildirakli aravacha qo'yadi. Dumalash ishqalanishi sirpanishnikidan o'nlab marta kichik, shuning uchun FIK 40 % dan 90 % ga ko'tariladi.`,
+      formulas: [
+        { latex: '\\eta = \\frac{A_f}{A_s} \\cdot 100\\%', label: 'Foydali ish koeffitsiyenti' },
+        { latex: 'A_f = m g h', label: 'Foydali ish' },
+        { latex: '\\eta = \\frac{\\tan \\alpha}{\\tan \\alpha + \\mu}', label: 'Qiya tekislik FIK' },
+      ],
+      sim: {
+        demoType: 'motion',
+        accent: ACCENT,
+        formula: '\\eta = \\frac{A_f}{A_s} \\cdot 100\\%',
+        paramA: { key: 'a', label: 'Taxta burchagi α', unit: '°', min: 18, max: 60, step: 1, value: 25 },
+        paramB: { key: 'mu', label: 'Ishqalanish koeffitsiyenti μ', unit: '', min: 0, max: 0.8, step: 0.01, value: 0.3 },
+      },
+    },
   ],
 };

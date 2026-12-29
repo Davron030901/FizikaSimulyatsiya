@@ -475,5 +475,65 @@ Quruq asfaltda ishqalanish koeffitsiyenti 0,7–0,8, muzda esa 0,1 atrofida. Shu
         paramB: { key: 'r', label: 'Burilish radiusi r', unit: 'm', min: 10, max: 200, step: 1, value: 50 },
       },
     },
+    {
+      code: '2.13',
+      slug: 'massa',
+      order: 13,
+      titleUz: 'Massa va inertlik',
+      titleEn: 'Mass and Inertia',
+      difficulty: 'ORTA',
+      summary: "Oyda tarozi yengilroq ko'rsatadi, lekin tosh baribir o'sha tosh. Massani og'irliksiz, tebranish orqali o'lchang.",
+      keywords: ['massa', 'inertlik', 'inersion tarozi', "og'irlik", 'vazn', 'mass and inertia'],
+      theory: `**Massa** ikki xil namoyon bo'ladi. Birinchidan, u inertlik o'lchovi: massasi katta jismning tezligini o'zgartirish qiyinroq. Ikkinchidan, massa jismning sayyoraga qanchalik kuchli tortilishini belgilaydi.
+
+Prujinali dinamometr **og'irlik kuchini** o'lchaydi, shuning uchun Oyda u olti marta kam ko'rsatadi, vaznsizlikda esa umuman ishlamaydi. **Inersion tarozi** boshqacha: tosh gorizontal prujinalarda tebranadi va davri faqat massaga hamda bikrlikka bog'liq. Sayyorani almashtirsangiz ham davr o'zgarmaydi.
+
+Massaning birligi — kilogramm, u skalyar kattalik va joyga bog'liq emas. Jismlar birlashtirilsa, massalari qo'shiladi.
+
+### Hayotiy misol
+Xalqaro kosmik stansiyada oddiy tarozi nolni ko'rsatadi. Kosmonavtlar o'z massasini prujinali kreslo yordamida o'lchaydi: kreslo qancha sekin tebransa, massa shuncha katta.`,
+      formulas: [
+        { latex: 'T = 2 \\pi \\sqrt{\\frac{m}{k}}', label: 'Inersion tarozining davri' },
+        { latex: 'm = k \\left( \\frac{T}{2 \\pi} \\right)^2', label: 'Davrdan topilgan massa' },
+        { latex: 'P = m g', label: "Og'irlik kuchi" },
+      ],
+      sim: {
+        demoType: 'motion',
+        accent: ACCENT,
+        formula: 'T = 2 \\pi \\sqrt{\\frac{m}{k}}',
+        paramA: { key: 'm', label: 'Tosh massasi m', unit: 'kg', min: 0.1, max: 10, step: 0.1, value: 2 },
+        paramB: { key: 'g', label: 'Erkin tushish tezlanishi g', unit: 'm/s²', min: 0, max: 24.8, step: 0.1, value: 9.8 },
+      },
+    },
+    {
+      code: '2.14',
+      slug: 'tayanch-reaksiya-kuchi',
+      order: 14,
+      titleUz: 'Tayanch reaksiya kuchi',
+      titleEn: 'Normal Force',
+      difficulty: 'ORTA',
+      summary: "Stol qutini qanday kuch bilan itaradi? Taxtani qiyalating, qutini bosing yoki ko'taring: tayanch har safar boshqacha javob beradi.",
+      keywords: ['tayanch reaksiyasi', 'normal kuch', 'qiya tekislik', "og'irlik kuchi", 'bosim kuchi', 'normal force'],
+      theory: `Tayanch reaksiya kuchi — sirtning unga tegib turgan jismga ko'rsatadigan **itarish kuchi**. U har doim sirtga tik yo'nalgan va N harfi bilan belgilanadi. Uning sababi elastiklik: stol ko'zga ko'rinmas darajada egiladi va jismni orqaga itaradi.
+
+Ko'pchilik N har doim mg ga teng deb o'ylaydi. Bu faqat gorizontal sirtda, boshqa tik kuch bo'lmaganda to'g'ri. Qiya taxtada N = mg·cos α, qutini ustidan bossak ortadi, arqon bilan ko'tarsak **kamayadi**.
+
+N hech qachon manfiy bo'lmaydi: sirt faqat itaradi, torta olmaydi. Reaksiya nolga tushgan lahzada jism tayanchdan ajraladi. Ishqalanish kuchi ham aynan N ga bog'liq.
+
+### Hayotiy misol
+Og'ir shkafni surishda bir kishi uni sal ko'tarib tursa, ish ancha yengillashadi: tayanch reaksiyasi va u bilan birga ishqalanish kamayadi. Poyga mashinasining antiqanoti esa aksincha, mashinani yo'lga bosib, N ni oshiradi.`,
+      formulas: [
+        { latex: 'N = m g \\cos \\alpha + F', label: 'Tayanch reaksiya kuchi' },
+        { latex: 'F_{\\parallel} = m g \\sin \\alpha', label: "Og'irlikning taxta bo'ylab qismi" },
+        { latex: '\\mu_{min} = \\frac{m g \\sin \\alpha}{N}', label: 'Sirpanmaslik sharti' },
+      ],
+      sim: {
+        demoType: 'vector',
+        accent: ACCENT,
+        formula: 'N = m g \\cos \\alpha + F',
+        paramA: { key: 'm', label: 'Quti massasi m', unit: 'kg', min: 1, max: 50, step: 0.5, value: 10 },
+        paramB: { key: 'a', label: 'Taxta burchagi α', unit: '°', min: 0, max: 60, step: 1, value: 0 },
+      },
+    },
   ],
 };

@@ -764,6 +764,226 @@
             "value": 2
           }
         }
+      },
+      {
+        "code": "1.14",
+        "slug": "moddiy-nuqta",
+        "order": 14,
+        "titleUz": "Moddiy nuqta",
+        "titleEn": "Point Mass",
+        "difficulty": "OSON",
+        "summary": "Poyezdni nuqta deb olsa bo'ladimi? Hammasi yo'lning uzunligiga bog'liq: ko'prikni uzaytirib, xato qanday yo'qolishini ko'ring.",
+        "keywords": [
+          "moddiy nuqta",
+          "mexanik harakat",
+          "kinematika",
+          "o'lcham",
+          "model",
+          "point mass"
+        ],
+        "theory": "**Moddiy nuqta** — o'lchami va shakli berilgan masalada ahamiyatsiz bo'lgan jism. Uning butun massasi bitta nuqtada to'plangan deb olinadi, harakati esa bitta koordinata bilan ifodalanadi. Bu haqiqiy jism emas, fizik model.\n\nBir jismning o'zi bir masalada nuqta, boshqasida nuqta emas. 200 metrli poyezd 400 metrli ko'prikdan o'tayotganda uning uzunligini tashlab yuborsak, vaqtni uchdan birga kam topamiz. O'sha poyezd 20 km yo'l bosganda esa xato 1 % dan oshmaydi: endi u **moddiy nuqta**.\n\nAylanayotgan yoki deformatsiyalanayotgan jismni nuqta deb bo'lmaydi, chunki uning qismlari turlicha harakatlanadi. Ilgarilanma harakatda barcha nuqtalar bir xil yo'l bosadi, shuning uchun bitta nuqtani kuzatish yetarli.\n\n### Hayotiy misol\nXaritadagi navigator mashinangizni nuqta qilib ko'rsatadi va bu yo'lni hisoblash uchun yetarli. Garajga orqaga yurib kirayotganda esa nuqta modeli yaramaydi: endi har bir santimetr muhim.",
+        "formulas": [
+          {
+            "latex": "\\Delta = \\frac{L}{S + L}",
+            "label": "Nuqta modelining nisbiy xatosi"
+          },
+          {
+            "latex": "t = \\frac{S}{v}",
+            "label": "Nuqta uchun o'tish vaqti"
+          },
+          {
+            "latex": "t = \\frac{S + L}{v}",
+            "label": "O'lchami hisobga olingan vaqt"
+          }
+        ],
+        "sim": {
+          "demoType": "motion",
+          "accent": "#3B82F6",
+          "formula": "\\Delta = \\frac{L}{S + L}",
+          "paramA": {
+            "key": "S",
+            "label": "Ko'prik uzunligi S",
+            "unit": "m",
+            "min": 20,
+            "max": 20000,
+            "step": 10,
+            "value": 400
+          },
+          "paramB": {
+            "key": "n",
+            "label": "Jism: 1 — odam, 2 — avtomobil, 3 — poyezd",
+            "unit": "",
+            "min": 1,
+            "max": 3,
+            "step": 1,
+            "value": 3
+          }
+        }
+      },
+      {
+        "code": "1.15",
+        "slug": "trayektoriya",
+        "order": 15,
+        "titleUz": "Trayektoriya",
+        "titleEn": "Trajectory",
+        "difficulty": "ORTA",
+        "summary": "G'ildirakdagi bitta nuqta yo'ldagi odam uchun sakrab-sakrab, aravadagi odam uchun esa aylana chizib boradi.",
+        "keywords": [
+          "trayektoriya",
+          "sikloida",
+          "sanoq sistemasi",
+          "g'ildirak",
+          "nisbiylik",
+          "trajectory"
+        ],
+        "theory": "**Trayektoriya** — jism harakati davomida fazoda chizadigan chiziq. U to'g'ri yoki egri bo'lishi mumkin va harakat turini belgilaydi: to'g'ri chiziqli yoki egri chiziqli.\n\nTrayektoriyaning shakli **sanoq sistemasiga** bog'liq. Aravadagi odam uchun g'ildirak chetidagi nuqta oddiy aylana chizadi. Yo'l chetida turgan odam uchun aylanishga ilgarilanma harakat qo'shiladi va nuqta **sikloida** chizadi. Bu egri chiziqning bitta yoyi roppa-rosa 8R ga teng.\n\nNuqta yerga tekkan paytda uning yo'ldagi kuzatuvchiga nisbatan tezligi nolga teng, eng yuqorida esa aravacha tezligidan ikki marta katta. Shuning uchun suratda g'ildirakning pastki kegaylari aniq, yuqorigilari yoyilib chiqadi.\n\n### Hayotiy misol\nPoyezd g'ildiragining gardishi relsdan pastga tushib turadi (ρ > R). Undagi nuqta har aylanishda bir lahza orqaga yuradi: poyezd oldinga uchib ketayotganda ham uning ba'zi nuqtalari orqaga harakatlanadi.",
+        "formulas": [
+          {
+            "latex": "x = v t - \\rho \\sin \\omega t",
+            "label": "Nuqtaning gorizontal koordinatasi"
+          },
+          {
+            "latex": "y = R - \\rho \\cos \\omega t",
+            "label": "Nuqtaning balandligi"
+          },
+          {
+            "latex": "\\omega = \\frac{v}{R}",
+            "label": "Sirpanmasdan dumalash sharti"
+          }
+        ],
+        "sim": {
+          "demoType": "motion",
+          "accent": "#3B82F6",
+          "formula": "x = v t - \\rho \\sin \\omega t",
+          "paramA": {
+            "key": "k",
+            "label": "Nuqtaning markazdan uzoqligi ρ/R",
+            "unit": "",
+            "min": 0,
+            "max": 1.4,
+            "step": 0.05,
+            "value": 1
+          },
+          "paramB": {
+            "key": "v",
+            "label": "Aravacha tezligi v",
+            "unit": "m/s",
+            "min": 0.2,
+            "max": 3,
+            "step": 0.1,
+            "value": 1
+          }
+        }
+      },
+      {
+        "code": "1.16",
+        "slug": "yol-va-kochish",
+        "order": 16,
+        "titleUz": "Yo'l va ko'chish",
+        "titleEn": "Distance and Displacement",
+        "difficulty": "OSON",
+        "summary": "Sportchi stadionni aylanib, boshlagan joyiga qaytdi. Yo'l bosildi, ko'chish esa nol: nega shunday?",
+        "keywords": [
+          "yo'l",
+          "ko'chish",
+          "vektor",
+          "skalyar kattalik",
+          "stadion",
+          "distance and displacement"
+        ],
+        "theory": "**Yo'l** — trayektoriya uzunligi. U skalyar kattalik, faqat ortadi va hech qachon manfiy bo'lmaydi. **Ko'chish** — harakatning boshlanish nuqtasidan oxirgi nuqtasiga yo'nalgan vektor. Unga jism qanday egri-bugri yurgani emas, faqat ikki nuqtaning o'rni ta'sir qiladi.\n\nAylana bo'ylab yarim aylanishda yo'l πR, ko'chish esa 2R ga teng va bu eng katta ko'chish. To'liq aylanishda yo'l 2πR ga yetadi, ko'chish yana **nolga** qaytadi.\n\nKo'chishning moduli yo'lga faqat bitta holda teng: jism to'g'ri chiziq bo'ylab bir tomonga harakatlansa. Qolgan barcha hollarda u yo'ldan kichik.\n\n### Hayotiy misol\nTaksi hisoblagichi yo'lni, xaritadagi «to'g'ri chiziq bo'yicha masofa» esa ko'chishni ko'rsatadi. Uydan ishga va orqaga borib kelgan haydovchi kun oxirida nol ko'chish bilan ham to'liq bakni sarflab qo'yadi.",
+        "formulas": [
+          {
+            "latex": "|\\Delta \\vec{r}| = 2 R |\\sin \\pi n|",
+            "label": "Aylana bo'ylab ko'chish moduli"
+          },
+          {
+            "latex": "s = 2 \\pi R n",
+            "label": "Bosib o'tilgan yo'l"
+          },
+          {
+            "latex": "|\\Delta \\vec{r}| \\le s",
+            "label": "Ko'chish yo'ldan katta bo'lolmaydi"
+          }
+        ],
+        "sim": {
+          "demoType": "motion",
+          "accent": "#3B82F6",
+          "formula": "|\\Delta \\vec{r}| = 2 R |\\sin \\pi n|",
+          "paramA": {
+            "key": "n",
+            "label": "Bosilgan davralar n",
+            "unit": "",
+            "min": 0,
+            "max": 3,
+            "step": 0.01,
+            "value": 0.3
+          },
+          "paramB": {
+            "key": "R",
+            "label": "Yo'lak radiusi R",
+            "unit": "m",
+            "min": 5,
+            "max": 100,
+            "step": 1,
+            "value": 60
+          }
+        }
+      },
+      {
+        "code": "1.17",
+        "slug": "gorizontal-otilgan-jism",
+        "order": 17,
+        "titleUz": "Gorizontal otilgan jism harakati",
+        "titleEn": "Horizontally Launched Projectile",
+        "difficulty": "ORTA",
+        "summary": "Biri otildi, ikkinchisi shunchaki tashlandi. Qaysi shar yerga oldin tushadi? Javob ko'pchilikni hayratga soladi.",
+        "keywords": [
+          "gorizontal otish",
+          "parabola",
+          "erkin tushish",
+          "uchish uzoqligi",
+          "mustaqil harakatlar",
+          "horizontally launched projectile"
+        ],
+        "theory": "Gorizontal otilgan jism bir vaqtda ikkita **mustaqil** harakatda qatnashadi. Gorizontal yo'nalishda unga kuch ta'sir qilmaydi, shuning uchun v₀ tezligi o'zgarmaydi. Vertikal yo'nalishda esa u oddiy erkin tushadi: v_y = gt.\n\nShu ikki harakat qo'shilib **parabola** hosil qiladi. Uchish vaqti faqat balandlik va g ga bog'liq, otish tezligiga bog'liq emas. Shuning uchun to'pdan otilgan shar ham, xuddi shu paytda tashlab yuborilgan shar ham yerga **bir vaqtda** tushadi.\n\nTezlik oshirilsa, jism shu vaqt ichida uzoqroqqa uchib ulguradi: uzoqlik v₀ ga to'g'ri proporsional, balandlikka esa faqat uning kvadrat ildizi orqali bog'liq.\n\n### Hayotiy misol\nYordam yukini tashlayotgan samolyot nishon ustiga yetmasdan oldin yukni qo'yib yuboradi. 500 m balandda 60 m/s tezlik bilan uchayotgan samolyot buni nishonga taxminan 600 m qolganda qilishi kerak.",
+        "formulas": [
+          {
+            "latex": "L = v_0 \\sqrt{\\frac{2 h}{g}}",
+            "label": "Uchish uzoqligi"
+          },
+          {
+            "latex": "t = \\sqrt{\\frac{2 h}{g}}",
+            "label": "Uchish vaqti"
+          },
+          {
+            "latex": "v = \\sqrt{v_0^2 + 2 g h}",
+            "label": "Yerga urilish tezligi"
+          }
+        ],
+        "sim": {
+          "demoType": "motion",
+          "accent": "#3B82F6",
+          "formula": "L = v_0 \\sqrt{\\frac{2 h}{g}}",
+          "paramA": {
+            "key": "v0",
+            "label": "Boshlang'ich tezlik v₀",
+            "unit": "m/s",
+            "min": 0,
+            "max": 40,
+            "step": 0.5,
+            "value": 12
+          },
+          "paramB": {
+            "key": "h",
+            "label": "Balandlik h",
+            "unit": "m",
+            "min": 1,
+            "max": 100,
+            "step": 0.5,
+            "value": 20
+          }
+        }
       }
     ]
   },
@@ -1459,6 +1679,116 @@
             "value": 50
           }
         }
+      },
+      {
+        "code": "2.13",
+        "slug": "massa",
+        "order": 13,
+        "titleUz": "Massa va inertlik",
+        "titleEn": "Mass and Inertia",
+        "difficulty": "ORTA",
+        "summary": "Oyda tarozi yengilroq ko'rsatadi, lekin tosh baribir o'sha tosh. Massani og'irliksiz, tebranish orqali o'lchang.",
+        "keywords": [
+          "massa",
+          "inertlik",
+          "inersion tarozi",
+          "og'irlik",
+          "vazn",
+          "mass and inertia"
+        ],
+        "theory": "**Massa** ikki xil namoyon bo'ladi. Birinchidan, u inertlik o'lchovi: massasi katta jismning tezligini o'zgartirish qiyinroq. Ikkinchidan, massa jismning sayyoraga qanchalik kuchli tortilishini belgilaydi.\n\nPrujinali dinamometr **og'irlik kuchini** o'lchaydi, shuning uchun Oyda u olti marta kam ko'rsatadi, vaznsizlikda esa umuman ishlamaydi. **Inersion tarozi** boshqacha: tosh gorizontal prujinalarda tebranadi va davri faqat massaga hamda bikrlikka bog'liq. Sayyorani almashtirsangiz ham davr o'zgarmaydi.\n\nMassaning birligi — kilogramm, u skalyar kattalik va joyga bog'liq emas. Jismlar birlashtirilsa, massalari qo'shiladi.\n\n### Hayotiy misol\nXalqaro kosmik stansiyada oddiy tarozi nolni ko'rsatadi. Kosmonavtlar o'z massasini prujinali kreslo yordamida o'lchaydi: kreslo qancha sekin tebransa, massa shuncha katta.",
+        "formulas": [
+          {
+            "latex": "T = 2 \\pi \\sqrt{\\frac{m}{k}}",
+            "label": "Inersion tarozining davri"
+          },
+          {
+            "latex": "m = k \\left( \\frac{T}{2 \\pi} \\right)^2",
+            "label": "Davrdan topilgan massa"
+          },
+          {
+            "latex": "P = m g",
+            "label": "Og'irlik kuchi"
+          }
+        ],
+        "sim": {
+          "demoType": "motion",
+          "accent": "#EF4444",
+          "formula": "T = 2 \\pi \\sqrt{\\frac{m}{k}}",
+          "paramA": {
+            "key": "m",
+            "label": "Tosh massasi m",
+            "unit": "kg",
+            "min": 0.1,
+            "max": 10,
+            "step": 0.1,
+            "value": 2
+          },
+          "paramB": {
+            "key": "g",
+            "label": "Erkin tushish tezlanishi g",
+            "unit": "m/s²",
+            "min": 0,
+            "max": 24.8,
+            "step": 0.1,
+            "value": 9.8
+          }
+        }
+      },
+      {
+        "code": "2.14",
+        "slug": "tayanch-reaksiya-kuchi",
+        "order": 14,
+        "titleUz": "Tayanch reaksiya kuchi",
+        "titleEn": "Normal Force",
+        "difficulty": "ORTA",
+        "summary": "Stol qutini qanday kuch bilan itaradi? Taxtani qiyalating, qutini bosing yoki ko'taring: tayanch har safar boshqacha javob beradi.",
+        "keywords": [
+          "tayanch reaksiyasi",
+          "normal kuch",
+          "qiya tekislik",
+          "og'irlik kuchi",
+          "bosim kuchi",
+          "normal force"
+        ],
+        "theory": "Tayanch reaksiya kuchi — sirtning unga tegib turgan jismga ko'rsatadigan **itarish kuchi**. U har doim sirtga tik yo'nalgan va N harfi bilan belgilanadi. Uning sababi elastiklik: stol ko'zga ko'rinmas darajada egiladi va jismni orqaga itaradi.\n\nKo'pchilik N har doim mg ga teng deb o'ylaydi. Bu faqat gorizontal sirtda, boshqa tik kuch bo'lmaganda to'g'ri. Qiya taxtada N = mg·cos α, qutini ustidan bossak ortadi, arqon bilan ko'tarsak **kamayadi**.\n\nN hech qachon manfiy bo'lmaydi: sirt faqat itaradi, torta olmaydi. Reaksiya nolga tushgan lahzada jism tayanchdan ajraladi. Ishqalanish kuchi ham aynan N ga bog'liq.\n\n### Hayotiy misol\nOg'ir shkafni surishda bir kishi uni sal ko'tarib tursa, ish ancha yengillashadi: tayanch reaksiyasi va u bilan birga ishqalanish kamayadi. Poyga mashinasining antiqanoti esa aksincha, mashinani yo'lga bosib, N ni oshiradi.",
+        "formulas": [
+          {
+            "latex": "N = m g \\cos \\alpha + F",
+            "label": "Tayanch reaksiya kuchi"
+          },
+          {
+            "latex": "F_{\\parallel} = m g \\sin \\alpha",
+            "label": "Og'irlikning taxta bo'ylab qismi"
+          },
+          {
+            "latex": "\\mu_{min} = \\frac{m g \\sin \\alpha}{N}",
+            "label": "Sirpanmaslik sharti"
+          }
+        ],
+        "sim": {
+          "demoType": "vector",
+          "accent": "#EF4444",
+          "formula": "N = m g \\cos \\alpha + F",
+          "paramA": {
+            "key": "m",
+            "label": "Quti massasi m",
+            "unit": "kg",
+            "min": 1,
+            "max": 50,
+            "step": 0.5,
+            "value": 10
+          },
+          "paramB": {
+            "key": "a",
+            "label": "Taxta burchagi α",
+            "unit": "°",
+            "min": 0,
+            "max": 60,
+            "step": 1,
+            "value": 0
+          }
+        }
       }
     ]
   },
@@ -1816,6 +2146,61 @@
             "max": 40,
             "step": 0.5,
             "value": 15
+          }
+        }
+      },
+      {
+        "code": "3.7",
+        "slug": "foydali-ish-koeffitsiyenti",
+        "order": 7,
+        "titleUz": "Foydali ish koeffitsiyenti (FIK)",
+        "titleEn": "Mechanical Efficiency",
+        "difficulty": "ORTA",
+        "summary": "Yukni qiya taxta bo'ylab chiqarish osonroq, lekin ishning bir qismi ishqalanishga ketadi. Qanchasi foydali bo'ldi?",
+        "keywords": [
+          "FIK",
+          "foydali ish",
+          "sarflangan ish",
+          "ishqalanish",
+          "qiya tekislik",
+          "mechanical efficiency"
+        ],
+        "theory": "Har qanday mexanizmda sarflangan ishning faqat bir qismi maqsadga xizmat qiladi. Yukni supaga chiqarishda **foydali ish** A_f = mgh ga teng: yuk shuncha energiya oldi. **Sarflangan ish** A_s = Fl esa kattaroq, chunki ishqalanishni ham yengish kerak. Ularning nisbati **foydali ish koeffitsiyenti** (FIK) deyiladi.\n\nFIK hech qachon 100 % dan oshmaydi. Aks holda mexanizm energiyani yo'qdan bor qilgan bo'lardi. Yo'qolgan qismi izsiz ketmaydi: u issiqlikka aylanadi, taxta va yuk qiziydi.\n\nQiziq tomoni: FIK yukning massasiga bog'liq emas, faqat burchak va ishqalanishga bog'liq. Tik taxtaning FIK kattaroq, lekin **tortish kuchi ham katta**: yengillik bilan tejamkorlik orasida tanlash kerak.\n\n### Hayotiy misol\nYuk tashuvchilar taxta ustiga g'altak yoki g'ildirakli aravacha qo'yadi. Dumalash ishqalanishi sirpanishnikidan o'nlab marta kichik, shuning uchun FIK 40 % dan 90 % ga ko'tariladi.",
+        "formulas": [
+          {
+            "latex": "\\eta = \\frac{A_f}{A_s} \\cdot 100\\%",
+            "label": "Foydali ish koeffitsiyenti"
+          },
+          {
+            "latex": "A_f = m g h",
+            "label": "Foydali ish"
+          },
+          {
+            "latex": "\\eta = \\frac{\\tan \\alpha}{\\tan \\alpha + \\mu}",
+            "label": "Qiya tekislik FIK"
+          }
+        ],
+        "sim": {
+          "demoType": "motion",
+          "accent": "#F59E0B",
+          "formula": "\\eta = \\frac{A_f}{A_s} \\cdot 100\\%",
+          "paramA": {
+            "key": "a",
+            "label": "Taxta burchagi α",
+            "unit": "°",
+            "min": 18,
+            "max": 60,
+            "step": 1,
+            "value": 25
+          },
+          "paramB": {
+            "key": "mu",
+            "label": "Ishqalanish koeffitsiyenti μ",
+            "unit": "",
+            "min": 0,
+            "max": 0.8,
+            "step": 0.01,
+            "value": 0.3
           }
         }
       }
@@ -5449,6 +5834,171 @@
             "value": 3
           }
         }
+      },
+      {
+        "code": "8.11",
+        "slug": "deformatsiya-turlari",
+        "order": 11,
+        "titleUz": "Deformatsiya turlari",
+        "titleEn": "Types of Deformation",
+        "difficulty": "OSON",
+        "summary": "Bitta brusni cho'zing, siqing, siljiting, eging va burang: bir xil kuch uni besh xil o'zgartiradi.",
+        "keywords": [
+          "deformatsiya",
+          "cho'zilish",
+          "siqilish",
+          "siljish",
+          "egilish",
+          "buralish",
+          "types of deformation"
+        ],
+        "theory": "**Deformatsiya** — kuch ta'sirida jism shakli yoki o'lchamining o'zgarishi. Kuch olingach jism avvalgi holiga qaytsa, deformatsiya **elastik**, qaytmasa **plastik** deyiladi.\n\nBeshta asosiy turi bor: cho'zilish, siqilish, siljish, egilish va buralish. Aslida asosiysi ikkitasi: egilgan brusning bir tomoni cho'ziladi, ikkinchi tomoni siqiladi, buralganda esa qatlamlar bir-biriga nisbatan **siljiydi**.\n\nBir xil kuch turlicha natija beradi. Sahnadagi brusning uchi cho'zilganda millimetrning kichik bir qismiga, egilganda esa santimetrlab siljiydi. Egishga chidamlilik kesim shakliga bog'liq: material o'rtadan qancha uzoqda bo'lsa, brus shuncha bikr.\n\n### Hayotiy misol\nKo'prik arqonlari cho'zilishga, ustunlar siqilishga, mashina vali buralishga, bolt siljishga, tokcha esa egilishga ishlaydi. Shuning uchun temir yo'l relsi va qurilish balkalarining kesimi qo'shtavr shaklida quyiladi.",
+        "formulas": [
+          {
+            "latex": "\\varepsilon = \\frac{\\Delta l}{l}",
+            "label": "Nisbiy deformatsiya"
+          },
+          {
+            "latex": "\\sigma = \\frac{F}{S}",
+            "label": "Cho'zilish va siqilishdagi kuchlanish"
+          },
+          {
+            "latex": "x = \\frac{F l^3}{3 E I}",
+            "label": "Egilgan brus uchining siljishi"
+          }
+        ],
+        "sim": {
+          "demoType": "vector",
+          "accent": "#78716C",
+          "formula": "\\varepsilon = \\frac{\\Delta l}{l}",
+          "paramA": {
+            "key": "F",
+            "label": "Kuch F",
+            "unit": "N",
+            "min": 0,
+            "max": 500,
+            "step": 5,
+            "value": 200
+          },
+          "paramB": {
+            "key": "n",
+            "label": "Tur: 1 — cho'zilish, 2 — siqilish, 3 — siljish, 4 — egilish, 5 — buralish",
+            "unit": "",
+            "min": 1,
+            "max": 5,
+            "step": 1,
+            "value": 4
+          }
+        }
+      },
+      {
+        "code": "8.12",
+        "slug": "mexanik-kuchlanish",
+        "order": 12,
+        "titleUz": "Mexanik kuchlanish",
+        "titleEn": "Mechanical Stress",
+        "difficulty": "ORTA",
+        "summary": "Ingichka sim ham, yo'g'on arqon ham uzilishi mumkin: hal qiluvchi narsa kuch emas, uning har bir kvadrat millimetrga to'g'ri kelgan ulushi.",
+        "keywords": [
+          "mexanik kuchlanish",
+          "mustahkamlik chegarasi",
+          "kesim yuzasi",
+          "zaxira koeffitsiyenti",
+          "mechanical stress"
+        ],
+        "theory": "Simga yuk osilsa, uning ichida har bir kesimda elastiklik kuchi paydo bo'ladi. Shu kuchning kesim yuzasiga nisbati **mexanik kuchlanish** deyiladi: σ = F/S. Birligi — paskal, amalda megapaskal ishlatiladi: 1 MPa har bir mm² ga 1 N to'g'ri kelishini bildiradi.\n\nDiametr ikki marta oshirilsa, yuza to'rt marta ortadi va kuchlanish **to'rt marta kamayadi**. Shuning uchun simni ozgina yo'g'onlashtirish ham katta foyda beradi.\n\nHar bir materialning **mustahkamlik chegarasi** σ_m bor. Kuchlanish undan oshsa, jism uziladi. Konstruktorlar chegaraga yaqinlashmaydi: zaxira koeffitsiyenti n odatda 3 dan 12 gacha olinadi.\n\n### Hayotiy misol\nLift trosi hisobdagidan kamida o'n ikki marta ko'p yukni ko'tara oladi. Uni bitta yo'g'on sterjendan emas, yuzlab ingichka simdan to'qishadi: bittasi uzilsa ham qolganlari yukni ushlab turadi.",
+        "formulas": [
+          {
+            "latex": "\\sigma = \\frac{F}{S}",
+            "label": "Mexanik kuchlanish"
+          },
+          {
+            "latex": "S = \\frac{\\pi d^2}{4}",
+            "label": "Simning kesim yuzasi"
+          },
+          {
+            "latex": "n = \\frac{\\sigma_m}{\\sigma}",
+            "label": "Mustahkamlik zaxirasi"
+          }
+        ],
+        "sim": {
+          "demoType": "vector",
+          "accent": "#78716C",
+          "formula": "\\sigma = \\frac{F}{S}",
+          "paramA": {
+            "key": "m",
+            "label": "Yuk massasi m",
+            "unit": "kg",
+            "min": 0,
+            "max": 300,
+            "step": 1,
+            "value": 20
+          },
+          "paramB": {
+            "key": "d",
+            "label": "Sim diametri d",
+            "unit": "mm",
+            "min": 0.5,
+            "max": 5,
+            "step": 0.1,
+            "value": 2
+          }
+        }
+      },
+      {
+        "code": "8.13",
+        "slug": "yung-moduli",
+        "order": 13,
+        "titleUz": "Yung moduli",
+        "titleEn": "Young's Modulus",
+        "difficulty": "QIYIN",
+        "summary": "Po'lat sim ham rezinadek cho'ziladi, faqat ko'zga ko'rinmaydi. Mikrometr yordamida uzayishni o'lchab, material bikrligini toping.",
+        "keywords": [
+          "Yung moduli",
+          "elastiklik moduli",
+          "Guk qonuni",
+          "nisbiy uzayish",
+          "mikrometr",
+          "young's modulus"
+        ],
+        "theory": "**Yung moduli** E materialning cho'zilish yoki siqilishga qanchalik bikr qarshilik ko'rsatishini bildiradi. U kuchlanishning nisbiy uzayishga nisbatiga teng: E = σ/ε. Po'lat uchun 200 GPa, mis uchun 120, alyuminiy uchun 70, neylon uchun atigi 3 GPa.\n\nPrujinaning bikrligidan farqli ravishda E simning uzunligi va yo'g'onligiga bog'liq emas: u **materialning o'z xossasi**. Uzunroq yoki ingichkaroq sim ko'proq cho'ziladi, lekin σ/ε nisbati o'zgarmaydi.\n\nσ(ε) grafigida elastik qism to'g'ri chiziq bo'ladi va uning **tikligi** Yung moduliga teng. Shu qismda Guk qonuni bajariladi.\n\n### Hayotiy misol\nGitara torini taranglaganda po'lat tor bir millimetrga yaqin cho'ziladi va tovushi yarim oktavaga ko'tariladi. Neylon torlar esa ancha ko'p cho'ziladi, shuning uchun yangi torlarni bir necha kun qayta-qayta sozlashga to'g'ri keladi.",
+        "formulas": [
+          {
+            "latex": "E = \\frac{\\sigma}{\\varepsilon}",
+            "label": "Yung moduli"
+          },
+          {
+            "latex": "\\Delta l = \\frac{F l_0}{E S}",
+            "label": "Simning uzayishi"
+          },
+          {
+            "latex": "\\varepsilon = \\frac{\\Delta l}{l_0}",
+            "label": "Nisbiy uzayish"
+          }
+        ],
+        "sim": {
+          "demoType": "vector",
+          "accent": "#78716C",
+          "formula": "E = \\frac{\\sigma}{\\varepsilon}",
+          "paramA": {
+            "key": "m",
+            "label": "Yuk massasi m",
+            "unit": "kg",
+            "min": 0,
+            "max": 5,
+            "step": 0.1,
+            "value": 1
+          },
+          "paramB": {
+            "key": "l",
+            "label": "Sim uzunligi l₀",
+            "unit": "m",
+            "min": 0.5,
+            "max": 3,
+            "step": 0.1,
+            "value": 2
+          }
+        }
       }
     ]
   },
@@ -6381,6 +6931,116 @@
             "max": 25,
             "step": 0.5,
             "value": 5
+          }
+        }
+      },
+      {
+        "code": "9.17",
+        "slug": "bosim",
+        "order": 17,
+        "titleUz": "Qattiq jismning bosimi",
+        "titleEn": "Pressure of a Solid",
+        "difficulty": "OSON",
+        "summary": "Nega odam qorga botadi, chang'ida esa botmaydi? Og'irlik o'sha-o'sha, o'zgargani faqat tayanch yuzasi.",
+        "keywords": [
+          "bosim",
+          "bosim kuchi",
+          "tayanch yuzasi",
+          "paskal",
+          "chang'i",
+          "pressure of a solid"
+        ],
+        "theory": "**Bosim** — sirtga tik ta'sir qilayotgan kuchning shu sirt yuzasiga nisbati: p = F/S. Birligi — paskal: 1 Pa = 1 N/m². Bu juda kichik bosim, stol ustidagi bir varaq qog'oz taxminan shuncha bosadi.\n\nBir xil kuch **kichik yuzaga** ta'sir qilsa, bosim katta bo'ladi, katta yuzaga ta'sir qilsa — kichik. 70 kg li odam botinkada qorga 17 kPa, chang'ida esa atigi 2 kPa bosim beradi va deyarli botmaydi.\n\nBosimni oshirish kerak bo'lsa, yuza kichraytiriladi: pichoq charxlanadi, igna uchi ingichkalanadi. Kamaytirish kerak bo'lsa, yuza **kattalashtiriladi**: uyga keng poydevor quyiladi, traktorga zanjir kiydiriladi.\n\n### Hayotiy misol\nIngichka poshnali tufli kiygan 60 kg li odam polga fildan ham ko'proq bosim beradi: filning tovoni keng, poshnaning yuzasi esa bir kvadrat santimetrcha. Shu sababli parket ustida poshnadan chuqurcha qoladi.",
+        "formulas": [
+          {
+            "latex": "p = \\frac{F}{S}",
+            "label": "Bosim"
+          },
+          {
+            "latex": "F = m g",
+            "label": "Gorizontal sirtdagi bosim kuchi"
+          },
+          {
+            "latex": "1 \\, \\mathrm{Pa} = 1 \\, \\frac{\\mathrm{N}}{\\mathrm{m}^2}",
+            "label": "Bosim birligi"
+          }
+        ],
+        "sim": {
+          "demoType": "fluid",
+          "accent": "#0EA5E9",
+          "formula": "p = \\frac{F}{S}",
+          "paramA": {
+            "key": "m",
+            "label": "Massa m",
+            "unit": "kg",
+            "min": 20,
+            "max": 200,
+            "step": 1,
+            "value": 70
+          },
+          "paramB": {
+            "key": "S",
+            "label": "Taglik yuzasi S",
+            "unit": "cm²",
+            "min": 20,
+            "max": 5000,
+            "step": 10,
+            "value": 400
+          }
+        }
+      },
+      {
+        "code": "9.18",
+        "slug": "uzluksizlik-tenglamasi",
+        "order": 18,
+        "titleUz": "Uzluksizlik tenglamasi",
+        "titleEn": "Continuity Equation",
+        "difficulty": "OSON",
+        "summary": "Shlang uchini barmoq bilan qissangiz, suv nega uzoqroqqa otiladi? Uchlikni toraytiring va suvni chelakka tushiring.",
+        "keywords": [
+          "uzluksizlik tenglamasi",
+          "suv sarfi",
+          "oqim tezligi",
+          "kesim yuzasi",
+          "shlang",
+          "continuity equation"
+        ],
+        "theory": "Suv deyarli siqilmaydi. Shuning uchun quvurning bir uchidan bir sekundda qancha suv kirsa, ikkinchi uchidan **aynan shuncha** suv chiqishi kerak. Bir sekundda o'tgan hajm Q = Sv suyuqlik sarfi deyiladi va u quvurning hamma joyida bir xil.\n\nBundan **uzluksizlik tenglamasi** kelib chiqadi: S₁v₁ = S₂v₂. Kesim qayerda kichik bo'lsa, tezlik o'sha yerda katta. Diametr ikki marta torayganda yuza to'rt marta kamayadi, demak tezlik **to'rt marta** ortadi.\n\nTenglama massa saqlanish qonunining suyuqlikdagi ko'rinishidir. U daryolarga ham to'g'ri keladi: tor darada suv shiddat bilan oqadi, keng joyda esa tinchlanadi.\n\n### Hayotiy misol\nJo'mrakdan oqayotgan suv pastga tushgan sari ingichkalashadi: tortishish uni tezlashtiradi, sarf esa o'zgarmaydi, demak kesim torayishi shart. Qon tomirlarida ham shunday: aortada qon tez, minglab kapillyarlarda esa sekin oqadi.",
+        "formulas": [
+          {
+            "latex": "S_1 v_1 = S_2 v_2",
+            "label": "Uzluksizlik tenglamasi"
+          },
+          {
+            "latex": "v_2 = v_1 \\left( \\frac{d_1}{d_2} \\right)^2",
+            "label": "Uchlikdagi tezlik"
+          },
+          {
+            "latex": "Q = S v",
+            "label": "Suyuqlik sarfi"
+          }
+        ],
+        "sim": {
+          "demoType": "fluid",
+          "accent": "#0EA5E9",
+          "formula": "S_1 v_1 = S_2 v_2",
+          "paramA": {
+            "key": "v1",
+            "label": "Shlangdagi tezlik v₁",
+            "unit": "m/s",
+            "min": 0.1,
+            "max": 2,
+            "step": 0.05,
+            "value": 0.8
+          },
+          "paramB": {
+            "key": "d1",
+            "label": "Shlang diametri d₁",
+            "unit": "cm",
+            "min": 3,
+            "max": 5,
+            "step": 0.1,
+            "value": 3
           }
         }
       }

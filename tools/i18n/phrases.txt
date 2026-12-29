@@ -2125,3 +2125,130 @@ v_e¦v_в¦v_p
 v_kv¦v_кв¦v_rms
 {} s da A = {} kJ¦за {} с A = {} кДж¦in {} s: A = {} kJ
 I_K = β·I_B = {} mA¦I_K = β·I_B = {} мА¦I_C = β·I_B = {} mA
+Jism to‘g‘ri chiziqli tekis harakatlanadi. U ko‘prikdan butun uzunligi bilan o‘tib bo‘lgan payt aniq vaqt deb olingan. Uzunliklar: odam 0,5 m, avtomobil 4 m, poyezd 200 m.¦Тело движется прямолинейно и равномерно. Точным считается момент, когда оно сошло с моста целиком. Длина: человек 0,5 м, автомобиль 4 м, поезд 200 м.¦The body moves uniformly in a straight line. The exact time is when its whole length has left the bridge. Lengths: person 0.5 m, car 4 m, train 200 m.
+xato = L/(S + L)·100 %; t = S/v¦ошибка = L/(S + L)·100 %; t = S/v¦error = L/(S + L)·100 %; t = S/v
+O‘lcham va yo‘l nisbati L/S¦Отношение размера к пути L/S¦Size to path ratio L/S
+Nuqta deb topilgan vaqt S/v¦Время для точки S/v¦Time for a point S/v
+Aniq vaqt (S + L)/v¦Точное время (S + L)/v¦Exact time (S + L)/v
+Nuqta modelining xatosi¦Ошибка модели точки¦Error of the point model
+moddiy nuqta deb olsa bo‘ladi¦можно считать материальной точкой¦can be treated as a point mass
+o‘lchamini hisobga olish kerak¦размеры нужно учитывать¦its size has to be included
+xato {} %¦ошибка {} %¦error {} %
+odam¦человек¦person
+poyezd¦поезд¦train
+mashina¦машина¦car
+jismni ko‘prik bo‘ylab suring¦двигайте тело по мосту¦move the body along the bridge
+Ko‘prik uzunligi S¦Длина моста S¦Bridge length S
+G‘ildirak radiusi R = 0,5 m, u yo‘lda sirpanmay dumalaydi. ρ > R bo‘lgan nuqta vagon g‘ildiragining rels ostiga tushib turadigan gardishiga o‘xshaydi.¦Радиус колеса R = 0,5 м, оно катится без проскальзывания. Точка с ρ > R похожа на гребень вагонного колеса, который опускается ниже рельса.¦The wheel radius is R = 0.5 m and it rolls without slipping. A point with ρ > R is like the flange of a railway wheel, which reaches below the rail.
+Nuqtaning tezligi (shu paytda)¦Скорость точки (в этот момент)¦Speed of the point (right now)
+Eng katta tezligi¦Наибольшая скорость¦Greatest speed
+Eng kichik tezligi¦Наименьшая скорость¦Smallest speed
+Bir aylanishda bosgan yo‘li¦Путь за один оборот¦Path in one turn
+Kuzatuvchi: 0 — yo‘lda, 1 — aravada¦Наблюдатель: 0 — на дороге, 1 — на тележке¦Observer: 0 — on the road, 1 — on the cart
+Aravacha tezligi v¦Скорость тележки v¦Speed of the cart v
+yo‘lda¦на дороге¦on the road
+aravada¦на тележке¦on the cart
+aravadagi kuzatuvchi: aylana¦наблюдатель на тележке: окружность¦observer on the cart: a circle
+yo‘ldagi kuzatuvchi: sikloida¦наблюдатель на дороге: циклоида¦observer on the road: a cycloid
+nuqtani markazdan uzoqlashtiring yoki yaqinlashtiring: ρ/R¦отодвиньте точку от центра или приблизьте: ρ/R¦move the point away from the axle or closer: ρ/R
+aravachani yo‘l bo‘ylab torting¦тяните тележку вдоль дороги¦pull the cart along the road
+Yugurish¦Бежать¦Run
+Yugurish yo‘lakchasi — aylana, sportchi moddiy nuqta deb olingan.¦Беговая дорожка — окружность, спортсмен считается материальной точкой.¦The track is a circle and the runner is treated as a point mass.
+Yo‘l s¦Путь s¦Distance s
+Ko‘chish moduli |Δr|¦Модуль перемещения |Δr|¦Displacement |Δr|
+Yo‘l ko‘chishdan qancha uzun¦На сколько путь больше перемещения¦Distance minus displacement
+Yo‘nalish burilgan burchak¦Угол поворота направления¦Angle turned
+Yo‘lak radiusi R¦Радиус дорожки R¦Track radius R
+Bosilgan davralar n¦Число кругов n¦Number of laps n
+sportchini yo‘lak bo‘ylab yuguring: davralar soni n¦ведите бегуна по дорожке: число кругов n¦lead the runner along the track: number of laps n
+Havoning qarshiligi yo‘q. Ikkinchi shar xuddi shu balandlikdan, xuddi shu paytda boshlang‘ich tezliksiz tashlanadi.¦Сопротивления воздуха нет. Второй шар отпускают с той же высоты в тот же момент без начальной скорости.¦There is no air resistance. The second ball is released from the same height at the same moment with no initial speed.
+Uchish vaqti t¦Время полёта t¦Time of flight t
+Uchish uzoqligi L¦Дальность полёта L¦Range L
+Yerga urilish tezligi v¦Скорость падения v¦Landing speed v
+Urilish burchagi¦Угол падения¦Landing angle
+to‘pni ko‘taring yoki tushiring: balandlik h¦поднимите или опустите пушку: высота h¦raise or lower the cannon: height h
+strelkani torting: boshlang‘ich tezlik v₀¦тяните стрелку: начальная скорость v₀¦pull the arrow: initial speed v₀
+sharni uchish yo‘li bo‘ylab suring¦двигайте шар вдоль линии полёта¦move the ball along its flight path
+Plastinkali prujinalar va supachaning massasi hisobga olinmaydi, ishqalanish yo‘q. Osma tarozi — oddiy prujinali dinamometr.¦Масса пластинчатых пружин и платформы не учитывается, трения нет. Подвесные весы — обычный пружинный динамометр.¦The mass of the leaf springs and the platform is ignored, and there is no friction. The hanging scale is an ordinary spring dynamometer.
+Davrdan topilgan massa m¦Масса, найденная по периоду, m¦Mass found from the period m
+Dinamometr ko‘rsatishi mg¦Показание динамометра mg¦Dynamometer reading mg
+10 ta tebranish vaqti¦Время 10 колебаний¦Time of 10 oscillations
+Prujinalar bikrligi k¦Жёсткость пружин k¦Stiffness of the springs k
+toshni pastga torting: massa m¦тяните гирю вниз: масса m¦pull the weight down: mass m
+supachani tebrating¦качните платформу¦set the platform swinging
+F — taxtaga tik yo‘nalgan qo‘shimcha kuch: musbat bo‘lsa qutini bosadi, manfiy bo‘lsa ko‘taradi. Quti sirpanmasligi uchun kerakli ishqalanish koeffitsiyenti μ = mg·sin α/N.¦F — дополнительная сила перпендикулярно доске: положительная прижимает ящик, отрицательная приподнимает. Чтобы ящик не скользил, нужен коэффициент трения μ = mg·sin α/N.¦F is an extra force perpendicular to the board: positive presses the box, negative lifts it. To keep the box from sliding a friction coefficient of μ = mg·sin α/N is needed.
+Tayanch reaksiya kuchi N¦Сила реакции опоры N¦Normal force N
+Og‘irlikning taxtaga tik qismi mg·cos α¦Составляющая тяжести поперёк доски mg·cos α¦Weight across the board mg·cos α
+Og‘irlikning taxta bo‘ylab qismi mg·sin α¦Составляющая тяжести вдоль доски mg·sin α¦Weight along the board mg·sin α
+Sirpanmaslik uchun kerakli μ¦Нужный коэффициент трения μ¦Friction coefficient needed μ
+Quti taxtadan ko‘tarildi: tayanch reaksiyasi yo‘qoldi.¦Ящик оторвался от доски: реакция опоры исчезла.¦The box has left the board: the normal force is gone.
+Taxtaga tik kuch F¦Сила поперёк доски F¦Force across the board F
+Quti massasi m¦Масса ящика m¦Mass of the box m
+taxtaning uchini ko‘taring: burchak α¦поднимите край доски: угол α¦lift the end of the board: angle α
+N = 0: quti ko‘tarildi¦N = 0: ящик оторвался¦N = 0: the box has lifted off
+Yuk balandligi h = 1,5 m bo‘lgan supachaga tekis tezlik bilan 5 s da tortib chiqariladi. Arqon va blok ideal.¦Груз равномерно за 5 с втаскивают на платформу высотой h = 1,5 м. Верёвка и блок идеальны.¦The load is hauled at constant speed in 5 s onto a platform h = 1.5 m high. The rope and pulley are ideal.
+Foydali ish mgh¦Полезная работа mgh¦Useful work mgh
+Sarflangan ish Fl¦Затраченная работа Fl¦Work put in Fl
+Tortish kuchi F¦Сила тяги F¦Pulling force F
+g‘ildirak¦колёса¦wheels
+muzdek¦как лёд¦icy
+rezina¦резина¦rubber
+Ishqalanish μ¦Трение μ¦Friction μ
+F_ishq¦F_тр¦F_fr
+taxtaning pastki uchini suring: burchak α¦двигайте нижний край доски: угол α¦move the lower end of the board: angle α
+yukni taxta bo‘ylab yuqoriga torting¦тяните груз вверх по доске¦haul the load up the board
+Polietilen brus: uzunligi 50 cm, kesimi 5×5 cm, E = 200 MPa, G = 70 MPa. Buralishda kuch yelkasi 20 cm. Sahnada deformatsiya kattalashtirib chizilgan.¦Полиэтиленовый брус: длина 50 см, сечение 5×5 см, E = 200 МПа, G = 70 МПа. Плечо силы при кручении 20 см. Деформация на сцене увеличена.¦A polyethylene bar 50 cm long with a 5×5 cm cross-section, E = 200 MPa, G = 70 MPa. In torsion the arm of the force is 20 cm. The deformation is exaggerated in the scene.
+Uchining siljishi¦Смещение конца¦Displacement of the end
+Buralish burchagi φ¦Угол закручивания φ¦Twist angle φ
+Eng katta kuchlanish¦Наибольшее напряжение¦Greatest stress
+Nisbiy deformatsiya¦Относительная деформация¦Strain
+Kuch F¦Сила F¦Force F
+cho‘zilish¦растяжение¦tension
+siqilish¦сжатие¦compression
+siljish¦сдвиг¦shear
+egilish¦изгиб¦bending
+buralish¦кручение¦torsion
+brus uchini torting: kuch F¦тяните конец бруса: сила F¦pull the end of the bar: force F
+Yuk osish¦Подвесить груз¦Hang the load
+Yuk simga bir tekis taqsimlanadi, simning o‘z og‘irligi hisobga olinmaydi. Mustahkamlik chegarasi: po‘lat 500, mis 220, alyuminiy 100, neylon 75 MPa.¦Нагрузка распределена по проволоке равномерно, её собственный вес не учитывается. Предел прочности: сталь 500, медь 220, алюминий 100, нейлон 75 МПа.¦The load is spread evenly over the wire, whose own weight is ignored. Tensile strength: steel 500, copper 220, aluminium 100, nylon 75 MPa.
+Mexanik kuchlanish σ¦Механическое напряжение σ¦Stress σ
+Kesim yuzasi S¦Площадь сечения S¦Cross-section S
+Mustahkamlik zaxirasi n¦Запас прочности n¦Safety factor n
+Uzadigan yuk¦Разрывающий груз¦Breaking load
+Sim uzildi: kuchlanish mustahkamlik chegarasidan oshdi.¦Проволока лопнула: напряжение превысило предел прочности.¦The wire snapped: the stress exceeded the tensile strength.
+Material: 1 — po‘lat, 2 — mis, 3 — alyuminiy, 4 — neylon¦Материал: 1 — сталь, 2 — медь, 3 — алюминий, 4 — нейлон¦Material: 1 — steel, 2 — copper, 3 — aluminium, 4 — nylon
+neylon¦нейлон¦nylon
+Sim diametri d¦Диаметр проволоки d¦Wire diameter d
+sim uzildi¦проволока лопнула¦the wire snapped
+Sim elastiklik chegarasida qoladi: Guk qonuni bajariladi. Sim diametri 0,5 mm, kesimi 0,196 mm². Uzayish mikrometrli ko‘rsatkichda o‘lchanadi.¦Проволока остаётся в пределах упругости: выполняется закон Гука. Диаметр 0,5 мм, сечение 0,196 мм². Удлинение измеряется микрометрическим индикатором.¦The wire stays within its elastic limit, so Hooke's law holds. Its diameter is 0.5 mm and cross-section 0.196 mm². The extension is read from a micrometer dial.
+Uzayish Δl¦Удлинение Δl¦Extension Δl
+Kuchlanish σ¦Напряжение σ¦Stress σ
+Nisbiy uzayish ε¦Относительное удлинение ε¦Strain ε
+Yung moduli E = σ/ε¦Модуль Юнга E = σ/ε¦Young's modulus E = σ/ε
+Tikligi — Yung moduli¦Наклон — модуль Юнга¦Slope is Young's modulus
+grafik nuqtasini suring: yuk massasi m¦двигайте точку графика: масса груза m¦move the point on the graph: mass of the load m
+yuqori qisqichni suring: sim uzunligi l₀¦двигайте верхний зажим: длина проволоки l₀¦move the upper clamp: wire length l₀
+pallaga yuk qo‘ying: massa m¦кладите грузы на чашу: масса m¦load the pan: mass m
+Tekis qor ustida jism tik turadi. Qorning botish chuqurligi bosimga proporsional deb olingan: 1 kPa ga 1,5 cm, 60 cm dan pastda muzlagan yer.¦Тело стоит прямо на ровном снегу. Глубина погружения принята пропорциональной давлению: 1,5 см на 1 кПа, глубже 60 см — мёрзлая земля.¦The body stands upright on level snow. The depth of sinking is taken as proportional to the pressure: 1.5 cm per 1 kPa, with frozen ground below 60 cm.
+Bosim kuchi F = mg¦Сила давления F = mg¦Force F = mg
+Qorga botish chuqurligi¦Глубина погружения в снег¦Depth of sinking into the snow
+Atmosfera bosimiga nisbati¦Доля атмосферного давления¦Share of atmospheric pressure
+poshna¦каблук¦heel
+botinka¦ботинки¦boots
+qor kovushi¦снегоступы¦snowshoes
+chang‘i¦лыжи¦skis
+Taglik yuzasi S¦Площадь опоры S¦Area of support S
+odamni pastga bosing: massa m¦давите на человека вниз: масса m¦press the person down: mass m
+botdi: {} cm¦погрузился на {} см¦sunk by {} cm
+Suvni ochish¦Открыть воду¦Turn on the water
+Suv siqilmaydi va ishqalanmaydi. Uchlik yerdan 1 m balandda gorizontal turadi, havo qarshiligi yo‘q.¦Вода несжимаема и течёт без трения. Наконечник расположен горизонтально на высоте 1 м, сопротивления воздуха нет.¦Water is incompressible and frictionless. The nozzle is horizontal, 1 m above the ground, and there is no air resistance.
+Uchlikdagi tezlik v₂¦Скорость в наконечнике v₂¦Speed in the nozzle v₂
+Suv sarfi Q¦Расход воды Q¦Flow rate Q
+Oqim yetadigan masofa¦Дальность струи¦Reach of the jet
+10 litrli chelak to‘ladigan vaqt¦Время наполнения 10-литрового ведра¦Time to fill a 10-litre bucket
+Uchlik diametri d₂¦Диаметр наконечника d₂¦Nozzle diameter d₂
+Shlang diametri d₁¦Диаметр шланга d₁¦Hose diameter d₁
+strelkani torting: shlangdagi tezlik v₁¦тяните стрелку: скорость в шланге v₁¦pull the arrow: speed in the hose v₁
+uchlikni qising yoki oching: diametr d₂¦сожмите или раскройте наконечник: диаметр d₂¦pinch or open the nozzle: diameter d₂
+Tebranish davri T¦Период колебаний T¦Period T
+η = mgh/(F·l) = tg α/(tg α + μ); F = mg(sin α + μ·cos α)¦η = mgh/(F·l) = tg α/(tg α + μ); F = mg(sin α + μ·cos α)¦η = mgh/(F·l) = tan α/(tan α + μ); F = mg(sin α + μ·cos α)

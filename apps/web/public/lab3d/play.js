@@ -20,6 +20,10 @@ T('1.10','Otish',['Havo sharini yoring: koptok *20 m* balandlikka yetsin','0>19.
 T('1.11','Aylantirish',['Yo‘lovchilar *3 m/s* tezlikda aylansin','0~3±0.08'],['Vaznsizlik chegarasi: normal tezlanish *9,8 m/s²* ga yetsin','3~9.8±0.3']);
 T('1.12','Boshlash',['Jism *3 s* da to‘xtab, orqaga qaytsin','2~3±0.1'],['6 s oxirida jism *30 m* oldinda bo‘lsin','3~30±1.5']);
 T('1.13','Dumalatish',['Shar chetga *0,5 s* da yetsin','1~0.5±0.02'],['Shar chetda *3 m* yoyga og‘sin','2~3±0.1']);
+T('1.14','Yo‘lga chiqish',['Poyezd *moddiy nuqta* bo‘lsin: xato *1 %* dan kichik','n=3 & 3<1'],['Avtomobil uchun ham xato *1 %* dan kichik, ko‘prik esa *600 m* dan qisqa bo‘lsin','n=2 & 3<1 & S<600']);
+T('1.15','Dumalatish',['Nuqta bir aylanishda *4 m* yo‘l bossin (8R) va tezligi *3 m/s* ga yetsin','3~4±0.03 & 1~3±0.05 & fr=0'],['Trayektoriya *aylana* bo‘lsin, nuqta esa markazdan *R/2* uzoqda tursin','fr=1 & k=0.5']);
+T('1.16','Yugurish',['Ko‘chish *eng katta* bo‘lsin: *120 m*','1~120±0.6 & R=60'],['*400 m* dan ortiq yuguring, lekin ko‘chish *nol* bo‘lsin','0>400 & 1~0±1']);
+T('1.17','Otish',['Yerda sharni *50 m* dagi nishonga tushiring','1~50±0.8 & g~9.8±0.05'],['Shar yerga aynan *45°* burchak ostida, *20 m/s* dan sekin urilsin','3~45±0.6 & 2<20']);
 /* 2. Dinamika */
 T('2.1','Turtish',['Ishqalanishsiz muzda shayba 10 s da *120 m* yursin','2~120±4 & mu=0'],['Shaybani *20 m* da to‘xtating','2~20±0.8 & 0~0±0.1']);
 T('2.2','Tortish',['Aravaga *8 m/s²* tezlanish bering','0~8±0.15'],['*30 kg* dan og‘ir arava 5 s da *50 m* yursin','2~50±1.5 & m>30']);
@@ -33,6 +37,8 @@ T('2.9','Sakrash',['Xavfsiz qo‘ning: chegaraviy tezlik *5 m/s* dan kichik','0<
 T('2.10','Liftni yurgizish',['Qo‘zg‘alishda vazn *900 N* bo‘lsin','1~900±12'],['Tormozlashda yo‘lovchi *vaznsiz* bo‘lib qolsin','2<10 & m>30']);
 T('2.11','Qo‘yib yuborish',['Yuklar *4,9 m/s²* (yarim g) bilan harakatlansin','0~4.9±0.1'],['Yuklar *muvozanatda*, ip tarangligi esa *49 N* bo‘lsin','0~0±0.02 & 1~49±1']);
 T('2.12','Haydash',['Yo‘l *muzladi* (μ = 0,1). Sirpanmaydigan tezlikni toping','mu<0.11 & 1<0.1 & v>4'],['Shu muzli yo‘lda *15 m/s* bilan sirpanmay buriling','1<0.1 & 1>-0.1 & mu<0.11 & v>14.9',{hint:'Yo‘lni ichkariga qiyalating'}]);
+T('2.13','Tebratish',['Davr aynan *1 s* bo‘lsin','0~1±0.012'],['*Vaznsizlikda* (g = 0) massasi *5 kg* li toshni toping','g=0 & 1~5±0.05']);
+T('2.14','Boshlash',['Qutini *0°* da ko‘tarib, reaksiyani *40 N* gacha kamaytiring','a=0 & 0~40±2 & m>9'],['*60°* li taxtada ham reaksiya *100 N* bo‘lsin','a=60 & 0~100±2']);
 /* 3. Ish va energiya */
 T('3.1','Tortish',['10 m da *1000 J* ish bajaring','1~1000±15'],['*100 N* dan katta kuch qo‘ying, lekin ish *nol* bo‘lsin','1~0±5 & F>100']);
 T('3.2','Haydash',['Kinetik energiya *2000 J* bo‘lsin','0~2000±30'],['*5 kg* dan yengil jism *3000 J* dan ko‘p energiya olsin','0>3000 & m<5']);
@@ -40,6 +46,7 @@ T('3.3','Ko‘tarish',['Yukka *5000 J* potensial energiya bering','0~5000±60'],
 T('3.4','Qo‘yib yuborish',['Prujinaga *25 J* energiya to‘plang','0~25±0.6'],['Shar *6 m/s* tezlikka chiqsin','1~6±0.1']);
 T('3.5','Tashlash',['Shar yerga *20 m/s* bilan urilsin','3~20±0.3'],['*10 kg* dan og‘ir sharning to‘liq energiyasi *1000 J* bo‘lsin','0~1000±15 & m>10']);
 T('3.6','Haydash',['Dvigatel *20 ot kuchi* bersin','1~20±0.5'],['Endi quvvatni *100 ot kuchiga* yetkazing','1~100±2']);
+T('3.7','Tortish',['FIK *80 %* bo‘lsin','0~80±1'],['FIK *90 %* dan yuqori, tortish kuchi esa *200 N* dan kichik bo‘lsin, yuk — *40 kg*','0>90 & 3<200 & m=40']);
 /* 4. Impuls va to'qnashishlar */
 T('4.1','Yo‘lga chiqish',['Impuls chapga, *−100 kg·m/s* bo‘lsin','0~-100±2'],['Impuls *50*, energiya esa *500 J* dan ko‘p bo‘lsin','0~50±2 & 1>500']);
 T('4.2','Zarba',['To‘pga *100 N·s* impuls bering','0~100±2'],['Zarba *10 ms* dan qisqa bo‘lsa ham to‘p *8 m/s* ga chiqsin','dt<0.01 & 1~8±0.2']);
@@ -107,6 +114,9 @@ T('8.7','Boshlash',['Kritik burchak *45°* bo‘lsin','0~45±1'],['Yuk *30°* og
 T('8.8','Ko‘tarish',['*200 kg* yukni *300 N* dan kam kuch bilan ko‘taring','m>199 & 0<300'],['Tortish kuchi *500 N* bo‘lsin','0~500±10']);
 T('8.9','Sirpantirish',['Chana *6 m/s²* tezlanish bilan sirpansin','2~6±0.15'],['Normal reaksiya *100 N* bo‘lsin','1~100±3']);
 T('8.10','Burash',['*50 000 N* li yukni ko‘taring','1>50000'],['*10 cm* li kalta dasta bilan ham kuchdan *400 marta* yuting','r<0.11 & 0>400']);
+T('8.11','Boshlash',['Brusni *eging*: uchi *50 mm* ga tushsin','n=4 & 0~50±1'],['Brusni *buring*: burchak *4°* dan oshsin','n=5 & 1>4']);
+T('8.12','Yuk osish',['Mis simdagi kuchlanish *100 MPa* bo‘lsin','mat=2 & 0~100±2'],['*100 kg* li yukni *4 karra* zaxira bilan eng ingichka *po‘lat* simga osing: d < 3,6 mm','mat=1 & m=100 & 2>4 & d<3.6']);
+T('8.13','Yuk osish',['Po‘lat sim *1 mm* ga cho‘zilsin','mat=1 & 0~1±0.03'],['*Mis* simni ham aynan shuncha, *1 mm* ga, lekin *2 kg* dan yengil yuk bilan cho‘zing','mat=2 & 0~1±0.03 & m<2']);
 /* 9. Suyuqlik va gazlar */
 T('9.1','Boshlash',['*Muz* yasang: zichlik *900 kg/m³*','0~900±15'],['*Oltin* quyma yasang: *19 300 kg/m³*','0~19300±300']);
 T('9.2','Boshlash',['Suvda to‘liq bosim *3 atm* (≈304 kPa) bo‘lsin','1~304000±4000 & rho=1000'],['Atigi *5 m* chuqurlikda *500 kPa* dan katta gidrostatik bosim hosil qiling','h<5.1 & 0>500000']);
@@ -124,6 +134,8 @@ T('9.13','Cho‘zish',['*Suv* pardasi (σ = 73) *10 mN* bilan tortsin','sigma~73
 T('9.14','Boshlash',['Suyuqlik naychada *10 cm* ga ko‘tarilsin','0~100±3'],['*Simob* kabi: sath *5 mm* dan ko‘p pasaysin','0<-5']);
 T('9.15','Tashlash',['Kichik shar *5 mm/s* bilan tushsin','0~5±0.2'],['Katta shar *100 mm/s* dan tezlashsin','1>100']);
 T('9.16','Uchirish',['*5 t* li samolyotni havoda ushlang','2~5000±120'],['*40 m/s* dan oshmay, *1500 kg* dan ko‘p yuk ko‘taring','v<40.5 & 2>1500']);
+T('9.17','Boshlash',['*70 kg* li odam qorga *5 cm* dan kam botsin','m=70 & 2<5'],['Bosim aynan *10 kPa* bo‘lsin, massa esa *100 kg* dan katta','0~10±0.15 & m>100']);
+T('9.18','Suvni ochish',['Suvni *3 m* naridagi chelakka tushiring','2~3±0.08'],['Uchlikda *20 m/s* tezlikka yeting, suv sarfi esa *0,6 l/s* dan kam bo‘lsin','0>20 & 1<0.6']);
 /* 10. Issiqlik */
 T('10.1','Boshlash',['Suv qaynaydigan temperatura: *100 °C* atrofi','0~100±4'],['Ichki energiya *10 kJ* bo‘lsin','2~10000±150']);
 T('10.2','Boshlash',['Bosimni *2 atm* (≈203 kPa) ga yetkazing','0~203000±4000'],['Isitmasdan (300 K) bosimni *560 kPa* dan oshiring','T=300 & 0>560000']);
@@ -245,6 +257,10 @@ Q('1.10','Koptok eng yuqori nuqtada bir lahza to‘xtadi. Uning tezlanishi qanch
 Q('1.11','Charxpalak 2 marta tez aylansa, yo‘lovchining normal tezlanishi qanday o‘zgaradi?','4 marta ortadi','2 marta ortadi','O‘zgarmaydi');
 Q('1.12','Tezlik grafigi ostidagi yuza nimani beradi?','Ko‘chishni','Tezlanishni','Vaqtni');
 Q('1.13','Shar aylanayotgan diskda to‘g‘ri dumaladi. Diskdagi odam nimani ko‘radi?','Egri yo‘lni','To‘g‘ri chiziqni','Shar joyida turganini');
+Q('1.14','Qaysi holda Yerni moddiy nuqta deb olish mumkin?','Quyosh atrofida aylanishini o‘rganganda','O‘z o‘qi atrofida aylanishini o‘rganganda','Undagi iqlimni o‘rganganda');
+Q('1.15','Dumalayotgan g‘ildirakning yerga tegib turgan nuqtasi yo‘lga nisbatan qanday tezlikda?','Nol','Aravacha tezligida','Ikki karra aravacha tezligida');
+Q('1.16','Sportchi stadionni bir marta to‘liq aylandi. Uning ko‘chishi qancha?','Nolga teng','Yo‘lak uzunligiga teng','Yo‘lak diametriga teng');
+Q('1.17','Bir balandlikdan bir shar gorizontal otildi, ikkinchisi shunchaki tashlandi. Qaysi biri yerga oldin yetadi?','Ikkalasi bir vaqtda','Tashlangani','Otilgani');
 Q('2.1','Ishqalanish umuman bo‘lmasa, turtib yuborilgan shayba nima qiladi?','To‘xtamay ketaveradi','Asta-sekin to‘xtaydi','Darhol to‘xtaydi');
 Q('2.2','Bo‘sh va yuk ortilgan aravani bir xil kuch bilan itardingiz. Qaysi biri sekin tezlashadi?','Yuk ortilgani','Bo‘shi','Ikkalasi bir xil');
 Q('2.3','Yengil va og‘ir konkichi bir-birini itardi. Kattaroq kuch kimga ta’sir qiladi?','Kuchlar teng','Yengiliga','Og‘iriga');
@@ -257,12 +273,15 @@ Q('2.9','Parashyutchi o‘zgarmas tezlikda tushmoqda. Havo qarshiligi og‘irlik
 Q('2.10','Lift trosi uzilib, erkin tushyapti. Undagi tarozi nimani ko‘rsatadi?','Nolni','Odatdagi vaznni','Ikki baravar vaznni');
 Q('2.11','Blokning ikki tomonida teng yuklar osilgan. Bittasini turtib yuborsangiz nima bo‘ladi?','Bir xil tezlikda yuradi','Tezlashib boradi','Darhol orqaga qaytadi');
 Q('2.12','Poyga yo‘lining burilishi nega ichkariga qiya qilinadi?','Yo‘lning reaksiyasi burilishga yordam beradi','Mashina yengillashadi','Yo‘l qisqaradi');
+Q('2.13','Inersion tarozi Yerdan Oyga olib borildi. Tebranish davri qanday o‘zgaradi?','O‘zgarmaydi','Olti marta ortadi','Olti marta kamayadi');
+Q('2.14','Taxtaning qiyaligi oshirilsa, tayanch reaksiya kuchi qanday o‘zgaradi?','Kamayadi','Ortadi','O‘zgarmaydi');
 Q('3.1','Og‘ir sumkani tekis yo‘lda ko‘tarib yurdingiz. Og‘irlik kuchi qancha ish bajardi?','Nol','Vazn × yo‘l','Buning yarmini');
 Q('3.2','90 km/soat bilan ketayotgan mashina 45 km/soatdagidan necha marta ko‘p energiyaga ega?','4 marta','2 marta','8 marta');
 Q('3.3','Kitobni 3-qavatga zinadan yoki liftda olib chiqdingiz. Qachon potensial energiyasi ko‘proq ortadi?','Ikkalasida bir xil','Zinadan chiqqanda','Liftda chiqqanda');
 Q('3.4','Prujinani 2 marta ko‘proq siqsangiz, shar qanday tezlikda otiladi?','2 marta tez','4 marta tez','O‘sha tezlikda');
 Q('3.5','Shar havosiz joyda tushyapti. Kamaygan potensial energiya nimaga aylanadi?','Kinetik energiyaga','Issiqlikka','Yo‘qolib ketadi');
 Q('3.6','Ikki kishi bir xil yukni bir xil balandlikka chiqardi, biri 2 marta tez. Kimning quvvati katta?','Tez chiqarganniki','Sekin chiqarganniki','Teng');
+Q('3.7','Qiya taxtada yuk massasi ikki marta oshirildi. FIK qanday o‘zgaradi?','O‘zgarmaydi','Ikki marta kamayadi','Ikki marta ortadi');
 Q('4.1','Qaysi birining impulsi katta: 10 g o‘q (800 m/s) yoki 2 kg to‘p (3 m/s)?','O‘qniki','To‘pniki','Teng');
 Q('4.2','Xavfsizlik yostiqchasi nega jarohatni kamaytiradi?','Zarba vaqtini cho‘zadi','Impulsni yo‘q qiladi','Odamni yengillashtiradi');
 Q('4.3','Tinch turgan ikki arava prujina bilan itarildi. Endi ularning jami impulsi qancha?','Nol','Prujina kuchiga teng','Og‘ir aravanikicha');
@@ -325,6 +344,9 @@ Q('8.7','Qaysi yuk mashinasi burilishda oson ag‘dariladi?','Yuki baland ortilg
 Q('8.8','4 tarmoqli polispast bilan yukni 1 m ko‘tarish uchun necha metr arqon tortasiz?','4 m','1 m','25 cm');
 Q('8.9','Yukni furgonga qiya taxta orqali chiqarishdan nima foyda?','Kamroq kuch kerak bo‘ladi','Kamroq ish bajariladi','Yuk yengillashadi');
 Q('8.10','Domkrat vintining qadami mayda bo‘lsa nima bo‘ladi?','Kuch kam, aylantirish ko‘p kerak','Kuch ko‘p kerak','Yuk tez ko‘tariladi');
+Q('8.11','Tokcha ustiga og‘ir kitoblar qo‘yildi. Tokchaning pastki tomoni qanday deformatsiyalanadi?','Cho‘ziladi','Siqiladi','Buraladi');
+Q('8.12','Simning diametri ikki marta oshirildi, yuk o‘zgarmadi. Kuchlanish qanday o‘zgaradi?','To‘rt marta kamayadi','Ikki marta kamayadi','O‘zgarmaydi');
+Q('8.13','Po‘lat simni ikki barobar uzunrog‘iga almashtirdik. Uning Yung moduli qanday o‘zgaradi?','O‘zgarmaydi','Ikki marta ortadi','Ikki marta kamayadi');
 Q('9.1','1 kg paxta va 1 kg temir bor. Qaysi birining hajmi katta?','Paxtaniki','Temirniki','Teng');
 Q('9.2','10 m chuqurlikdagi g‘avvosga bosim suv sirtidagidan taxminan necha marta katta?','2 marta','10 marta','O‘zgarmaydi');
 Q('9.3','Gidravlik press kuchdan 50 marta yutdi. Katta porshen yo‘li qanday bo‘ladi?','50 marta qisqa','50 marta uzun','Bir xil');
@@ -341,6 +363,8 @@ Q('9.13','Suv ustida yuguradigan hasharot nega cho‘kmaydi?','Sirt taranglik us
 Q('9.14','Naycha ingichkaroq bo‘lsa, suv unda qanday ko‘tariladi?','Balandroq','Pastroq','Bir xil');
 Q('9.15','Quyuq moyda radiusi 2 marta katta shar qanday tushadi?','4 marta tez','2 marta tez','Bir xil tezlikda');
 Q('9.16','Samolyot uchishdan oldin nega yugurib, tezlik oladi?','Ko‘tarish kuchi tezlik bilan ortadi','Dvigatel qizishi kerak','Tezlikda samolyot yengillashadi');
+Q('9.17','G‘isht stolda qaysi tomoni bilan yotsa, eng katta bosim beradi?','Eng kichik tomoni bilan','Eng katta tomoni bilan','Hamma holatda bir xil');
+Q('9.18','Quvur diametri ikki marta toraydi. Suv tezligi qanday o‘zgaradi?','To‘rt marta ortadi','Ikki marta ortadi','Ikki marta kamayadi');
 Q('10.1','0 °C necha kelvin?','273 K','0 K','100 K');
 Q('10.2','Shina quyoshda qoldi, hajmi deyarli o‘zgarmadi. Ichidagi bosim qanday o‘zgaradi?','Ortadi','Kamayadi','O‘zgarmaydi');
 Q('10.3','Temperatura o‘zgarmay, gaz hajmi 2 marta kamaysa, bosimi qanday o‘zgaradi?','2 marta ortadi','2 marta kamayadi','O‘zgarmaydi');
