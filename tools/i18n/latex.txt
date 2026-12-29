@@ -51,3 +51,10 @@ F_q¦F_{\text{сопр}}¦F_{\text{res}}
 v_e = \sqrt¦v_{\text{в}} = \sqrt¦v_p = \sqrt
 P_d - P_{ch}¦P_{\text{н}} - P_{\text{пор}}¦P_p - P_{\text{th}}
 I_K¦I_K¦I_C
+asos¦осн¦base
+yon¦бок¦side
+kub¦куб¦cube
+sil¦цил¦cyl
+kon¦кон¦cone
+tash¦внеш¦out
+dod¦дод¦dod

@@ -1728,5 +1728,75 @@
     "slug": "gamilton-fazo-portreti",
     "title": "Gamilton tizimlari va fazo portreti",
     "section": "algebra-yuqori"
+  },
+  {
+    "slug": "nuqta-chiziq-tekislik",
+    "title": "Nuqta, to‘g‘ri chiziq va tekislik",
+    "section": "geometriya-boshlangich"
+  },
+  {
+    "slug": "kub-parallelepiped",
+    "title": "Kub va parallelepiped",
+    "section": "geometriya-boshlangich"
+  },
+  {
+    "slug": "prizma",
+    "title": "Prizma: uch, to‘rt va olti burchakli",
+    "section": "geometriya-boshlangich"
+  },
+  {
+    "slug": "piramida",
+    "title": "Piramida: muntazam va ixtiyoriy",
+    "section": "geometriya-boshlangich"
+  },
+  {
+    "slug": "silindr",
+    "title": "Silindr",
+    "section": "geometriya-boshlangich"
+  },
+  {
+    "slug": "konus",
+    "title": "Konus",
+    "section": "geometriya-boshlangich"
+  },
+  {
+    "slug": "shar-sfera",
+    "title": "Shar va sfera",
+    "section": "geometriya-boshlangich"
+  },
+  {
+    "slug": "kub-yoyilmasi",
+    "title": "Kub va parallelepiped yoyilmasi",
+    "section": "geometriya-boshlangich"
+  },
+  {
+    "slug": "silindr-konus-yoyilmasi",
+    "title": "Silindr va konus yoyilmasi",
+    "section": "geometriya-boshlangich"
+  },
+  {
+    "slug": "ikki-nuqta-masofasi",
+    "title": "Ikki nuqta orasidagi masofa",
+    "section": "geometriya-boshlangich"
+  },
+  {
+    "slug": "kesma-ortasi",
+    "title": "Kesmaning o‘rtasi",
+    "section": "geometriya-boshlangich"
+  },
+  {
+    "slug": "yoq-qirra-uch-sanash",
+    "title": "Ko‘pyoqning yoqlari, qirralari va uchlari",
+    "section": "geometriya-boshlangich"
+  },
+  {
+    "slug": "simmetriya-tekisliklari",
+    "title": "Simmetriya tekisliklari",
+    "section": "geometriya-boshlangich"
+  },
+  {
+    "slug": "uch-korinish",
+    "title": "Old, yon va yuqori ko‘rinishlar",
+    "section": "geometriya-boshlangich"
   }
 ]

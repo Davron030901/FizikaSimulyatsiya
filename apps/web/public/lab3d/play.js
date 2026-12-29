@@ -366,6 +366,20 @@ T('17.27','Issiq dog‘',['*Temir* plastinada markazdan *5 cm* uzoqda *50 °C* d
 T('17.28','Qum shakllari',['*Membranada* roppa-rosa *5* ta tugun chizig‘i hosil qiling','q=1 & 1=5',{hint:'Tugun chiziqlari: m + n − 2.'}],['*Xonada* asosiy tondan roppa-rosa *2* marta baland tovush toping','q=2 & 2=2',{hint:'m² + n² + 4 = 12 bo‘lsin.'}]);
 T('17.29','Elektron buluti',['Oddiy *gantel* (2p) yasang: bitta burchakli tugun, shar tuguni yo‘q','3=1 & 2=0',{hint:'n = 2, l = 1.'}],['Shar shaklidagi *3* ta tugun sirtli bulutni toping','2=3',{hint:'n eng katta, l esa nol bo‘lsin.'}]);
 T('17.30','Mayatnik taqdiri',['Mayatnikni to‘xtamasdan *aylantiring*','3=1',{hint:'Impulsni oshiring.'}],['Uni roppa-rosa *separatrisaga* qo‘ying: energiya *1* bo‘lsin','0~1±0.02',{hint:'Oq chiziq ustiga qo‘ying.'}]);
+T('18.1','Lazerni sozlash',['Nurni stol tekisligiga *yotqizing*','1=1',{hint:'Avval burchakni 0° qiling, keyin nurni stolgacha tushiring.'}],['P nuqtani tekislikka tushiring, nur esa tekislikni *45°* burchak ostida markazdan *1 dm* narida kessin','0=0 & 2~1±0.01 & f=45',{hint:'45° da chetlanish nurning balandligiga teng bo‘ladi.'}]);
+T('18.2','Akvarium qurish',['Hajmi *64 dm³* bo‘lgan *kub* yasang','0=64 & 4=1',{hint:'Qaysi sonning kubi 64 ga teng?'}],['Hajmi *24 dm³*, barcha qirralari yig‘indisi *36 dm* bo‘lsin','0=24 & 3=36',{hint:'a + b + c = 9 va abc = 24.'}]);
+T('18.3','Prizma yasash',['*Uchburchakli* prizmaning hajmini *52 cm³* ga yetkazing','n=3 & 3~52±1',{hint:'Tomonni 4 cm qoldiring va balandlikni o‘zgartiring.'}],['*Oltiburchakli* prizmaning yon sirti *90 cm²*, asos yuzi esa *25 cm²* dan kichik bo‘lsin','n=6 & 1=90 & 0<25',{hint:'6·a·h = 90, demak a·h = 15.'}]);
+T('18.4','Piramida qurish',['*To‘rtburchakli muntazam* piramidaning hajmini *24 m³* ga yetkazing','n=4 & x=0 & 0~24±0.1',{hint:'Hajm balandlikka to‘g‘ri proporsional.'}],['*Oltiburchakli* piramidaning uchini *2.5 m* siljiting va hajmi *30 m³* atrofida bo‘lsin','n=6 & x=2.5 & 0~30±1.5',{hint:'Siljish hajmga ta’sir qilmaydi, faqat a va h ni tanlang.'}]);
+T('18.5','Banka yasash',['*330 cm³* li ichimlik bankasini yasang','0~330±5',{hint:'Radiusni o‘zgartirmasdan balandlikni kamaytiring.'}],['*500 cm³* li bankaga *355 cm²* dan kam tunuka sarflang','0~500±10 & 2<355',{hint:'Balandlik diametrga yaqin bo‘lsin.'}]);
+T('18.6','Quyib tekshirish',['Silindrni konus bilan *to‘liq* to‘ldiring','3~100±0.1',{hint:'To‘lgan qismi har quyishda bir xil ortadi.'}],['Radiusi *3 cm*, yasovchisi *5 cm* bo‘lgan konus yasang','r=3 & 1=5',{hint:'3, 4, 5 — Pifagor uchligi.'}]);
+T('18.7','Apelsinni kesish',['Radiusi *2.5 dm* sharda radiusi *1.5 dm* kesim hosil qiling','r=2.5 & 2=1.5',{hint:'d ni toping: 2.5² = 1.5² + d².'}],['Tekislik radiusi *2 dm* sharga *faqat bitta nuqtada* tegsin','r=2 & 2=0',{hint:'Kesim radiusi nolga aylanishi kerak.'}]);
+T('18.8','Quti yig‘ish',['Yoyilmadan hajmi *6 dm³* bo‘lgan yopiq quti yig‘ing','1=6',{hint:'Burchakni 90° ga yetkazing, so‘ng a·b·c = 6 ni tanlang.'}],['Tekis yotgan yoyilma qirrasi *2 dm* bo‘lgan *kubniki* bo‘lsin','f=0 & a=2 & b=2 & c=2',{hint:'Uchala o‘lcham teng, burchak esa nol.'}]);
+T('18.9','Qog‘ozni yoyish',['*Konus* yoyilmasi roppa-rosa *yarim doira* bo‘lsin','n=2 & 2~180±0.1',{hint:'Yasovchi radiusdan ikki marta uzun bo‘lsin.'}],['*Silindrni* oxirigacha yoying, yuzi *12.57 dm²* bo‘lsin','n=1 & u=1 & 0~12.57±0.02',{hint:'12.57 ≈ 4π, demak r·h = 2.'}]);
+T('18.10','Yo‘lni belgilash',['Balandliklar farqi *20 m* bo‘lganda masofani roppa-rosa *70 m* qiling','0=70 & 3=20',{hint:'60² + 30² + 20² = 70².'}],['Uylar *bir xil balandlikda*, masofa esa *50 m* bo‘lsin','3=0 & 0=50',{hint:'Tekislikdagi 3, 4, 5 uchburchagi yordam beradi.'}]);
+T('18.11','Fonarni osish',['Fonar *y = 1 m*, *z = 2.5 m* nuqtada tursin','0=1 & 1=2.5',{hint:'Ikki uchning yig‘indisi y uchun 2, z uchun 5 bo‘lsin.'}],['Arqonni eng qisqa, *6 m* qiling va fonarni *4 m* balandlikka osing','2=6 & 1=4',{hint:'Arqon gorizontal va ustunlarga tik bo‘lsa, eng qisqa bo‘ladi.'}]);
+T('18.12','Sanashni boshlash',['*Kubning* barcha *qirralarini* sanab chiqing','n=2 & t=2 & 4=0',{hint:'Yuqorida, yonda va pastda to‘rttadan qirra bor.'}],['*12 ta uchi* bor jismni toping va uchlarini oxirigacha sanang','2=12 & t=3 & 4=0',{hint:'Undagi har bir uchda ikkita uchburchak va ikkita kvadrat uchrashadi.'}]);
+T('18.13','Ko‘zguni burash',['*Kapalakning* simmetriya tekisligini toping','n=5 & 0=0',{hint:'Ko‘zgu kapalak tanasi bo‘ylab o‘tishi kerak: siljish nol.'}],['*Kubni* diagonal bo‘ylab, *45°* burchakda teng ikkiga bo‘ling','n=1 & f=45 & 0=0',{hint:'Ko‘zgu kub markazidan o‘tsin.'}]);
+T('18.14','Kubik qo‘yish',['Uchala ko‘rinishda ham roppa-rosa *3 tadan* kvadrat bo‘lsin','0=3 & 1=3 & 2=3',{hint:'Bitta katak bo‘sh qoladi, eng baland ustun — ikki qavat.'}],['Uchala ko‘rinishda *4 tadan* kvadrat bo‘lsin, kubiklar esa atigi *6 ta*','0=4 & 1=4 & 2=4 & 3=6',{hint:'Baland ustunlarni qarama-qarshi burchaklarga qo‘ying.'}]);
 
 /* Savollar: avval taxmin qilinadi, keyin sahnada tekshiriladi. */
 Q('1.1','Mashina 72 km/soat bilan ketyapti. Bu bir sekundda necha metr?','20 m','72 m','7,2 m');
@@ -714,4 +728,18 @@ Q('17.27','Dog‘ ikki marta uzoqqa tarqalishi uchun qancha vaqt kerak?','To‘r
 Q('17.28','Qum membrananing qayeriga yig‘iladi?','Tebranmaydigan tugun chiziqlariga','Eng kuchli tebranadigan joyga','Faqat markazga');
 Q('17.29','|ψ|² nimani bildiradi?','Elektronni shu joyda topish ehtimolini','Elektron tezligini','Elektron massasini');
 Q('17.30','Ishqalanish bo‘lmasa, nuqta energiya sirtida qanday yuradi?','Doim bir xil balandlikda','Pastga tushib boradi','Yuqoriga ko‘tariladi');
+Q('18.1','To‘g‘ri chiziqning ikki nuqtasi tekislikda yotsa, chiziqning o‘zi haqida nima deyish mumkin?','U butunlay tekislikda yotadi','U tekislikka parallel','U tekislikni ikki nuqtada kesadi');
+Q('18.2','Kubning qirrasi 2 marta uzaytirilsa, hajmi necha marta oshadi?','8 marta','2 marta','4 marta');
+Q('18.3','To‘g‘ri prizmaning yon sirti yoyilsa, qanday shakl hosil bo‘ladi?','To‘g‘ri to‘rtburchak','Doira sektori','Uchburchak');
+Q('18.4','Piramidaning uchi asosga parallel siljitilsa, hajmi qanday o‘zgaradi?','O‘zgarmaydi','Ortadi','Kamayadi');
+Q('18.5','Silindr radiusi 2 marta oshsa, balandligi o‘zgarmasa, hajm necha marta oshadi?','4 marta','2 marta','8 marta');
+Q('18.6','Asosi va balandligi bir xil bo‘lsa, silindr konusdan necha marta katta?','3 marta','2 marta','4 marta');
+Q('18.7','Sharning tekislik bilan kesimi qanday shakl bo‘ladi?','Har doim doira','Har doim ellips','Kesish joyiga qarab turlicha');
+Q('18.8','Yoyilma quti qilib buklanganda uning yuzi qanday o‘zgaradi?','O‘zgarmaydi','Ikki marta kamayadi','Hajmga teng bo‘ladi');
+Q('18.9','Konusning yon sirti yoyilsa, qanday shakl chiqadi?','Doira sektori','Uchburchak','To‘g‘ri to‘rtburchak');
+Q('18.10','(0; 0; 0) va (1; 2; 2) nuqtalar orasidagi masofa nechaga teng?','3','5','√5');
+Q('18.11','A(2; 0; 4) va B(4; 6; 0) kesmaning o‘rtasi qaysi nuqta?','(3; 3; 2)','(6; 6; 4)','(1; 3; −2)');
+Q('18.12','Olti burchakli piramidaning nechta qirrasi bor?','12 ta','6 ta','18 ta');
+Q('18.13','Kubning nechta simmetriya tekisligi bor?','9 ta','3 ta','6 ta');
+Q('18.14','Yuqori ko‘rinishda jismning qaysi o‘lchami ko‘rinmaydi?','Balandligi','Eni','Uzunligi');
 })();

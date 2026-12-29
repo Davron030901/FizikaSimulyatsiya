@@ -3475,3 +3475,144 @@ The whole fate of a pendulum is written on one line of the energy surface. The b
 Hamiltonian, phase portrait, separatrix, pendulum, conservation of energy
 Energy of the pendulum | Hamilton's equations | Energy is conserved
 Initial angle q | Initial momentum p
+@@18¦Геометрия: начальный уровень¦Точка, прямая и плоскость, куб, призма, пирамида, цилиндр, конус, шар, развёртки и проекции.¦Point, line and plane, cube, prism, pyramid, cylinder, cone, sphere, nets and projections.
+@18.1
+Точка, прямая и плоскость
+Поворачивайте и двигайте лазерный луч относительно стеклянного стола. Луч может лежать в столе, идти параллельно или пронзать его в одной точке.
+точка, прямая, плоскость, параллельность, пересечение, аксиомы стереометрии
+Прямая лежит в плоскости | Общих точек нет | Одна общая точка
+Высота точки P, h | Наклон луча к плоскости φ
+Turn and move a laser beam relative to a glass table. The beam can lie in the table, run parallel to it or pierce it at a single point.
+point, line, plane, parallel, intersection, axioms of solid geometry
+The line lies in the plane | No common points | Exactly one common point
+Height of the point P, h | Tilt of the beam to the plane φ
+@18.2
+Куб и параллелепипед
+Тяните стенки аквариума и смотрите, как растут объём воды, площадь стекла и диагональ при изменении длины, ширины и высоты.
+куб, параллелепипед, объём, полная поверхность, диагональ, аквариум
+Объём параллелепипеда | Площадь полной поверхности | Пространственная диагональ
+Длина a | Ширина b
+Pull the walls of an aquarium and see how the water volume, the glass area and the diagonal grow with length, width and height.
+cube, cuboid, volume, surface area, diagonal, aquarium
+Volume of a cuboid | Total surface area | Space diagonal
+Length a | Width b
+@18.3
+Призма: треугольная, четырёхугольная, шестиугольная
+Выберите форму основания, тяните сторону и высоту. Рядом видна развёртка боковой поверхности — один длинный прямоугольник.
+призма, основание, боковая грань, боковая поверхность, периметр, правильный многоугольник
+Объём призмы | Боковая поверхность: периметр × высота | Площадь правильного n-угольника
+Сторона основания a | Высота призмы h
+Choose the shape of the base and pull its side and the height. Next to it the side surface is unrolled into one long rectangle.
+prism, base, side face, lateral surface, perimeter, regular polygon
+Volume of a prism | Lateral surface: perimeter × height | Area of a regular n-gon
+Side of the base a | Height of the prism h
+@18.4
+Пирамида: правильная и произвольная
+Меняйте основание, высоту и положение вершины пирамиды в пустыне. Если сдвинуть вершину вбок, форма перекосится, а объём не изменится.
+пирамида, апофема, высота, правильная пирамида, наклонная пирамида, Хеопс
+Объём пирамиды | Апофема, k — радиус вписанной в основание окружности | Боковая поверхность правильной пирамиды
+Сторона основания a | Высота пирамиды h
+Change the base, the height and the position of the apex of a pyramid in the desert. Move the apex sideways: the shape leans but the volume stays the same.
+pyramid, slant height, height, regular pyramid, oblique pyramid, Cheops
+Volume of a pyramid | Slant height, k is the inradius of the base | Lateral surface of a regular pyramid
+Side of the base a | Height of the pyramid h
+@18.5
+Цилиндр
+Расширяйте или вытягивайте консервную банку. Найдите сами форму, при которой на тот же объём уходит меньше всего жести.
+цилиндр, радиус, высота, боковая поверхность, осевое сечение, консервная банка
+Объём цилиндра | Площадь боковой поверхности | Площадь полной поверхности
+Радиус основания r | Высота цилиндра h
+Widen or stretch a tin can. Find for yourself the shape that needs the least metal for the same volume.
+cylinder, radius, height, lateral surface, axial section, tin can
+Volume of a cylinder | Lateral surface area | Total surface area
+Radius of the base r | Height of the cylinder h
+@18.6
+Конус
+Наполняйте конус и выливайте в цилиндр с таким же основанием и высотой. Посчитайте сами, сколько раз придётся налить.
+конус, образующая, объём, боковая поверхность, одна треть
+Объём конуса | Образующая | Площадь боковой поверхности
+Радиус основания r | Высота конуса h
+Fill the cone and pour it into a cylinder with the same base and height. Count for yourself how many times you need to pour.
+cone, slant height, volume, lateral surface, one third
+Volume of a cone | Slant height | Lateral surface area
+Radius of the base r | Height of the cone h
+@18.7
+Шар и сфера
+Режьте апельсин плоскостью: где ни разрежь, в сечении круг. Чем ближе к центру, тем круг больше.
+шар, сфера, радиус, сечение, большой круг, касательная плоскость
+Объём шара | Площадь сферы | Радиус сечения
+Радиус шара r | Расстояние от центра до плоскости d
+Cut an orange with a plane: wherever you cut, the section is a circle. The closer to the centre, the larger the circle.
+ball, sphere, radius, section, great circle, tangent plane
+Volume of a ball | Area of a sphere | Radius of the section
+Radius of the ball r | Distance from the centre to the plane d
+@18.8
+Развёртка куба и параллелепипеда
+Поднимите край картонной развёртки: шесть прямоугольников сложатся в коробку. Опустите обратно, и коробка снова ляжет плоско.
+развёртка, коробка, куб, картон, складывание, площадь поверхности
+Площадь развёртки | Площадь развёртки куба | Объём сложенной коробки
+Длина a | Угол складывания
+Lift the edge of a cardboard net: six rectangles fold into a box. Lower it back and the box lies flat again.
+net, box, cube, cardboard, folding, surface area
+Area of the net | Area of the net of a cube | Volume of the folded box
+Length a | Folding angle
+@18.9
+Развёртка цилиндра и конуса
+Возьмите бумажную трубку за край и разверните: из цилиндра выйдет прямоугольник, а из конуса — сектор круга.
+развёртка, сектор, цилиндр, конус, образующая, боковая поверхность
+Боковая поверхность цилиндра: площадь прямоугольника | Боковая поверхность конуса: площадь сектора | Угол сектора
+Радиус основания r | Высота или образующая
+Hold a paper tube by its edge and unroll it: a cylinder gives a rectangle and a cone gives a circular sector.
+net, sector, cylinder, cone, slant height, lateral surface
+Lateral surface of a cylinder: area of a rectangle | Lateral surface of a cone: area of a sector | Angle of the sector
+Radius of the base r | Height or slant height
+@18.10
+Расстояние между двумя точками
+Задайте маршрут грузового дрона: двигайте второй дом и надстраивайте этажи. Расстояние между крышами складывается из разностей по трём осям.
+расстояние, координаты, теорема Пифагора, дрон, длина отрезка
+Расстояние между двумя точками | Разность вдоль оси | Расстояние по земле
+Координата x дома B | Координата y дома B
+Set the route of a delivery drone: move the second house and add floors. The roof-to-roof distance is built from the differences along three axes.
+distance, coordinates, Pythagoras, drone, length of a segment
+Distance between two points | Difference along an axis | Distance along the ground
+x coordinate of the house B | y coordinate of the house B
+@18.11
+Середина отрезка
+Натяните верёвку между двумя столбами: фонарь всегда висит точно посередине. Двигайте крючки и приведите фонарь в нужное место.
+середина отрезка, средняя точка, координаты, среднее арифметическое, фонарь
+Координаты середины | От середины до концов | Векторный вид
+Координата y крючка A | Координата y крючка B
+Stretch a rope between two posts: the lantern always hangs exactly in the middle. Move the hooks and bring the lantern where it is needed.
+midpoint, middle, coordinates, average, lantern
+Coordinates of the midpoint | From the midpoint to the ends | Vector form
+y coordinate of the hook A | y coordinate of the hook B
+@18.12
+Грани, рёбра и вершины многогранника
+Вращайте тело и считайте его элементы по одному: каждая грань, ребро или вершина получает свой номер. Ничто не считается дважды.
+многогранник, грань, ребро, вершина, подсчёт, куб, призма
+Каждое ребро принадлежит двум граням | Для n-угольной призмы | Для n-угольной пирамиды
+Номер многогранника | Что считаем (1 — грани, 2 — рёбра, 3 — вершины)
+Turn the solid and count its elements one by one: every face, edge or vertex gets its own number. Nothing is counted twice.
+polyhedron, face, edge, vertex, counting, cube, prism
+Every edge belongs to two faces | For an n-gonal prism | For an n-gonal pyramid
+Number of the polyhedron | What is counted (1 — faces, 2 — edges, 3 — vertices)
+@18.13
+Плоскости симметрии
+Проведите зеркало через тело и вращайте его. Если розовое отражение совпало с самим телом, плоскость симметрии найдена.
+симметрия, зеркало, плоскость симметрии, бабочка, отражение
+Точка и её отражение | Координаты отражения | Число плоскостей симметрии куба
+Угол нормали зеркала φ | Сдвиг зеркала d
+Pass a mirror through the solid and turn it. When the pink reflection falls exactly on the solid, you have found a plane of symmetry.
+symmetry, mirror, plane of symmetry, butterfly, reflection
+A point and its reflection | Coordinates of the reflection | Number of symmetry planes of a cube
+Angle of the mirror normal φ | Shift of the mirror d
+@18.14
+Вид спереди, сбоку и сверху
+Стройте столбики из кубиков: на экранах сзади, сбоку и внизу сразу рисуются три вида тела.
+ортогональная проекция, вид спереди, вид сбоку, вид сверху, черчение
+Вид спереди | Вид сбоку | Вид сверху
+Передний левый столбик | Передний правый столбик
+Build columns of cubes: the screens behind, beside and below draw the three views of the solid at once.
+orthogonal projection, front view, side view, top view, technical drawing
+Front view | Side view | Top view
+Front left column | Front right column

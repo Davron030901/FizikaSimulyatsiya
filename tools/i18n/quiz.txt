@@ -344,3 +344,17 @@
 17.28¦Где на мембране собирается песок?¦На неподвижных узловых линиях¦Там, где колебания сильнее всего¦Только в центре¦Where does the sand gather on the membrane?¦On the nodal lines that do not move¦Where it vibrates most¦Only at the centre
 17.29¦Что означает |ψ|²?¦Вероятность найти электрон в этом месте¦Скорость электрона¦Массу электрона¦What does |ψ|² mean?¦The probability of finding the electron there¦The speed of the electron¦The mass of the electron
 17.30¦Как движется точка по поверхности энергии без трения?¦Всегда на одной высоте¦Опускается вниз¦Поднимается вверх¦How does the point move on the energy surface without friction?¦Always at the same height¦It sinks down¦It climbs up
+18.1¦Две точки прямой лежат в плоскости. Что можно сказать о самой прямой?¦Она целиком лежит в плоскости¦Она параллельна плоскости¦Она пересекает плоскость в двух точках¦Two points of a line lie in a plane. What can be said about the line itself?¦It lies entirely in the plane¦It is parallel to the plane¦It crosses the plane at two points
+18.2¦Ребро куба увеличили в 2 раза. Во сколько раз вырастет объём?¦В 8 раз¦В 2 раза¦В 4 раза¦The edge of a cube is doubled. How many times does the volume grow?¦8 times¦2 times¦4 times
+18.3¦Какая фигура получится, если развернуть боковую поверхность прямой призмы?¦Прямоугольник¦Сектор круга¦Треугольник¦What shape do you get by unrolling the side surface of a right prism?¦A rectangle¦A circular sector¦A triangle
+18.4¦Вершину пирамиды сдвинули параллельно основанию. Как изменится объём?¦Не изменится¦Увеличится¦Уменьшится¦The apex of a pyramid slides parallel to the base. How does the volume change?¦It does not change¦It grows¦It shrinks
+18.5¦Радиус цилиндра увеличили в 2 раза, высота прежняя. Во сколько раз вырос объём?¦В 4 раза¦В 2 раза¦В 8 раз¦The radius of a cylinder doubles and its height stays the same. How many times does the volume grow?¦4 times¦2 times¦8 times
+18.6¦Во сколько раз цилиндр больше конуса с тем же основанием и высотой?¦В 3 раза¦В 2 раза¦В 4 раза¦How many times larger is a cylinder than a cone with the same base and height?¦3 times¦2 times¦4 times
+18.7¦Какой формы сечение шара плоскостью?¦Всегда круг¦Всегда эллипс¦Зависит от места разреза¦What shape is a plane section of a ball?¦Always a circle¦Always an ellipse¦It depends on where you cut
+18.8¦Как меняется площадь развёртки, когда из неё складывают коробку?¦Не меняется¦Уменьшается в два раза¦Становится равной объёму¦How does the area of a net change when it is folded into a box?¦It does not change¦It becomes half¦It becomes equal to the volume
+18.9¦Какая фигура получается при развёртке боковой поверхности конуса?¦Сектор круга¦Треугольник¦Прямоугольник¦What shape does the side surface of a cone unroll into?¦A circular sector¦A triangle¦A rectangle
+18.10¦Чему равно расстояние между точками (0; 0; 0) и (1; 2; 2)?¦3¦5¦√5¦What is the distance between the points (0; 0; 0) and (1; 2; 2)?¦3¦5¦√5
+18.11¦Какая точка — середина отрезка A(2; 0; 4), B(4; 6; 0)?¦(3; 3; 2)¦(6; 6; 4)¦(1; 3; −2)¦Which point is the midpoint of the segment A(2; 0; 4), B(4; 6; 0)?¦(3; 3; 2)¦(6; 6; 4)¦(1; 3; −2)
+18.12¦Сколько рёбер у шестиугольной пирамиды?¦12¦6¦18¦How many edges does a hexagonal pyramid have?¦12¦6¦18
+18.13¦Сколько плоскостей симметрии у куба?¦9¦3¦6¦How many planes of symmetry does a cube have?¦9¦3¦6
+18.14¦Какой размер тела не виден на виде сверху?¦Высота¦Ширина¦Длина¦Which size of a solid cannot be seen in the top view?¦Its height¦Its width¦Its length

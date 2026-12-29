@@ -2522,5 +2522,109 @@
         "formula": "H = p²/2 − cos q; q′ = ∂H/∂p; p′ = −∂H/∂q"
       }
     ]
+  },
+  {
+    "section": "Geometriya: boshlang‘ich",
+    "code": "18",
+    "topics": [
+      {
+        "code": "18.1",
+        "slug": "nuqta-chiziq-tekislik",
+        "title": "Nuqta, to‘g‘ri chiziq va tekislik",
+        "scene": "gPlace",
+        "formula": "a ⊂ α; a ∥ α; a ∩ α = M"
+      },
+      {
+        "code": "18.2",
+        "slug": "kub-parallelepiped",
+        "title": "Kub va parallelepiped",
+        "scene": "gBox",
+        "formula": "V = a·b·c; S = 2(ab + bc + ca)"
+      },
+      {
+        "code": "18.3",
+        "slug": "prizma",
+        "title": "Prizma: uch, to‘rt va olti burchakli",
+        "scene": "gPrism",
+        "formula": "V = S_asos·h; S_yon = P·h"
+      },
+      {
+        "code": "18.4",
+        "slug": "piramida",
+        "title": "Piramida: muntazam va ixtiyoriy",
+        "scene": "gPyramid",
+        "formula": "V = S_asos·h/3"
+      },
+      {
+        "code": "18.5",
+        "slug": "silindr",
+        "title": "Silindr",
+        "scene": "gCylinder",
+        "formula": "V = πr²h; S = 2πr(r + h)"
+      },
+      {
+        "code": "18.6",
+        "slug": "konus",
+        "title": "Konus",
+        "scene": "gCone",
+        "formula": "V = πr²h/3; l = √(r² + h²)"
+      },
+      {
+        "code": "18.7",
+        "slug": "shar-sfera",
+        "title": "Shar va sfera",
+        "scene": "gBall",
+        "formula": "V = 4πr³/3; S = 4πr²; ρ = √(r² − d²)"
+      },
+      {
+        "code": "18.8",
+        "slug": "kub-yoyilmasi",
+        "title": "Kub va parallelepiped yoyilmasi",
+        "scene": "gNet",
+        "formula": "S = 2(ab + bc + ca)"
+      },
+      {
+        "code": "18.9",
+        "slug": "silindr-konus-yoyilmasi",
+        "title": "Silindr va konus yoyilmasi",
+        "scene": "gRoll",
+        "formula": "S_yon = 2πrh; S_yon = πrl; φ = 360°·r/l"
+      },
+      {
+        "code": "18.10",
+        "slug": "ikki-nuqta-masofasi",
+        "title": "Ikki nuqta orasidagi masofa",
+        "scene": "gDist",
+        "formula": "AB = √((x₂ − x₁)² + (y₂ − y₁)² + (z₂ − z₁)²)"
+      },
+      {
+        "code": "18.11",
+        "slug": "kesma-ortasi",
+        "title": "Kesmaning o‘rtasi",
+        "scene": "gMid",
+        "formula": "M = ((x₁ + x₂)/2; (y₁ + y₂)/2; (z₁ + z₂)/2)"
+      },
+      {
+        "code": "18.12",
+        "slug": "yoq-qirra-uch-sanash",
+        "title": "Ko‘pyoqning yoqlari, qirralari va uchlari",
+        "scene": "gCount",
+        "formula": "V — uchlar; E — qirralar; F — yoqlar"
+      },
+      {
+        "code": "18.13",
+        "slug": "simmetriya-tekisliklari",
+        "title": "Simmetriya tekisliklari",
+        "scene": "gMirror",
+        "formula": "A → A′: α ⊥ AA′ va α kesmani teng ikkiga bo‘ladi"
+      },
+      {
+        "code": "18.14",
+        "slug": "uch-korinish",
+        "title": "Old, yon va yuqori ko‘rinishlar",
+        "scene": "gViews",
+        "formula": "old, yon va yuqori ko‘rinish — uchta tik proyeksiya"
+      }
+    ]
   }
 ]

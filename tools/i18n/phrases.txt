@@ -3859,3 +3859,191 @@ n eng katta, l esa nol bo‘lsin.¦n наибольшее, а l равно ну�
 Impulsni oshiring.¦Увеличьте импульс.¦Increase the momentum.
 Oq chiziq ustiga qo‘ying.¦Поставьте на белую линию.¦Place it on the white line.
 Vodorod atomi. Nuqtalar elektron topilishi mumkin bo‘lgan joylar, rangi — ψ ning ishorasi.¦Атом водорода. Точки — места, где можно найти электрон, цвет — знак ψ.¦The hydrogen atom. The dots are places where the electron may be found, the colour is the sign of ψ.
+Lazerni sozlash¦Настроить лазер¦Set up the laser
+Shisha stol — α tekislikning bir bo‘lagi, lazer nuri — to‘g‘ri chiziqning bir bo‘lagi. Ikkalasi aslida cheksiz.¦Стеклянный стол — кусок плоскости α, лазерный луч — кусок прямой. На самом деле они бесконечны.¦The glass table is a piece of the plane α and the laser beam a piece of a line. Both are really infinite.
+P nuqtadan tekislikkacha masofa¦Расстояние от точки P до плоскости¦Distance from the point P to the plane
+Chiziqning holati (1 — yotadi, 2 — parallel, 3 — kesadi)¦Положение прямой (1 — лежит, 2 — параллельна, 3 — пересекает)¦Position of the line (1 — lies in, 2 — parallel, 3 — crosses)
+Kesishish nuqtasining markazdan masofasi¦Расстояние точки пересечения от центра¦Distance of the crossing point from the centre
+Chiziq va tekislik orasidagi burchak¦Угол между прямой и плоскостью¦Angle between the line and the plane
+Chiziqning markazdagi balandligi¦Высота прямой над центром¦Height of the line above the centre
+ko‘k nuqtani ko‘taring yoki tushiring: h¦поднимайте или опускайте синюю точку: h¦raise or lower the blue point: h
+qizil uchni ko‘taring: nurning burchagi¦поднимите красный конец: угол луча¦lift the red end: angle of the beam
+yashil sharchani suring: nurning balandligi¦двигайте зелёный шарик: высота луча¦move the green ball: height of the beam
+Akvarium qurish¦Построить аквариум¦Build an aquarium
+Shisha devorlar qalinligi hisobga olinmagan.¦Толщина стеклянных стенок не учитывается.¦The thickness of the glass walls is ignored.
+Barcha qirralar yig‘indisi¦Сумма всех рёбер¦Total length of all edges
+Kubmi? (1 — ha, 0 — yo‘q)¦Это куб? (1 — да, 0 — нет)¦Is it a cube? (1 — yes, 0 — no)
+Balandligi c¦Высота c¦Height c
+To‘la sirt yuzi S¦Площадь полной поверхности S¦Total surface area S
+Diagonal D¦Диагональ D¦Diagonal D
+qizil sharchani torting: a uzunlik¦тяните красный шарик: длина a¦pull the red ball: length a
+yashil sharchani torting: b eni¦тяните зелёный шарик: ширина b¦pull the green ball: width b
+ko‘k sharchani ko‘taring: c balandlik¦поднимите синий шарик: высота c¦lift the blue ball: height c
+Prizma yasash¦Сделать призму¦Make a prism
+Prizma to‘g‘ri va muntazam: asosi muntazam ko‘pburchak, yon qirralari asosga tik.¦Призма прямая и правильная: основание — правильный многоугольник, боковые рёбра перпендикулярны основанию.¦The prism is right and regular: the base is a regular polygon and the side edges are perpendicular to it.
+Asos yuzi S¦Площадь основания S¦Base area S
+Yon sirt yuzi P·h¦Боковая поверхность P·h¦Lateral surface P·h
+To‘la sirt yuzi¦Полная поверхность¦Total surface area
+Asosning tomonlari soni n¦Число сторон основания n¦Number of sides of the base n
+V = S_asos·h; S_yon = P·h¦V = S_осн·h; S_бок = P·h¦V = S_base·h; S_side = P·h
+uchburchakli¦треугольная¦triangular
+to‘rtburchakli¦четырёхугольная¦square
+beshburchakli¦пятиугольная¦pentagonal
+oltiburchakli¦шестиугольная¦hexagonal
+qizil sharchani suring: asos tomoni a¦двигайте красный шарик: сторона основания a¦move the red ball: side of the base a
+ko‘k sharchani ko‘taring: balandlik h¦поднимите синий шарик: высота h¦lift the blue ball: height h
+Piramida qurish¦Построить пирамиду¦Build a pyramid
+Asosi muntazam ko‘pburchak. Uchi yonga siljisa, piramida endi muntazam emas, ammo hajmi o‘zgarmaydi.¦Основание — правильный многоугольник. Если вершина сдвинута вбок, пирамида уже не правильная, но её объём тот же.¦The base is a regular polygon. If the apex is shifted, the pyramid is no longer regular, but its volume is the same.
+Yon sirt yuzi¦Площадь боковой поверхности¦Lateral surface area
+Apofema (muntazam bo‘lsa)¦Апофема (если правильная)¦Slant height (if regular)
+V = S_asos·h/3¦V = S_осн·h/3¦V = S_base·h/3
+3 tomon¦3 стороны¦3 sides
+4 tomon¦4 стороны¦4 sides
+5 tomon¦5 сторон¦5 sides
+6 tomon¦6 сторон¦6 sides
+sariq uchni yonga suring: siljish¦сдвиньте жёлтую вершину вбок: сдвиг¦move the yellow apex sideways: shift
+Banka yasash¦Сделать банку¦Make a can
+Tunuka qalinligi hisobga olinmagan.¦Толщина жести не учитывается.¦The thickness of the metal is ignored.
+Yon sirt yuzi 2πrh¦Боковая поверхность 2πrh¦Lateral surface 2πrh
+O‘q kesimi yuzi 2r·h¦Площадь осевого сечения 2r·h¦Area of the axial section 2r·h
+Balandlikning diametrga nisbati¦Отношение высоты к диаметру¦Ratio of height to diameter
+Quyib tekshirish¦Проверить переливанием¦Check by pouring
+Konus va silindrning asosi hamda balandligi bir xil. Har safar konus to‘la quyiladi.¦У конуса и цилиндра одинаковые основание и высота. Каждый раз выливают полный конус.¦The cone and the cylinder have the same base and height. Each time a full cone is poured.
+Konus hajmi V¦Объём конуса V¦Volume of the cone V
+Yasovchi l¦Образующая l¦Slant height l
+Yon sirt yuzi πrl¦Боковая поверхность πrl¦Lateral surface πrl
+Silindrning to‘lgan qismi¦Заполненная часть цилиндра¦Filled part of the cylinder
+Necha marta quyildi¦Сколько раз налили¦Number of pours
+0 marta¦0 раз¦0 times
+1 marta¦1 раз¦1 time
+2 marta¦2 раза¦2 times
+3 marta¦3 раза¦3 times
+0/3 to‘ldi¦заполнено 0/3¦0/3 full
+1/3 to‘ldi¦заполнено 1/3¦1/3 full
+2/3 to‘ldi¦заполнено 2/3¦2/3 full
+3/3 to‘ldi¦заполнено 3/3¦3/3 full
+Apelsinni kesish¦Разрезать апельсин¦Cut the orange
+Tekislik shar markazidan d masofada o‘tadi.¦Плоскость проходит на расстоянии d от центра шара.¦The plane passes at a distance d from the centre of the ball.
+Shar hajmi V¦Объём шара V¦Volume of the ball V
+Sfera yuzi S¦Площадь сферы S¦Area of the sphere S
+Kesim radiusi ρ¦Радиус сечения ρ¦Radius of the section ρ
+Kesim yuzi πρ²¦Площадь сечения πρ²¦Area of the section πρ²
+tekislikni ko‘taring: markazdan masofa d¦поднимите плоскость: расстояние от центра d¦raise the plane: distance from the centre d
+Quti yig‘ish¦Сложить коробку¦Fold the box
+Karton cho‘zilmaydi: yig‘ilganda ham yuzi o‘zgarmaydi.¦Картон не растягивается: при складывании площадь не меняется.¦Cardboard does not stretch: its area stays the same when folded.
+Yoyilma yuzi S¦Площадь развёртки S¦Area of the net S
+Qutining hajmi¦Объём коробки¦Volume of the box
+Yig‘ilgani¦Сложено¦Folded
+sariq burchakni ko‘taring: yoyilmani yig‘ing¦поднимите жёлтый край: сложите развёртку¦lift the yellow edge: fold the net
+qizil sharchani suring: a uzunlik¦двигайте красный шарик: длина a¦move the red ball: length a
+yashil sharchani suring: b eni¦двигайте зелёный шарик: ширина b¦move the green ball: width b
+ko‘k sharchani suring: c balandlik¦двигайте синий шарик: высота c¦move the blue ball: height c
+Qog‘ozni yoyish¦Развернуть бумагу¦Unroll the paper
+Qog‘oz faqat egiladi, cho‘zilmaydi. Konusda ikkinchi o‘lcham — yasovchi l.¦Бумага только гнётся, не растягивается. У конуса второй размер — образующая l.¦Paper only bends, it does not stretch. For the cone the second size is the slant height l.
+Yoyilma eni 2πr yoki yoy uzunligi¦Ширина развёртки 2πr или длина дуги¦Width of the net 2πr or length of the arc
+Sektor burchagi φ¦Угол сектора φ¦Angle of the sector φ
+Jism (1 — silindr, 2 — konus)¦Тело (1 — цилиндр, 2 — конус)¦Solid (1 — cylinder, 2 — cone)
+Yoyilishi¦Развёрнутость¦How far it is unrolled
+S_yon = 2πrh; S_yon = πrl; φ = 360°·r/l¦S_бок = 2πrh; S_бок = πrl; φ = 360°·r/l¦S_side = 2πrh; S_side = πrl; φ = 360°·r/l
+l > r bo‘lsin¦нужно l > r¦l > r is needed
+sariq chetini torting: yon sirtni yoying¦тяните за жёлтый край: разверните поверхность¦pull the yellow edge: unroll the surface
+ko‘k sharchani ko‘taring: balandlik yoki yasovchi¦поднимите синий шарик: высота или образующая¦lift the blue ball: height or slant height
+Yo‘lni belgilash¦Задать маршрут¦Set the route
+Bir katak — 10 m. Dron A tomdan B tomga to‘g‘ri uchadi, shamol yo‘q.¦Одна клетка — 10 м. Дрон летит с крыши A на крышу B по прямой, ветра нет.¦One square is 10 m. The drone flies straight from roof A to roof B, there is no wind.
+Masofa AB¦Расстояние AB¦Distance AB
+x bo‘yicha farq¦Разность по x¦Difference in x
+y bo‘yicha farq¦Разность по y¦Difference in y
+z bo‘yicha farq¦Разность по z¦Difference in z
+A uyning balandligi¦Высота дома A¦Height of the house A
+B uyning balandligi¦Высота дома B¦Height of the house B
+A uyni balandlating¦надстройте дом A¦make the house A taller
+B uyni suring yoki balandlating¦двигайте или надстраивайте дом B¦move the house B or make it taller
+Fonarni osish¦Повесить фонарь¦Hang the lantern
+Fonar arqonning qoq o‘rtasiga osilgan, arqon tarang. Bitta katak — 1 m.¦Фонарь висит точно посередине верёвки, верёвка натянута. Одна клетка — 1 м.¦The lantern hangs exactly in the middle of a taut rope. One square is 1 m.
+O‘rtaning y koordinatasi¦Координата y середины¦y coordinate of the midpoint
+O‘rtaning z koordinatasi¦Координата z середины¦z coordinate of the midpoint
+Arqon uzunligi AB¦Длина верёвки AB¦Length of the rope AB
+O‘rtadan uchgacha masofa¦Расстояние от середины до конца¦Distance from the midpoint to an end
+Chap ilgak balandligi¦Высота левого крючка¦Height of the left hook
+O‘ng ilgak balandligi¦Высота правого крючка¦Height of the right hook
+A ilgakni suring: y va balandlik¦двигайте крючок A: y и высота¦move the hook A: y and height
+B ilgakni suring: y va balandlik¦двигайте крючок B: y и высота¦move the hook B: y and height
+Sanashni boshlash¦Начать подсчёт¦Start counting
+Sanoq har bir elementni bir marta belgilaydi.¦Каждый элемент отмечается один раз.¦Every element is marked once.
+Yoqlar soni F¦Число граней F¦Number of faces F
+Qirralar soni E¦Число рёбер E¦Number of edges E
+Uchlar soni V¦Число вершин V¦Number of vertices V
+Sanalgani¦Посчитано¦Counted
+Qolgani¦Осталось¦Left
+Nechtasi sanaldi¦Сколько посчитано¦How many are counted
+V — uchlar; E — qirralar; F — yoqlar¦V — вершины; E — рёбра; F — грани¦V — vertices; E — edges; F — faces
+tetraedr¦тетраэдр¦tetrahedron
+prizma¦призма¦prism
+piramida¦пирамида¦pyramid
+kubooktaedr¦кубооктаэдр¦cuboctahedron
+yoq¦грань¦face
+qirra¦ребро¦edge
+uch¦вершина¦vertex
+sariq tugmani torting yoki bosing: bittadan sanang¦тяните или нажимайте жёлтую кнопку: считайте по одному¦pull or press the yellow button: count one by one
+Ko‘zguni burash¦Повернуть зеркало¦Turn the mirror
+Tekislik tik turadi va o‘q atrofida buriladi. Pushti chizma — jismning ko‘zgudagi aksi.¦Плоскость стоит вертикально и вращается вокруг оси. Розовый контур — отражение тела в зеркале.¦The plane stands upright and turns about an axis. The pink outline is the mirror image of the solid.
+A → A′: α ⊥ AA′ va α kesmani teng ikkiga bo‘ladi¦A → A′: α ⊥ AA′ и делит отрезок пополам¦A → A′: α ⊥ AA′ and bisects the segment
+Mos kelmasligi¦Несовпадение¦Mismatch
+Simmetriya tekisliklari soni¦Число плоскостей симметрии¦Number of symmetry planes
+Tekislik burchagi¦Угол плоскости¦Angle of the plane
+Jism (1 — kub, 2 — quti, 3 — prizma, 4 — piramida, 5 — kapalak)¦Тело (1 — куб, 2 — коробка, 3 — призма, 4 — пирамида, 5 — бабочка)¦Solid (1 — cube, 2 — box, 3 — prism, 4 — pyramid, 5 — butterfly)
+quti¦коробка¦box
+kapalak¦бабочка¦butterfly
+simmetriya tekisligi!¦плоскость симметрии!¦a plane of symmetry!
+mos kelmadi: {}%¦не совпало: {}%¦mismatch: {}%
+sariq sharchani aylantiring: ko‘zgu burchagi¦вращайте жёлтый шарик: угол зеркала¦turn the yellow ball: angle of the mirror
+binafsha sharchani suring: ko‘zguni siljiting¦двигайте фиолетовый шарик: сдвиг зеркала¦move the violet ball: shift the mirror
+Kubik qo‘yish¦Поставить кубик¦Add a cube
+Har katakda ustma-ust qo‘yilgan kubiklar soni. Ko‘rinishda bir-birining orqasidagi kubiklar bitta kvadrat bo‘lib ko‘rinadi.¦В каждой клетке указано число кубиков друг на друге. На виде кубики, стоящие один за другим, видны как один квадрат.¦Each cell holds a number of stacked cubes. In a view, cubes one behind another appear as one square.
+old, yon va yuqori ko‘rinish — uchta tik proyeksiya¦виды спереди, сбоку и сверху — три ортогональные проекции¦front, side and top views are three orthogonal projections
+Old ko‘rinishdagi kvadratlar¦Квадратов на виде спереди¦Squares in the front view
+Yon ko‘rinishdagi kvadratlar¦Квадратов на виде сбоку¦Squares in the side view
+Yuqori ko‘rinishdagi kvadratlar¦Квадратов на виде сверху¦Squares in the top view
+Kubiklar soni¦Число кубиков¦Number of cubes
+Orqa chap ustun¦Задний левый столбик¦Back left column
+Orqa o‘ng ustun¦Задний правый столбик¦Back right column
+old¦спереди¦front
+yon¦сбоку¦side
+kubiklar: {}¦кубиков: {}¦cubes: {}
+old chap ustunni ko‘taring yoki tushiring¦поднимите или опустите передний левый столбик¦raise or lower the front left column
+old o‘ng ustunni ko‘taring yoki tushiring¦поднимите или опустите передний правый столбик¦raise or lower the front right column
+orqa chap ustunni ko‘taring yoki tushiring¦поднимите или опустите задний левый столбик¦raise or lower the back left column
+orqa o‘ng ustunni ko‘taring yoki tushiring¦поднимите или опустите задний правый столбик¦raise or lower the back right column
+Avval burchakni 0° qiling, keyin nurni stolgacha tushiring.¦Сначала сделайте угол 0°, потом опустите луч до стола.¦First make the angle 0°, then lower the beam to the table.
+45° da chetlanish nurning balandligiga teng bo‘ladi.¦При 45° смещение равно высоте луча.¦At 45° the offset equals the height of the beam.
+Qaysi sonning kubi 64 ga teng?¦Куб какого числа равен 64?¦Which number cubed gives 64?
+a + b + c = 9 va abc = 24.¦a + b + c = 9 и abc = 24.¦a + b + c = 9 and abc = 24.
+Tomonni 4 cm qoldiring va balandlikni o‘zgartiring.¦Оставьте сторону 4 см и меняйте высоту.¦Keep the side at 4 cm and change the height.
+6·a·h = 90, demak a·h = 15.¦6·a·h = 90, значит a·h = 15.¦6·a·h = 90, so a·h = 15.
+Hajm balandlikka to‘g‘ri proporsional.¦Объём прямо пропорционален высоте.¦The volume is proportional to the height.
+Siljish hajmga ta’sir qilmaydi, faqat a va h ni tanlang.¦Сдвиг не влияет на объём, подбирайте только a и h.¦The shift does not change the volume, choose only a and h.
+Radiusni o‘zgartirmasdan balandlikni kamaytiring.¦Не меняя радиус, уменьшайте высоту.¦Keep the radius and reduce the height.
+Balandlik diametrga yaqin bo‘lsin.¦Пусть высота будет близка к диаметру.¦Let the height be close to the diameter.
+To‘lgan qismi har quyishda bir xil ortadi.¦С каждым разом добавляется одинаковая часть.¦Every pour adds the same part.
+3, 4, 5 — Pifagor uchligi.¦3, 4, 5 — пифагорова тройка.¦3, 4, 5 is a Pythagorean triple.
+d ni toping: 2.5² = 1.5² + d².¦Найдите d: 2.5² = 1.5² + d².¦Find d: 2.5² = 1.5² + d².
+Kesim radiusi nolga aylanishi kerak.¦Радиус сечения должен стать нулём.¦The radius of the section must become zero.
+Burchakni 90° ga yetkazing, so‘ng a·b·c = 6 ni tanlang.¦Доведите угол до 90° и подберите a·b·c = 6.¦Bring the angle to 90° and choose a·b·c = 6.
+Uchala o‘lcham teng, burchak esa nol.¦Все три размера равны, а угол равен нулю.¦All three sizes are equal and the angle is zero.
+Yasovchi radiusdan ikki marta uzun bo‘lsin.¦Образующая должна быть вдвое длиннее радиуса.¦The slant height must be twice the radius.
+12.57 ≈ 4π, demak r·h = 2.¦12.57 ≈ 4π, значит r·h = 2.¦12.57 ≈ 4π, so r·h = 2.
+60² + 30² + 20² = 70².¦60² + 30² + 20² = 70².¦60² + 30² + 20² = 70².
+Tekislikdagi 3, 4, 5 uchburchagi yordam beradi.¦Поможет треугольник 3, 4, 5 на плоскости.¦The 3, 4, 5 triangle on the plane helps.
+Ikki uchning yig‘indisi y uchun 2, z uchun 5 bo‘lsin.¦Сумма по концам: для y — 2, для z — 5.¦The sum over the ends is 2 for y and 5 for z.
+Arqon gorizontal va ustunlarga tik bo‘lsa, eng qisqa bo‘ladi.¦Верёвка короче всего, когда она горизонтальна и перпендикулярна столбам.¦The rope is shortest when it is level and goes straight across.
+Yuqorida, yonda va pastda to‘rttadan qirra bor.¦Сверху, сбоку и снизу по четыре ребра.¦There are four edges at the top, four at the sides and four at the bottom.
+Undagi har bir uchda ikkita uchburchak va ikkita kvadrat uchrashadi.¦В каждой его вершине сходятся два треугольника и два квадрата.¦Two triangles and two squares meet at each of its vertices.
+Ko‘zgu kapalak tanasi bo‘ylab o‘tishi kerak: siljish nol.¦Зеркало должно пройти вдоль тела бабочки: сдвиг равен нулю.¦The mirror must run along the body of the butterfly: the shift is zero.
+Ko‘zgu kub markazidan o‘tsin.¦Пусть зеркало проходит через центр куба.¦Let the mirror pass through the centre of the cube.
+Bitta katak bo‘sh qoladi, eng baland ustun — ikki qavat.¦Одна клетка пустая, самый высокий столбик в два кубика.¦One cell stays empty and the tallest column has two cubes.
+Baland ustunlarni qarama-qarshi burchaklarga qo‘ying.¦Поставьте высокие столбики в противоположные углы.¦Put the tall columns in opposite corners.
+Piramida uchining siljishi¦Сдвиг вершины¦Shift of the apex
+oldidan¦спереди¦front
+yonidan¦сбоку¦side
+yuqoridan¦сверху¦top
+Eni b¦Ширина b¦Width b

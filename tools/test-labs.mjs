@@ -21,8 +21,8 @@ function calc(code,p,t=0){return models[code].evaluate({...defaults(code),...p},
 function finiteTree(value,path){if(typeof value==='number')assert.ok(Number.isFinite(value),path);else if(value&&typeof value==='object')for(const [k,v] of Object.entries(value))finiteTree(v,path+'.'+k);}
 // 3D sahnadagi har bir obyekt o'rni, o'lchami va geometriyasi chekli son bo'lishi shart (WebGL'siz tekshiriladi).
 function finiteScene(root,where){root.updateMatrixWorld(true);root.traverse(o=>{for(const x of o.matrixWorld.elements)assert.ok(Number.isFinite(x),where+' matrix '+o.type);if(!o.visible)return;const list=[o.geometry&&o.geometry.attributes.position,o.isInstancedMesh&&o.instanceMatrix].filter(Boolean);for(const a of list){const r=a.usage===35048||o.isInstancedMesh?a.array:[];const n=a===o.instanceMatrix?o.count*16:Math.min(r.length,(Number.isFinite(o.geometry.drawRange.count)?o.geometry.drawRange.count:Infinity)*3);for(let i=0;i<n;i++)assert.ok(Number.isFinite(r[i]),where+' vertex '+o.type);}});}
-test('17 sections, 346 unique topics, exact model and scene coverage',()=>{
- assert.equal(catalog.length,17);assert.equal(topics.length,346);assert.equal(new Set(topics.map(t=>t.slug)).size,346);
+test('18 sections, 360 unique topics, exact model and scene coverage',()=>{
+ assert.equal(catalog.length,18);assert.equal(topics.length,360);assert.equal(new Set(topics.map(t=>t.slug)).size,360);
  assert.deepEqual(Object.keys(models).sort(),topics.map(t=>t.code).sort());
  for(const t of topics){assert.ok(PhysicsScenes.kinds.has(models[t.code].kind),t.code);assert.ok(existsSync(resolve(root,t.slug+'.html')),t.slug);assert.match(readFileSync(resolve(root,t.slug+'.html'),'utf8'),new RegExp('data-topic="'+t.slug+'"'));}
 });
@@ -168,7 +168,7 @@ test('Playing a topic: missions are won with the real model output, the question
    if(model.once){for(let k=0;k<12;k++)game.step(.1,p,model.evaluate(p,T*.5).metrics,T*.5,T,false);assert.equal(won.length,i,topic.code+' won before the run ended');}
    run(false);assert.deepEqual(won.at(-1),[i,i+1],topic.code+' mission '+(i+1)+' is not won');for(let k=0;k<25;k++)game.step(.1,p,model.evaluate(p,0).metrics,0,T,true);}
   assert.equal(view.options.length,3,topic.code);game.answer(1);assert.equal(missed,1);assert.equal(view.wrong,true);game.answer(0);assert.deepEqual(won.at(-1),[2,3]);assert.equal(PhysicsGame.stars(topic.slug),7);}
- assert.equal(PhysicsGame.total(),346*3);assert.equal(PhysicsGame.level(PhysicsGame.total()).name,'Akademik');delete globalThis.localStorage;
+ assert.equal(PhysicsGame.total(),360*3);assert.equal(PhysicsGame.level(PhysicsGame.total()).name,'Akademik');delete globalThis.localStorage;
 });
 test('Mission rules: tolerance, comparison and parameter names',()=>{
  const {rule,passes}=PhysicsGame,ok=(text,m,p={})=>passes(rule(text),m,p);
