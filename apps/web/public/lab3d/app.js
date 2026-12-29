@@ -163,7 +163,7 @@ function detail(topic){
 
  /* Qo'l bilan boshqarish: sahnadagi jismni surish parametrni o'zgartiradi. */
  const bubble=$('bubble'),unitOf=p=>p.unit?' '+p.unit:'',kit=()=>viewer.current.kit;
- const host={params,values:()=>({...values,'@t':t}),time:()=>({t,T:duration,loop:!model.once}),whole:k=>model.integer.includes(k),get live(){return model.dynamic&&!model.once;},running:()=>playing,calm,
+ const host={params,values:()=>({...values,'@t':t}),time:()=>({t,T:duration,loop:!model.once}),whole:k=>model.integer.includes(k),once:!!model.once,running:()=>playing,calm,
   /** Sahnani ko'rsatmasdan boshqa qiymatda ko'rib chiqadi; null — asl holatiga qaytaradi. */
   pose(v,at){if(!v){draw();return;}v={...v};delete v['@t'];const T=model.duration(v),x=at!==undefined?at:model.dynamic?Math.min(1,t/duration)*T:0;viewer.current.update(v,model.evaluate(v,x),x,vt);},
   begin(g){was=playing;if(g.zero??(model.once&&!g.turn&&!g.keys.includes('@t'))){t=0;hold=0;if(playing)setPlaying(false);else setPlaying(false);frame();}kit().held=g;kit().easing=false;fade();awake=60;},
@@ -187,7 +187,7 @@ function detail(topic){
  let last=0,idle=true,awake=60,odd=false;const tick=now=>{requestAnimationFrame(tick);const ms=last?now-last:0,real=Math.min(ms/1000,.1),dt=Math.min(ms/1000,.2)*speed;last=now;if(document.hidden||!visible){idle=true;return;}
   const K=kit(),go=playing&&!K.held;live.dt=real;live.playing=go;
   if(go){vt+=dt;if(model.dynamic){if(model.once&&t>=duration){hold+=real;if(hold>.5)setPlaying(false);}else{t+=dt*rate();if(t>=duration)t=model.once?duration:t%duration;}frame();}else draw();}
-  else if(easing>0)draw();
+  else if(easing>0||K.held)draw();
   if(easing>0){easing-=real;if(easing<=0){K.easing=false;draw();}}
   game.step(real,values,result.metrics,t,duration,!!K.held);if(globalThis.PhysicsSound)PhysicsSound.sweep();
   // Tajriba to'xtab turganda ham atrof jonli: bulut, suv, soat. Uzoq tegilmasa, batareyani tejash uchun to'xtaydi.

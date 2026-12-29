@@ -121,6 +121,19 @@ test('Every parameter can be changed by hand inside its 3D scene',()=>{
   for(const g of grabs){assert.ok(g.say,topic.code+': handle '+g.keys+' has no description');for(const k of g.keys)assert.ok(k==='@t'||keys.has(k),topic.code+': unknown parameter '+k);}
   scene.dispose();}
 });
+// Sahifadagi kabi jonli kadrlar: ijro, jismni qo'lda surish, aylantirish, bosish. Yo'q maydon o'qilsa (nomi xato yozilgan bo'lsa), test shuni ushlaydi.
+test('Live frames, held handles and taps work in every scene and read only fields that exist',()=>{
+ for(const topic of topics){const model=models[topic.code],params=parameters(topic),base=defaults(topic.code),kit=PhysicsScenes.createKit(0x3b82f6,model,params);let vt=0;
+  const known=(o,name)=>new Proxy(o,{get(q,k){if(typeof k==='string'&&k[0]!=='_'&&k!=='toJSON')assert.ok(k in q,topic.code+': '+name+'.'+k+' does not exist');return q[k];}}),update=PhysicsScenes.builders[model.kind](known(kit,'k'),model);
+  const frame=(p,u,playing,where)=>{const T=model.duration(p),t=u*T,r=model.evaluate(p,t),f={p,s:r.scene,m:r.metrics,t,T,vt:vt+=.05,live:{dt:.05,playing},ev:x=>model.evaluate(p,x).scene};kit.live=f.live;kit.now=f;update({...f,p:known(p,'f.p'),s:known(r.scene,'f.s')});for(const a of kit.autos)a(f);kit.live=null;finiteScene(kit.root,topic.code+' '+where);};
+  for(let i=0;i<=8;i++)frame(base,i/8,true,'playing');
+  for(const g of kit.grabs){const span=typeof g.span==='function'?g.span(base):g.span;assert.ok(span===undefined||span>0,topic.code+': span of '+g.keys);kit.held=known({moved:true,...g},'k.held');
+   for(const u of [0,.15,.7]){const p={...base};for(const k of g.keys)if(k!=='@t'){const q=params.find(q=>q.key===k),v=q.min+(q.max-q.min)*u;p[k]=model.integer.includes(k)?Math.round(v):v;}frame(p,g.keys.includes('@t')?u:0,false,'held '+g.keys);if(typeof g.at==='function')for(const x of g.at())assert.ok(Number.isFinite(x),topic.code+': place of '+g.keys);}
+   if(g.whirl){kit.twist={id:g.whirl.id||'a',v:0};for(let i=0;i<4;i++){kit.twist.v+=.4;frame(base,.2,false,'whirled '+g.keys);}kit.twist=null;}
+   kit.held=null;frame(base,.2,true,'released '+g.keys);}
+  for(const {act} of [...kit.taps,...kit.grabs.map(g=>({act:g.tap}))]){if(typeof act==='string'){assert.ok(['play','reset'].includes(act),topic.code+': '+act);continue;}const put=typeof act==='function'?act({...base},{t:0,T:model.duration(base),playing:false}):act;for(const [k,v] of Object.entries(put||{})){const q=params.find(q=>q.key===k);assert.ok(q&&v>=q.min-1e-9&&v<=q.max+1e-9,topic.code+': tap sets '+k+' = '+v);}}
+  kit.dispose();}
+});
 /** Topshiriqning biror yechimini slayder qadamlarida qidiradi: avval shartda aytilgan parametrlar, keyin qolganlari navbat bilan. */
 function solve(topic,rules){
  const model=models[topic.code],params=parameters(topic),base=defaults(topic.code);let seed=7;const rnd=()=>(seed=(seed*1103515245+12345)&0x7fffffff)/0x7fffffff;

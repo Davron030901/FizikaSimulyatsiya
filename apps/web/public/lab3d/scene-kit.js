@@ -56,7 +56,7 @@ function createKit(accent,model,params){
  const canvas=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c;};
  const picture=(w,h,draw)=>{if(!hasDom)return null;const c=canvas(w,h);draw(c.getContext('2d'),w,h);const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;return t;};
  const FONT='"Segoe UI",system-ui,Arial,sans-serif';
- const k={T,root,view,COL,accent,fmt,spectrum,heat,rnd,frac,lerp,clamp,scale,fold,V,mat,mesh,css,params:P,model,autos,grabs,taps,live:null,held:null,twist:null,aim:null,picture,hasDom,
+ const k={T,root,view,COL,accent,fmt,spectrum,heat,rnd,frac,lerp,clamp,scale,fold,V,mat,mesh,css,params:P,model,autos,grabs,taps,live:null,held:null,twist:null,aim:null,place:null,picture,hasDom,
   /** Tajriba joyi: lab, field, sky, space, micro, sea. */
   world(name,o={}){view.world=[name,o];},
   group:(parent,at)=>{const g=new T.Group();if(at)g.position.set(...at);return add(g,parent);},
