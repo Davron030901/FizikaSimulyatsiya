@@ -148,26 +148,28 @@ globalThis.PhysicsHands=class{
  double(e){const q=this.place(e);this.p.set(q.x/this.v.w*2-1,1-q.y/this.v.h*2);this.ray.setFromCamera(this.p,this.v.camera);for(const h of this.ray.intersectObject(this.v.current.root,true)){const o=h.object;if(!shown(o)||o.userData.label||o.isLine||o.isPoints||o.isLineSegments||o.material&&o.material.side===T.BackSide)continue;let r=.6;if(o.isInstancedMesh)r=.5;else{if(!o.geometry.boundingSphere)o.geometry.computeBoundingSphere();r=o.geometry.boundingSphere.radius*o.matrixWorld.getMaxScaleOnAxis();}this.v.focus(o.isInstancedMesh?this.v.current.root:o,h.point,min(r,2.4));globalThis.PhysicsSound&&PhysicsSound.play('whoosh',{g:.35});return;}}
  halt(){this.demoT=undefined;this.demoAt=Infinity;}
  /** Belgilar yo'nalishi: parametr ozgina o'zgarganda ushlash nuqtasi ekranda qayoqqa siljiydi. */
- aim(){
+ aim(list=this.items){
   this.stale=false;const vals=this.host.values(),w=new T.Vector3();
-  for(const it of this.items){const g=it.g,k=g.keys&&g.keys[0];if(it.tap||g.turn||g.whirl||g.keys.length>1&&!g.pick||!this.param(k))continue;let dx=0,dy=0;
+  for(const it of list){const g=it.g,k=g.keys&&g.keys[0];if(it.tap||g.turn||g.whirl||g.keys.length>1&&!g.pick||!this.param(k))continue;let dx=0,dy=0;
    this.as(g,()=>{const {t,T:D,loop}=this.host.time(),time=k==='@t',start=g.zero??(!loop&&!g.keys.includes('@t'))?0:undefined,W=min(D,(typeof g.span==='function'?g.span(vals):g.span)||D),u=time?0:this.unit(k,vals[k],g.log),see=h=>{if(time)this.host.pose(vals,t+h*W);else this.host.pose({...vals,[k]:h?this.back(k,u+h,g.log):vals[k]},start);return this.screen(this.anchor(g,w));},a=see(0);
     for(const e of time?[.02,.08,.25]:[.05,.18,.4]){const h=(time?t+W*e>D:u>.5)?-e:e,b=see(h);dx=(b.x-a.x)*Math.sign(h);dy=(b.y-a.y)*Math.sign(h);if(hypot(dx,dy)>=1.2)break;}
     if(g.dir&&!time){see(0);const c=this.screen(this.anchor(g,w).add(new T.Vector3(...g.dir).multiplyScalar(.2)));dx=c.x-a.x;dy=c.y-a.y;}else if(!time&&hypot(dx,dy)<1.2){dx=1;dy=0;}});
-   it.mark.material.rotation=-Math.atan2(dy,dx);it.vec=[dx,dy];}
+   it.turn=-Math.atan2(dy,dx);if(!it.vec)it.mark.material.rotation=it.turn;it.vec=[dx,dy];}
   this.host.pose(null);
  }
  /** Har kadrda: belgilar, qo'lqop va namoyish. true — yana chizish kerak. Belgilar faqat bir martalik tajriba ketayotganda yashirinadi. */
  tick(dt){
-  const v=this.v;if(!v.current||!this.items.length&&this.alpha<=0)return false;this.time+=dt;let busy=false;if(this.stale&&!this.drag&&!v.goal)this.aim();
+  const v=this.v;if(!v.current||!this.items.length&&this.alpha<=0)return false;this.time+=dt;let busy=false;if(!this.drag&&!v.goal){if(this.stale)this.aim();
+   // Jism harakatda: yo'nalishi o'zgarib turgan belgilar navbat bilan yangilanadi.
+   else if(this.kit.model.dynamic&&!this.idle&&this.host.running()&&!(this.time<this.next)){this.next=this.time+.2;const L=this.items.filter(i=>i.vec);if(L.length)this.aim([L[this.turn=((this.turn||0)+1)%L.length]]);}}
   const pu=v.h/(2*Math.tan(v.camera.fov*PI/360)),quiet=this.idle=this.host.once&&this.host.running(),F=new T.Vector3();v.camera.getWorldDirection(F);const right=new T.Vector3().crossVectors(F,v.camera.up).normalize();
-  for(const it of this.items){const g=it.g;it.on=this.live(g);if(it.tap){const b=new T.Box3().setFromObject(g.objs[0]);b.getCenter(it.w);}else this.anchor(g,it.w);const z=it.w.clone().sub(v.camera.position).dot(F),s=this.screen(it.w);it.sx=s.x;it.sy=s.y;const h=it.trace||(it.trace=[]);h.push(this.time,s.x,s.y);while(h[0]<this.time-.3)h.splice(0,3);const want=!it.on||z<.2||this.drag||g.quiet?0:this.hover===it?0:quiet?.0:.92,o=it.mark.material;const old=o.opacity;o.opacity+=(want-o.opacity)*min(1,dt*9);if(abs(old-o.opacity)>.004)busy=true;it.mark.visible=o.opacity>.02;const px=(it.tap?20:v.w<620?27:25)*(1+(this.used?0:.09*sin(this.time*4)));it.mark.position.copy(it.w);it.mark.scale.setScalar(px*1.5*z/pu);if(!this.used&&it.mark.visible)busy=true;}
+  for(const it of this.items){const g=it.g;it.on=this.live(g);if(it.tap){const b=new T.Box3().setFromObject(g.objs[0]);b.getCenter(it.w);}else this.anchor(g,it.w);const z=it.w.clone().sub(v.camera.position).dot(F),s=this.screen(it.w);it.sx=s.x;it.sy=s.y;const h=it.trace||(it.trace=[]);h.push(this.time,s.x,s.y);while(h[0]<this.time-.3)h.splice(0,3);const want=!it.on||z<.2||this.drag||g.quiet?0:this.hover===it?0:quiet?.0:.92,o=it.mark.material;const old=o.opacity;o.opacity+=(want-o.opacity)*min(1,dt*9);if(abs(old-o.opacity)>.004)busy=true;it.mark.visible=o.opacity>.02;if(it.vec&&it.turn!==o.rotation){let a=it.turn-o.rotation;a-=PI*Math.round(a/PI);if(abs(a)<.01)o.rotation=it.turn;else{o.rotation+=a*min(1,dt*8);busy=true;}}const px=(it.tap?20:v.w<620?27:25)*(1+(this.used?0:.09*sin(this.time*4)));it.mark.position.copy(it.w);it.mark.scale.setScalar(px*1.5*z/pu);if(!this.used&&it.mark.visible)busy=true;}
   // Harakatdagi jism kursor ostidan ketib qolsa, qo'lqop ham uni qo'yib yuboradi.
   if(this.hover&&!this.drag&&this.mouse&&this.host.running()&&!(this.time<this.look)){this.look=this.time+.15;if(this.gap(this.hover,this.mouse)>24&&(this.pick(this.mouse,false)||{}).it!==this.hover)this.enter(null);}
-  // Namoyish: qo'lqop birinchi jismni ushlab, yo'li bo'ylab tortib ko'rsatadi.
-  if(!this.used&&!this.drag&&!this.hover&&this.time>this.demoAt&&this.items.length){this.demoT=0;this.demoAt=Infinity;const it=this.items.find(i=>i.on);if(it)this.demo=this.plan(it);else this.demoT=undefined;}
+  // Namoyish: qo'lqop birinchi jismni ushlab, yo'li bo'ylab tortib ko'rsatadi; jism o'zi harakatda bo'lsa, u bilan birga yuradi.
+  if(!this.used&&!this.drag&&!this.hover&&this.time>this.demoAt&&this.items.length){this.demoT=0;this.demoAt=Infinity;const L=this.items.filter(i=>i.on&&!i.g.quiet),rest=i=>hypot(i.trace[1]-i.sx,i.trace[2]-i.sy)<4,it=L.find(i=>!i.tap&&rest(i))||L.find(i=>i.vec)||L.find(rest);if(it)this.demo=it.vec&&!rest(it)?{it,from:it.w,...this.along(it)}:{it,from:it.w.clone(),...this.plan(it)};else this.demoT=undefined;}
   let show=0,curl=0,pt=0,aim=null;
-  if(this.demoT!==undefined&&this.demo){busy=true;const t=this.demoT+=dt,D=this.demo,s=x=>{x=clamp(x,0,1);return x*x*(3-2*x);},m=s((t-.75)/1.15);show=s(t/.4)*(1-s((t-2.25)/.4));curl=s((t-.4)/.25)*(1-s((t-1.95)/.25));aim=D.at(m);aim.addScaledVector(right,(1-s(t/.55))*.6*D.unit).addScaledVector(v.camera.up,-(1-s(t/.55))*.5*D.unit);if(D.tap){pt=1;curl=0;}show*=.88;if(t>2.7){this.demoT=undefined;if(++this.demoN<3)this.demoAt=this.time+2.4;}}
+  if(this.demoT!==undefined&&this.demo){busy=true;const t=this.demoT+=dt,D=this.demo,s=x=>{x=clamp(x,0,1);return x*x*(3-2*x);},m=s((t-.75)/1.15);show=s(t/.4)*(1-s((t-2.25)/.4));curl=s((t-.4)/.25)*(1-s((t-1.95)/.25));aim=D.at(m).add(D.it.w).sub(D.from);aim.addScaledVector(right,(1-s(t/.55))*.6*D.unit).addScaledVector(v.camera.up,-(1-s(t/.55))*.5*D.unit);if(D.tap){pt=1;curl=0;}show*=.88;if(t>2.7){this.demoT=undefined;if(++this.demoN<3)this.demoAt=this.time+2.4;}}
   else if(this.drag&&!this.drag.touch){show=1;curl=this.drag.tap?0:1;pt=this.drag.tap?1:0;aim=this.drag.at?this.drag.at(new T.Vector3()):this.point||this.drag.it.w.clone();}
   else if(this.hover&&this.point){show=.95;curl=this.hover.tap?0:.18;pt=this.hover.tap?1:0;aim=this.point.clone();}
   const k=1-Math.exp(-dt*16);if(aim){if(this.alpha<.05)this.pos.copy(aim);else this.pos.lerp(aim,this.drag||this.demoT!==undefined?1:k);}
@@ -175,6 +177,8 @@ globalThis.PhysicsHands=class{
   const G=this.glove;G.fade(this.alpha<.02?0:this.alpha);if(G.group.visible){G.pose(this.curl,this.pt);const z=max(.3,this.pos.clone().sub(v.camera.position).dot(F)),sc=(v.w<620?50:58)*z/pu,q=v.camera.quaternion.clone().multiply(new T.Quaternion().setFromEuler(new T.Euler(-.62,.18,.5)));G.group.quaternion.copy(q);G.group.scale.setScalar(sc);const grip=new T.Vector3(-.12,.42+.42*this.pt+.12*(1-this.curl),-.34).applyQuaternion(q).multiplyScalar(sc);G.group.position.copy(this.pos).sub(grip);}
   return busy;
  }
+ /** Belgidagi strelka bo'ylab qisqa siljish: yo'li ko'rinmaydigan yoki o'zi harakatdagi jism uchun. */
+ along(it){const w=this.v.camera,unit=it.w.distanceTo(w.position)*.12,R=new T.Vector3(1,0,0).applyQuaternion(w.quaternion),U=new T.Vector3(0,1,0).applyQuaternion(w.quaternion);return {unit,at:m=>{const [dx,dy]=it.vec||[1,0],l=hypot(dx,dy)||1;return it.w.clone().addScaledVector(R,dx/l*m*unit).addScaledVector(U,-dy/l*m*unit);}};}
  /** Namoyish yo'li: at(0…1) — qo'lqop turadigan nuqta. */
  plan(it){
   const w=this.v.camera,z=it.w.clone().sub(w.position).length(),unit=z*.12,base=it.w.clone();if(it.tap)return {tap:true,unit,at:()=>base.clone()};const g=it.g;
@@ -182,7 +186,7 @@ globalThis.PhysicsHands=class{
   if(g.turn){const c=g.obj.getWorldPosition(new T.Vector3()),r=base.clone().sub(c),n=new T.Vector3(0,0,1).applyQuaternion(g.obj.getWorldQuaternion(new T.Quaternion()));return {unit,at:m=>c.clone().add(r.clone().applyAxisAngle(n,-1.3*m))};}
   if(g.keys.length>1&&!g.pick){const R=new T.Vector3(1,0,0).applyQuaternion(w.quaternion),U=new T.Vector3(0,1,0).applyQuaternion(w.quaternion);return {unit,at:m=>base.clone().addScaledVector(R,m*unit*.9).addScaledVector(U,sin(m*PI)*unit*.5)};}
   const P=this.path(g,g.keys[0],o=>this.anchor(g,o)),s=this.screen(base);let i0=0,m0=Infinity;P.forEach((p,i)=>{const d=hypot(p.x-s.x,p.y-s.y);if(d<m0){m0=d;i0=i;}});const go=(dir)=>{const L=[base.clone()];let l=0;for(let i=i0+dir;i>=0&&i<P.length;i+=dir){l+=hypot(P[i].x-P[i-dir].x,P[i].y-P[i-dir].y);L.push(P[i].w);if(l>110)break;}return {L,l};},a=go(1),b=go(-1),best=a.l>=min(70,b.l)?a:b;
-  if(best.l<24){const [dx,dy]=it.vec||[1,0],l=hypot(dx,dy)||1,R=new T.Vector3(1,0,0).applyQuaternion(w.quaternion),U=new T.Vector3(0,1,0).applyQuaternion(w.quaternion);return {unit,at:m=>base.clone().addScaledVector(R,dx/l*m*unit).addScaledVector(U,-dy/l*m*unit)};}
+  if(best.l<24)return {...this.along(it),from:it.w};
   return {unit,at:m=>{const x=m*(best.L.length-1),i=min(best.L.length-2,Math.floor(x));return best.L[i].clone().lerp(best.L[i+1],x-i);}};
  }
 };

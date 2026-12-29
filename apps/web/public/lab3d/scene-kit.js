@@ -212,6 +212,8 @@ normal=faceDirection*normalize((viewMatrix*vec4(-2.*uH*wv.y,1.,-2.*uH*wv.z,0.)).
   /** Qo'l bilan ushlanadigan joy. what — jism, guruh, strelka yoki ular ro'yxati; keys — u o'zgartiradigan parametr(lar).
       o: say — nima qilish kerakligi, at — ushlash nuqtasi (jism ichida yoki funksiya), go — qo'yib yuborilganda tajriba boshlansin, zero — t = 0 ga qaytsin, gain — jism siljimasa ham surish parametrni o'zgartiradi. */
   grab(what,keys,o={}){const list=[].concat(what),a=list[0],api=a&&a.head&&a.tip?a:null,obj=api?api.head:a.isObject3D?a:a.group||a.mesh;const g={objs:list.map(q=>q.isObject3D?q:q.group||q.mesh),obj,arrow:api,keys:[].concat(keys),...o};if(api&&api.label)api.label.sprite.userData.gap=17;grabs.push(g);return g;},
+  /** Jismga mahkamlangan nuqtaning sahnadagi hozirgi o'rni (o'lchov uchun qo'yilgan holatda ham to'g'ri). */
+  spot(o,p=[0,0,0]){o.updateWorldMatrix(true,false);return o.localToWorld(new T.Vector3(...p)).toArray();},
   /** Bosiladigan jism: tugma, kalit, pilta. */
   tap(obj,act,o={}){taps.push({objs:[].concat(obj).map(q=>q.isObject3D?q:q.group||q.mesh),act,...o});},
   /** Asbob: burama, ko'rsatkich va nomi bilan. Burama qo'l bilan buriladi. */
