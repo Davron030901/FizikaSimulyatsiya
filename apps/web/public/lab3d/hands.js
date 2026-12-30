@@ -118,7 +118,7 @@ globalThis.PhysicsHands=class{
    else put[key]=this.nearest(d.line,{x:q.x+d.off.x,y:q.y+d.off.y},d);
    if(key==='@t'&&d.line.pts.length>1){const P=d.line.pts,v=put[key],a=P[0].v,b=P[P.length-1].v,u=(v-a)/(b-a);if(u<.22||u>.78){this.host.change(put);const t=this.host.time().t;this.long(Object.assign(d.line,{pts:this.track(g,d.at)}));d.from={...d.from,'@t':t};d.i=undefined;this.showRail(d);d.cur={...this.host.values()};this.tell(q);this.v.dirty=true;return;}}
   }else Object.assign(put,this.solve(d,{x:q.x+d.off.x,y:q.y+d.off.y}));
-  const before=JSON.stringify(g.keys.map(k=>this.host.values()[k]));this.host.change(put);d.cur={...this.host.values()};if(JSON.stringify(g.keys.map(k=>d.cur[k]))!==before&&globalThis.PhysicsSound)PhysicsSound.play('tick',{u:clamp(this.unit(g.keys[0],d.cur[g.keys[0]],g.log),0,1),gap:.03});
+  this.host.change(put);d.cur={...this.host.values()};
   this.tell(q);this.v.dirty=true;
  }
  /** Barmoqning aylanish o'qi atrofidagi burchagi. Tekislik qirrasidan ko'rinsa, ekrandagi siljish olinadi. */
