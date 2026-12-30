@@ -108,6 +108,9 @@ BOG‘LANISHLARNI KO‘RING¦УВИДЬТЕ ЗАВИСИМОСТИ¦SEE THE RELA
 Grafik laboratoriyasi¦Лаборатория графиков¦Graph lab
 CSV yuklash¦Скачать CSV¦Download CSV
 CSV fayl yuklandi¦Файл CSV скачан¦CSV file downloaded
+Jadvalni nusxalash¦Скопировать таблицу¦Copy the table
+Jadval nusxalandi. Uni xabarga yoki Excelga qo‘ying.¦Таблица скопирована. Вставьте её в сообщение или в Excel.¦Table copied. Paste it into a message or into Excel.
+Nusxalab bo‘lmadi¦Не удалось скопировать¦Could not copy
 Gorizontal o‘q¦Горизонтальная ось¦Horizontal axis
 Vertikal o‘q¦Вертикальная ось¦Vertical axis
 Natijani solishtirishga qo‘shish¦Добавить результат к сравнению¦Add the result to the comparison

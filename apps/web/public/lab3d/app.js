@@ -1,6 +1,6 @@
 /* Sahifa mantig'i: katalog, parametrlar, vaqt, qo'l bilan boshqarish, topshiriqlar, grafik va o'quv matnlari. */
 (function(){'use strict';
-const E=globalThis.PhysicsEngine,S=globalThis.PhysicsScenes,G=globalThis.PhysicsGame,I=globalThis.PhysicsI18n,{tr,f:L}=I,catalog=globalThis.PHYSICS_CATALOG.map(I.section);
+const E=globalThis.PhysicsEngine,S=globalThis.PhysicsScenes,G=globalThis.PhysicsGame,I=globalThis.PhysicsI18n,TG=globalThis.PhysicsTelegram,{tr,f:L}=I,catalog=globalThis.PHYSICS_CATALOG.map(I.section);
 const sound=(name,o)=>globalThis.PhysicsSound&&PhysicsSound.play(name,o);
 const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // Oddiy matndagi formula: F_A va e^(−γt) indeks hamda daraja ko'rinishida chiqadi.
@@ -109,8 +109,8 @@ function detail(topic){
  // To'liq ekran: model bilan birga slayderlar ham ochiladi. iPhone'dagi Safari bunga ruxsat bermaydi, u yerda sahifa ustini CSS yopadi.
  // Ba'zi ilovalar ichidagi brauzer (masalan, Telegram) to'liq ekranni ochib, shu zahoti yopadi: unda ham CSS ko'rinishi qoladi.
  let since=0;const lab=$('lab'),panel=globalThis.PhysicsPanel?PhysicsPanel(lab,tr):null,native=()=>document.fullscreenElement||document.webkitFullscreenElement;
- function wide(on){lab.classList.toggle('full',on);document.documentElement.classList.toggle('no-scroll',on);if(panel)panel.layout();$('fullscreen').innerHTML=icon(on?'small':'full');$('fullscreen').setAttribute('aria-pressed',String(on));if(viewer)viewer.immersive(on);}
- $('fullscreen').onclick=()=>{const on=!lab.classList.contains('full');wide(on);if(!on){if(native())(document.exitFullscreen||document.webkitExitFullscreen).call(document);return;}since=Date.now();const ask=lab.requestFullscreen||lab.webkitRequestFullscreen,r=ask&&ask.call(lab);if(r&&r.catch)r.catch(()=>{});};
+ function wide(on){lab.classList.toggle('full',on);document.documentElement.classList.toggle('no-scroll',on);if(panel)panel.layout();$('fullscreen').innerHTML=icon(on?'small':'full');$('fullscreen').setAttribute('aria-pressed',String(on));if(viewer)viewer.immersive(on);if(TG)TG.full(on);}
+ $('fullscreen').onclick=()=>{const on=!lab.classList.contains('full');wide(on);if(!on){if(native())(document.exitFullscreen||document.webkitExitFullscreen).call(document);return;}since=Date.now();if(TG)return;const ask=lab.requestFullscreen||lab.webkitRequestFullscreen,r=ask&&ask.call(lab);if(r&&r.catch)r.catch(()=>{});};
  for(const n of ['fullscreenchange','webkitfullscreenchange'])document.addEventListener(n,()=>{if(!native()&&Date.now()-since>700)wide(false);});
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!native()&&lab.classList.contains('full'))wide(false);});
 
@@ -136,7 +136,9 @@ function detail(topic){
  function table(){$('comparison').hidden=!snapshots.length;if(!snapshots.length)return;$('comparison-head').innerHTML='<tr><th>№</th>'+params.map(p=>`<th>${esc(p.label+(p.unit?', '+p.unit:''))}</th>`).join('')+(model.dynamic?`<th>t, ${esc(tu)}</th>`:'')+result.metrics.map((m,j)=>`<th>${esc(names[j]+(m.unit?', '+m.unit:''))}</th>`).join('')+'</tr>';$('comparison-body').innerHTML=snapshots.map((s,j)=>`<tr><td>${j+1}</td>`+[...s.p,...(model.dynamic?[s.t]:[]),...s.m].map(x=>`<td>${esc(fmt(x))}</td>`).join('')+'</tr>').join('');}
  $('snapshot').onclick=()=>{snapshots.push({p:params.map(p=>values[p.key]),t,m:result.metrics.map(m=>m.value)});if(snapshots.length>12)snapshots.shift();table();};
  $('clear-snapshots').onclick=()=>{snapshots=[];table();};
- $('export').onclick=()=>{const {xk,yi,pts}=series(),p=params.find(q=>q.key===xk),m=result.metrics[yi],cell=x=>'"'+String(x??'').replace(/"/g,'""')+'"',rows=[[tr('Mavzu'),topic.code+' '+topic.title],...params.map(q=>[q.label+(q.unit?', '+q.unit:''),values[q.key]]),[],[p?p.label+(p.unit?', '+p.unit:''):L('Vaqt, {}',tu),names[yi]+(m.unit?', '+m.unit:'')],...pts];const u=URL.createObjectURL(new Blob(['\uFEFF'+rows.map(r=>r.map(cell).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'})),a=document.createElement('a');a.href=u;a.download='physicslab-'+slug+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);toast(tr('CSV fayl yuklandi'));};
+ // Telegram ichida fayl yuklab bo'lmaydi, shuning uchun jadval nusxalanadi.
+ if(TG)$('export').innerHTML=icon('down')+' '+tr('Jadvalni nusxalash');
+ $('export').onclick=()=>{const {xk,yi,pts}=series(),p=params.find(q=>q.key===xk),m=result.metrics[yi],cell=x=>'"'+String(x??'').replace(/"/g,'""')+'"',rows=[[tr('Mavzu'),topic.code+' '+topic.title],...params.map(q=>[q.label+(q.unit?', '+q.unit:''),values[q.key]]),[],[p?p.label+(p.unit?', '+p.unit:''):L('Vaqt, {}',tu),names[yi]+(m.unit?', '+m.unit:'')],...pts];if(TG){TG.copy(rows.map(r=>r.join('\t')).join('\n')).then(ok=>toast(tr(ok?'Jadval nusxalandi. Uni xabarga yoki Excelga qo‘ying.':'Nusxalab bo‘lmadi')));return;}const u=URL.createObjectURL(new Blob(['\uFEFF'+rows.map(r=>r.map(cell).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'})),a=document.createElement('a');a.href=u;a.download='physicslab-'+slug+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);toast(tr('CSV fayl yuklandi'));};
 
  /* O'quv matnlari */
  const inline=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');

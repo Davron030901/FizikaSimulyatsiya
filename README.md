@@ -125,6 +125,7 @@ Tik telefonda panel pastga yig'iladi, to'liq ekranda balandligi tortib o'zgartir
 | `hands.js` | Jismni ushlash, tortish, burash va bosish |
 | `play.js`, `game.js` | Topshiriqlar va savollar matni; ularni tekshirish, yulduz va daraja |
 | `panel.js` | Parametrlar panelini yashirish va surish |
+| `telegram.js` | Sayt Telegram ichida ochilganda: «Orqaga» tugmasi, to'liq ekran, jadvalni nusxalash |
 | `viewer.js`, `app.js`, `lab.css`, `shell.html` | Kamera, sahifa mantig'i va ko'rinishi |
 | `i18n.js`, `i18n/ru.js`, `i18n/en.js` | Til qatlami va lug'atlar. Lug'atlarni `build-labs.mjs` `tools/i18n/` dan yig'adi |
 | `search.js`, `i18n/search.js` | Uch tilli qidiruv va uning ro'yxati |
@@ -621,6 +622,22 @@ etilgan.
 `https://<loyiha>.vercel.app/admin/login` → kiring → mavzuni tanlang → HTML kodni
 joylang → **Nashr qilish**.
 
+### Telegram Mini App (ixtiyoriy)
+
+Sayt Telegram ichida ham ochiladi. Bu alohida ilova emas, o'sha 3D laboratoriyaning o'zi: sayt yangilansa,
+Mini App ham yangilanadi. Bot serveri ham kerak emas, `/start` ga saytning o'zi javob beradi (`/api/telegram`).
+
+1. Telegram'da [@BotFather](https://t.me/BotFather) ga `/newbot` yozing, bot nomi va username tanlang. U token beradi.
+   Token — parol: uni kodga, chatga yoki GitHub'ga yozmang.
+2. Vercel → loyiha → **Settings → Environment Variables**: `TELEGRAM_BOT_TOKEN` nomi bilan tokenni qo'shing (Production).
+3. **Deployments** → oxirgi deploy → **Redeploy**.
+4. Brauzerda bir marta `https://<sayt manzili>/api/telegram/setup` ni oching. «Tayyor!» yozuvi va bot havolasi chiqadi.
+
+Shundan keyin botda «Ochish» tugmasi paydo bo'ladi. Domen yoki token almashsa, 4-qadamni takrorlang.
+Vercel'dan tashqarida (masalan, VPS) sayt manzili `NEXT_PUBLIC_SITE_URL` dan olinadi va `https://` bo'lishi shart.
+Bot profilida ham «Open app» tugmasi chiqishi uchun: BotFather → `/mybots` → bot → **Bot Settings → Configure Mini App**
+→ sayt manzilini (`https://<sayt manzili>/lab3d/index.html`) kiriting.
+
 ---
 
 ### To'liq bepul variant (tavsiya etiladi)
@@ -787,6 +804,7 @@ tokenlarining WCAG kontrast nisbatlari (light va dark uchun alohida).
 
 **Xavfsizlik sarlavhalari:** `X-Content-Type-Options`, `Referrer-Policy`,
 `Permissions-Policy`, `X-Frame-Options: SAMEORIGIN`, `Strict-Transport-Security`.
+`/lab3d/*` da `X-Frame-Options` o'rniga `frame-ancestors 'self' https://web.telegram.org`: Telegram Web Mini App'ni iframe ichida ochadi.
 `/admin/*` uchun qo'shimcha `X-Robots-Tag: noindex` va `Cache-Control: no-store`.
 
 ---
