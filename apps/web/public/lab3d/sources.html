@@ -3,7 +3,7 @@
 /* Til: manzildagi ?til=, so'ng eslab qolingan tanlov, bo'lmasa o'zbekcha. Lug'at boshqa skriptlardan oldin yuklanadi. Eski brauzer ham tushunishi uchun ES5. */
 (function(d){var l='',q=/[?&]til=(uz|ru|en)(&|#|$)/.exec(location.href);try{if(q)localStorage.setItem('physicslab-lang',q[1]);l=localStorage.getItem('physicslab-lang');}catch(e){}if(q)l=q[1];if(l!=='ru'&&l!=='en')return;
 d.documentElement.lang=l;d.documentElement.className='wait';d.write('<script defer src="i18n/'+l+'.js"><\/script>');})(document);
-</script><script defer src="i18n.js"></script></head>
+</script><script defer src="i18n.js"></script><script defer src="telegram.js"></script></head>
 <body class="plain"><main><div class="plain-top"><a href="index.html">← Laboratoriya</a><div class="lang" role="group" aria-label="Tilni tanlash"></div></div><h1>Modellar va manbalar</h1>
 <h2>3D sahna qanday o‘qiladi</h2><p>Metrikalar, grafiklar va CSV fayldagi sonlar har bir mavzu formulasidan hisoblanadi. 3D sahna shu natijalar bilan boshqariladi, lekin o‘lchamlar ko‘rinadigan bo‘lishi uchun moslashtiriladi: masalan, atom yadrosi va orbita bir masshtabda chizilmaydi. Bitta sahnadagi bir xil turdagi strelkalar odatda o‘zaro proporsional; juda keng diapazonli kattaliklarda uzunlik shartli. Jismni qo‘l bilan surganda ham shu qoida ishlaydi: qiymat jismning modeldagi yo‘lidan olinadi.</p>
 <h2>Fizik doimiylar</h2><p>c, h, e, k<sub>B</sub> — SI ta’rifidagi aniq qiymatlar. G, mₑ, Ridberg doimiysi va atom massa birligi — CODATA qiymatlari, yaxlitlangan. Erkin tushish tezlanishi g = 9,8 m/s².</p>

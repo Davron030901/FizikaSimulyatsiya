@@ -2,6 +2,8 @@
 const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  // Only the Docker image asks for the self-contained server; Vercel builds as before.
+  output: process.env.NEXT_OUTPUT === 'standalone' ? 'standalone' : undefined,
   async redirects() {
     // The 2D lab lived at /laboratoriya; old links and bookmarks open the 3D page of the same topic.
     return [
@@ -24,13 +26,23 @@ const nextConfig = {
           { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
           { key: 'X-DNS-Prefetch-Control', value: 'on' },
           { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=()' },
-          // The app itself must not be framed; simulations are framed the other way round
-          // (this site frames the API), which SAMEORIGIN does not affect.
-          { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
           {
             key: 'Strict-Transport-Security',
             value: 'max-age=31536000; includeSubDomains',
           },
+        ],
+      },
+      {
+        // The app itself must not be framed; simulations are framed the other way round
+        // (this site frames the API), which SAMEORIGIN does not affect.
+        source: '/((?!lab3d/).*)',
+        headers: [{ key: 'X-Frame-Options', value: 'SAMEORIGIN' }],
+      },
+      {
+        // Telegram Web shows the Mini App in an iframe; X-Frame-Options cannot name an allowed site.
+        source: '/lab3d/:path*',
+        headers: [
+          { key: 'Content-Security-Policy', value: "frame-ancestors 'self' https://web.telegram.org" },
         ],
       },
       {

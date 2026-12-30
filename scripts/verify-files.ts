@@ -23,6 +23,7 @@ const SKIP_DIRS = new Set([
   'build',
   '.vercel',
   'coverage',
+  'backups',
 ]);
 const SKIP_FILES = new Set([MANIFEST, '.DS_Store']);
 
