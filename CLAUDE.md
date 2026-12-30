@@ -48,7 +48,7 @@ node tools/serve-labs.mjs        # http://127.0.0.1:4173/lab3d/index.html
 node --test tools/test-labs.mjs tools/test-lab-ui.mjs tools/test-lab-i18n.mjs tools/test-lab-sound.mjs   # 5 daqiqacha
 npm test && npm run typecheck    # apps/ o'zgarsa
 npm run build:web && npm run test:web   # Next.js qismi o'zgarsa; API va baza kerak emas
-npm run verify:write             # eng oxirida, commit'dan oldin: MANIFEST.sha256 ni yangilaydi
+rm -f apps/web/tsconfig.tsbuildinfo && npm run verify:write   # eng oxirida, commit'dan oldin: MANIFEST.sha256 ni yangilaydi
 ```
 
 - Sahna o'zgarsa, rasmini yangilang: `node tools/make-thumbs.mjs 1.5` (server va Playwright kerak).
