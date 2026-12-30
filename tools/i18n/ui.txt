@@ -80,6 +80,10 @@ Ovozni yoqish¦Включить звук¦Turn the sound on
 Ovoz o‘chirildi¦Звук выключен¦Sound is off
 Ovoz yoqildi¦Звук включён¦Sound is on
 Parametrlar oynasini ko‘rsatish yoki yashirish¦Показать или скрыть панель параметров¦Show or hide the parameter panel
+Parametrlarni yashirish¦Скрыть параметры¦Hide the parameters
+Parametrlarni ko‘rsatish¦Показать параметры¦Show the parameters
+Panelni sahna ustiga chiqarish¦Открепить панель и поместить поверх сцены¦Detach the panel and float it over the scene
+Panelni joyiga qaytarish¦Вернуть панель на место¦Put the panel back in its place
 Simulyatsiyani to‘liq ekranga chiqarish¦Развернуть симуляцию на весь экран¦Show the simulation full screen
 Boshlash¦Начать¦Start
 To‘xtatish¦Пауза¦Pause

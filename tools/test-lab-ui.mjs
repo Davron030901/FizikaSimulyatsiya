@@ -9,7 +9,7 @@ const root=resolve('apps/web/public/lab3d');
 const dec=x=>String(x).replace('.',','),num=x=>Number(x.replace(',','.'));
 const catalog=JSON.parse(readFileSync(resolve(root,'catalog.json'),'utf8'));
 // Skriptlar ro'yxati shell.html da; 3D ko'rinish (viewer, hands) va tovush brauzersiz ishlamaydi, app.js ularsiz ham ishlashi kerak.
-const scripts=[...readFileSync(resolve(root,'shell.html'),'utf8').matchAll(/src="((?:i18n\/)?[\w-]+)\.js"/g)].map(m=>m[1]).filter(f=>!['catalog','viewer','hands','sound'].includes(f)).map(f=>new vm.Script(readFileSync(resolve(root,f+'.js'),'utf8'),{filename:f+'.js'}));
+const scripts=[...readFileSync(resolve(root,'shell.html'),'utf8').matchAll(/src="((?:i18n\/)?[\w-]+)\.js"/g)].map(m=>m[1]).filter(f=>!['catalog','viewer','hands','panel','sound'].includes(f)).map(f=>new vm.Script(readFileSync(resolve(root,f+'.js'),'utf8'),{filename:f+'.js'}));
 const words=Object.fromEntries(['ru','en'].map(l=>[l,new vm.Script(readFileSync(resolve(root,'i18n/'+l+'.js'),'utf8'),{filename:l+'.js'})]));
 function boot(slug,lang,query=''){
  const elements=new Map(),storage=new Map(),downloads=[];

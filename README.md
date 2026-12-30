@@ -106,6 +106,11 @@ yonma-yon, katta ekran va proyektorda hamma narsa kattalashadi. Sekin qurilmada 
 o'zi pasayadi (aniqlik, soya). WebGL 2 kerak: Chrome 80+, Firefox 75+, Safari 15+,
 Samsung Internet 13+.
 
+**Parametrlar paneli** (`panel.js`) model ko'rinishini to'smasligi uchun yashiriladi yoki suriladi, oddiy
+holatda ham, to'liq ekranda ham. Sarlavhadagi tugma yoki P uni chetga yashiradi, chetdagi «Parametrlar»
+yorlig'i qaytaradi. Sarlavhasidan ushlab tortilsa, panel sahna ustida suriladi, chetga itarilsa — yashirinadi.
+Tik telefonda panel pastga yig'iladi, to'liq ekranda balandligi tortib o'zgartiriladi. Tanlov brauzerda saqlanadi.
+
 | Fayl | Vazifasi |
 |------|----------|
 | `engine.js`, `mechanics.js`, `fields-fluids.js`, `thermal-electric.js`, `optics-quantum.js`, `mechanics-2.js`, `modern-2.js`, `practicum.js`, `curriculum*.js` | Fizik modellar: formulalar, birliklar, model chegaralari |
@@ -119,6 +124,7 @@ Samsung Internet 13+.
 | `score.js`, `scenes-score.js`, `math-score.js` | Tovush ssenariysi: qaysi tajribada nima, qachon va qanday kuch bilan eshitiladi |
 | `hands.js` | Jismni ushlash, tortish, burash va bosish |
 | `play.js`, `game.js` | Topshiriqlar va savollar matni; ularni tekshirish, yulduz va daraja |
+| `panel.js` | Parametrlar panelini yashirish va surish |
 | `viewer.js`, `app.js`, `lab.css`, `shell.html` | Kamera, sahifa mantig'i va ko'rinishi |
 | `i18n.js`, `i18n/ru.js`, `i18n/en.js` | Til qatlami va lug'atlar. Lug'atlarni `build-labs.mjs` `tools/i18n/` dan yig'adi |
 | `search.js`, `i18n/search.js` | Uch tilli qidiruv va uning ro'yxati |

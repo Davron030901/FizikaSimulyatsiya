@@ -108,12 +108,11 @@ function detail(topic){
  $('view-reset').onclick=()=>{$('view-menu').hidden=true;if(viewer)viewer.resetView();};$('views').onclick=()=>{const m=$('view-menu');m.hidden=!m.hidden;$('views').setAttribute('aria-expanded',String(!m.hidden));};$('view-menu').onclick=e=>{const b=e.target.closest('[data-look]');if(b&&viewer)viewer.look(b.dataset.look);};$('follow').onclick=()=>viewer&&viewer.unfollow();$('zoom-in').onclick=()=>viewer&&viewer.zoom(.82);$('zoom-out').onclick=()=>viewer&&viewer.zoom(1.22);
  // To'liq ekran: model bilan birga slayderlar ham ochiladi. iPhone'dagi Safari bunga ruxsat bermaydi, u yerda sahifa ustini CSS yopadi.
  // Ba'zi ilovalar ichidagi brauzer (masalan, Telegram) to'liq ekranni ochib, shu zahoti yopadi: unda ham CSS ko'rinishi qoladi.
- let since=0;const lab=$('lab'),native=()=>document.fullscreenElement||document.webkitFullscreenElement;
- function wide(on){lab.classList.toggle('full',on);document.documentElement.classList.toggle('no-scroll',on);if(!on)lab.classList.remove('solo');$('fullscreen').innerHTML=icon(on?'small':'full');$('fullscreen').setAttribute('aria-pressed',String(on));if(viewer)viewer.immersive(on);}
+ let since=0;const lab=$('lab'),panel=globalThis.PhysicsPanel?PhysicsPanel(lab,tr):null,native=()=>document.fullscreenElement||document.webkitFullscreenElement;
+ function wide(on){lab.classList.toggle('full',on);document.documentElement.classList.toggle('no-scroll',on);if(panel)panel.layout();$('fullscreen').innerHTML=icon(on?'small':'full');$('fullscreen').setAttribute('aria-pressed',String(on));if(viewer)viewer.immersive(on);}
  $('fullscreen').onclick=()=>{const on=!lab.classList.contains('full');wide(on);if(!on){if(native())(document.exitFullscreen||document.webkitExitFullscreen).call(document);return;}since=Date.now();const ask=lab.requestFullscreen||lab.webkitRequestFullscreen,r=ask&&ask.call(lab);if(r&&r.catch)r.catch(()=>{});};
  for(const n of ['fullscreenchange','webkitfullscreenchange'])document.addEventListener(n,()=>{if(!native()&&Date.now()-since>700)wide(false);});
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!native()&&lab.classList.contains('full'))wide(false);});
- $('panel-toggle').onclick=()=>lab.classList.toggle('solo');
 
  /* Grafik */
  $('graph-x').innerHTML=(model.dynamic?`<option value="t">${esc(L('Vaqt, {}',tu))}</option>`:'')+params.map(p=>`<option value="${esc(p.key)}">${esc(p.label+(p.unit?', '+p.unit:''))}</option>`).join('');
