@@ -1,24 +1,17 @@
-import { spawn } from 'node:child_process';
 import { readFileSync } from 'node:fs';
-import { createApp } from '../apps/api/src/app';
+import { allTopics } from '../apps/api/prisma/data';
+import { startWeb } from './lib/webServer';
 
 /**
- * Static audit of the rendered HTML.
+ * Static audit of the HTML the site sends.
  *
  * This is NOT Lighthouse — there is no browser here, so nothing that needs layout,
  * paint or JS execution is measured. What it does check is everything visible in the
- * server-rendered markup plus the WCAG contrast of the design tokens.
+ * markup before scripts run (the 3D lab pages included) plus the WCAG contrast of the
+ * design tokens. Needs `npm run build:web`; no API or database.
  */
 
-const api = createApp();
-const apiServer = api.listen(4099);
 const WEB_PORT = 3113;
-
-const web = spawn('../../node_modules/.bin/next', ['start', '-p', String(WEB_PORT)], {
-  cwd: 'apps/web',
-  env: { ...process.env, NEXT_PUBLIC_API_URL: 'http://127.0.0.1:4099' },
-  stdio: 'ignore',
-});
 
 interface Finding {
   page: string;
@@ -103,7 +96,29 @@ function auditContrast(): void {
 
 // ---------- HTML audit ----------
 
-function auditHtml(page: string, html: string): void {
+/** Drops elements that carry `hidden`: a lab page holds both the catalogue and the topic view. */
+function visibleOnly(html: string): string {
+  let out = html;
+  for (let open = out.match(/<(\w+)\b[^>]*\shidden(?=[\s>])[^>]*>/); open?.index !== undefined; ) {
+    const tags = new RegExp(`<(/?)${open[1]}\\b[^>]*>`, 'g');
+    tags.lastIndex = open.index;
+    let depth = 0;
+    let end = open.index + open[0].length;
+    for (let tag = tags.exec(out); tag; tag = tags.exec(out)) {
+      depth += tag[1] ? -1 : 1;
+      if (depth === 0) {
+        end = tags.lastIndex;
+        break;
+      }
+    }
+    out = out.slice(0, open.index) + out.slice(end);
+    open = out.match(/<(\w+)\b[^>]*\shidden(?=[\s>])[^>]*>/);
+  }
+  return out;
+}
+
+function auditHtml(page: string, source: string, fromNext = false): void {
+  const html = visibleOnly(source.replace(/<script\b[\s\S]*?<\/script>/gi, ''));
   const headings = [...html.matchAll(/<h([1-6])[^>]*>/gi)].map((match) => Number(match[1]));
   const h1Count = headings.filter((level) => level === 1).length;
 
@@ -124,8 +139,10 @@ function auditHtml(page: string, html: string): void {
   check(page, `description uzunligi (${description.length})`, description.length >= 50 && description.length <= 300);
 
   check(page, 'viewport meta bor', /name="viewport"/.test(html));
-  check(page, 'canonical havola bor', /rel="canonical"/.test(html), 'warn');
-  check(page, 'og:title bor', /property="og:title"/.test(html), 'warn');
+  if (fromNext) {
+    check(page, 'canonical havola bor', /rel="canonical"/.test(html), 'warn');
+    check(page, 'og:title bor', /property="og:title"/.test(html), 'warn');
+  }
 
   const images = [...html.matchAll(/<img\b[^>]*>/gi)];
   check(page, `barcha <img> da alt bor (${images.length} ta)`, images.every((img) => /\salt=/.test(img[0])));
@@ -162,34 +179,28 @@ function auditHtml(page: string, html: string): void {
   check(page, 'inline event handler yo\u2018q (onclick=)', !/\sonclick=/i.test(html), 'warn');
 }
 
-async function main(): Promise<void> {
-  for (let attempt = 0; attempt < 60; attempt += 1) {
-    try {
-      const res = await fetch(`http://127.0.0.1:${WEB_PORT}/`);
-      if (res.status < 500) break;
-    } catch {
-      /* keep polling */
-    }
-    await new Promise((resolve) => setTimeout(resolve, 500));
-  }
-
-  const base = `http://127.0.0.1:${WEB_PORT}`;
+async function main(base: string): Promise<void> {
   const pages = [
-    ['/', 'bosh'],
-    ['/bolimlar', "bo'limlar"],
-    ['/bolimlar/kinematika', "bo'lim"],
-    ['/simulyatsiya/gidrostatik-bosim', 'mavzu'],
-    ['/qidiruv?q=bosim', 'qidiruv'],
-    ['/haqida', 'haqida'],
+    ['/lab3d/index.html', 'katalog', false],
+    ['/lab3d/sources.html', 'manbalar', false],
+    ['/haqida', 'haqida', true],
+    ['/admin/login', 'admin login', false],
   ] as const;
 
   console.log('\n  === SAHIFA AUDITI ===');
-  for (const [path, label] of pages) {
+  for (const [path, label, fromNext] of pages) {
     const res = await fetch(base + path);
     const html = await res.text();
-    auditHtml(label, html);
+    check(label, `ochiladi (${res.status})`, res.ok);
+    auditHtml(label, html, fromNext);
     console.log(`  ${label.padEnd(12)} ${res.status}  ${Math.round(html.length / 1024)} KB`);
   }
+  for (const topic of allTopics) {
+    const res = await fetch(`${base}/lab3d/${topic.slug}.html`);
+    check(topic.code, `ochiladi (${res.status})`, res.ok);
+    auditHtml(topic.code, await res.text());
+  }
+  console.log(`  mavzular     ${allTopics.length} ta`);
 
   console.log('\n  === QO\u2018SHIMCHA MARSHRUTLAR ===');
   for (const path of ['/manifest.webmanifest', '/icon.svg', '/robots.txt', '/sitemap.xml', '/opengraph-image']) {
@@ -222,14 +233,13 @@ async function main(): Promise<void> {
   }
   console.log('');
 
-  web.kill();
-  apiServer.close();
-  process.exit(errors.length === 0 ? 0 : 1);
+  process.exitCode = errors.length === 0 ? 0 : 1;
 }
 
-main().catch((error: unknown) => {
-  console.error(error);
-  web.kill();
-  apiServer.close();
-  process.exit(1);
-});
+startWeb(WEB_PORT)
+  .then(({ base, stop }) => main(base).finally(stop))
+  .then(() => process.exit())
+  .catch((error: unknown) => {
+    console.error(error);
+    process.exit(1);
+  });

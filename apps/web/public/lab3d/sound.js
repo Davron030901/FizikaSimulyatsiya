@@ -1,61 +1,95 @@
-/* Ovozlar: fayl yo'q, hammasi WebAudio bilan shu yerda hosil qilinadi. Brauzer ovozga faqat birinchi bosishdan keyin ruxsat beradi. */
+/* Tovush qurilmasi: sound-bank.js hisoblagan tovushlarni WebAudio orqali ijro etadi. Qachon nima eshitilishini score.js hal qiladi.
+   Brauzer tovushga faqat foydalanuvchining birinchi harakatidan keyin ruxsat beradi. Sahifa yashirinsa, tajriba to'xtasa yoki tovush o'chirilsa — jimlik. */
 (function(){'use strict';
-const KEY='physicslab-sound';let ctx=null,out=null,noiseBuf=null,on=true;try{on=localStorage.getItem(KEY)!=='off';}catch{}
-const hums=new Map(),last={};
-function open(){
- if(ctx||!on)return ctx;const A=globalThis.AudioContext||globalThis.webkitAudioContext;if(!A)return null;
- try{ctx=new A();}catch{return null;}
- const lim=ctx.createDynamicsCompressor();lim.threshold.value=-14;lim.ratio.value=8;out=ctx.createGain();out.gain.value=.5;out.connect(lim);lim.connect(ctx.destination);
- noiseBuf=ctx.createBuffer(1,ctx.sampleRate*2,ctx.sampleRate);const d=noiseBuf.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;return ctx;
+const G=globalThis,KEY='physicslab-sound',{min,max,abs,floor,pow,random}=Math,clamp=(x,a,b)=>min(b,max(a,x)),Bank=G.PhysicsSoundBank||{has:()=>false,render:()=>null};
+let on=true,kept=true;const saved=()=>{try{return localStorage.getItem(KEY)!=='off';}catch{return on;}};on=saved();
+let ctx=null,out=null,dry=null,wet=null,hall=null,room='@lab',nap=0,pend=[],turn=0;
+const raw=new Map(),made=new Map(),asked=new Set(),wish=new Set(),queue=[],late=new Map(),loops=new Map(),last={},voices=new Set(),listeners=[];
+
+/* ---------- Hisoblash: alohida oqimda, u bo'lmasa brauzer bo'sh turgan paytda ---------- */
+let worker=null,now=null;const home=typeof document!=='undefined'&&document.currentScript&&document.currentScript.src||'';
+const rest=f=>typeof requestIdleCallback==='function'?requestIdleCallback(f,{timeout:300}):setTimeout(f,12);
+function boot(){
+ if(worker!==null)return;worker=false;if(typeof Worker==='undefined'||!home)return;
+ // Diskdan ochilgan sahifada (file://) Worker'ga fayl berib bo'lmaydi: bankning matni xotiradan beriladi.
+ try{const w=new Worker(/^https?:/.test(home)?new URL('sound-bank.js',home).href:URL.createObjectURL(new Blob([Bank.source()],{type:'text/javascript'})));
+  w.onmessage=e=>take(e.data);w.onerror=e=>{if(e&&e.preventDefault)e.preventDefault();if(worker!==w)return;worker=false;if(now!==null)queue.unshift(now);now=null;next();};worker=w;}catch{}
 }
-const env=(g,at,a,peak,dec)=>{g.gain.setValueAtTime(0,at);g.gain.linearRampToValueAtTime(peak,at+a);g.gain.exponentialRampToValueAtTime(1e-4,at+a+dec);};
-function tone(f,g,dec,o={}){const t=ctx.currentTime+(o.at||0),s=ctx.createOscillator(),a=ctx.createGain();s.type=o.type||'sine';s.frequency.setValueAtTime(f,t);if(o.to)s.frequency.exponentialRampToValueAtTime(o.to,t+(o.glide||dec));env(a,t,o.a||.003,g,dec);s.connect(a);a.connect(out);s.start(t);s.stop(t+dec+.08);}
-function hiss(g,dec,o={}){const t=ctx.currentTime+(o.at||0),s=ctx.createBufferSource(),f=ctx.createBiquadFilter(),a=ctx.createGain();s.buffer=noiseBuf;s.loop=true;f.type=o.type||'bandpass';f.frequency.setValueAtTime(o.f||1000,t);if(o.to)f.frequency.exponentialRampToValueAtTime(o.to,t+dec);f.Q.value=o.q??1;env(a,t,o.a||.004,g,dec);s.connect(f);f.connect(a);a.connect(out);s.start(t,Math.random()*1.5);s.stop(t+dec+.1);}
-const bell=(f,g,dec,parts)=>parts.forEach(([r,k,d])=>tone(f*r,g*k,dec*d));
-const bank={
- tick:v=>tone(1500+900*(v.u||0),.05*v.g,.02,{type:'triangle'}),
- grab:v=>{hiss(.16*v.g,.05,{f:900});tone(230,.12*v.g,.07);},
- drop:v=>{hiss(.14*v.g,.06,{f:600});tone(160,.14*v.g,.09,{to:90});},
- click:v=>{tone(2100,.12*v.g,.018,{type:'square'});tone(900,.1*v.g,.03);},
- metal:v=>bell((v.f||820),.2*v.g,.55,[[1,1,1],[2.76,.55,.7],[5.4,.3,.4],[8.93,.16,.25]]),
- ball:v=>{bell((v.f||1900),.17*v.g,.12,[[1,1,1],[2.4,.5,.6]]);hiss(.1*v.g,.02,{f:3500});},
- wood:v=>{bell((v.f||340),.3*v.g,.09,[[1,1,1],[2.2,.5,.6],[3.9,.25,.5]]);hiss(.14*v.g,.03,{f:1200});},
- glass:v=>bell((v.f||2300),.12*v.g,.7,[[1,1,1],[1.51,.5,.8],[2.63,.35,.5]]),
- thud:v=>{tone(130,.5*v.g,.16,{to:46});hiss(.35*v.g,.1,{type:'lowpass',f:420});},
- bounce:v=>{tone(v.f||230,.32*v.g,.12,{to:(v.f||230)*.55});hiss(.08*v.g,.03,{f:900});},
- boom:v=>{tone(105,.9*v.g,.4,{to:32});hiss(.9*v.g,.32,{type:'lowpass',f:1500,to:180});},
- shot:v=>{hiss(.8*v.g,.09,{type:'highpass',f:900});tone(180,.6*v.g,.12,{to:60});},
- whoosh:v=>hiss(.32*v.g,.38,{f:380,to:1500,q:1.4,a:.09}),
- crash:v=>{hiss(.6*v.g,.35,{type:'highpass',f:700,to:300});bank.metal({g:v.g*.8,f:420});tone(95,.6*v.g,.22,{to:40});},
- splash:v=>{hiss(.45*v.g,.42,{f:900,to:380,q:.7,a:.01});for(let i=0;i<4;i++)tone(420+300*Math.random(),.07*v.g,.07,{at:.07+i*.055,to:900+400*Math.random()});},
- drip:v=>tone(700+300*Math.random(),.16*v.g,.07,{to:1500}),
- bubble:v=>tone(280+260*Math.random(),.1*v.g,.08,{to:620+300*Math.random()}),
- spark:v=>{for(let i=0;i<4;i++)hiss(.28*v.g*Math.random(),.02,{type:'highpass',f:3200,at:i*.022*Math.random()*3});},
- zap:v=>{tone(1900,.16*v.g,.1,{to:240,type:'sawtooth'});hiss(.12*v.g,.08,{type:'highpass',f:3500});},
- geiger:v=>hiss(.35*v.g,.006,{type:'highpass',f:2500}),
- flash:v=>tone(900,.13*v.g,.1,{to:2200}),
- photon:v=>tone(v.f||1200,.07*v.g,.06,{to:(v.f||1200)*1.5}),
- steam:v=>hiss(.2*v.g,.5,{type:'highpass',f:2600,a:.06}),
- ding:v=>bell(v.f||1175,.22*v.g,.9,[[1,1,1],[2,.35,.6],[3.01,.15,.4]]),
- star:v=>[784,988,1319].forEach((f,i)=>tone(f,.2*v.g,.35,{at:i*.09,type:'triangle'})),
- win:v=>[523,659,784,1047,1319].forEach((f,i)=>{tone(f,.2*v.g,.5,{at:i*.085,type:'triangle'});tone(f*2,.05*v.g,.35,{at:i*.085});}),
- no:v=>[330,262].forEach((f,i)=>tone(f,.16*v.g,.22,{at:i*.13,type:'triangle'})),
- rope:v=>hiss(.12*v.g,.12,{f:500,q:3}),
- crackle:v=>hiss(.12*v.g*Math.random(),.015,{type:'bandpass',f:1500+2500*Math.random(),q:2}),
-};
-/** Davomli ovoz turlari: [tebranish shakli, filtr, filtr chastotasi ko'paytuvchisi]. */
-const VOICE={tone:['sine',null],soft:['triangle','lowpass',4],engine:['sawtooth','lowpass',5],buzz:['square','lowpass',8],wind:['noise','bandpass',1],water:['noise','lowpass',1],fire:['noise','lowpass',1],hiss:['noise','highpass',1]};
-const S=globalThis.PhysicsSound={
+function next(){if(now!==null||!queue.length)return;const n=now=queue.shift(),r=ROOM[n];if(worker)worker.postMessage(r?{name:n,echo:r.echo}:{name:n});else rest(()=>{if(now===n)take(r?{name:n,echo:true,rate:Bank.rate,parts:Bank.echo(...r.echo)}:Bank.render(n));});}
+function take(q){now=null;if(q){raw.set(q.name,q);if(q.echo)tune();const w=late.get(q.name);if(w){late.delete(q.name);if(ctx&&ctx.currentTime-w.t<.14)S.play(q.name,w.o);}}next();}
+function ask(names){if(!on)return;boot();for(const n of names)if(!asked.has(n)&&(ROOM[n]||Bank.has(n))){asked.add(n);queue.push(n);}next();}
+const buffer=(L,rate)=>{const b=ctx.createBuffer(L.length,L[0].length,rate);L.forEach((x,i)=>{if(b.copyToChannel)b.copyToChannel(x,i);else b.getChannelData(i).set(x);});return b;};
+/** Tayyor tovush. Hali hisoblanmagan bo'lsa, navbatning boshiga o'tkaziladi. */
+function get(name){let q=made.get(name);if(q)return q;const r=raw.get(name);if(!r){if(!asked.has(name))ask([name]);const i=queue.indexOf(name);if(i>0)queue.unshift(...queue.splice(i,1));return null;}q={f:r.f,loop:r.loop,list:r.parts.map(x=>buffer([x],r.rate)),i:-1};made.set(name,q);raw.delete(name);return q;}
+
+/* ---------- Joy: xona, ochiq havo, fazo aks-sadosi ---------- */
+/** echo — [uzunligi, yorqinligi, dastlabki qaytish], wet — aks-sado ulushi. */
+const ROOM={'@lab':{echo:[.42,4600,.012],wet:.2},'@dark':{echo:[.6,3800,.016],wet:.24},'@field':{echo:[.8,2400,.05],wet:.07},'@space':{echo:[2.2,2600,.09],wet:.42},'@micro':{echo:[1.3,5200,.03],wet:.3}};
+const roomOf=(name,o={})=>name==='space'?'@space':name==='micro'?'@micro':name==='lab'?(o.dark?'@dark':'@lab'):'@field';
+/** Aks-sado filtri faqat qurilmaning o'z chastotasida qabul qilinadi (ko'p telefon va kompyuterda 48 000 Hz), shuning uchun unga moslab qayta hisoblanadi. */
+const fit=(x,k)=>{if(k===1)return x;const y=new Float32Array(max(1,floor(x.length*k)));for(let i=0;i<y.length;i++){const u=i/k,j=floor(u),a=x[j]||0;y[i]=(a+((x[j+1]||0)-a)*(u-j))/k;}return y;};
+function tune(){if(!hall)return;let q=made.get(room);if(!q){const r=raw.get(room);if(!r)return;q={buffer:buffer(r.parts.map(x=>fit(x,ctx.sampleRate/r.rate)),ctx.sampleRate)};made.set(room,q);raw.delete(room);}hall.buffer=q.buffer;wet.gain.value=ROOM[room].wet;}
+
+function open(){
+ if(ctx||!on)return;const A=G.AudioContext||G.webkitAudioContext;if(!A)return;try{ctx=new A();}catch{return;}
+ // Bir vaqtda ko'p tovush chiqsa ham ovoz bo'g'ilib yoki yorilib ketmasligi uchun chegaralagich.
+ const lim=ctx.createDynamicsCompressor();lim.threshold.value=-9;lim.knee.value=8;lim.ratio.value=14;lim.attack.value=.002;lim.release.value=.16;
+ out=ctx.createGain();out.gain.value=LOUD;out.connect(lim);lim.connect(ctx.destination);dry=ctx.createGain();dry.connect(out);
+ hall=ctx.createConvolver();hall.normalize=false;wet=ctx.createGain();wet.gain.value=0;hall.connect(wet);wet.connect(out);tune();
+ ctx.onstatechange=()=>{if(ctx.state==='running'){const t=clock(),L=pend;pend=[];for(const [n,o,at] of L)if(t-at<350)S.play(n,o);}tell();};
+}
+const LOUD=.95,clock=()=>typeof performance!=='undefined'?performance.now():Date.now(),tell=()=>{for(const f of listeners)f();};
+/** Asosiy balandlik: silliq o'tadi, aks holda chertish eshitiladi. */
+const volume=v=>{out.gain.cancelScheduledValues(ctx.currentTime);out.gain.setTargetAtTime(v,ctx.currentTime,.02);};
+/** Manbani yo'lga ulaydi: filtr → balandlik → chap yoki o'ng tomon → to'g'ri va aks-sado yo'llari. */
+function route(src,g,o){const a=ctx.createGain();let x=src,p=null;if(o.top){const f=ctx.createBiquadFilter();f.type='lowpass';f.Q.value=.4;f.frequency.value=o.top;x.connect(f);x=f;}x.connect(a);a.gain.value=g;let y=a;if(o.pan!==undefined&&ctx.createStereoPanner){p=ctx.createStereoPanner();p.pan.value=clamp(o.pan,-1,1);a.connect(p);y=p;}y.connect(dry);y.connect(hall);return {a,p};}
+
+/** Ohangi aniq tovushlar: ular tasodifan balandroq yoki pastroq chiqmaydi. */
+const PURE=new Set(['marimba','kalimba','chime','ding','star','win','no','photon','pluck','bass','glass','horn','ping','beep','clock']);
+const S=G.PhysicsSound={
  get on(){return on;},
- wake(){open();if(ctx&&ctx.state==='suspended')ctx.resume();},
- toggle(v){on=v===undefined?!on:v;try{localStorage.setItem(KEY,on?'on':'off');}catch{}if(!on){for(const q of hums.values())q.a.gain.setTargetAtTime(0,ctx.currentTime,.03);}else S.wake();return on;},
- /** o: g — balandlik (0–1), f — asosiy chastota, gap — takrorlar orasidagi eng kichik vaqt, s. */
- play(name,o={}){if(!on||!ctx||ctx.state!=='running'||!bank[name])return;const n=ctx.currentTime,gap=o.gap??.045;if(last[name]&&n-last[name]<gap)return;last[name]=n;const g=Math.min(1,Math.max(0,o.g??1));if(g<.02)return;bank[name]({...o,g});},
- /** Har kadrda chaqiriladi; chaqirilmay qolsa ovoz o'zi so'nadi. */
- hum(id,o){if(!on||!ctx||ctx.state!=='running')return;const t=ctx.currentTime;let q=hums.get(id);const [shape,filt,mul]=VOICE[o.type||'tone'];if(!q||q.type!==(o.type||'tone')){if(q)q.kill();const a=ctx.createGain();a.gain.value=0;let s;if(shape==='noise'){s=ctx.createBufferSource();s.buffer=noiseBuf;s.loop=true;}else{s=ctx.createOscillator();s.type=shape;}let f=null;if(filt){f=ctx.createBiquadFilter();f.type=filt;f.Q.value=shape==='noise'?.8:.6;s.connect(f);f.connect(a);}else s.connect(a);a.connect(out);s.start();q={type:o.type||'tone',a,s,f,kill(){a.gain.setTargetAtTime(0,ctx.currentTime,.04);s.stop(ctx.currentTime+.3);hums.delete(id);}};hums.set(id,q);}
-  q.t=t;const fr=Math.min(9000,Math.max(18,o.f||200));if(shape!=='noise')q.s.frequency.setTargetAtTime(fr,t,.03);if(q.f)q.f.frequency.setTargetAtTime(Math.min(12000,fr*mul),t,.04);q.a.gain.setTargetAtTime(Math.min(.5,Math.max(0,o.g??.1)),t,.05);},
- /** So'nggi 0,2 s da yangilanmagan davomli ovozlarni o'chiradi. */
- sweep(){if(!ctx)return;const t=ctx.currentTime;for(const q of [...hums.values()])if(t-q.t>.2)q.kill();},
+ /** Tovush haqiqatan chiqyaptimi (brauzer ruxsat berganmi). */
+ get live(){return !!ctx&&on&&ctx.state==='running';},
+ wake(){if(!on)return;open();if(ctx&&ctx.state!=='running'&&ctx.state!=='closed'&&!(typeof document!=='undefined'&&document.hidden)){clearTimeout(nap);const p=ctx.resume();if(p&&p.catch)p.catch(()=>{});}},
+ toggle(v){on=v===undefined?!on:!!v;try{localStorage.setItem(KEY,on?'on':'off');kept=true;}catch{kept=false;}
+  if(on){ask([room,...wish]);S.wake();if(ctx)volume(LOUD);}
+  else if(ctx){pend=[];volume(0);S.sweep(true);clearTimeout(nap);nap=setTimeout(()=>{if(!on&&ctx.state==='running')ctx.suspend();},160);}
+  tell();return on;},
+ /** Holat o'zgarganda (yoqildi, o'chirildi, brauzer ruxsat berdi) chaqiriladi. */
+ watch(f){listeners.push(f);},
+ /** Kerak bo'ladigan tovushlarni oldindan hisoblab qo'yadi; tovush o'chiq bo'lsa, yoqilganda hisoblanadi. */
+ need(names){for(const n of names)wish.add(n);ask(names);},
+ /** Tajriba o'tadigan joy: sahna olami (lab, field, space…) aks-sadoni belgilaydi. */
+ place(name,o){room=roomOf(name,o);ask([room]);tune();},
+ /** Bir martalik tovush. o: g — balandlik (0–1), f — ohangi (Hz), k — ohang ko'paytuvchisi, gap — takrorlar orasidagi eng kichik vaqt (s), pan — chap/o'ng, id — alohida hisob. */
+ play(name,o={}){
+  if(!on||!ctx||!Bank.has(name))return false;if(ctx.state!=='running'){if(pend.length<8)pend.push([name,o,clock()]);else pend=pend.slice(1).concat([[name,o,clock()]]);return false;}
+  const n=ctx.currentTime,key=o.id||name,g=clamp(o.g??1,0,1);if(g<.015||last[key]!==undefined&&n-last[key]<(o.gap??.045)&&n>=last[key])return false;
+  const q=get(name);if(!q||q.loop){if(!q)late.set(name,{t:n,o});return false;}if(voices.size>=30)return false;last[key]=n;
+  // Bir tovushning bir necha nusxasi bor: ketma-ket bir xili takrorlanmaydi.
+  let i=floor(random()*q.list.length);if(i===q.i&&q.list.length>1)i=(i+1)%q.list.length;q.i=i;
+  const s=ctx.createBufferSource(),pure=PURE.has(name);s.buffer=q.list[i];s.playbackRate.value=clamp((o.f?o.f/q.f:1)*(o.k||1)*(pure?1:1+(random()-.5)*.05),.03,24);
+  // Sekin zarba bo'g'iqroq, kuchlisi yorqinroq eshitiladi.
+  route(s,g,{pan:o.pan,top:!pure&&g<.55?1500*pow(12,g/.55):0});voices.add(s);s.onended=()=>{voices.delete(s);s.disconnect();};s.start(n);return true;},
+ /** Davomli tovush: har kadrda chaqiriladi, chaqirilmay qolsa o'zi so'nadi. g: 1 — tabiiy balandlik; o.k — tezlik/ohang ko'paytuvchisi, o.hz — sof ton chastotasi. */
+ loop(id,name,g,o={}){
+  if(!on||!ctx||ctx.state!=='running'||!(g>.004))return;const t=ctx.currentTime;let q=loops.get(id);if(q&&q.name!==name){q.kill();q=null;}if(q)q.turn=turn;if(q&&t>=q.t&&t-q.t<.02)return;
+  const pure=name[0]==='~',hz=clamp(o.hz||220,16,12000),k=clamp(o.k||1,.12,8);
+  if(!q){let s;if(pure){s=ctx.createOscillator();s.type=name==='~soft'?'triangle':'sine';s.frequency.value=hz;}else{const b=get(name);if(!b||!b.loop)return;s=ctx.createBufferSource();s.buffer=b.list[0];s.loop=true;s.playbackRate.value=k;}
+   const r=route(s,0,{pan:o.pan,top:name==='~soft'?1400:0});if(pure)s.start();else s.start(t,random()*s.buffer.duration*.98);
+   q={name,s,...r,turn,kill(){const n=ctx.currentTime;q.a.gain.cancelScheduledValues(n);q.a.gain.setTargetAtTime(0,n,.045);s.stop(n+.32);if(loops.get(id)===q)loops.delete(id);s.onended=()=>s.disconnect();}};loops.set(id,q);}
+  // Sahifa qotib qolsa ham tovush osilib qolmaydi: 0,6 soniyadan keyin so'nishi oldindan yozib qo'yiladi.
+  q.t=t;q.a.gain.cancelScheduledValues(t);q.a.gain.setTargetAtTime(min(1.6,g)*(pure?.075:1),t,.05);q.a.gain.setTargetAtTime(0,t+.6,.08);
+  if(pure)q.s.frequency.setTargetAtTime(hz,t,.03);else q.s.playbackRate.setTargetAtTime(k,t,.05);if(q.p&&o.pan!==undefined)q.p.pan.setTargetAtTime(clamp(o.pan,-1,1),t,.05);
+ },
+ /** Har kadr oxirida: ketma-ket uch kadrda chaqirilmagan davomli tovushlarni so'ndiradi; all — hammasini. */
+ sweep(all){turn++;if(!ctx)return;const t=ctx.currentTime;for(const q of [...loops.values()])if(all||turn-q.turn>3&&t-q.t>.1)q.kill();},
+ /** Hozir eshitilayotgan davomli tovushlar (tekshiruv uchun). */
+ get playing(){return [...loops.values()].map(q=>q.name);},
 };
-if(typeof addEventListener==='function')for(const n of ['pointerdown','keydown'])addEventListener(n,()=>S.wake(),{passive:true,capture:true});
+// Barmoq bilan bosilganda ruxsat faqat qo'yib yuborilganda (pointerup, touchend) beriladi, sichqonchada esa bosilgan zahoti.
+if(typeof addEventListener==='function'){for(const n of ['pointerdown','pointerup','touchend','click','keydown'])addEventListener(n,()=>S.wake(),{passive:true,capture:true});
+ if(typeof document!=='undefined')document.addEventListener('visibilitychange',()=>{if(!ctx)return;if(document.hidden){S.sweep(true);if(ctx.state==='running')ctx.suspend();}else S.wake();});
+ // Boshqa oynada yoki boshqa sahifada o'chirilsa (keyin «orqaga» bosib shu sahifaga qaytilsa ham), bu yerda ham o'zgaradi.
+ const same=()=>{if(kept&&saved()!==on)S.toggle(saved());};addEventListener('storage',e=>{if(e.key===KEY)same();});addEventListener('pageshow',e=>{if(e.persisted)same();});}
 })();

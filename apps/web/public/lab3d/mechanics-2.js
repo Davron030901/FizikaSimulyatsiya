@@ -47,7 +47,7 @@ d('6.18','wavefronts','M = v/c; sinα = 1/M','Bir jinsli tinch havo, manba nuqta
 
 /* ---------- 7. Gravitatsiya ---------- */
 const AU=[.387,.723,1,1.524,5.203,9.537,19.19,30.07];
-d('7.11','solarSystem','T² = a³; v = 29,8/√a','Orbitalar doiraviy va bir tekislikda. a — astronomik birlikda, T — yilda. Sayyoralar kattaligi va orbitalar oralig‘i sahnada siqib ko‘rsatilgan.',(p,t)=>{const n=round(p.n),a=AU[n-1];return R({n,angles:AU.map((q,i)=>(i*2.4+2*PI*t/q**1.5)%(2*PI)),a},M('Quyoshdan masofa',a,'a.b.'),M('Orbita davri',a**1.5,'yil'),M('Orbital tezlik',29.78/sqrt(a),'km/s'),M('Shu paytgacha aylanishlar',t/a**1.5,''));},{dynamic:true,integer:['n'],timeUnit:'yil',duration:p=>p.years});
+d('7.11','solarSystem','T² = a³; v = 29,8/√a','Orbitalar doiraviy va bir tekislikda. a — astronomik birlikda, T — yilda. Sayyoralar kattaligi va orbitalar oralig‘i sahnada siqib ko‘rsatilgan.',(p,t)=>{const n=round(p.n),a=AU[n-1];return R({n,angles:AU.map((q,i)=>(i*2.4+2*PI*t/q**1.5)%(2*PI)),turns:AU.map((q,i)=>i*1.2/PI+t/q**1.5),a},M('Quyoshdan masofa',a,'a.b.'),M('Orbita davri',a**1.5,'yil'),M('Orbital tezlik',29.78/sqrt(a),'km/s'),M('Shu paytgacha aylanishlar',t/a**1.5,''));},{dynamic:true,integer:['n'],timeUnit:'yil',duration:p=>p.years});
 /* Masofalar ming km da. */
 const moon={R:1.737,Earth:6.371,Sun:696,D:149598};
 d('7.12','eclipse','d = r·sinβ; R_s = R_Y − r(R_Q − R_Y)/D','Bir sinodik oy (29,53 sutka). β — yangi oy va to‘lin oy paytida Oyning Yer orbitasi tekisligidan og‘ishi, tutilish turi Yer markaziga nisbatan taxminiy aniqlanadi.',(p,t)=>{const ph=2*PI*t/29.53,q=p.r*sind(p.beta),Rs=moon.Earth-p.r*(moon.Sun-moon.Earth)/moon.D,Rp=moon.Earth+p.r*(moon.Sun+moon.Earth)/moon.D,cone=moon.R*moon.D/(moon.Sun-moon.R);

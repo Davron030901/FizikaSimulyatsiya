@@ -75,7 +75,15 @@ Uzoqlashtirish¦Отдалить¦Zoom out
 Kuzatish joyini tanlash¦Выбрать точку обзора¦Choose a viewpoint
 Kamerani boshlang‘ich holatga qaytarish¦Вернуть камеру в начальное положение¦Reset the camera
 Ovoz¦Звук¦Sound
+Ovozni o‘chirish¦Выключить звук¦Turn the sound off
+Ovozni yoqish¦Включить звук¦Turn the sound on
+Ovoz o‘chirildi¦Звук выключен¦Sound is off
+Ovoz yoqildi¦Звук включён¦Sound is on
 Parametrlar oynasini ko‘rsatish yoki yashirish¦Показать или скрыть панель параметров¦Show or hide the parameter panel
+Parametrlarni yashirish¦Скрыть параметры¦Hide the parameters
+Parametrlarni ko‘rsatish¦Показать параметры¦Show the parameters
+Panelni sahna ustiga chiqarish¦Открепить панель и поместить поверх сцены¦Detach the panel and float it over the scene
+Panelni joyiga qaytarish¦Вернуть панель на место¦Put the panel back in its place
 Simulyatsiyani to‘liq ekranga chiqarish¦Развернуть симуляцию на весь экран¦Show the simulation full screen
 Boshlash¦Начать¦Start
 To‘xtatish¦Пауза¦Pause
@@ -187,7 +195,8 @@ Termopara — ITS-90 jadvaliga moslangan formula; ho‘l termometr — Magnus va
 Qanot atrofidagi oqim shakli — Jukovskiy profili (ideal suyuqlik), 15° dan keyingi oqim uzilishi shartli ko‘rsatiladi.¦Форма потока у крыла — профиль Жуковского (идеальная жидкость), срыв потока после 15° показан условно.¦The flow round the wing uses a Joukowski profile (ideal fluid); stall beyond 15° is shown schematically.
 Real gaz — Van-der-Vaals tenglamasi; termoyadro reaksiyasi tezligi — Bosch–Hale yaqinlashuvi; tunnel effekti — to‘g‘ri burchakli to‘siq uchun aniq yechim.¦Реальный газ — уравнение Ван-дер-Ваальса; скорость термоядерной реакции — приближение Боша–Хейла; туннельный эффект — точное решение для прямоугольного барьера.¦Real gas: the van der Waals equation; fusion reaction rate: the Bosch–Hale approximation; tunnelling: the exact solution for a rectangular barrier.
 Nisbiylik — inersial sanoq sistemalari; qora tuynuk — aylanmaydigan (Shvarsshild), undagi nur yo‘li har bir nuqta uchun qadam-baqadam hisoblanadi, diskning rangi va yorqinligi esa shartli.¦Относительность — инерциальные системы отсчёта; чёрная дыра — невращающаяся (Шварцшильда), путь луча в ней считается пошагово для каждой точки, а цвет и яркость диска условны.¦Relativity uses inertial frames; the black hole is non-rotating (Schwarzschild), the path of light is calculated step by step for every point, while the colour and brightness of the disk are conventional.
-Atrof-muhit (xona, dala, ko‘cha, odamlar), jismlarning rangi va ovozlar — bezak: ular hisobga ta’sir qilmaydi.¦Окружение (комната, поле, улица, люди), цвет тел и звуки — оформление: на расчёт они не влияют.¦The surroundings (room, field, street, people), the colours of objects and the sounds are decoration and do not affect the calculation.
+Atrof-muhit (xona, dala, ko‘cha, odamlar) va jismlarning rangi — bezak: ular hisobga ta’sir qilmaydi.¦Окружение (комната, поле, улица, люди) и цвет тел — оформление: на расчёт они не влияют.¦The surroundings (room, field, street, people) and the colours of objects are decoration and do not affect the calculation.
+Ovoz tajribaning hisoblangan holatidan olinadi: tezlik, kuch yoki chastota o‘zgarsa, tovush ham o‘zgaradi. Quloq eshitmaydigan narsalar (yorug‘lik, maydon, atomlar, koinot) shartli mayin ohang bilan berilgan.¦Звук берётся из рассчитанного состояния опыта: меняются скорость, сила или частота — меняется и звук. То, чего ухо не слышит (свет, поля, атомы, космос), передано условным мягким тоном.¦The sound follows the calculated state of the experiment: when the speed, force or frequency changes, so does the sound. What the ear cannot hear (light, fields, atoms, space) is given a soft conventional tone.
 «Shuncha uyga yetadi» kabi taqqoslashlar taxminiy: bitta xonadon yiliga 3000 kWh elektr sarflaydi deb olingan.¦Сравнения вроде «хватит на столько-то домов» приблизительны: принято, что одна семья расходует 3000 кВт·ч в год.¦Comparisons such as “enough for so many homes” are approximate: one household is assumed to use 3000 kWh of electricity a year.
 Har bir mavzu sahifasidagi «Model chegarasi» shu tajribaga tegishli farazlarni aytadi.¦Раздел «Границы модели» на странице каждой темы называет допущения этого опыта.¦“Limits of the model” on each topic page lists the assumptions of that experiment.
 Dasturiy ta’minot va xaritalar¦Программы и карты¦Software and maps

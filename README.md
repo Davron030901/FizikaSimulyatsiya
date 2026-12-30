@@ -106,6 +106,11 @@ yonma-yon, katta ekran va proyektorda hamma narsa kattalashadi. Sekin qurilmada 
 o'zi pasayadi (aniqlik, soya). WebGL 2 kerak: Chrome 80+, Firefox 75+, Safari 15+,
 Samsung Internet 13+.
 
+**Parametrlar paneli** (`panel.js`) model ko'rinishini to'smasligi uchun yashiriladi yoki suriladi, oddiy
+holatda ham, to'liq ekranda ham. Sarlavhadagi tugma yoki P uni chetga yashiradi, chetdagi «Parametrlar»
+yorlig'i qaytaradi. Sarlavhasidan ushlab tortilsa, panel sahna ustida suriladi, chetga itarilsa — yashirinadi.
+Tik telefonda panel pastga yig'iladi, to'liq ekranda balandligi tortib o'zgartiriladi. Tanlov brauzerda saqlanadi.
+
 | Fayl | Vazifasi |
 |------|----------|
 | `engine.js`, `mechanics.js`, `fields-fluids.js`, `thermal-electric.js`, `optics-quantum.js`, `mechanics-2.js`, `modern-2.js`, `practicum.js`, `curriculum*.js` | Fizik modellar: formulalar, birliklar, model chegaralari |
@@ -114,9 +119,12 @@ Samsung Internet 13+.
 | `scenes-math.js`, `scenes-math-1.js` … `scenes-math-11.js` | Matematika sahnalari: birinchisida umumiy qismlar (koordinatalar qutisi, sirt, ko'pyoq), qolganlarida mavzular |
 | `scene-kit.js` | Sahna qurish vositalari: jismlar, strelkalar, asboblar, ushlagichlar |
 | `scenes-mechanics.js`, `scenes-mechanics-2.js`, `scenes-gravity.js`, `scenes-statics.js`, `scenes-fluids.js`, `scenes-thermal.js`, `scenes-electric.js`, `scenes-optics.js`, `scenes-atomic.js`, `scenes-electric-2.js`, `scenes-practicum.js`, `scenes-curriculum-*.js` | Fizika mavzularining 3D sahnalari |
-| `worlds.js`, `textures.js`, `sound.js` | Tajriba joylari (fizika xonasi, dala, yo'l, muz, fazo, mikrodunyo, suv osti), naqshlar va ovozlar. Rasm va ovoz fayllari yo'q, hammasi kodda hosil qilinadi |
+| `worlds.js`, `textures.js` | Tajriba joylari (fizika xonasi, dala, yo'l, muz, fazo, mikrodunyo, suv osti) va naqshlar. Rasm fayllari yo'q, hammasi kodda hosil qilinadi |
+| `sound-bank.js`, `sound.js` | Tovushlar: har birining fizik modeli (zarba, ishqalanish, pufak, alanga, dvigatel, tor…) va ularni chalish, ovozni o'chirib-yoqish. Ovoz fayllari yo'q |
+| `score.js`, `scenes-score.js`, `math-score.js` | Tovush ssenariysi: qaysi tajribada nima, qachon va qanday kuch bilan eshitiladi |
 | `hands.js` | Jismni ushlash, tortish, burash va bosish |
 | `play.js`, `game.js` | Topshiriqlar va savollar matni; ularni tekshirish, yulduz va daraja |
+| `panel.js` | Parametrlar panelini yashirish va surish |
 | `viewer.js`, `app.js`, `lab.css`, `shell.html` | Kamera, sahifa mantig'i va ko'rinishi |
 | `i18n.js`, `i18n/ru.js`, `i18n/en.js` | Til qatlami va lug'atlar. Lug'atlarni `build-labs.mjs` `tools/i18n/` dan yig'adi |
 | `search.js`, `i18n/search.js` | Uch tilli qidiruv va uning ro'yxati |
@@ -126,7 +134,7 @@ Samsung Internet 13+.
 ```bash
 node tools/build-labs.mjs     # mavzu ma'lumoti, play.js yoki shell.html o'zgarganda (Node 22.13+)
 node tools/serve-labs.mjs     # http://127.0.0.1:4173/lab3d/index.html
-node --test tools/test-labs.mjs tools/test-lab-ui.mjs tools/test-lab-i18n.mjs
+node --test tools/test-labs.mjs tools/test-lab-ui.mjs tools/test-lab-i18n.mjs tools/test-lab-sound.mjs
 node tools/make-thumbs.mjs 1.5  # 1.5-mavzu sahnasi o'zgargan bo'lsa, rasmini yangilash (server va Playwright kerak)
 ```
 
@@ -154,6 +162,20 @@ ularni `f.p` (parametrlar), `f.s` (model holati), `f.m` (ko'rsatkichlar) va `f.t
 joylashtiradi. `k.grab(jism, 'parametr')` jismni ushlanadigan qiladi: qaysi qiymatda jism barmoq
 ostiga tushishini `hands.js` sahnaning o'zidan topadi, shuning uchun jism har doim modeldagi
 yo'li bo'ylab yuradi. Har bir parametrning sahnada ushlagichi bo'lishi kerak, buni test tekshiradi.
+
+**Ovoz.** Har bir mavzuning o'z tovush ssenariysi bor: tovush modelning hozirgi holatidan olinadi,
+shuning uchun sahnadagi hodisa bilan bir paytda, uning tezligi va kuchiga mos chiqadi; tajriba
+to'xtasa, tovush ham tinadi. Foydalanuvchi ovozni yuqoridagi «Ovoz» tugmasi, sahnadagi karnay
+belgisi yoki `M` tugmasi bilan o'chiradi, tanlov brauzerda saqlanadi. Brauzer tovushga faqat
+birinchi bosishdan keyin ruxsat beradi. Ssenariy shunday yoziladi (kod tuzilishi `score.js` boshida):
+
+```js
+// parametr:tur — qo'l bilan o'zgartirilgandagi tovush; keyin — tajribaning o'zi chiqaradigan tovushlar
+'6.1':['l:rope g:fine A:steelball', q => {
+  q.loop('air', .35 * q.sat(q.s.w, 2), .8 + abs(q.s.w) / 6);       // shuvillash burchak tezlikka qarab kuchayadi
+  q.back('chekka', q.s.angle, 'rope', .08 + .3 * q.s.amp, .9);     // chekka nuqtada ip g'irchillaydi
+}],
+```
 
 **Topshiriq va savol.** `play.js` da `T('1.5', 'Otish', ['Koptokni *60 m* dagi nishonga tushiring', '0~60±1.5'])`:
 shartda son — ko'rsatkichning tartib raqami, so'z — parametr kaliti, `~` — taxminan teng,
@@ -703,16 +725,24 @@ DATABASE_URL=... npm run test:migration   # migratsiya sxemaga mos keladimi (psq
 DATABASE_URL=... npm run db:check          # baza to'liq to'ldirilganmi
 npm run test:api                          # 51 ta public endpoint tekshiruvi
 ADMIN_EMAIL=... ADMIN_PASSWORD=... npm run test:admin   # login -> qoralama -> nashr -> reset
-npm run build:web && npm run test:web     # 16 sahifa + 24 mazmun tekshiruvi
-npm run build:web && npm run audit        # a11y + SEO + WCAG kontrast
 ```
+
+Faqat `npm run build:web` talab qiladiganlar (API va baza kerak emas):
+
+```bash
+npm run test:web      # yo'naltirishlar, 410 ta 3D sahifa va ular yuklaydigan barcha fayllar, sitemap, sarlavhalar
+npm run audit         # a11y + SEO + WCAG kontrast
+npm run test:symbols  # admin login sahifasidagi suzuvchi belgilar
+```
+
+3D laboratoriyaning o'z testlari yuqorida, «3D laboratoriya» bo'limida.
 
 > `test:admin` ma'lumotni o'zgartiradi, lekin oxirida simulyatsiyani demo holatiga
 > qaytaradi. `TEST_TOPIC_SLUG` bilan boshqa mavzuni tanlash mumkin.
 
-`npm run audit` API va Next serverni ko'tarib, render qilingan HTML'ni tekshiradi:
+`npm run audit` Next serverni ko'tarib, sayt yuboradigan HTML'ni (410 mavzu sahifasi ham) tekshiradi:
 sarlavhalar ierarxiyasi, `alt` / `title` / `aria-label` atributlari, meta teglar,
-canonical, OG rasmlar, `manifest.webmanifest`, `sitemap.xml`, hamda dizayn
+OG rasmlar, `manifest.webmanifest`, `sitemap.xml`, hamda dizayn
 tokenlarining WCAG kontrast nisbatlari (light va dark uchun alohida).
 
 > **Eslatma:** bu Lighthouse emas. Brauzer talab qiladigan ko'rsatkichlar (LCP, CLS,
@@ -724,15 +754,13 @@ tokenlarining WCAG kontrast nisbatlari (light va dark uchun alohida).
 ## SEO va accessibility
 
 **SEO:**
-- Har bir sahifada `generateMetadata`: title, description, canonical, OpenGraph, Twitter
+- Har bir mavzu sahifasining o'z title va description'i bor (`tools/build-labs.mjs` yozadi)
 - Dinamik OG rasmlar: umumiy (`/opengraph-image`) va har bir mavzu uchun alohida
   (bo'lim rangi, kodi va nomi bilan)
-- JSON-LD: `WebSite` + `SearchAction` (bosh sahifa), `Course` (bo'lim),
-  `LearningResource` (mavzu), `BreadcrumbList` (bo'lim va mavzu)
 - `sitemap.xml` — laboratoriya, «Loyiha haqida» va 410 mavzu, `robots.txt` — `/admin` yopiq
 - `manifest.webmanifest` + SVG ikonka (telefonga o'rnatish mumkin)
 
-**Fon bezagi.** Bosh sahifa va admin login sahifasida fizika belgilari (`v`, `F`,
+**Fon bezagi.** Admin login sahifasida fizika belgilari (`v`, `F`,
 `ω`, `∫`) va qisqa formulalar (`F = ma`, `E = mc²`) sekin suzib yuradi —
 `components/decor/FloatingSymbols.tsx`.
 

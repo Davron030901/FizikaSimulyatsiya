@@ -179,10 +179,8 @@ normal=faceDirection*normalize((viewMatrix*vec4(-2.*uH*wv.y,1.,-2.*uH*wv.z,0.)).
    const arms=[-1,1].map(s=>{const a=k.group(g,[0,1.3,s*.2]);cap(.055,.2,c,[0,-.14,0],null,a);cap(.045,.2,c,[.015,-.37,0],[0,0,.12],a);k.sphere(.05,skin,{in:a,at:[.035,-.54,0],seg:16});return a;});return {group:g,arms};},
   /** Zarrachalar bulutchasi: uchqun, chang, sachratqi. Faqat tajriba ketayotganda chiqadi. */
   puff(at,o={}){if(!k.live)return;if(!pool)pool=makePool();for(let i=0;i<(o.n||14);i++)pool.add(at,o);},
-  /** Ovoz: faqat jonli kadrda. */
+  /** Hodisa ovozi (zarba, portlash): faqat jonli kadrda. Davomli va ritmli tovushlar scenes-score.js va math-score.js da. */
   say(name,o){if(k.live&&globalThis.PhysicsSound)globalThis.PhysicsSound.play(name,o);},
-  /** Davomli ovoz (dvigatel, shamol, suv): tajriba ketayotgan paytda eshitiladi. */
-  hum(id,o){if(k.live&&k.live.playing&&globalThis.PhysicsSound&&o.g>.004)globalThis.PhysicsSound.hum(id,o);},
   /** Taxtacha yozuv: ustun ustidagi ikki tomonlama lavha. */
   sign(text,o={}){const g=k.group(o.in,o.at),w=o.w||.9,h=o.h||.42,y=o.y??1.1;k.cyl(.03,.03,y,0x8b979c,{in:g,at:[0,y/2,0],metal:.7});const b=k.box(w,h,.05,o.c??0xf4f6f2,{in:g,at:[0,y+h/2-.05,0],r:.02});for(const s of [1,-1])k.decal(w-.06,h-.06,160,(x,W,H)=>{x.fillStyle=css(o.c??0xf4f6f2);x.fillRect(0,0,W,H);x.fillStyle=css(o.color??0x1c2b2a);let z=H*.72;do{x.font=`700 ${z}px ${FONT}`;z*=.93;}while(x.measureText(text).width>W*.92&&z>8);x.textAlign='center';x.textBaseline='middle';x.fillText(text,W/2,H*.54);},{in:g,at:[0,y+h/2-.05,.028*s],rot:[0,s>0?0:PI2/2,0]});g.userData.bg=true;return {group:g,board:b};},
   /** Sayyora globusi: haqiqiy sirt naqshi bilan. name — PhysicsTextures dagi nom; o.air — atmosfera shu'lasi rangi. */

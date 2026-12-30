@@ -22,6 +22,11 @@ const url=new URL(location.href),slug=document.body.dataset.topic,topic=topics.f
 function mark(sec){const n=$('sections');if(!n.querySelectorAll)return;for(const a of n.querySelectorAll('a[data-section]')){if(a.dataset.section===sec)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');}const c=n.querySelector('[data-section][aria-current]');n.scrollLeft=c?c.offsetLeft-n.offsetLeft-12:0;}
 /** Chap menyu: fanlar, tanlangan fan ostida esa uning bo'limlari. */
 function menu(fan){$('sections').innerHTML=FANS.map(f=>`<a class="fan" href="index.html?fan=${f.id}"${f===fan?' aria-current="true"':''}>${icon(f.id==='fizika'?'atom':'solid')}${esc(f.title)}<small>${f.list.reduce((n,s)=>n+s.topics.length,0)}</small></a>`+(f===fan?f.list.map(s=>`<a href="index.html?bolim=${encodeURIComponent(s.slug)}" data-section="${esc(s.slug)}"><i style="background:${esc(s.color)}"></i>${esc(s.title)}<small>${s.topics.length}</small></a>`).join(''):'')).join('');}
+/** Ovoz tugmalari: yuqori qatorda, menyuda va sahnada. Tanlov hamma sahifada saqlanadi; klaviaturada — M. */
+const mute=()=>{const Z=globalThis.PhysicsSound;if(!Z)return;const on=Z.toggle();toast(tr(on?'Ovoz yoqildi':'Ovoz o‘chirildi'));if(on)sound('click');};
+function voice(){const on=!globalThis.PhysicsSound||PhysicsSound.on;for(const b of document.querySelectorAll('[data-sound]')){b.innerHTML=icon(on?'sound':'mute')+`<span class="txt">${tr('Ovoz')}</span>`;b.title=tr(on?'Ovozni o‘chirish':'Ovozni yoqish')+' (M)';b.setAttribute('aria-pressed',String(on));b.onclick=mute;}}
+voice();if(globalThis.PhysicsSound)PhysicsSound.watch(voice);
+document.addEventListener('keydown',e=>{const q=e.target;if(e.code==='KeyM'&&!e.repeat&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!(q&&/^(INPUT|SELECT|TEXTAREA)$/.test(q.tagName)&&q.type!=='range'))mute();});
 if(topic){menu(fanOf(topic.section));mark(topic.section.slug);detail(topic);PhysicsSearch.box(PhysicsSearch.over(topics,E.models),{tr,L,esc,topics});}else index();
 
 function index(){
@@ -100,16 +105,14 @@ function detail(topic){
  $('grid-toggle').onchange=()=>viewer&&viewer.showGrid($('grid-toggle').checked);
  $('label-toggle').onchange=()=>viewer&&viewer.showLabels($('label-toggle').checked);
  $('spin-toggle').onchange=()=>{if(viewer)viewer.autoRotate=$('spin-toggle').checked;};
- $('sound').onclick=()=>{if(globalThis.PhysicsSound)PhysicsSound.toggle();voice();sound('click');};const voice=()=>{const on=!globalThis.PhysicsSound||PhysicsSound.on;$('sound').innerHTML=icon(on?'sound':'mute');$('sound').setAttribute('aria-pressed',String(on));};voice();
  $('view-reset').onclick=()=>{$('view-menu').hidden=true;if(viewer)viewer.resetView();};$('views').onclick=()=>{const m=$('view-menu');m.hidden=!m.hidden;$('views').setAttribute('aria-expanded',String(!m.hidden));};$('view-menu').onclick=e=>{const b=e.target.closest('[data-look]');if(b&&viewer)viewer.look(b.dataset.look);};$('follow').onclick=()=>viewer&&viewer.unfollow();$('zoom-in').onclick=()=>viewer&&viewer.zoom(.82);$('zoom-out').onclick=()=>viewer&&viewer.zoom(1.22);
  // To'liq ekran: model bilan birga slayderlar ham ochiladi. iPhone'dagi Safari bunga ruxsat bermaydi, u yerda sahifa ustini CSS yopadi.
  // Ba'zi ilovalar ichidagi brauzer (masalan, Telegram) to'liq ekranni ochib, shu zahoti yopadi: unda ham CSS ko'rinishi qoladi.
- let since=0;const lab=$('lab'),native=()=>document.fullscreenElement||document.webkitFullscreenElement;
- function wide(on){lab.classList.toggle('full',on);document.documentElement.classList.toggle('no-scroll',on);if(!on)lab.classList.remove('solo');$('fullscreen').innerHTML=icon(on?'small':'full');$('fullscreen').setAttribute('aria-pressed',String(on));if(viewer)viewer.immersive(on);}
+ let since=0;const lab=$('lab'),panel=globalThis.PhysicsPanel?PhysicsPanel(lab,tr):null,native=()=>document.fullscreenElement||document.webkitFullscreenElement;
+ function wide(on){lab.classList.toggle('full',on);document.documentElement.classList.toggle('no-scroll',on);if(panel)panel.layout();$('fullscreen').innerHTML=icon(on?'small':'full');$('fullscreen').setAttribute('aria-pressed',String(on));if(viewer)viewer.immersive(on);}
  $('fullscreen').onclick=()=>{const on=!lab.classList.contains('full');wide(on);if(!on){if(native())(document.exitFullscreen||document.webkitExitFullscreen).call(document);return;}since=Date.now();const ask=lab.requestFullscreen||lab.webkitRequestFullscreen,r=ask&&ask.call(lab);if(r&&r.catch)r.catch(()=>{});};
  for(const n of ['fullscreenchange','webkitfullscreenchange'])document.addEventListener(n,()=>{if(!native()&&Date.now()-since>700)wide(false);});
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!native()&&lab.classList.contains('full'))wide(false);});
- $('panel-toggle').onclick=()=>lab.classList.toggle('solo');
 
  /* Grafik */
  $('graph-x').innerHTML=(model.dynamic?`<option value="t">${esc(L('Vaqt, {}',tu))}</option>`:'')+params.map(p=>`<option value="${esc(p.key)}">${esc(p.label+(p.unit?', '+p.unit:''))}</option>`).join('');
@@ -179,6 +182,10 @@ function detail(topic){
  const hands=new PhysicsHands(viewer,host);hands.setup();viewer.reframe(true);
  const list=[...new Set([...kit().grabs.map(g=>g.say),...kit().taps.map(g=>g.say)].filter(Boolean).map(tr))];if(list.length){$('task-title').textContent=tr('Qo‘lingiz bilan');$('task').innerHTML=list.map(x=>`<span>${esc(x[0].toUpperCase()+x.slice(1))}</span>`).join('');}
 
+ /* Ovoz: tajribaning o'zi chiqaradigan tovushlar (score.js), joyning aks-sadosi. Kerakli tovushlar sahna ochilib bo'lgach hisoblab qo'yiladi. */
+ const Z=globalThis.PhysicsSound,world=kit().view.world||['lab'],score=Z&&globalThis.PhysicsScore?PhysicsScore.runner(topic,model,params,world,Z):null;
+ if(score){Z.place(...world);setTimeout(()=>Z.need(PhysicsScore.names(topic,model,params,world,PhysicsSoundBank.has,S.builders[model.kind])),500);}
+
  // Telefon xotirasi yetmaganda brauzer 3D tasvirni o'chirib qo'yadi: o'zi tiklanmasa, qayta yuklash taklif qilinadi.
  let lost=0;viewer.onlost=v=>{clearTimeout(lost);if(!v){$('scene-error').hidden=true;return;}lost=setTimeout(()=>trouble(tr('3D tasvir to‘xtab qoldi.')),2500);};
  viewer.onfollow=on=>{$('follow').hidden=!on;};
@@ -188,12 +195,12 @@ function detail(topic){
  let visible=true;if(typeof IntersectionObserver!=='undefined')new IntersectionObserver(es=>{visible=es[es.length-1].isIntersecting;}).observe($('stage-panel'));
  // Bir martalik tajribani foydalanuvchining o'zi boshlaydi; davriy hodisa esa o'zi ketayotgan bo'ladi.
  if(url.searchParams.get('pauza')===null)setPlaying(!calm&&!model.once);
- let last=0,idle=true,awake=60,odd=false;const tick=now=>{requestAnimationFrame(tick);const ms=last?now-last:0,real=Math.min(ms/1000,.1),dt=Math.min(ms/1000,.2)*speed;last=now;if(document.hidden||!visible){idle=true;return;}
+ let last=0,idle=true,awake=60,odd=false;const tick=now=>{requestAnimationFrame(tick);const ms=last?now-last:0,real=Math.min(ms/1000,.1),dt=Math.min(ms/1000,.2)*speed;last=now;if(document.hidden||!visible){if(!idle&&Z)Z.sweep(true);idle=true;return;}
   const K=kit(),go=playing&&!K.held;live.dt=real;live.playing=go;
   if(go){vt+=dt;if(model.dynamic){if(model.once&&t>=duration){hold+=real;if(hold>.5)setPlaying(false);}else{t+=dt*rate();if(t>=duration)t=model.once?duration:t%duration;}frame();}else draw();}
   else if(easing>0||K.held)draw();
   if(easing>0){easing-=real;if(easing<=0){K.easing=false;draw();}}
-  game.step(real,values,result.metrics,t,duration,!!K.held);if(globalThis.PhysicsSound)PhysicsSound.sweep();
+  game.step(real,values,result.metrics,t,duration,!!K.held);if(score){score.frame({p:values,s:result.scene,m:result.metrics,t,T:duration,vt,dt:real,go,held:K.held});Z.sweep();}
   // Tajriba to'xtab turganda ham atrof jonli: bulut, suv, soat. Uzoq tegilmasa, batareyani tejash uchun to'xtaydi.
   if(!go&&(awake-=real)>0&&(odd=!odd))viewer.dirty=true;
   viewer.render(real);if(go&&!idle)viewer.pace(ms);idle=false;};requestAnimationFrame(tick);
