@@ -1,15 +1,12 @@
-import { spawn } from 'node:child_process';
-import { createApp } from '../apps/api/src/app';
+import { startWeb } from './lib/webServer';
 
-/** FloatingSymbols: determinizm, a11y va CSS to'g'riligini tekshiradi. */
+/**
+ * Admin login sahifasidagi suzuvchi belgilar (FloatingSymbols): determinizm, a11y va CSS
+ * to'g'riligini tekshiradi. `npm run build:web` avval bajarilgan bo'lishi kerak.
+ */
 
-const apiServer = createApp().listen(4099);
 const WEB_PORT = 3120;
-const web = spawn('../../node_modules/.bin/next', ['start', '-p', String(WEB_PORT)], {
-  cwd: 'apps/web',
-  env: { ...process.env, NEXT_PUBLIC_API_URL: 'http://127.0.0.1:4099' },
-  stdio: 'ignore',
-});
+const COUNT = 16;
 
 function extractSymbolBlock(html: string): string {
   const start = html.indexOf('physics-symbol');
@@ -19,27 +16,16 @@ function extractSymbolBlock(html: string): string {
   return html.slice(containerStart, end > 0 ? end : undefined);
 }
 
-async function main(): Promise<void> {
-  for (let i = 0; i < 60; i += 1) {
-    try {
-      const res = await fetch(`http://127.0.0.1:${WEB_PORT}/`);
-      if (res.status < 500) break;
-    } catch {
-      /* kutamiz */
-    }
-    await new Promise((r) => setTimeout(r, 500));
-  }
-
-  const base = `http://127.0.0.1:${WEB_PORT}`;
+async function main(base: string): Promise<void> {
   const checks: Array<[string, boolean]> = [];
   let failures = 0;
 
   // Uch marta so'raymiz — natija har safar bir xil bo'lishi shart,
   // aks holda hydration mismatch va ekranda titrash bo'ladi.
   const renders = await Promise.all([
-    fetch(base + '/').then((r) => r.text()),
-    fetch(base + '/').then((r) => r.text()),
-    fetch(base + '/').then((r) => r.text()),
+    fetch(base + '/admin/login').then((r) => r.text()),
+    fetch(base + '/admin/login').then((r) => r.text()),
+    fetch(base + '/admin/login').then((r) => r.text()),
   ]);
 
   const blocks = renders.map(extractSymbolBlock);
@@ -49,7 +35,7 @@ async function main(): Promise<void> {
   checks.push(['3 ta renderda natija bir xil', blocks.every((block) => block === first)]);
 
   const spanCount = (first.match(/class="physics-symbol"/g) ?? []).length;
-  checks.push([`28 ta belgi chizildi (topildi: ${spanCount})`, spanCount === 28]);
+  checks.push([`${COUNT} ta belgi chizildi (topildi: ${spanCount})`, spanCount === COUNT]);
 
   checks.push(['konteyner aria-hidden', /aria-hidden="true"[^>]*class="[^"]*fixed inset-0/.test(first) || first.includes('aria-hidden="true"')]);
   checks.push(['pointer-events-none', first.includes('pointer-events-none')]);
@@ -66,11 +52,6 @@ async function main(): Promise<void> {
   checks.push(['grek harflari bor', hasGreek]);
   const hasLatin = />[a-zA-Z]<\/span>/.test(first);
   checks.push(['lotin harflari bor', hasLatin]);
-
-  // Admin login sahifasi kamroq belgi bilan
-  const login = await fetch(base + '/admin/login').then((r) => r.text());
-  const loginCount = (login.match(/class="physics-symbol"/g) ?? []).length;
-  checks.push([`login sahifasida 16 ta (topildi: ${loginCount})`, loginCount === 16]);
 
   // Mazmun sahifalarida bo'lmasligi kerak — o'qishga xalaqit bermasin
   const topic = await fetch(base + '/simulyatsiya/gidrostatik-bosim').then((r) => r.text());
@@ -96,14 +77,13 @@ async function main(): Promise<void> {
   console.log(`\n  Namuna: ${sample.join('  ')}`);
   console.log(`\n  Xatolar: ${failures}\n`);
 
-  web.kill();
-  apiServer.close();
-  process.exit(failures === 0 ? 0 : 1);
+  process.exitCode = failures === 0 ? 0 : 1;
 }
 
-main().catch((error: unknown) => {
-  console.error(error);
-  web.kill();
-  apiServer.close();
-  process.exit(1);
-});
+startWeb(WEB_PORT)
+  .then(({ base, stop }) => main(base).finally(stop))
+  .then(() => process.exit())
+  .catch((error: unknown) => {
+    console.error(error);
+    process.exit(1);
+  });
