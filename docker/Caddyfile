@@ -1,6 +1,10 @@
 {$SITE_ADDRESS} {
 	encode zstd gzip
 
+	# Telegram bot saytning o'zida ishlaydi, Express API'da emas.
+	handle /api/telegram* {
+		reverse_proxy web:3000
+	}
 	@api path /api /api/*
 	handle @api {
 		reverse_proxy api:4000

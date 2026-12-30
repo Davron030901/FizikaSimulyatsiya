@@ -37,6 +37,7 @@ POSTGRES_PASSWORD=$(secret 24)
 JWT_SECRET=$(secret 32)
 ADMIN_EMAIL=admin@physicslab.uz
 ADMIN_PASSWORD=$(secret 8)
+TELEGRAM_BOT_TOKEN=
 ENV
     echo "Parollar yaratildi va .env fayliga yozildi. Uning nusxasini xavfsiz joyda saqlang."
   fi
@@ -45,10 +46,19 @@ fi
 # Kichik serverda xotira yetishi uchun obrazlar navbat bilan yig'iladi.
 docker compose build api
 docker compose build web
-docker compose up -d --wait --wait-timeout 300 db api web proxy
+docker compose up -d --wait --wait-timeout 300 db api web
+# Qayta yaratiladi: aks holda git pull dan keyin eski Caddyfile bilan ishlayveradi.
+docker compose up -d --wait --no-deps --force-recreate proxy
 docker image prune -f >/dev/null
 
 url="$(sed -n 's/^SITE_URL=//p' .env)"
 echo
 echo "Tayyor: $url"
 echo "Admin:  $url/admin/login (email va parol .env faylida)"
+
+if grep -q '^TELEGRAM_BOT_TOKEN=.' .env; then
+  echo
+  echo "Telegram bot:"
+  docker compose exec -T web node -e \
+    "fetch('http://127.0.0.1:3000/api/telegram/setup').then(r=>r.text()).then(console.log,e=>console.log('Bot ulanmadi:',e.message))"
+fi

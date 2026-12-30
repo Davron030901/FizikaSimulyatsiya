@@ -56,6 +56,18 @@ Mavzular o'zi yuklanadi. Bu qadam faqat admin panel orqali simulyatsiya joylagan
 Skript manzilni so'raydi: Neon'dagi `DIRECT_URL` ni (poolersiz) qo'ying. Neon'dagi bazaga tegilmaydi.
 Admin hisoblari ham ko'chadi, ya'ni eski email va parol bilan ham kirsa bo'ladi.
 
+## Telegram Mini App
+
+Mini App shu saytning o'zi, alohida server kerak emas. Telegram faqat HTTPS manzilni ochadi, shuning uchun
+domen shart: IP manzil bilan o'rnatilgan saytda bot ulanmaydi.
+
+1. Telegram'da [@BotFather](https://t.me/BotFather) ga `/newbot` yozib, token oling (Vercel uchun olgan bo'lsangiz, o'shaning o'zi).
+2. Serverda `nano .env` bilan faylni oching va tokenni yozing: `TELEGRAM_BOT_TOKEN=...`
+3. `./docker/deploy.sh` ni ishga tushiring. U botni saytga o'zi ulaydi va oxirida bot havolasini ko'rsatadi.
+
+Bitta bot bir vaqtda bitta saytga ulanadi: shu qadamdan keyin u Vercel'dagi emas, serverdagi saytni ochadi.
+BotFather'da «Configure Mini App» manzilini kiritgan bo'lsangiz, uni ham yangi domenga almashtiring.
+
 ## Kundalik ishlar
 
 | Ish | Buyruq |

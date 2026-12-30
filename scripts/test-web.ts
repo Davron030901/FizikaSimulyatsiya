@@ -128,7 +128,11 @@ async function main(base: string): Promise<void> {
   report(`Sitemapda ortiqcha manzil yo'q (${urls.length})`, urls.length === allTopics.length + 2);
   const { headers } = await fetch(base + LAB);
   report('X-Content-Type-Options: nosniff', headers.get('x-content-type-options') === 'nosniff');
-  report('X-Frame-Options: SAMEORIGIN', headers.get('x-frame-options') === 'SAMEORIGIN');
+  report(
+    'laboratoriyani faqat Telegram Web iframe ichida ocha oladi',
+    headers.get('content-security-policy') === "frame-ancestors 'self' https://web.telegram.org" &&
+      !headers.has('x-frame-options'),
+  );
   report("X-Powered-By yo'q", !headers.has('x-powered-by'));
   const admin = (await fetch(`${base}/admin/login`)).headers;
   report('Admin sahifasi indekslanmaydi', (admin.get('x-robots-tag') ?? '').includes('noindex'));

@@ -45,6 +45,8 @@ services:
       args:
         NEXT_PUBLIC_API_URL: ${SITE_URL:?}
         NEXT_PUBLIC_SITE_URL: ${SITE_URL:?}
+    environment:
+      TELEGRAM_BOT_TOKEN: ${TELEGRAM_BOT_TOKEN:-}
 
   api:
     <<: *api
