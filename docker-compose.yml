@@ -1,0 +1,87 @@
+# PhysicsLab UZ: sayt, API, baza va HTTPS bitta serverda.
+# Ishga tushirish: ./docker/deploy.sh   Yo'riqnoma: docker/README.md
+name: physicslab
+
+x-common: &common
+  restart: unless-stopped
+  logging:
+    driver: json-file
+    options: { max-size: 10m, max-file: "3" }
+
+x-api: &api
+  <<: *common
+  image: physicslab-api
+  build: ./apps/api
+  environment: &api-env
+    NODE_ENV: production
+    PORT: 4000
+    DATABASE_URL: &db-url postgresql://physicslab:${POSTGRES_PASSWORD:?.env yo'q, avval ./docker/deploy.sh ni ishga tushiring}@db:5432/physicslab
+    DIRECT_URL: *db-url
+    FRONTEND_URL: ${SITE_URL:?}
+    JWT_SECRET: ${JWT_SECRET:?}
+
+services:
+  # Tashqariga ochiq yagona qism. HTTPS sertifikatni o'zi oladi va yangilaydi.
+  proxy:
+    <<: *common
+    image: caddy:2-alpine
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:?}
+    volumes:
+      - ./docker/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on: [web, api]
+
+  web:
+    <<: *common
+    image: physicslab-web
+    build:
+      context: ./apps/web
+      args:
+        NEXT_PUBLIC_API_URL: ${SITE_URL:?}
+        NEXT_PUBLIC_SITE_URL: ${SITE_URL:?}
+
+  api:
+    <<: *api
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+
+  # Bir marta ishlab to'xtaydi: jadvallar, 410 ta mavzu va admin hisobi.
+  # Takror ishlasa ham admin joylagan simulyatsiyalarga tegmaydi.
+  migrate:
+    <<: *api
+    restart: "no"
+    command: sh -c "npx prisma migrate deploy && npm run seed"
+    healthcheck: { disable: true }
+    environment:
+      <<: *api-env
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+    depends_on:
+      db: { condition: service_healthy }
+
+  # Porti tashqariga ochilmagan.
+  db:
+    <<: *common
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_USER: physicslab
+      POSTGRES_DB: physicslab
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?}
+    volumes:
+      - db-data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "physicslab"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  db-data:
+  caddy-data:
+  caddy-config:

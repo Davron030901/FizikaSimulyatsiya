@@ -2,6 +2,8 @@
 const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  // Only the Docker image asks for the self-contained server; Vercel builds as before.
+  output: process.env.NEXT_OUTPUT === 'standalone' ? 'standalone' : undefined,
   async redirects() {
     // The 2D lab lived at /laboratoriya; old links and bookmarks open the 3D page of the same topic.
     return [

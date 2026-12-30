@@ -67,6 +67,8 @@ physicslab/
 │       ├── next.config.mjs
 │       ├── tailwind.config.ts
 │       └── package.json
+├── docker/                  # VPS: deploy.sh, db.sh, Caddyfile, yo'riqnoma
+├── docker-compose.yml       # VPS: sayt + API + baza + HTTPS
 ├── render.yaml              # Render blueprint
 ├── package.json             # npm workspaces + skriptlar
 └── README.md
@@ -550,6 +552,9 @@ Barcha javoblar bir xil formatda:
 ---
 
 ## Deployment
+
+> **O'z serveringizga (VPS)** ko'chirish uchun: `./docker/deploy.sh domen.uz`. Sayt, API, baza va HTTPS birga
+> ishga tushadi. Yo'riqnoma: [docker/README.md](docker/README.md). Quyidagi qadamlar Render va Vercel uchun.
 
 Ketma-ketlik muhim: avval baza, keyin backend, keyin frontend, oxirida CORS.
 
