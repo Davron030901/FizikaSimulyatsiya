@@ -1,11 +1,12 @@
+import { SECTION_COUNT, TOPIC_COUNT } from '@/lib/lab';
 import type { MetadataRoute } from 'next';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'PhysicsLab UZ — Interaktiv fizika simulyatsiyalari',
+    name: 'PhysicsLab UZ — Interaktiv fizika va matematika simulyatsiyalari',
     short_name: 'PhysicsLab',
     description:
-      "O'zbek tilidagi interaktiv fizika simulyatsiyalari: mexanika bo'yicha 9 bo'lim, 79 mavzu.",
+      `O'zbek tilidagi interaktiv 3D fizika va matematika simulyatsiyalari: ${SECTION_COUNT} bo'lim, ${TOPIC_COUNT} mavzu.`,
     lang: 'uz',
     start_url: '/',
     display: 'standalone',

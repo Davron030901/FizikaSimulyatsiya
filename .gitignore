@@ -38,7 +38,6 @@ seed.sql
 PHYSICSLAB.html
 STUDIO.md
 TEST_REPORT.md
-apps/web/src/lib/lab-index.json
 
 # changed files under apps and tools
 apps/web/public/laboratoriya/agregat-holat-ozgarishi.html

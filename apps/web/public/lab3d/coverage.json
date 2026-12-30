@@ -1,0 +1,2992 @@
+[
+  {
+    "section": "Kinematika",
+    "code": "1",
+    "topics": [
+      {
+        "code": "1.1",
+        "slug": "tekis-togri-chiziqli-harakat",
+        "title": "Tekis to'g'ri chiziqli harakat",
+        "scene": "drive",
+        "formula": "s = vt"
+      },
+      {
+        "code": "1.2",
+        "slug": "tekis-ozgaruvchan-harakat",
+        "title": "Tekis o'zgaruvchan harakat",
+        "scene": "drive",
+        "formula": "v = v₀ + at; s = v₀t + at²/2"
+      },
+      {
+        "code": "1.3",
+        "slug": "burchak-tezligi",
+        "title": "Burchak tezligi",
+        "scene": "rotor",
+        "formula": "ω = Δθ/Δt; v = ωr"
+      },
+      {
+        "code": "1.4",
+        "slug": "burchak-tezlanishi",
+        "title": "Burchak tezlanishi",
+        "scene": "rotor",
+        "formula": "ω = ω₀ + αt; θ = ω₀t + αt²/2"
+      },
+      {
+        "code": "1.5",
+        "slug": "proyektil-harakati",
+        "title": "Proyektil harakati",
+        "scene": "projectile",
+        "formula": "x = v₀cosθ·t; y = v₀sinθ·t − gt²/2"
+      },
+      {
+        "code": "1.6",
+        "slug": "nisbiy-harakat",
+        "title": "Nisbiy harakat",
+        "scene": "relative",
+        "formula": "v_AB = v_A − v_B"
+      },
+      {
+        "code": "1.7",
+        "slug": "tezlik-vektori",
+        "title": "Tezlik vektori",
+        "scene": "velocity3",
+        "formula": "v = (v_x, v_y, v_z); |v| = √(v_x²+v_y²+v_z²)"
+      },
+      {
+        "code": "1.8",
+        "slug": "tezlanish-vektori",
+        "title": "Tezlanish vektori",
+        "scene": "track",
+        "formula": "aₙ = v²/r; a = √(aₙ²+aₜ²)"
+      },
+      {
+        "code": "1.9",
+        "slug": "erkin-tushish",
+        "title": "Erkin tushish",
+        "scene": "dropTube",
+        "formula": "h = gt²/2; t = √(2h/g); v = √(2gh)"
+      },
+      {
+        "code": "1.10",
+        "slug": "yuqoriga-tik-otilgan-jism",
+        "title": "Yuqoriga tik otilgan jism",
+        "scene": "throwUp",
+        "formula": "y = h₀ + v₀t − gt²/2; H = h₀ + v₀²/(2g)"
+      },
+      {
+        "code": "1.11",
+        "slug": "aylana-boylab-tekis-harakat",
+        "title": "Aylana bo'ylab tekis harakat",
+        "scene": "ferris",
+        "formula": "v = 2πr/T; ν = 1/T; aₙ = 4π²r/T²"
+      },
+      {
+        "code": "1.12",
+        "slug": "harakat-grafiklari",
+        "title": "Harakat grafiklari",
+        "scene": "motionGraphs",
+        "formula": "x = v₀t + at²/2; v = v₀ + at"
+      },
+      {
+        "code": "1.13",
+        "slug": "koriolis-effekti",
+        "title": "Koriolis effekti",
+        "scene": "coriolis",
+        "formula": "a_K = 2ωv"
+      },
+      {
+        "code": "1.14",
+        "slug": "moddiy-nuqta",
+        "title": "Moddiy nuqta",
+        "scene": "pointMass",
+        "formula": "xato = L/(S + L)·100 %; t = S/v"
+      },
+      {
+        "code": "1.15",
+        "slug": "trayektoriya",
+        "title": "Trayektoriya",
+        "scene": "trajectory",
+        "formula": "x = vt − ρ·sin ωt; y = R − ρ·cos ωt; ω = v/R"
+      },
+      {
+        "code": "1.16",
+        "slug": "yol-va-kochish",
+        "title": "Yo'l va ko'chish",
+        "scene": "pathShift",
+        "formula": "s = 2πRn; |Δr| = 2R·|sin πn|"
+      },
+      {
+        "code": "1.17",
+        "slug": "gorizontal-otilgan-jism",
+        "title": "Gorizontal otilgan jism harakati",
+        "scene": "horizontalThrow",
+        "formula": "t = √(2h/g); L = v₀·t; v = √(v₀² + 2gh)"
+      }
+    ]
+  },
+  {
+    "section": "Dinamika",
+    "code": "2",
+    "topics": [
+      {
+        "code": "2.1",
+        "slug": "nyuton-birinchi-qonuni",
+        "title": "Nyutonning birinchi qonuni",
+        "scene": "slide",
+        "formula": "ΣF = 0 ⇒ v = const"
+      },
+      {
+        "code": "2.2",
+        "slug": "nyuton-ikkinchi-qonuni",
+        "title": "Nyutonning ikkinchi qonuni",
+        "scene": "slide",
+        "formula": "a = F/m"
+      },
+      {
+        "code": "2.3",
+        "slug": "nyuton-uchinchi-qonuni",
+        "title": "Nyutonning uchinchi qonuni",
+        "scene": "push",
+        "formula": "F₁₂ = −F₂₁; m₁a₁ = −m₂a₂"
+      },
+      {
+        "code": "2.4",
+        "slug": "statik-ishqalanish",
+        "title": "Statik ishqalanish kuchi",
+        "scene": "slide",
+        "formula": "f_s ≤ μ_s·N; f_max = μ_s·mg"
+      },
+      {
+        "code": "2.5",
+        "slug": "kinetik-ishqalanish",
+        "title": "Kinetik ishqalanish kuchi",
+        "scene": "slide",
+        "formula": "d = v₀²/(2μ_k·g)"
+      },
+      {
+        "code": "2.6",
+        "slug": "guk-qonuni",
+        "title": "Guk qonuni",
+        "scene": "springH",
+        "formula": "F = −kx"
+      },
+      {
+        "code": "2.7",
+        "slug": "ogirlik-va-vazn",
+        "title": "Og'irlik va vazn",
+        "scene": "lift",
+        "formula": "N = m(g + a)"
+      },
+      {
+        "code": "2.8",
+        "slug": "kuchlar-muvozanati",
+        "title": "Kuchlar muvozanati",
+        "scene": "forceTable",
+        "formula": "F₃ = √(F₁²+F₂²+2F₁F₂cosα)"
+      },
+      {
+        "code": "2.9",
+        "slug": "havo-qarshiligi-va-chegaraviy-tezlik",
+        "title": "Havo qarshiligi va chegaraviy tezlik",
+        "scene": "skydive",
+        "formula": "v_ch = √(2mg/(CρS)); F_q = CρSv²/2"
+      },
+      {
+        "code": "2.10",
+        "slug": "liftdagi-vazn-va-vaznsizlik",
+        "title": "Liftdagi vazn va vaznsizlik",
+        "scene": "liftRide",
+        "formula": "P = m(g ± a)"
+      },
+      {
+        "code": "2.11",
+        "slug": "atvud-mashinasi",
+        "title": "Atvud mashinasi",
+        "scene": "atwood",
+        "formula": "a = g(m₂ − m₁)/(m₁ + m₂); T = 2m₁m₂g/(m₁ + m₂)"
+      },
+      {
+        "code": "2.12",
+        "slug": "avtomobilning-burilishdagi-harakati",
+        "title": "Avtomobilning burilishdagi harakati",
+        "scene": "bankedTurn",
+        "formula": "v_max = √(gr(μ + tgθ)/(1 − μ·tgθ))"
+      },
+      {
+        "code": "2.13",
+        "slug": "massa",
+        "title": "Massa va inertlik",
+        "scene": "inertBalance",
+        "formula": "T = 2π√(m/k); m = k·(T/2π)²"
+      },
+      {
+        "code": "2.14",
+        "slug": "tayanch-reaksiya-kuchi",
+        "title": "Tayanch reaksiya kuchi",
+        "scene": "normalForce",
+        "formula": "N = mg·cos α + F; N ≥ 0"
+      }
+    ]
+  },
+  {
+    "section": "Ish, energiya va quvvat",
+    "code": "3",
+    "topics": [
+      {
+        "code": "3.1",
+        "slug": "mexanik-ish",
+        "title": "Mexanik ish",
+        "scene": "slide",
+        "formula": "W = Fs·cosθ"
+      },
+      {
+        "code": "3.2",
+        "slug": "kinetik-energiya",
+        "title": "Kinetik energiya",
+        "scene": "slide",
+        "formula": "Eₖ = mv²/2"
+      },
+      {
+        "code": "3.3",
+        "slug": "gravitatsion-potensial-energiya",
+        "title": "Gravitatsion potensial energiya",
+        "scene": "crane",
+        "formula": "Eₚ = mgh"
+      },
+      {
+        "code": "3.4",
+        "slug": "elastik-potensial-energiya",
+        "title": "Elastik potensial energiya",
+        "scene": "springH",
+        "formula": "Eₚ = kx²/2"
+      },
+      {
+        "code": "3.5",
+        "slug": "energiya-saqlanish-qonuni",
+        "title": "Energiya saqlanish qonuni",
+        "scene": "freefall",
+        "formula": "mgh + mv²/2 = const"
+      },
+      {
+        "code": "3.6",
+        "slug": "quvvat",
+        "title": "Quvvat",
+        "scene": "slide",
+        "formula": "P = Fv"
+      },
+      {
+        "code": "3.7",
+        "slug": "foydali-ish-koeffitsiyenti",
+        "title": "Foydali ish koeffitsiyenti (FIK)",
+        "scene": "inclineEta",
+        "formula": "η = mgh/(F·l) = tg α/(tg α + μ); F = mg(sin α + μ·cos α)"
+      }
+    ]
+  },
+  {
+    "section": "Impuls va to'qnashish",
+    "code": "4",
+    "topics": [
+      {
+        "code": "4.1",
+        "slug": "impuls-tushunchasi",
+        "title": "Impuls tushunchasi",
+        "scene": "slide",
+        "formula": "p = mv"
+      },
+      {
+        "code": "4.2",
+        "slug": "kuch-impulsi",
+        "title": "Kuch impulsi",
+        "scene": "impulse",
+        "formula": "FΔt = Δp"
+      },
+      {
+        "code": "4.3",
+        "slug": "impuls-saqlanish-qonuni",
+        "title": "Impuls saqlanish qonuni",
+        "scene": "carts",
+        "formula": "m₁u₁ + m₂u₂ = 0"
+      },
+      {
+        "code": "4.4",
+        "slug": "elastik-toqnashish",
+        "title": "Elastik to'qnashish",
+        "scene": "carts",
+        "formula": "e = 1; Σp va ΣEₖ saqlanadi"
+      },
+      {
+        "code": "4.5",
+        "slug": "noelastik-toqnashish",
+        "title": "Noelastik to'qnashish",
+        "scene": "carts",
+        "formula": "u = (m₁v₁+m₂v₂)/(m₁+m₂)"
+      },
+      {
+        "code": "4.6",
+        "slug": "qisman-elastik-toqnashish",
+        "title": "Qisman elastik to'qnashish",
+        "scene": "bounce",
+        "formula": "e = √(h₂/h₁)"
+      },
+      {
+        "code": "4.7",
+        "slug": "ikki-olchovli-toqnashish",
+        "title": "Ikki o'lchovli to'qnashish",
+        "scene": "billiard",
+        "formula": "v₁′ = v₁sinθ; v₂′ = v₁cosθ"
+      },
+      {
+        "code": "4.8",
+        "slug": "reaktiv-harakat-va-raketa",
+        "title": "Reaktiv harakat va raketa",
+        "scene": "rocket",
+        "formula": "Δv = u·ln(m₀/m)"
+      },
+      {
+        "code": "4.9",
+        "slug": "nyuton-beshigi",
+        "title": "Nyuton beshigi",
+        "scene": "cradle",
+        "formula": "nmv = n′mv′; nmv²/2 = n′mv′²/2 ⇒ n′ = n"
+      },
+      {
+        "code": "4.10",
+        "slug": "ballistik-mayatnik",
+        "title": "Ballistik mayatnik",
+        "scene": "ballistic",
+        "formula": "mv = (m + M)V; V²/2 = gh"
+      }
+    ]
+  },
+  {
+    "section": "Aylanma harakat",
+    "code": "5",
+    "topics": [
+      {
+        "code": "5.1",
+        "slug": "markazga-intiluvchi-kuch",
+        "title": "Markazga intiluvchi kuch",
+        "scene": "whirl",
+        "formula": "F = mv²/r"
+      },
+      {
+        "code": "5.2",
+        "slug": "markazdan-qochuvchi-kuch",
+        "title": "Markazdan qochuvchi kuch",
+        "scene": "centrifuge",
+        "formula": "F = mω²r"
+      },
+      {
+        "code": "5.3",
+        "slug": "inersiya-momenti",
+        "title": "Inersiya momenti",
+        "scene": "rollRace",
+        "formula": "I = Σmᵢrᵢ²; a = g·sinθ/(1+I/mr²)"
+      },
+      {
+        "code": "5.4",
+        "slug": "aylanma-kinetik-energiya",
+        "title": "Aylanma kinetik energiya",
+        "scene": "flywheel",
+        "formula": "Eₖ = Iω²/2"
+      },
+      {
+        "code": "5.5",
+        "slug": "impuls-momenti",
+        "title": "Impuls momenti",
+        "scene": "flywheel",
+        "formula": "L = Iω"
+      },
+      {
+        "code": "5.6",
+        "slug": "impuls-momenti-saqlanishi",
+        "title": "Impuls momenti saqlanishi",
+        "scene": "skater",
+        "formula": "I₁ω₁ = I₂ω₂"
+      },
+      {
+        "code": "5.7",
+        "slug": "giroskop-effekti",
+        "title": "Giroskop effekti",
+        "scene": "gyro",
+        "formula": "Ω = M/(Iω)"
+      },
+      {
+        "code": "5.8",
+        "slug": "qiyalikdan-dumalash",
+        "title": "Qiyalikdan dumalash",
+        "scene": "rollSlide",
+        "formula": "a = g·sinθ/(1 + β); β = I/(mr²)"
+      },
+      {
+        "code": "5.9",
+        "slug": "maksvell-mayatnigi",
+        "title": "Maksvell mayatnigi",
+        "scene": "maxwellWheel",
+        "formula": "a = g/(1 + I/(mr²)); I = mR²/2"
+      },
+      {
+        "code": "5.10",
+        "slug": "oberbek-mayatnigi",
+        "title": "Oberbek mayatnigi",
+        "scene": "oberbeck",
+        "formula": "I = I₀ + 4m₀R²; ε = mgr/(I + mr²); T = m(g − a)"
+      }
+    ]
+  },
+  {
+    "section": "Tebranish va to'lqinlar",
+    "code": "6",
+    "topics": [
+      {
+        "code": "6.1",
+        "slug": "matematik-mayatnik",
+        "title": "Matematik mayatnik",
+        "scene": "pendulum",
+        "formula": "T = 2π√(l/g)"
+      },
+      {
+        "code": "6.2",
+        "slug": "fizik-mayatnik",
+        "title": "Fizik mayatnik",
+        "scene": "physicalPendulum",
+        "formula": "T = 2π√(I/mgd)"
+      },
+      {
+        "code": "6.3",
+        "slug": "prujina-massa-gorizontal",
+        "title": "Prujina-massa tizimi (gorizontal)",
+        "scene": "springH",
+        "formula": "T = 2π√(m/k)"
+      },
+      {
+        "code": "6.4",
+        "slug": "prujina-massa-vertikal",
+        "title": "Prujina-massa tizimi (vertikal)",
+        "scene": "springV",
+        "formula": "x₀ = mg/k; T = 2π√(m/k)"
+      },
+      {
+        "code": "6.5",
+        "slug": "sonuvchi-tebranish",
+        "title": "So'nuvchi tebranish",
+        "scene": "springV",
+        "formula": "x = A₀e^(−γt)cos(ωt+φ); ω = √(ω₀²−γ²)"
+      },
+      {
+        "code": "6.6",
+        "slug": "majburiy-tebranish",
+        "title": "Majburiy tebranish",
+        "scene": "springV",
+        "formula": "A = ω₀²x₀/√((ω₀²−ω_e²)²+4γ²ω_e²)"
+      },
+      {
+        "code": "6.7",
+        "slug": "rezonans",
+        "title": "Rezonans hodisasi",
+        "scene": "resonance",
+        "formula": "A(ω₀)/x₀ = Q"
+      },
+      {
+        "code": "6.8",
+        "slug": "garmonik-tolqin",
+        "title": "Garmonik to'lqin",
+        "scene": "waveSheet",
+        "formula": "y = A sin(kx − ωt); v = λf"
+      },
+      {
+        "code": "6.9",
+        "slug": "tolqin-xususiyatlari",
+        "title": "To'lqin xususiyatlari",
+        "scene": "waveTypes",
+        "formula": "v = λf"
+      },
+      {
+        "code": "6.10",
+        "slug": "tolqin-interferensiyasi",
+        "title": "To'lqin interferensiyasi",
+        "scene": "ripples",
+        "formula": "δ = mλ — kuchayish; δ = (m+½)λ — susayish"
+      },
+      {
+        "code": "6.11",
+        "slug": "turgun-tolqin",
+        "title": "Turg'un to'lqin",
+        "scene": "standing",
+        "formula": "fₙ = nv/(2L); λₙ = 2L/n"
+      },
+      {
+        "code": "6.12",
+        "slug": "boglangan-mayatniklar",
+        "title": "Bog'langan mayatniklar",
+        "scene": "coupled",
+        "formula": "ω₁ = √(g/l); ω₂ = √(g/l + 2k/m)"
+      },
+      {
+        "code": "6.13",
+        "slug": "qosh-mayatnik-va-xaos",
+        "title": "Qo'sh mayatnik va xaos",
+        "scene": "doublePendulum",
+        "formula": "E = E_k + E_p = const; δ ≈ δ₀·e^(λt)"
+      },
+      {
+        "code": "6.14",
+        "slug": "lissaju-shakllari",
+        "title": "Lissaju shakllari",
+        "scene": "lissajous",
+        "formula": "x = A·sin(2πat + δ); y = A·sin(2πbt)"
+      },
+      {
+        "code": "6.15",
+        "slug": "tovush-tepkisi",
+        "title": "Tovush tepkisi (aks sado)",
+        "scene": "echo",
+        "formula": "t = 2d/c; c = 331,3·√(1 + T/273,15)"
+      },
+      {
+        "code": "6.16",
+        "slug": "tovush-balandligi-va-tembri",
+        "title": "Tovush balandligi va tembri",
+        "scene": "timbre",
+        "formula": "y = sin(ωt) + a₂sin(2ωt) + a₃sin(3ωt)"
+      },
+      {
+        "code": "6.17",
+        "slug": "dopler-effekti",
+        "title": "Dopler effekti",
+        "scene": "wavefronts",
+        "formula": "ν = ν₀·c/(c ∓ v)"
+      },
+      {
+        "code": "6.18",
+        "slug": "zarba-tolqini",
+        "title": "Zarba to'lqini",
+        "scene": "wavefronts",
+        "formula": "M = v/c; sinα = 1/M"
+      },
+      {
+        "code": "6.19",
+        "slug": "faza-va-siklik-chastota",
+        "title": "Faza va siklik chastota",
+        "scene": "phaseCircle",
+        "formula": "x = A·cos(ωt + φ₀); ω = 2πν"
+      },
+      {
+        "code": "6.20",
+        "slug": "tebranishda-energiya",
+        "title": "Tebranishda energiyaning aylanishi",
+        "scene": "oscEnergy",
+        "formula": "E = kA²/2 = mv²/2 + kx²/2"
+      },
+      {
+        "code": "6.21",
+        "slug": "tovush-qattiqligi",
+        "title": "Tovush intensivligi va qattiqligi",
+        "scene": "loudness",
+        "formula": "I = P/(4πr²); L = 10·lg(I/I₀)"
+      },
+      {
+        "code": "6.22",
+        "slug": "infratovush-va-ultratovush",
+        "title": "Infratovush va ultratovush",
+        "scene": "ultraSonar",
+        "formula": "λ = v/ν; d = v·t/2"
+      },
+      {
+        "code": "6.23",
+        "slug": "tolqin-difraksiyasi",
+        "title": "To'lqin difraksiyasi",
+        "scene": "waveSlit",
+        "formula": "b·sin α = λ — birinchi so‘nish"
+      }
+    ]
+  },
+  {
+    "section": "Gravitatsiya",
+    "code": "7",
+    "topics": [
+      {
+        "code": "7.1",
+        "slug": "umumiy-gravitatsiya-qonuni",
+        "title": "Umumiy gravitatsiya qonuni",
+        "scene": "twoBody",
+        "formula": "F = Gm₁m₂/r²"
+      },
+      {
+        "code": "7.2",
+        "slug": "gravitatsion-maydon",
+        "title": "Gravitatsion maydon",
+        "scene": "gravField",
+        "formula": "g = GM/r²"
+      },
+      {
+        "code": "7.3",
+        "slug": "gravitatsion-potensial-energiya-umumiy",
+        "title": "Gravitatsion potensial energiya (umumiy holat)",
+        "scene": "potentialWell",
+        "formula": "U = −GMm/r"
+      },
+      {
+        "code": "7.4",
+        "slug": "birinchi-kosmik-tezlik",
+        "title": "Birinchi kosmik tezlik",
+        "scene": "orbit",
+        "formula": "v₁ = √(GM/R)"
+      },
+      {
+        "code": "7.5",
+        "slug": "ikkinchi-kosmik-tezlik",
+        "title": "Ikkinchi kosmik tezlik",
+        "scene": "escape",
+        "formula": "v₂ = √(2GM/R) = √2·v₁"
+      },
+      {
+        "code": "7.6",
+        "slug": "kepler-birinchi-qonuni",
+        "title": "Kepler birinchi qonuni",
+        "scene": "kepler",
+        "formula": "e = c/a; r = a(1−e·cosE)"
+      },
+      {
+        "code": "7.7",
+        "slug": "kepler-ikkinchi-qonuni",
+        "title": "Kepler ikkinchi qonuni",
+        "scene": "kepler",
+        "formula": "dA/dt = L/(2m) = const"
+      },
+      {
+        "code": "7.8",
+        "slug": "kepler-uchinchi-qonuni",
+        "title": "Kepler uchinchi qonuni",
+        "scene": "kepler3",
+        "formula": "T² = a³/M (yil, a.b., M☉)"
+      },
+      {
+        "code": "7.9",
+        "slug": "geostatsionar-orbita",
+        "title": "Geostatsionar orbita",
+        "scene": "geostationary",
+        "formula": "r = ∛(GMT²/4π²)"
+      },
+      {
+        "code": "7.10",
+        "slug": "tidal-kuchlar",
+        "title": "Tidal kuchlar",
+        "scene": "tidal",
+        "formula": "Δa ≈ 2GMΔr/r³"
+      },
+      {
+        "code": "7.11",
+        "slug": "quyosh-sistemasi",
+        "title": "Quyosh sistemasi",
+        "scene": "solarSystem",
+        "formula": "T² = a³; v = 29,8/√a"
+      },
+      {
+        "code": "7.12",
+        "slug": "quyosh-va-oy-tutilishi",
+        "title": "Quyosh va Oy tutilishi",
+        "scene": "eclipse",
+        "formula": "d = r·sinβ; R_s = R_Y − r(R_Q − R_Y)/D"
+      },
+      {
+        "code": "7.13",
+        "slug": "orbitalararo-uchish",
+        "title": "Orbitalararo uchish",
+        "scene": "hohmann",
+        "formula": "t = π√(a³/GM); a = (r₁ + r₂)/2"
+      },
+      {
+        "code": "7.14",
+        "slug": "uch-jism-masalasi",
+        "title": "Uch jism masalasi",
+        "scene": "threeBody",
+        "formula": "mᵢaᵢ = Σ G·mᵢmⱼ/r²"
+      }
+    ]
+  },
+  {
+    "section": "Statika",
+    "code": "8",
+    "topics": [
+      {
+        "code": "8.1",
+        "slug": "nuqtaviy-kuchlar-muvozanati",
+        "title": "Nuqtaga qo'llangan kuchlar muvozanati",
+        "scene": "hang",
+        "formula": "P = 2F₁cos(α/2)"
+      },
+      {
+        "code": "8.2",
+        "slug": "parallel-kuchlar-muvozanati",
+        "title": "Parallel kuchlar muvozanati",
+        "scene": "beam",
+        "formula": "F₁d₁ = F₂d₂; d₁+d₂ = 2 m"
+      },
+      {
+        "code": "8.3",
+        "slug": "moment-tushunchasi",
+        "title": "Moment (torque) tushunchasi",
+        "scene": "wrench",
+        "formula": "M = rF·sinθ"
+      },
+      {
+        "code": "8.4",
+        "slug": "momentlar-muvozanati",
+        "title": "Momentlar muvozanati",
+        "scene": "beam",
+        "formula": "F₂ = F₁d₁/d₂"
+      },
+      {
+        "code": "8.5",
+        "slug": "richag-turlari",
+        "title": "Richag turlari",
+        "scene": "beam",
+        "formula": "MA = d_kuch/d_yuk"
+      },
+      {
+        "code": "8.6",
+        "slug": "ogirlik-markazi",
+        "title": "Og'irlik markazi",
+        "scene": "massCenter",
+        "formula": "x_c = Σmᵢxᵢ/Σmᵢ"
+      },
+      {
+        "code": "8.7",
+        "slug": "barqarorlik-shartlari",
+        "title": "Barqarorlik shartlari",
+        "scene": "tipping",
+        "formula": "tanθ_kr = d/h"
+      },
+      {
+        "code": "8.8",
+        "slug": "blok-sistemalari",
+        "title": "Blok sistemalari",
+        "scene": "pulleys",
+        "formula": "F = mg/n; s_arqon = n·h"
+      },
+      {
+        "code": "8.9",
+        "slug": "qiyalik",
+        "title": "Qiyalik (inclined plane)",
+        "scene": "incline",
+        "formula": "F∥ = mg·sinθ; N = mg·cosθ"
+      },
+      {
+        "code": "8.10",
+        "slug": "vint-mexanizmi",
+        "title": "Vint mexanizmi",
+        "scene": "screw",
+        "formula": "MA = 2πr/p"
+      },
+      {
+        "code": "8.11",
+        "slug": "deformatsiya-turlari",
+        "title": "Deformatsiya turlari",
+        "scene": "deformTypes",
+        "formula": "σ = F/S; ε = Δl/l; τ = F/S; φ = M·l/(G·J)"
+      },
+      {
+        "code": "8.12",
+        "slug": "mexanik-kuchlanish",
+        "title": "Mexanik kuchlanish",
+        "scene": "stressWire",
+        "formula": "σ = F/S = 4mg/(πd²); n = σ_m/σ"
+      },
+      {
+        "code": "8.13",
+        "slug": "yung-moduli",
+        "title": "Yung moduli",
+        "scene": "youngModulus",
+        "formula": "E = σ/ε = F·l₀/(S·Δl)"
+      }
+    ]
+  },
+  {
+    "section": "Suyuqlik mexanikasi",
+    "code": "9",
+    "topics": [
+      {
+        "code": "9.1",
+        "slug": "zichlik",
+        "title": "Zichlik va solishtirma og'irlik",
+        "scene": "density",
+        "formula": "ρ = m/V; γ = ρg"
+      },
+      {
+        "code": "9.2",
+        "slug": "gidrostatik-bosim",
+        "title": "Gidrostatik bosim",
+        "scene": "pressure",
+        "formula": "P = ρgh"
+      },
+      {
+        "code": "9.3",
+        "slug": "pascal-qonuni",
+        "title": "Paskal qonuni",
+        "scene": "hydraulic",
+        "formula": "F₂ = F₁·A₂/A₁"
+      },
+      {
+        "code": "9.4",
+        "slug": "ulanuvchi-idishlar",
+        "title": "Ulanuvchi idishlar",
+        "scene": "uTube",
+        "formula": "ρ₁h₁ = ρ₂h₂"
+      },
+      {
+        "code": "9.5",
+        "slug": "arximed-qonuni",
+        "title": "Arximed qonuni",
+        "scene": "buoyancy",
+        "formula": "F_A = ρ_s·g·V"
+      },
+      {
+        "code": "9.6",
+        "slug": "suzish-va-chokish",
+        "title": "Suzish va cho'kish shartlari",
+        "scene": "buoyancy",
+        "formula": "V_bot/V = ρ_j/ρ_s"
+      },
+      {
+        "code": "9.7",
+        "slug": "gidrostatik-paradoks",
+        "title": "Gidrostatik paradoks",
+        "scene": "paradox",
+        "formula": "P = ρgh; F = PS"
+      },
+      {
+        "code": "9.8",
+        "slug": "bernulli-tenglamasi",
+        "title": "Bernulli tenglamasi",
+        "scene": "venturi",
+        "formula": "P₁ + ρv₁²/2 = P₂ + ρv₂²/2"
+      },
+      {
+        "code": "9.9",
+        "slug": "venturi-effekti",
+        "title": "Venturi effekti",
+        "scene": "venturi",
+        "formula": "A₁v₁ = A₂v₂; ΔP = ρ(v₂²−v₁²)/2"
+      },
+      {
+        "code": "9.10",
+        "slug": "torricelli-qonuni",
+        "title": "Torricelli qonuni",
+        "scene": "torricelli",
+        "formula": "v = √(2gh); x = v√(2H/g)"
+      },
+      {
+        "code": "9.11",
+        "slug": "yopishqoqlik",
+        "title": "Yopishqoqlik (viscosity)",
+        "scene": "stokes",
+        "formula": "F = 6πηrv; v = 2(ρ_sh−ρ_s)gr²/(9η)"
+      },
+      {
+        "code": "9.12",
+        "slug": "laminar-turbulent-oqim",
+        "title": "Laminar va turbulent oqim",
+        "scene": "pipeFlow",
+        "formula": "Re = ρvD/η"
+      },
+      {
+        "code": "9.13",
+        "slug": "sirt-taranglik",
+        "title": "Sirt taranglik",
+        "scene": "soapFilm",
+        "formula": "F = 2σl; A = 2σl·Δx"
+      },
+      {
+        "code": "9.14",
+        "slug": "kapillyarlik",
+        "title": "Kapillyarlik",
+        "scene": "capillary",
+        "formula": "h = 2σcosθ/(ρgr)"
+      },
+      {
+        "code": "9.15",
+        "slug": "stoks-qonuni",
+        "title": "Stoks qonuni",
+        "scene": "stokesRace",
+        "formula": "F = 6πηrv; v = 2r²g(ρ_j − ρ_s)/(9η)"
+      },
+      {
+        "code": "9.16",
+        "slug": "qanotning-kotarish-kuchi",
+        "title": "Qanotning ko'tarish kuchi",
+        "scene": "airfoil",
+        "formula": "F_y = C_y·ρv²S/2"
+      },
+      {
+        "code": "9.17",
+        "slug": "bosim",
+        "title": "Qattiq jismning bosimi",
+        "scene": "solidPressure",
+        "formula": "p = F/S = mg/S"
+      },
+      {
+        "code": "9.18",
+        "slug": "uzluksizlik-tenglamasi",
+        "title": "Uzluksizlik tenglamasi",
+        "scene": "continuity",
+        "formula": "S₁v₁ = S₂v₂; Q = Sv"
+      }
+    ]
+  },
+  {
+    "section": "Termodinamika",
+    "code": "10",
+    "topics": [
+      {
+        "code": "10.1",
+        "slug": "temperatura-va-issiqlik",
+        "title": "Temperatura va issiqlik miqdori",
+        "scene": "thermal",
+        "formula": "Q = νC_v(T−T₀); C_v = 3R/2"
+      },
+      {
+        "code": "10.2",
+        "slug": "ideal-gaz-holat-tenglamasi",
+        "title": "Ideal gaz holat tenglamasi",
+        "scene": "gas",
+        "formula": "pV = νRT"
+      },
+      {
+        "code": "10.3",
+        "slug": "izojarayonlar",
+        "title": "Izojarayonlar",
+        "scene": "isoprocess",
+        "formula": "Izotermik: pV = const; izobarik: V/T = const; izoxorik: p/T = const"
+      },
+      {
+        "code": "10.4",
+        "slug": "molekulyar-kinetik-nazariya",
+        "title": "Molekulyar-kinetik nazariya",
+        "scene": "gas",
+        "formula": "p = nkT; ⟨Eₖ⟩ = 3kT/2"
+      },
+      {
+        "code": "10.5",
+        "slug": "ichki-energiya",
+        "title": "Ichki energiya",
+        "scene": "thermal",
+        "formula": "U = 3νRT/2"
+      },
+      {
+        "code": "10.6",
+        "slug": "termodinamika-birinchi-qonuni",
+        "title": "Termodinamikaning birinchi qonuni",
+        "scene": "firstLaw",
+        "formula": "ΔU = Q − A; A = pΔV"
+      },
+      {
+        "code": "10.7",
+        "slug": "agregat-holat-ozgarishi",
+        "title": "Agregat holat o'zgarishi",
+        "scene": "phase",
+        "formula": "Q = cmΔT; Q_erish = λm; Q_bug‘ = Lm"
+      },
+      {
+        "code": "10.8",
+        "slug": "issiqlik-uzatish-turlari",
+        "title": "Issiqlik uzatish turlari",
+        "scene": "heatTransfer",
+        "formula": "P₁ = λSΔT/d; P₂ = hSΔT; P₃ = εσS(T⁴−T₀⁴)"
+      },
+      {
+        "code": "10.9",
+        "slug": "issiqlik-dvigateli",
+        "title": "Issiqlik dvigateli va FIK",
+        "scene": "engine",
+        "formula": "A = Q₁−Q₂; η = 1−Q₂/Q₁"
+      },
+      {
+        "code": "10.10",
+        "slug": "karno-sikli",
+        "title": "Karno sikli",
+        "scene": "carnot",
+        "formula": "η_max = 1 − T₂/T₁; T₁V₂^(γ−1) = T₂V₃^(γ−1)"
+      },
+      {
+        "code": "10.11",
+        "slug": "termodinamika-ikkinchi-qonuni",
+        "title": "Termodinamikaning ikkinchi qonuni",
+        "scene": "entropy",
+        "formula": "ΔS = Q/T"
+      },
+      {
+        "code": "10.12",
+        "slug": "namlik-va-buglanish",
+        "title": "Havo namligi va bug'lanish",
+        "scene": "humidity",
+        "formula": "φ = p/p₀; p₀ ≈ 610,94·exp(17,625T/(T+243,04))"
+      },
+      {
+        "code": "10.13",
+        "slug": "broun-harakati",
+        "title": "Broun harakati",
+        "scene": "brownian",
+        "formula": "r_kv = √(6Dt); D = kT/(6πηr)"
+      },
+      {
+        "code": "10.14",
+        "slug": "diffuziya",
+        "title": "Diffuziya",
+        "scene": "diffusion",
+        "formula": "J = −D·Δn/Δx; τ = L²/(π²D)"
+      },
+      {
+        "code": "10.15",
+        "slug": "maksvell-taqsimoti",
+        "title": "Maksvell taqsimoti",
+        "scene": "speedDist",
+        "formula": "v_e = √(2RT/M); v_kv = √(3RT/M)"
+      },
+      {
+        "code": "10.16",
+        "slug": "adiabatik-jarayon",
+        "title": "Adiabatik jarayon",
+        "scene": "adiabatic",
+        "formula": "pV^γ = const; T₂ = T₁(V₁/V₂)^(γ−1)"
+      },
+      {
+        "code": "10.17",
+        "slug": "real-gaz",
+        "title": "Real gaz",
+        "scene": "pvtSurface",
+        "formula": "(p + a/V²)(V − b) = RT"
+      },
+      {
+        "code": "10.18",
+        "slug": "issiqlikdan-kengayish",
+        "title": "Issiqlikdan kengayish",
+        "scene": "thermalExpansion",
+        "formula": "Δl = α·l₀·ΔT; σ = E·α·ΔT"
+      },
+      {
+        "code": "10.19",
+        "slug": "barometrik-formula",
+        "title": "Barometrik formula",
+        "scene": "barometric",
+        "formula": "p = p₀·e^(−Mgh/RT); h½ = RT·ln2/(Mg)"
+      },
+      {
+        "code": "10.20",
+        "slug": "ichki-yonuv-dvigateli",
+        "title": "Ichki yonuv dvigateli",
+        "scene": "otto",
+        "formula": "η = 1 − ε^(1−γ); T₂ = T₁·ε^(γ−1); p₃ = p₁·ε·T₃/T₁"
+      },
+      {
+        "code": "10.21",
+        "slug": "avgust-psixrometri",
+        "title": "Avgust psixrometri",
+        "scene": "psychro",
+        "formula": "e = E(t₂) − A·(t₁ − t₂)·H; φ = e/E(t₁)"
+      },
+      {
+        "code": "10.22",
+        "slug": "moddaning-tuzilishi",
+        "title": "Moddaning tuzilishi",
+        "scene": "stateOfMatter",
+        "formula": "l ~ ∛(M/(ρN_A)); E_k ~ kT"
+      },
+      {
+        "code": "10.23",
+        "slug": "nisbiy-molekulyar-massa",
+        "title": "Nisbiy molekulyar massa",
+        "scene": "molarMass",
+        "formula": "M_r = ΣA_r; m₀ = M_r·1 a.m.b."
+      },
+      {
+        "code": "10.24",
+        "slug": "modda-miqdori-avogadro",
+        "title": "Modda miqdori. Avogadro soni",
+        "scene": "moleCount",
+        "formula": "ν = m/M = N/N_A; N = νN_A"
+      },
+      {
+        "code": "10.25",
+        "slug": "temperatura-shkalalari",
+        "title": "Temperatura shkalalari",
+        "scene": "tempScales",
+        "formula": "T = t + 273,15; t_F = 1,8t + 32; ΔT = Δt; Δt_F = 1,8Δt"
+      },
+      {
+        "code": "10.26",
+        "slug": "izobarik-jarayon",
+        "title": "Izobarik jarayon",
+        "scene": "isobaric",
+        "formula": "V/T = const; V₂ = V₁·T₂/T₁; A = pΔV"
+      },
+      {
+        "code": "10.27",
+        "slug": "izoxorik-jarayon",
+        "title": "Izoxorik jarayon",
+        "scene": "isochoric",
+        "formula": "p/T = const; p₂ = p₁·T₂/T₁"
+      },
+      {
+        "code": "10.28",
+        "slug": "izotermik-jarayon",
+        "title": "Izotermik jarayon",
+        "scene": "isothermal",
+        "formula": "pV = const; p₂ = p₁V₁/V₂; A = p₁V₁·ln(V₂/V₁)"
+      },
+      {
+        "code": "10.29",
+        "slug": "dalton-qonuni",
+        "title": "Dalton qonuni",
+        "scene": "dalton",
+        "formula": "p = p₁ + p₂ + p₃; p_i = ν_iRT/V"
+      },
+      {
+        "code": "10.30",
+        "slug": "solishtirma-issiqlik-sigimi",
+        "title": "Solishtirma issiqlik sig'imi",
+        "scene": "specificHeat",
+        "formula": "Q = Pt = cmΔT; c = Q/(mΔT)"
+      },
+      {
+        "code": "10.31",
+        "slug": "issiqlik-balansi",
+        "title": "Issiqlik balansi",
+        "scene": "heatBalance",
+        "formula": "c₁m₁(t₁ − t) = c₂m₂(t − t₂)"
+      },
+      {
+        "code": "10.32",
+        "slug": "birinchi-qonun-izojarayonlarda",
+        "title": "Birinchi qonun izojarayonlarda",
+        "scene": "firstLawIso",
+        "formula": "Q = ΔU + A; izobara: A = pΔV; izoxora: A = 0; izoterma: ΔU = 0; adiabata: Q = 0"
+      },
+      {
+        "code": "10.33",
+        "slug": "qaynash",
+        "title": "Qaynash",
+        "scene": "boiling",
+        "formula": "p_b(t) = p_tashqi; t_q = f(p)"
+      },
+      {
+        "code": "10.34",
+        "slug": "toyingan-bug",
+        "title": "To'yingan bug'",
+        "scene": "saturatedVapour",
+        "formula": "p_t = f(T); φ = p/p_t; pV = νRT (to‘yinmagan bug‘)"
+      },
+      {
+        "code": "10.35",
+        "slug": "kristall-va-amorf-jismlar",
+        "title": "Kristall va amorf jismlar",
+        "scene": "crystal",
+        "formula": "Kristall: t_e = const; amorf: aniq t_e yo‘q"
+      },
+      {
+        "code": "10.36",
+        "slug": "yoqilgining-yonish-issiqligi",
+        "title": "Yoqilg'ining yonish issiqligi",
+        "scene": "fuelHeat",
+        "formula": "Q = qm; Q_f = ηQ = cM(t₂ − t₁)"
+      }
+    ]
+  },
+  {
+    "section": "Elektr va magnetizm",
+    "code": "11",
+    "topics": [
+      {
+        "code": "11.1",
+        "slug": "kulon-qonuni",
+        "title": "Elektr zaryadi va Kulon qonuni",
+        "scene": "charge",
+        "formula": "F = kq₁q₂/r²"
+      },
+      {
+        "code": "11.2",
+        "slug": "elektr-maydoni",
+        "title": "Elektr maydoni",
+        "scene": "dipole",
+        "formula": "E = Σ kqᵢrᵢ/|rᵢ|³"
+      },
+      {
+        "code": "11.3",
+        "slug": "elektr-potensiali",
+        "title": "Potensial va kuchlanish",
+        "scene": "plates",
+        "formula": "E = U/d; A = qU"
+      },
+      {
+        "code": "11.4",
+        "slug": "kondensatorlar",
+        "title": "Kondensatorlar",
+        "scene": "capacitor",
+        "formula": "q = CU; W = CU²/2"
+      },
+      {
+        "code": "11.5",
+        "slug": "elektr-toki",
+        "title": "Elektr toki va tok kuchi",
+        "scene": "circuit",
+        "formula": "I = q/Δt"
+      },
+      {
+        "code": "11.6",
+        "slug": "om-qonuni",
+        "title": "Om qonuni",
+        "scene": "circuit",
+        "formula": "I = U/R; P = U²/R"
+      },
+      {
+        "code": "11.7",
+        "slug": "ketma-ket-va-parallel-ulanish",
+        "title": "Ketma-ket va parallel ulanish",
+        "scene": "network",
+        "formula": "Ketma-ket: R = R₁+R₂; parallel: R = R₁R₂/(R₁+R₂)"
+      },
+      {
+        "code": "11.8",
+        "slug": "tok-ishi-va-quvvati",
+        "title": "Tok ishi va quvvati",
+        "scene": "circuit",
+        "formula": "P = UI; A = UIt"
+      },
+      {
+        "code": "11.9",
+        "slug": "magnit-maydoni",
+        "title": "Magnit maydoni",
+        "scene": "wire",
+        "formula": "B = μ₀I/(2πr)"
+      },
+      {
+        "code": "11.10",
+        "slug": "amper-kuchi",
+        "title": "Amper kuchi",
+        "scene": "ampere",
+        "formula": "F = BIl sinα"
+      },
+      {
+        "code": "11.11",
+        "slug": "lorens-kuchi",
+        "title": "Lorens kuchi",
+        "scene": "lorentz",
+        "formula": "F = qvB; r = mv/(qB); T = 2πm/(qB)"
+      },
+      {
+        "code": "11.12",
+        "slug": "elektromagnit-induksiya",
+        "title": "Elektromagnit induksiya",
+        "scene": "induction",
+        "formula": "ε = Blv; Φ = Blx; I = ε/R"
+      },
+      {
+        "code": "11.13",
+        "slug": "elektrostatik-induksiya",
+        "title": "Elektrostatik induksiya",
+        "scene": "induceCharge",
+        "formula": "F = kQ²a·(D/(D² − a²)² − 1/D³); D = a + d"
+      },
+      {
+        "code": "11.14",
+        "slug": "kirxgof-qoidalari",
+        "title": "Kirxgof qoidalari",
+        "scene": "kirchhoff",
+        "formula": "I₁ + I₂ = I₃; Σε = ΣIR"
+      },
+      {
+        "code": "11.15",
+        "slug": "rc-zanjir",
+        "title": "RC zanjir",
+        "scene": "rc",
+        "formula": "τ = RC; U = U₀(1 − e^(−t/τ))"
+      },
+      {
+        "code": "11.16",
+        "slug": "ozgaruvchan-tok",
+        "title": "O'zgaruvchan tok",
+        "scene": "acWave",
+        "formula": "u = U_m·sin(2πνt); U = U_m/√2"
+      },
+      {
+        "code": "11.17",
+        "slug": "rlc-rezonansi",
+        "title": "RLC rezonansi",
+        "scene": "rlc",
+        "formula": "Z = √(R² + (ωL − 1/(ωC))²); ν₀ = 1/(2π√(LC))"
+      },
+      {
+        "code": "11.18",
+        "slug": "transformator",
+        "title": "Transformator",
+        "scene": "transformer",
+        "formula": "U₁/U₂ = N₁/N₂; U₁I₁ = U₂I₂"
+      },
+      {
+        "code": "11.19",
+        "slug": "generator-va-elektr-dvigatel",
+        "title": "Generator va elektr dvigatel",
+        "scene": "machines",
+        "formula": "ε = NBSω·sin(ωt); M = NBIS"
+      },
+      {
+        "code": "11.20",
+        "slug": "elektromagnit-tolqinlar",
+        "title": "Elektromagnit to'lqinlar",
+        "scene": "emWave",
+        "formula": "c = λν; B = E/c"
+      },
+      {
+        "code": "11.21",
+        "slug": "diod-va-tranzistor",
+        "title": "Diod va tranzistor",
+        "scene": "junction",
+        "formula": "I = I_s(e^(eU/kT) − 1); I_K = βI_B"
+      },
+      {
+        "code": "11.22",
+        "slug": "elektroliz",
+        "title": "Elektroliz",
+        "scene": "electrolysis",
+        "formula": "m = MIt/(Fn)"
+      },
+      {
+        "code": "11.23",
+        "slug": "potensial-relyefi",
+        "title": "Nuqtaviy zaryadlar potensiali",
+        "scene": "potentialRelief",
+        "formula": "φ = k(q₁/r₁ + q₂/r₂); A = q₀(φ₁ − φ₂)"
+      },
+      {
+        "code": "11.24",
+        "slug": "elektron-nuri",
+        "title": "Elektronning elektr maydonidagi harakati",
+        "scene": "electronBeam",
+        "formula": "v₀ = √(2eU₀/m); y = UL²/(4U₀d); Y = UL·(L/2 + l)/(2U₀d)"
+      },
+      {
+        "code": "11.25",
+        "slug": "yassi-kondensator",
+        "title": "Yassi kondensator",
+        "scene": "plateCap",
+        "formula": "C = ε₀S/d; q = CU; W = CU²/2"
+      },
+      {
+        "code": "11.26",
+        "slug": "dielektriklar",
+        "title": "Dielektriklarning qutblanishi",
+        "scene": "polarization",
+        "formula": "E = E₀/ε; P = ε₀(ε − 1)E; σ′ = P"
+      },
+      {
+        "code": "11.27",
+        "slug": "kondensatorlarni-ulash",
+        "title": "Kondensatorlarni ulash",
+        "scene": "capNetwork",
+        "formula": "Parallel: C = C₁ + C₂; ketma-ket: 1/C = 1/C₁ + 1/C₂; W = CU²/2"
+      },
+      {
+        "code": "11.28",
+        "slug": "eyuk-va-ichki-qarshilik",
+        "title": "EYuK va ichki qarshilik",
+        "scene": "emfCircuit",
+        "formula": "I = ε/(R + r); U = ε − Ir; P = I²R; η = R/(R + r)"
+      },
+      {
+        "code": "11.29",
+        "slug": "lampochka-qarshiligi",
+        "title": "Cho'g'lanma lampochka qarshiligi",
+        "scene": "filament",
+        "formula": "R = R₀·(T/T₀)^(1,2); I = U/R"
+      },
+      {
+        "code": "11.30",
+        "slug": "uitston-koprigi",
+        "title": "Uitston ko'prigi",
+        "scene": "bridge",
+        "formula": "Rₓ = R₀·l₁/l₂; ρ = πd²Rₓ/(4l)"
+      },
+      {
+        "code": "11.31",
+        "slug": "termopara",
+        "title": "Termopara",
+        "scene": "thermocouple",
+        "formula": "ε = α(t₁ − t₂)"
+      },
+      {
+        "code": "11.32",
+        "slug": "parallel-toklar",
+        "title": "Parallel toklarning o'zaro ta'siri",
+        "scene": "parallelWires",
+        "formula": "F/l = μ₀I₁I₂/(2πd); B = μ₀I/(2πd)"
+      },
+      {
+        "code": "11.33",
+        "slug": "tangens-galvanometr",
+        "title": "Tangens galvanometr",
+        "scene": "tangentGalv",
+        "formula": "tg α = μ₀NI/(2rB₀)"
+      },
+      {
+        "code": "11.34",
+        "slug": "magnit-va-galtak",
+        "title": "Magnit va g'altak: Faradey tajribasi",
+        "scene": "magnetCoil",
+        "formula": "Ψ = NΦ; ε = −dΨ/dt"
+      },
+      {
+        "code": "11.35",
+        "slug": "ozinduksiya",
+        "title": "O'zinduksiya",
+        "scene": "selfInduction",
+        "formula": "I = I₀(1 − e^(−t/τ)); τ = L/R; W = LI²/2"
+      },
+      {
+        "code": "11.36",
+        "slug": "zaryadning-saqlanish-qonuni",
+        "title": "Elektr zaryadining saqlanish qonuni",
+        "scene": "chargeShare",
+        "formula": "q₁ + q₂ = q₁′ + q₂′; q₁′/q₂′ = R₁/R₂"
+      },
+      {
+        "code": "11.37",
+        "slug": "tok-zichligi",
+        "title": "Tok zichligi",
+        "scene": "currentDensity",
+        "formula": "j = I/S = e·n·v"
+      },
+      {
+        "code": "11.38",
+        "slug": "solishtirma-qarshilik",
+        "title": "Solishtirma qarshilik",
+        "scene": "resistivity",
+        "formula": "R = ρl/S"
+      },
+      {
+        "code": "11.39",
+        "slug": "aralash-ulash",
+        "title": "Aralash ulash",
+        "scene": "mixedCircuit",
+        "formula": "R = R₁ + R₂R₃/(R₂ + R₃)"
+      },
+      {
+        "code": "11.40",
+        "slug": "qisqa-tutashuv",
+        "title": "Qisqa tutashuv",
+        "scene": "shortCircuit",
+        "formula": "I = P/U; qisqa tutashuv: I = U/r"
+      },
+      {
+        "code": "11.41",
+        "slug": "metallar-qarshiligi-otaotkazuvchanlik",
+        "title": "Metallar qarshiligi. O'ta o'tkazuvchanlik",
+        "scene": "superconductor",
+        "formula": "ρ = ρ₀(1 + αt); T < T_k: ρ = 0"
+      },
+      {
+        "code": "11.42",
+        "slug": "gazlarda-tok-razryad",
+        "title": "Gazlarda elektr toki. Razryad",
+        "scene": "gasDischarge",
+        "formula": "U_t = B·pd/(ln(A·pd) − ln ln(1 + 1/γ))"
+      },
+      {
+        "code": "11.43",
+        "slug": "termoelektron-emissiya",
+        "title": "Termoelektron emissiya",
+        "scene": "thermionic",
+        "formula": "j = AT²·exp(−W/kT); I ~ U^(3/2)"
+      },
+      {
+        "code": "11.44",
+        "slug": "magnit-oqim",
+        "title": "Magnit oqim",
+        "scene": "magneticFlux",
+        "formula": "Φ = B·S·cos α"
+      },
+      {
+        "code": "11.45",
+        "slug": "dia-para-ferromagnitlar",
+        "title": "Dia-, para- va ferromagnitlar",
+        "scene": "magnetism",
+        "formula": "B = μμ₀H; μ = 1 + χ"
+      },
+      {
+        "code": "11.46",
+        "slug": "lens-qoidasi",
+        "title": "Lens qoidasi",
+        "scene": "lenzTube",
+        "formula": "F = −kv; v_o‘rn = mg/k"
+      },
+      {
+        "code": "11.47",
+        "slug": "induktivlik",
+        "title": "Induktivlik va magnit maydon energiyasi",
+        "scene": "inductance",
+        "formula": "L = μμ₀N²S/l; W = LI²/2"
+      },
+      {
+        "code": "11.48",
+        "slug": "aktiv-induktiv-sigim-qarshilik",
+        "title": "Aktiv, induktiv va sig'im qarshilik",
+        "scene": "acElements",
+        "formula": "X_L = 2πfL; X_C = 1/(2πfC)"
+      },
+      {
+        "code": "11.49",
+        "slug": "tola-qarshilik-impedans",
+        "title": "To'la qarshilik (impedans)",
+        "scene": "impedance",
+        "formula": "Z = √(R² + (X_L − X_C)²); tg φ = (X_L − X_C)/R"
+      },
+      {
+        "code": "11.50",
+        "slug": "elektr-energiyasini-uzatish",
+        "title": "Elektr energiyasini uzatish",
+        "scene": "powerLine",
+        "formula": "ΔP/P = PR/U²"
+      },
+      {
+        "code": "11.51",
+        "slug": "tebranish-konturi",
+        "title": "Tebranish konturi",
+        "scene": "lcCircuit",
+        "formula": "T = 2π√(LC); LI²/2 + q²/2C = const"
+      },
+      {
+        "code": "11.52",
+        "slug": "sonuvchi-majburiy-elektromagnit-tebranish",
+        "title": "So'nuvchi va majburiy elektromagnit tebranishlar",
+        "scene": "dampedEM",
+        "formula": "u ~ e^(−Rt/2L); rezonans: ω = 1/√(LC)"
+      },
+      {
+        "code": "11.53",
+        "slug": "elektromagnit-tolqinlar-shkalasi",
+        "title": "Elektromagnit to'lqinlar shkalasi",
+        "scene": "emSpectrum",
+        "formula": "ν = c/λ; E = hν; λ_m = b/T"
+      },
+      {
+        "code": "11.54",
+        "slug": "radioaloqa",
+        "title": "Radioaloqa",
+        "scene": "radioLink",
+        "formula": "ν = 1/(2π√(LC)); u = U(1 + m·sin Ωt)·sin ωt"
+      }
+    ]
+  },
+  {
+    "section": "Optika",
+    "code": "12",
+    "topics": [
+      {
+        "code": "12.1",
+        "slug": "yoruglikning-togri-chiziqli-tarqalishi",
+        "title": "Yorug'likning to'g'ri chiziqli tarqalishi",
+        "scene": "lightPaths",
+        "formula": "v = c/n"
+      },
+      {
+        "code": "12.2",
+        "slug": "yoruglikning-qaytishi",
+        "title": "Yorug'likning qaytish qonuni",
+        "scene": "mirror",
+        "formula": "α = β"
+      },
+      {
+        "code": "12.3",
+        "slug": "yoruglikning-sinishi",
+        "title": "Yorug'likning sinish qonuni",
+        "scene": "refraction",
+        "formula": "n₁sinα = n₂sinβ"
+      },
+      {
+        "code": "12.4",
+        "slug": "toliq-ichki-qaytish",
+        "title": "To'liq ichki qaytish",
+        "scene": "refraction",
+        "formula": "sinα₀ = 1/n"
+      },
+      {
+        "code": "12.5",
+        "slug": "linzalar",
+        "title": "Linzalar",
+        "scene": "lens",
+        "formula": "D = 1/F = (n−1)(2/R)"
+      },
+      {
+        "code": "12.6",
+        "slug": "linza-formulasi",
+        "title": "Linza formulasi va tasvir",
+        "scene": "lensImage",
+        "formula": "1/F = 1/d + 1/f"
+      },
+      {
+        "code": "12.7",
+        "slug": "yoruglik-dispersiyasi",
+        "title": "Yorug'lik dispersiyasi",
+        "scene": "prism",
+        "formula": "n(λ) = A + B/λ² (Koshi); δ = α₁+α₂−60°"
+      },
+      {
+        "code": "12.8",
+        "slug": "yoruglik-interferensiyasi",
+        "title": "Yorug'lik interferensiyasi",
+        "scene": "doubleSlit",
+        "formula": "Δx = λL/d"
+      },
+      {
+        "code": "12.9",
+        "slug": "yoruglik-difraksiyasi",
+        "title": "Yorug'lik difraksiyasi",
+        "scene": "grating",
+        "formula": "d·sinφ = mλ"
+      },
+      {
+        "code": "12.10",
+        "slug": "yoruglik-polarizatsiyasi",
+        "title": "Yorug'lik polarizatsiyasi",
+        "scene": "polarizer",
+        "formula": "I = I₀cos²φ"
+      },
+      {
+        "code": "12.11",
+        "slug": "kozgular",
+        "title": "Sferik ko'zgular",
+        "scene": "sphericalMirror",
+        "formula": "1/F = 1/d + 1/f; F = R/2"
+      },
+      {
+        "code": "12.12",
+        "slug": "koz-va-kozoynak",
+        "title": "Ko'z va ko'zoynak",
+        "scene": "eyeGlasses",
+        "formula": "D_um = D_ko‘z + D_linza"
+      },
+      {
+        "code": "12.13",
+        "slug": "mikroskop-va-teleskop",
+        "title": "Mikroskop va teleskop",
+        "scene": "opticalTubes",
+        "formula": "Γ_T = F_ob/F_ok; Γ_M = Δ·25/(F_ob·F_ok)"
+      },
+      {
+        "code": "12.14",
+        "slug": "difraksion-panjara",
+        "title": "Difraksion panjara",
+        "scene": "gratingSpectrum",
+        "formula": "d·sinφ = mλ; d = 1/N"
+      },
+      {
+        "code": "12.15",
+        "slug": "nyuton-halqalari",
+        "title": "Nyuton halqalari",
+        "scene": "newtonRings",
+        "formula": "r_m = √(mλR)"
+      },
+      {
+        "code": "12.16",
+        "slug": "fotometriya-qonunlari",
+        "title": "Fotometriya qonunlari",
+        "scene": "photometry",
+        "formula": "E = I·cos α/r²; Φ = 4πI"
+      },
+      {
+        "code": "12.17",
+        "slug": "tuyulma-qalinlik",
+        "title": "Tuyulma qalinlik va sindirish ko'rsatkichi",
+        "scene": "apparentDepth",
+        "formula": "n = d/h; Δ = d − h"
+      },
+      {
+        "code": "12.18",
+        "slug": "prizmada-ogish-burchagi",
+        "title": "Prizmada nurning og'ishi",
+        "scene": "prismAngle",
+        "formula": "δ = α₁ + α₂ − A; sin α₁ = n·sin β₁"
+      },
+      {
+        "code": "12.19",
+        "slug": "lupa",
+        "title": "Lupa",
+        "scene": "loupe",
+        "formula": "G = F/(F − a); G₀ = 25 cm/F"
+      },
+      {
+        "code": "12.20",
+        "slug": "fotoapparat",
+        "title": "Fotoapparat",
+        "scene": "camera",
+        "formula": "1/F = 1/s + 1/f; H = h·F/(d − F)"
+      },
+      {
+        "code": "12.21",
+        "slug": "bryuster-qonuni",
+        "title": "Bryuster qonuni",
+        "scene": "brewster",
+        "formula": "tg α_B = n; α_B + β = 90°"
+      },
+      {
+        "code": "12.22",
+        "slug": "yupqa-pardalar",
+        "title": "Yupqa pardalar",
+        "scene": "thinFilm",
+        "formula": "Δ = 2d·n·cos β + λ/2 = mλ — yorqin"
+      }
+    ]
+  },
+  {
+    "section": "Atom va yadro fizikasi",
+    "code": "13",
+    "topics": [
+      {
+        "code": "13.1",
+        "slug": "yoruglik-kvantlari",
+        "title": "Yorug'lik kvantlari",
+        "scene": "photons",
+        "formula": "E = hc/λ; P = N·E"
+      },
+      {
+        "code": "13.2",
+        "slug": "fotoeffekt",
+        "title": "Fotoeffekt",
+        "scene": "photoeffect",
+        "formula": "hν = A + Eₖ"
+      },
+      {
+        "code": "13.3",
+        "slug": "bor-atom-modeli",
+        "title": "Bor atom modeli",
+        "scene": "bohr",
+        "formula": "Eₙ = −13,6Z²/n² eV; rₙ = a₀n²/Z"
+      },
+      {
+        "code": "13.4",
+        "slug": "atom-spektrlari",
+        "title": "Atom spektrlari",
+        "scene": "bohr",
+        "formula": "1/λ = R(1/m² − 1/n²)"
+      },
+      {
+        "code": "13.5",
+        "slug": "de-broyl-tolqinlari",
+        "title": "De-Broyl to'lqinlari",
+        "scene": "matterWave",
+        "formula": "λ = h/(mv)"
+      },
+      {
+        "code": "13.6",
+        "slug": "atom-yadrosi",
+        "title": "Atom yadrosi tuzilishi",
+        "scene": "nucleus",
+        "formula": "A = Z + N; r = 1,2·A^(1/3) fm"
+      },
+      {
+        "code": "13.7",
+        "slug": "boglanish-energiyasi",
+        "title": "Yadro bog'lanish energiyasi",
+        "scene": "nucleus",
+        "formula": "E = Δm·c²; 1 a.m.b. = 931,494 MeV"
+      },
+      {
+        "code": "13.8",
+        "slug": "radioaktivlik",
+        "title": "Radioaktivlik",
+        "scene": "decay",
+        "formula": "A = λN; N = N₀e^(−λt)"
+      },
+      {
+        "code": "13.9",
+        "slug": "yarim-yemirilish-davri",
+        "title": "Yarim yemirilish davri",
+        "scene": "decay",
+        "formula": "N = N₀·2^(−t/T)"
+      },
+      {
+        "code": "13.10",
+        "slug": "yadro-reaksiyalari",
+        "title": "Yadro reaksiyalari",
+        "scene": "chain",
+        "formula": "N_g = N₀k^g; Q ≈ 200 MeV/bo‘linish"
+      },
+      {
+        "code": "13.11",
+        "slug": "qora-jism-nurlanishi",
+        "title": "Qora jism nurlanishi",
+        "scene": "blackbody",
+        "formula": "λ_max = b/T; M = σT⁴"
+      },
+      {
+        "code": "13.12",
+        "slug": "kompton-effekti",
+        "title": "Kompton effekti",
+        "scene": "compton",
+        "formula": "Δλ = (h/(mₑc))(1 − cosθ)"
+      },
+      {
+        "code": "13.13",
+        "slug": "tunnel-effekti",
+        "title": "Tunnel effekti",
+        "scene": "tunnel",
+        "formula": "T ≈ e^(−2κa); κ = √(2m(U − E))/ħ"
+      },
+      {
+        "code": "13.14",
+        "slug": "noaniqlik-prinsipi",
+        "title": "Noaniqlik prinsipi",
+        "scene": "uncertainty",
+        "formula": "Δx·Δp ≥ ħ/2"
+      },
+      {
+        "code": "13.15",
+        "slug": "rezerford-tajribasi",
+        "title": "Rezerford tajribasi",
+        "scene": "rutherford",
+        "formula": "tg(θ/2) = kZ₁Z₂e²/(2Eb)"
+      },
+      {
+        "code": "13.16",
+        "slug": "lazer",
+        "title": "Lazer",
+        "scene": "laser",
+        "formula": "P = η(P_d − P_ch); hν = E₂ − E₁"
+      },
+      {
+        "code": "13.17",
+        "slug": "rentgen-nurlari",
+        "title": "Rentgen nurlari",
+        "scene": "xray",
+        "formula": "λ_min = hc/(eU); E_Kα ≈ 10,2(Z − 1)² eV"
+      },
+      {
+        "code": "13.18",
+        "slug": "zanjir-reaksiya-va-reaktor",
+        "title": "Zanjir reaksiya va reaktor",
+        "scene": "reactor",
+        "formula": "N = N₀·e^((k − 1)t/τ)"
+      },
+      {
+        "code": "13.19",
+        "slug": "termoyadro-sintezi",
+        "title": "Termoyadro sintezi",
+        "scene": "fusion",
+        "formula": "nTτ ≥ 3·10²¹ keV·s/m³; P = (n²/4)·⟨σv⟩·E"
+      },
+      {
+        "code": "13.20",
+        "slug": "siklotron",
+        "title": "Siklotron",
+        "scene": "cyclotron",
+        "formula": "ν = qB/(2πm); E = (qBR)²/(2m)"
+      },
+      {
+        "code": "13.21",
+        "slug": "qora-jism-modeli",
+        "title": "Qora jism modeli: kovak",
+        "scene": "cavity",
+        "formula": "a_k = a/(a + (1 − a)s/S); W_n = W₀(1 − a)ⁿ; R_e = a_k·σT⁴"
+      },
+      {
+        "code": "13.22",
+        "slug": "sayyora-harorati",
+        "title": "Sayyora harorati",
+        "scene": "planetTemp",
+        "formula": "T = T_*·√(R/2r)·(1 − A)^¼; q = σT_*⁴(R/r)²"
+      },
+      {
+        "code": "13.23",
+        "slug": "alfa-beta-gamma-nurlari",
+        "title": "Alfa, beta va gamma nurlari",
+        "scene": "abgRays",
+        "formula": "r = mv/(|q|B); I = I₀·e^(−μd)"
+      },
+      {
+        "code": "13.24",
+        "slug": "yoruglik-bosimi",
+        "title": "Yorug'lik bosimi",
+        "scene": "lightPressure",
+        "formula": "p = (1 + ρ)·I/c; F = p·S"
+      },
+      {
+        "code": "13.25",
+        "slug": "izotoplar-mass-spektrometr",
+        "title": "Izotoplar va mass-spektrometr",
+        "scene": "massSpec",
+        "formula": "r = √(2mU/e)/B"
+      },
+      {
+        "code": "13.26",
+        "slug": "tort-fundamental-kuch",
+        "title": "To'rt fundamental kuch",
+        "scene": "fourForces",
+        "formula": "Fₑ = ke²/r²; F_g = Gm₁m₂/r²; kuchli: r ≲ 10⁻¹⁵ m"
+      },
+      {
+        "code": "13.27",
+        "slug": "zarra-va-antizarra",
+        "title": "Zarra va antizarra. Annigilyatsiya",
+        "scene": "annihilation",
+        "formula": "E = 2mc² → 2γ"
+      },
+      {
+        "code": "13.28",
+        "slug": "kvarklar",
+        "title": "Kvarklar",
+        "scene": "quarkBag",
+        "formula": "q = q₁ + q₂ + q₃"
+      },
+      {
+        "code": "13.29",
+        "slug": "leptonlar",
+        "title": "Leptonlar",
+        "scene": "leptons",
+        "formula": "s = γ·v·τ₀"
+      },
+      {
+        "code": "13.30",
+        "slug": "standart-model",
+        "title": "Standart model",
+        "scene": "standardModel",
+        "formula": "6 kvark + 6 lepton + 4 bozon + Xiggs"
+      },
+      {
+        "code": "13.31",
+        "slug": "siljish-qoidalari",
+        "title": "Siljish qoidalari",
+        "scene": "shiftRules",
+        "formula": "α: A − 4, Z − 2; β⁻: A, Z + 1"
+      }
+    ]
+  },
+  {
+    "section": "Nisbiylik va kosmologiya",
+    "code": "14",
+    "topics": [
+      {
+        "code": "14.1",
+        "slug": "vaqt-sekinlashishi",
+        "title": "Vaqt sekinlashishi",
+        "scene": "lightClock",
+        "formula": "t = t₀/√(1 − v²/c²)"
+      },
+      {
+        "code": "14.2",
+        "slug": "uzunlik-qisqarishi",
+        "title": "Uzunlik qisqarishi",
+        "scene": "contraction",
+        "formula": "l = l₀·√(1 − v²/c²)"
+      },
+      {
+        "code": "14.3",
+        "slug": "massa-va-energiya-boglanishi",
+        "title": "Massa va energiya bog'lanishi",
+        "scene": "massEnergy",
+        "formula": "E₀ = mc²; E = γmc²; E_k = (γ − 1)mc²"
+      },
+      {
+        "code": "14.4",
+        "slug": "qora-tuynuk",
+        "title": "Qora tuynuk",
+        "scene": "blackHole",
+        "formula": "r_s = 2GM/c²; Δτ/Δt = √(1 − r_s/r)"
+      },
+      {
+        "code": "14.5",
+        "slug": "koinot-kengayishi",
+        "title": "Koinot kengayishi",
+        "scene": "cosmos",
+        "formula": "v = H₀d; t ≈ 1/H₀"
+      },
+      {
+        "code": "14.6",
+        "slug": "yoruglik-tezligining-ozgarmasligi",
+        "title": "Yorug'lik tezligining o'zgarmasligi",
+        "scene": "michelson",
+        "formula": "ΔN = (L·v²/λc²)·(1 − cos 2φ) — kutilgan; tajribada 0"
+      },
+      {
+        "code": "14.7",
+        "slug": "lorens-almashtirishlari",
+        "title": "Lorens almashtirishlari",
+        "scene": "minkowski",
+        "formula": "x′ = γ(x − vt); t′ = γ(t − vx/c²)"
+      },
+      {
+        "code": "14.8",
+        "slug": "bir-vaqtlilikning-nisbiyligi",
+        "title": "Bir vaqtlilikning nisbiyligi",
+        "scene": "simultaneity",
+        "formula": "Δt′ = γ·v·L/c²"
+      },
+      {
+        "code": "14.9",
+        "slug": "tezliklarni-qoshish",
+        "title": "Tezliklarni relyativistik qo'shish",
+        "scene": "velocityAdd",
+        "formula": "u = (u′ + v)/(1 + u′v/c²)"
+      },
+      {
+        "code": "14.10",
+        "slug": "relyativistik-impuls-energiya",
+        "title": "Relyativistik impuls va energiya",
+        "scene": "relMomentum",
+        "formula": "p = γmv; E = γmc²; E² = (pc)² + (mc²)²"
+      },
+      {
+        "code": "14.11",
+        "slug": "ekvivalentlik-prinsipi",
+        "title": "Ekvivalentlik prinsipi",
+        "scene": "equivalence",
+        "formula": "m_inert = m_grav: a = g"
+      },
+      {
+        "code": "14.12",
+        "slug": "fazo-vaqt-egriligi",
+        "title": "Fazo-vaqt egriligi. Nurning og'ishi",
+        "scene": "spaceCurve",
+        "formula": "δ = 4GM/(c²b); r_s = 2GM/c²"
+      },
+      {
+        "code": "14.13",
+        "slug": "gravitatsion-vaqt-sekinlashishi",
+        "title": "Gravitatsion vaqt sekinlashishi",
+        "scene": "gravClock",
+        "formula": "Δτ = Δt·√(1 − 2GM/(rc²))"
+      },
+      {
+        "code": "14.14",
+        "slug": "gravitatsion-tolqinlar",
+        "title": "Gravitatsion to'lqinlar",
+        "scene": "gravWaves",
+        "formula": "h = 4(GM_c)^(5/3)(πν)^(2/3)/(c⁴D)"
+      }
+    ]
+  },
+  {
+    "section": "Algebra va analiz: boshlang‘ich",
+    "code": "15",
+    "topics": [
+      {
+        "code": "15.1",
+        "slug": "fazoda-koordinatalar",
+        "title": "Fazodagi koordinatalar va nuqta",
+        "scene": "mPoint",
+        "formula": "M(x; y; z); |OM| = √(x² + y² + z²)"
+      },
+      {
+        "code": "15.2",
+        "slug": "ustunli-diagramma-3d",
+        "title": "Sonlarning 3D ustunli diagrammasi",
+        "scene": "mBars",
+        "formula": "S = a₁ + a₂ + a₃ + a₄; o‘rtacha = S/4"
+      },
+      {
+        "code": "15.3",
+        "slug": "kopaytirish-jadvali-sirti",
+        "title": "Ko'paytirish jadvalining 3D sirti",
+        "scene": "mTimes",
+        "formula": "z = a·b"
+      },
+      {
+        "code": "15.4",
+        "slug": "tekislik-tenglamasi",
+        "title": "Tekislik: z = ax + by + c",
+        "scene": "mPlane",
+        "formula": "z = a·x + b·y + c"
+      },
+      {
+        "code": "15.5",
+        "slug": "paraboloid-antenna",
+        "title": "Paraboloid z = x² + y²",
+        "scene": "mDish",
+        "formula": "z = k·(x² + y²); f = 1/(4k)"
+      },
+      {
+        "code": "15.6",
+        "slug": "vektor-boshi-va-oxiri",
+        "title": "Fazoda vektor: boshi va oxiri",
+        "scene": "mSegment",
+        "formula": "AB = (x₂ − x₁; y₂ − y₁; z₂ − z₁)"
+      },
+      {
+        "code": "15.7",
+        "slug": "vektor-uzunligi-pifagor",
+        "title": "Vektor uzunligi va fazoviy Pifagor",
+        "scene": "mDiagonal",
+        "formula": "d² = a² + b²; D² = d² + c²"
+      },
+      {
+        "code": "15.8",
+        "slug": "vektorlarni-qoshish-ayirish",
+        "title": "Vektorlarni qo'shish va ayirish",
+        "scene": "mSum",
+        "formula": "a + b = (a₁ + b₁; a₂ + b₂; a₃ + b₃)"
+      },
+      {
+        "code": "15.9",
+        "slug": "vektorni-songa-kopaytirish",
+        "title": "Vektorni songa ko'paytirish",
+        "scene": "mScale",
+        "formula": "k·a = (k·a₁; k·a₂; k·a₃); |k·a| = |k|·|a|"
+      },
+      {
+        "code": "15.10",
+        "slug": "tengsizliklar-sohasi",
+        "title": "Tengsizliklar fazoda: sohalar",
+        "scene": "mRegion",
+        "formula": "x² + y² + z² ≤ R²"
+      },
+      {
+        "code": "15.11",
+        "slug": "progressiyalar-tangalar",
+        "title": "Progressiyalar va yig'indilar",
+        "scene": "mCoins",
+        "formula": "aₙ = a₁ + d·(n − 1); aₙ = a₁·qⁿ⁻¹"
+      },
+      {
+        "code": "15.12",
+        "slug": "silindr-konus-sirtlari",
+        "title": "Silindr va konus sirtlari",
+        "scene": "mWheel",
+        "formula": "S = π·(r + r₁)·l; l = √(h² + (r − r₁)²)"
+      }
+    ]
+  },
+  {
+    "section": "Algebra va analiz: o‘rta",
+    "code": "16",
+    "topics": [
+      {
+        "code": "16.1",
+        "slug": "ikki-ozgaruvchili-funksiya",
+        "title": "Ikki o'zgaruvchili funksiya grafigi",
+        "scene": "sFunc",
+        "formula": "z = f(x; y)"
+      },
+      {
+        "code": "16.2",
+        "slug": "uch-tekislik-sistemasi",
+        "title": "Uch noma'lumli sistema: uch tekislik",
+        "scene": "sSystem",
+        "formula": "x + y + z = a; x − y + z = b; x + y − z = c"
+      },
+      {
+        "code": "16.3",
+        "slug": "tekisliklar-joylashuvi",
+        "title": "Tekisliklarning o'zaro joylashuvi",
+        "scene": "sPlanes",
+        "formula": "α: z = 0,5x + 1; β: z = a·x + b·y + c"
+      },
+      {
+        "code": "16.4",
+        "slug": "skalyar-kopaytma",
+        "title": "Skalyar ko'paytma va burchak",
+        "scene": "sDot",
+        "formula": "a·b = |a|·|b|·cos φ"
+      },
+      {
+        "code": "16.5",
+        "slug": "vektor-kopaytma",
+        "title": "Vektor ko'paytma",
+        "scene": "sCross",
+        "formula": "|a × b| = |a|·|b|·sin φ"
+      },
+      {
+        "code": "16.6",
+        "slug": "aralash-kopaytma",
+        "title": "Aralash ko'paytma va hajm",
+        "scene": "sTriple",
+        "formula": "V = |a·(b × c)|"
+      },
+      {
+        "code": "16.7",
+        "slug": "elliptik-paraboloid",
+        "title": "Elliptik paraboloid",
+        "scene": "sEllPar",
+        "formula": "z = x²/a² + y²/b²"
+      },
+      {
+        "code": "16.8",
+        "slug": "giperbolik-paraboloid",
+        "title": "Giperbolik paraboloid (egar)",
+        "scene": "sSaddle",
+        "formula": "z = x²/a² − y²/a²"
+      },
+      {
+        "code": "16.9",
+        "slug": "giperboloidlar",
+        "title": "Bir va ikki pallali giperboloid",
+        "scene": "sHyper",
+        "formula": "x² + y² − m·z² = c"
+      },
+      {
+        "code": "16.10",
+        "slug": "ellipsoid-va-sferoid",
+        "title": "Ellipsoid va sferoid",
+        "scene": "sEllipsoid",
+        "formula": "x²/a² + y²/b² + z²/c² = 1"
+      },
+      {
+        "code": "16.11",
+        "slug": "konus-sirt-qum-soati",
+        "title": "Konus sirt: z² = x² + y²",
+        "scene": "sCone",
+        "formula": "z² = k²·(x² + y²)"
+      },
+      {
+        "code": "16.12",
+        "slug": "davriy-sirtlar",
+        "title": "Davriy to'lqin sirtlar",
+        "scene": "sWaves",
+        "formula": "z = sin(kx) + cos(ky); z = 1,5·sin(kr)/√(1 + r)"
+      },
+      {
+        "code": "16.13",
+        "slug": "eksponensial-logarifmik-sirt",
+        "title": "Eksponensial va logarifmik sirtlar",
+        "scene": "sExpLog",
+        "formula": "z = 4·e^(−kr); z = 2 + ln(r)/k"
+      },
+      {
+        "code": "16.14",
+        "slug": "qatlam-chiziqlari",
+        "title": "Qatlam chiziqlari va topografik xarita",
+        "scene": "sContour",
+        "formula": "f(x; y) = h"
+      },
+      {
+        "code": "16.15",
+        "slug": "lokal-ekstremumlar",
+        "title": "Lokal maksimum, minimum va egar nuqta",
+        "scene": "sExtrema",
+        "formula": "∂f/∂x = 0; ∂f/∂y = 0; D = f_xx·f_yy − f_xy²"
+      },
+      {
+        "code": "16.16",
+        "slug": "kompleks-modul-faza",
+        "title": "Kompleks funksiya: modul va faza",
+        "scene": "sComplex",
+        "formula": "f(z) = |f|·(cos φ + i·sin φ)"
+      },
+      {
+        "code": "16.17",
+        "slug": "ikki-olchovli-normal-taqsimot",
+        "title": "Ikki o'lchovli normal taqsimot",
+        "scene": "sGauss2",
+        "formula": "f(x; y) = e^(−Q/2)/(2πσ₁σ₂√(1 − ρ²))"
+      },
+      {
+        "code": "16.18",
+        "slug": "tasodifiy-yurish-3d",
+        "title": "Fazoda tasodifiy yurish",
+        "scene": "sWalk",
+        "formula": "√⟨R²⟩ = l·√N"
+      },
+      {
+        "code": "16.19",
+        "slug": "korrelyatsiya-regressiya",
+        "title": "Korrelyatsiya va regressiya tekisligi",
+        "scene": "sRegress",
+        "formula": "z = a·x + b·y + 2"
+      },
+      {
+        "code": "16.20",
+        "slug": "monte-karlo-hajm",
+        "title": "Monte-Karlo usuli bilan hajm",
+        "scene": "sMonte",
+        "formula": "V ≈ V₀·n/N"
+      },
+      {
+        "code": "16.21",
+        "slug": "bezye-splayn-sirtlar",
+        "title": "Bezye va B-splayn sirtlari",
+        "scene": "sBezier",
+        "formula": "S(u; v) = ΣΣ Bᵢ(u)·Bⱼ(v)·Pᵢⱼ"
+      }
+    ]
+  },
+  {
+    "section": "Algebra va analiz: yuqori",
+    "code": "17",
+    "topics": [
+      {
+        "code": "17.1",
+        "slug": "matritsa-almashtirishlari",
+        "title": "Matritsali almashtirishlar 3×3",
+        "scene": "uMatrix",
+        "formula": "M = S·R·K; x′ = M·x"
+      },
+      {
+        "code": "17.2",
+        "slug": "determinant-hajm",
+        "title": "Determinant va hajm koeffitsiyenti",
+        "scene": "uDet",
+        "formula": "det M = e·(a·d − b·c)"
+      },
+      {
+        "code": "17.3",
+        "slug": "xos-vektorlar",
+        "title": "Xos vektorlar va xos qiymatlar",
+        "scene": "uEigen",
+        "formula": "A·v = λ·v"
+      },
+      {
+        "code": "17.4",
+        "slug": "gram-shmidt",
+        "title": "Bazis almashtirish va Gram–Shmidt usuli",
+        "scene": "uGram",
+        "formula": "e₂ = a₂ − (a₂·e₁)e₁; e₃ = a₃ − (a₃·e₁)e₁ − (a₃·e₂)e₂"
+      },
+      {
+        "code": "17.5",
+        "slug": "svd-yoyilmasi",
+        "title": "SVD yoyilmasi: singulyar qiymatlar",
+        "scene": "uSvd",
+        "formula": "M = U·Σ·Vᵀ"
+      },
+      {
+        "code": "17.6",
+        "slug": "kvadratik-formalar",
+        "title": "Kvadratik formalar va kanonik ko'rinish",
+        "scene": "uQuadric",
+        "formula": "Q = a·x² + b·y² + c·z² + 2h·xy = 1"
+      },
+      {
+        "code": "17.7",
+        "slug": "urinma-tekislik",
+        "title": "Xususiy hosilalar va urinma tekislik",
+        "scene": "uTangent",
+        "formula": "z = f + f_x·(x − x₀) + f_y·(y − y₀)"
+      },
+      {
+        "code": "17.8",
+        "slug": "gradient-tik-yonalish",
+        "title": "Gradient: eng tik ko'tarilish yo'nalishi",
+        "scene": "uGrad",
+        "formula": "∇f = (f_x; f_y)"
+      },
+      {
+        "code": "17.9",
+        "slug": "yonalish-boyicha-hosila",
+        "title": "Yo'nalish bo'yicha hosila",
+        "scene": "uDirect",
+        "formula": "D_u f = |∇f|·cos α"
+      },
+      {
+        "code": "17.10",
+        "slug": "lagranj-kopaytuvchilari",
+        "title": "Shartli ekstremum: Lagranj ko'paytuvchilari",
+        "scene": "uLagrange",
+        "formula": "∇f = λ·∇g; g = x² + y² − R² = 0"
+      },
+      {
+        "code": "17.11",
+        "slug": "ikki-karrali-integral",
+        "title": "Ikki karrali integral: Riman yig'indilari",
+        "scene": "uRiemann",
+        "formula": "∬ f dA ≈ Σ f(xᵢ; yⱼ)·ΔA"
+      },
+      {
+        "code": "17.12",
+        "slug": "uch-karrali-integral",
+        "title": "Uch karrali integral: silindrik va sferik koordinatalar",
+        "scene": "uTriple",
+        "formula": "V = ∭ dV; dV = r·dr·dφ·dz; dV = r²·sin θ·dr·dφ·dθ"
+      },
+      {
+        "code": "17.13",
+        "slug": "sirt-integrali-oqim",
+        "title": "Sirt integrali va oqim",
+        "scene": "uFlux",
+        "formula": "Φ = ∬ v·n dS"
+      },
+      {
+        "code": "17.14",
+        "slug": "vektor-maydon-oqim-chiziqlari",
+        "title": "Vektor maydonlar va oqim chiziqlari",
+        "scene": "uStream",
+        "formula": "dr/dt = F(r)"
+      },
+      {
+        "code": "17.15",
+        "slug": "divergensiya",
+        "title": "Divergensiya: manba va yutilish",
+        "scene": "uDiv",
+        "formula": "div F = ∂P/∂x + ∂Q/∂y + ∂R/∂z"
+      },
+      {
+        "code": "17.16",
+        "slug": "rotor",
+        "title": "Rotor: uyurma va aylanish",
+        "scene": "uCurl",
+        "formula": "rot F = (0; 0; a + b); ω = (rot F)·n/2"
+      },
+      {
+        "code": "17.17",
+        "slug": "grin-stoks-gauss",
+        "title": "Grin, Stoks va Ostrogradskiy–Gauss teoremalari",
+        "scene": "uStokes",
+        "formula": "∮ F·dl = ∬ rot F·dS; ∯ F·dS = ∭ div F dV"
+      },
+      {
+        "code": "17.18",
+        "slug": "teylor-qatori",
+        "title": "Teylor qatori: sirtga yaqinlashish",
+        "scene": "uTaylor",
+        "formula": "f(r) ≈ Σ f⁽ᵏ⁾(0)·rᵏ/k!"
+      },
+      {
+        "code": "17.19",
+        "slug": "furye-spektr",
+        "title": "Furye qatori va spektr",
+        "scene": "uFourier",
+        "formula": "f(t) = Σ aₖ·sin(k·ω·t)"
+      },
+      {
+        "code": "17.20",
+        "slug": "riman-sferasi",
+        "title": "Riman sferasi: cheksizlik ham nuqta",
+        "scene": "uSphere",
+        "formula": "X = 2x/(1 + |z|²); Z = (|z|² − 1)/(|z|² + 1)"
+      },
+      {
+        "code": "17.21",
+        "slug": "konform-akslantirish",
+        "title": "Konform akslantirishlar",
+        "scene": "uConform",
+        "formula": "w = f(z); masshtab |f′(z)|; burilish arg f′(z)"
+      },
+      {
+        "code": "17.22",
+        "slug": "mandelbulb",
+        "title": "Mandelbulb va Jyulia to'plami",
+        "scene": "uBulb",
+        "formula": "q → qⁿ + c"
+      },
+      {
+        "code": "17.23",
+        "slug": "differensial-tenglama",
+        "title": "Yo'nalishlar maydoni va differensial tenglamalar",
+        "scene": "uOde",
+        "formula": "dy/dt = r·y·(1 − y/4) − h"
+      },
+      {
+        "code": "17.24",
+        "slug": "lotka-volterra",
+        "title": "Lotka–Volterra: yirtqich va o'lja",
+        "scene": "uLotka",
+        "formula": "x′ = a·x − x·y; y′ = −y + x·y"
+      },
+      {
+        "code": "17.25",
+        "slug": "lorens-attraktori",
+        "title": "Lorens attraktori va kapalak effekti",
+        "scene": "uLorenz",
+        "formula": "x′ = σ(y − x); y′ = x(ρ − z) − y; z′ = xy − 8z/3"
+      },
+      {
+        "code": "17.26",
+        "slug": "rossler-chua",
+        "title": "Rössler va Chua attraktorlari",
+        "scene": "uChaos",
+        "formula": "x′ = −y − z; y′ = x + 0,2y; z′ = 0,2 + z(x − c)"
+      },
+      {
+        "code": "17.27",
+        "slug": "issiqlik-tenglamasi",
+        "title": "Issiqlik o'tkazuvchanlik tenglamasi",
+        "scene": "uHeat",
+        "formula": "∂u/∂t = α·(∂²u/∂x² + ∂²u/∂y²)"
+      },
+      {
+        "code": "17.28",
+        "slug": "tolqin-tenglamasi",
+        "title": "To'lqin tenglamasi: membrana va xona",
+        "scene": "uWave2",
+        "formula": "∂²u/∂t² = c²·∇²u; u = sin(mπx)·sin(nπy)·cos(ωt)"
+      },
+      {
+        "code": "17.29",
+        "slug": "shredinger-orbitallari",
+        "title": "Shryodinger tenglamasi va orbitallar",
+        "scene": "uOrbital",
+        "formula": "Ĥψ = E·ψ; zichlik = |ψ(r)|²"
+      },
+      {
+        "code": "17.30",
+        "slug": "gamilton-fazo-portreti",
+        "title": "Gamilton tizimlari va fazo portreti",
+        "scene": "uHamilton",
+        "formula": "H = p²/2 − cos q; q′ = ∂H/∂p; p′ = −∂H/∂q"
+      }
+    ]
+  },
+  {
+    "section": "Geometriya: boshlang‘ich",
+    "code": "18",
+    "topics": [
+      {
+        "code": "18.1",
+        "slug": "nuqta-chiziq-tekislik",
+        "title": "Nuqta, to‘g‘ri chiziq va tekislik",
+        "scene": "gPlace",
+        "formula": "a ⊂ α; a ∥ α; a ∩ α = M"
+      },
+      {
+        "code": "18.2",
+        "slug": "kub-parallelepiped",
+        "title": "Kub va parallelepiped",
+        "scene": "gBox",
+        "formula": "V = a·b·c; S = 2(ab + bc + ca)"
+      },
+      {
+        "code": "18.3",
+        "slug": "prizma",
+        "title": "Prizma: uch, to‘rt va olti burchakli",
+        "scene": "gPrism",
+        "formula": "V = S_asos·h; S_yon = P·h"
+      },
+      {
+        "code": "18.4",
+        "slug": "piramida",
+        "title": "Piramida: muntazam va ixtiyoriy",
+        "scene": "gPyramid",
+        "formula": "V = S_asos·h/3"
+      },
+      {
+        "code": "18.5",
+        "slug": "silindr",
+        "title": "Silindr",
+        "scene": "gCylinder",
+        "formula": "V = πr²h; S = 2πr(r + h)"
+      },
+      {
+        "code": "18.6",
+        "slug": "konus",
+        "title": "Konus",
+        "scene": "gCone",
+        "formula": "V = πr²h/3; l = √(r² + h²)"
+      },
+      {
+        "code": "18.7",
+        "slug": "shar-sfera",
+        "title": "Shar va sfera",
+        "scene": "gBall",
+        "formula": "V = 4πr³/3; S = 4πr²; ρ = √(r² − d²)"
+      },
+      {
+        "code": "18.8",
+        "slug": "kub-yoyilmasi",
+        "title": "Kub va parallelepiped yoyilmasi",
+        "scene": "gNet",
+        "formula": "S = 2(ab + bc + ca)"
+      },
+      {
+        "code": "18.9",
+        "slug": "silindr-konus-yoyilmasi",
+        "title": "Silindr va konus yoyilmasi",
+        "scene": "gRoll",
+        "formula": "S_yon = 2πrh; S_yon = πrl; φ = 360°·r/l"
+      },
+      {
+        "code": "18.10",
+        "slug": "ikki-nuqta-masofasi",
+        "title": "Ikki nuqta orasidagi masofa",
+        "scene": "gDist",
+        "formula": "AB = √((x₂ − x₁)² + (y₂ − y₁)² + (z₂ − z₁)²)"
+      },
+      {
+        "code": "18.11",
+        "slug": "kesma-ortasi",
+        "title": "Kesmaning o‘rtasi",
+        "scene": "gMid",
+        "formula": "M = ((x₁ + x₂)/2; (y₁ + y₂)/2; (z₁ + z₂)/2)"
+      },
+      {
+        "code": "18.12",
+        "slug": "yoq-qirra-uch-sanash",
+        "title": "Ko‘pyoqning yoqlari, qirralari va uchlari",
+        "scene": "gCount",
+        "formula": "V — uchlar; E — qirralar; F — yoqlar"
+      },
+      {
+        "code": "18.13",
+        "slug": "simmetriya-tekisliklari",
+        "title": "Simmetriya tekisliklari",
+        "scene": "gMirror",
+        "formula": "A → A′: α ⊥ AA′ va α kesmani teng ikkiga bo‘ladi"
+      },
+      {
+        "code": "18.14",
+        "slug": "uch-korinish",
+        "title": "Old, yon va yuqori ko‘rinishlar",
+        "scene": "gViews",
+        "formula": "old, yon va yuqori ko‘rinish — uchta tik proyeksiya"
+      }
+    ]
+  },
+  {
+    "section": "Geometriya: o‘rta",
+    "code": "19",
+    "topics": [
+      {
+        "code": "19.1",
+        "slug": "kesik-piramida-konus",
+        "title": "Kesik piramida va kesik konus",
+        "scene": "gFrustum",
+        "formula": "V = h·(S₁ + S₂ + √(S₁·S₂))/3"
+      },
+      {
+        "code": "19.2",
+        "slug": "qiya-prizma-silindr",
+        "title": "Qiya prizma va qiya silindr",
+        "scene": "gOblique",
+        "formula": "V = S_asos·h"
+      },
+      {
+        "code": "19.3",
+        "slug": "platon-jismlari",
+        "title": "Platon jismlari",
+        "scene": "gPlatonic",
+        "formula": "(n − 2)·180°/n · q < 360°"
+      },
+      {
+        "code": "19.4",
+        "slug": "eyler-teoremasi",
+        "title": "Eyler teoremasi: V − E + F = 2",
+        "scene": "gEuler",
+        "formula": "V − E + F = 2"
+      },
+      {
+        "code": "19.5",
+        "slug": "shar-bolaklari",
+        "title": "Shar segmenti, qatlami va sektori",
+        "scene": "gSegment",
+        "formula": "V_seg = πh²(3R − h)/3; V_sek = 2πR²h/3; S = 2πRh"
+      },
+      {
+        "code": "19.6",
+        "slug": "tor",
+        "title": "Tor: hajmi va yuzi",
+        "scene": "gTorus",
+        "formula": "V = 2π²Rr²; S = 4π²Rr"
+      },
+      {
+        "code": "19.7",
+        "slug": "konus-kesimlari",
+        "title": "Konus kesimlari",
+        "scene": "gConic",
+        "formula": "e = sin φ/cos α"
+      },
+      {
+        "code": "19.8",
+        "slug": "kopyoq-kesimlari",
+        "title": "Ko‘pyoqlarning tekislik bilan kesimlari",
+        "scene": "gSection",
+        "formula": "kesim tomonlari ≤ yoqlar soni"
+      },
+      {
+        "code": "19.9",
+        "slug": "chiziqlar-joylashuvi",
+        "title": "Ikki to‘g‘ri chiziq: kesishuvchi, parallel, ayqash",
+        "scene": "gLines",
+        "formula": "a ∩ b = M; a ∥ b; a ∸ b"
+      },
+      {
+        "code": "19.10",
+        "slug": "ikki-yoqli-burchak",
+        "title": "Ikki yoqli burchak",
+        "scene": "gDihedral",
+        "formula": "∠(α, β) = ∠AOB, OA ⊥ c, OB ⊥ c"
+      },
+      {
+        "code": "19.11",
+        "slug": "chiziq-tekislik-burchagi",
+        "title": "To‘g‘ri chiziq va tekislik orasidagi burchak",
+        "scene": "gSlope",
+        "formula": "sin φ = h/l; cos θ = cos φ·cos ψ"
+      },
+      {
+        "code": "19.12",
+        "slug": "nuqta-tekislik-masofasi",
+        "title": "Nuqtadan tekislikkacha masofa",
+        "scene": "gPlaneDist",
+        "formula": "ρ = |A·x₀ + B·y₀ + C·z₀ + D|/√(A² + B² + C²)"
+      },
+      {
+        "code": "19.13",
+        "slug": "ayqash-masofa",
+        "title": "Ayqash chiziqlar orasidagi eng qisqa masofa",
+        "scene": "gSkew",
+        "formula": "ρ = |(r₂ − r₁)·(a × b)|/|a × b|"
+      },
+      {
+        "code": "19.14",
+        "slug": "ichki-tashqi-shar",
+        "title": "Ko‘pyoqqa ichki va tashqi chizilgan shar",
+        "scene": "gInOut",
+        "formula": "V = S·r/3; r ≤ ρ ≤ R"
+      },
+      {
+        "code": "19.15",
+        "slug": "kavaleri-prinsipi",
+        "title": "Kavaleri prinsipi",
+        "scene": "gCavalieri",
+        "formula": "S₁(z) = S₂(z) ⟹ V₁ = V₂"
+      },
+      {
+        "code": "19.16",
+        "slug": "aylanma-jismlar",
+        "title": "Aylanma jismlar",
+        "scene": "gRevolve",
+        "formula": "V = π∫r²(z)dz; S = 2π∫r·√(1 + r′²)dz"
+      },
+      {
+        "code": "19.17",
+        "slug": "koordinata-sistemalari",
+        "title": "Dekart, silindrik va sferik koordinatalar",
+        "scene": "gCoords",
+        "formula": "x = r·sin θ·cos φ; y = r·sin θ·sin φ; z = r·cos θ"
+      },
+      {
+        "code": "19.18",
+        "slug": "parallel-kochirish",
+        "title": "Parallel ko‘chirish",
+        "scene": "gShift",
+        "formula": "A′ = A + a; |a| = √(a₁² + a₂² + a₃²)"
+      },
+      {
+        "code": "19.19",
+        "slug": "oq-atrofida-burish",
+        "title": "O‘q atrofida burish",
+        "scene": "gTurn",
+        "formula": "r′ = r·cos φ + (n × r)·sin φ + n·(n·r)(1 − cos φ)"
+      },
+      {
+        "code": "19.20",
+        "slug": "gomotetiya",
+        "title": "Gomotetiya va o‘xshashlik",
+        "scene": "gScale",
+        "formula": "OA′ = k·OA; S′ = k²·S; V′ = |k|³·V"
+      },
+      {
+        "code": "19.21",
+        "slug": "aksonometriya-perspektiva",
+        "title": "Aksonometrik va perspektiv proyeksiyalar",
+        "scene": "gProject",
+        "formula": "k_x² + k_y² + k_z² = 2 (parallel); m = d/(d − w)"
+      },
+      {
+        "code": "19.22",
+        "slug": "soyalar-geometriyasi",
+        "title": "Soyalar geometriyasi",
+        "scene": "gShadow",
+        "formula": "H : L = h₀ : l₀"
+      },
+      {
+        "code": "19.23",
+        "slug": "arximed-jismlari",
+        "title": "Arximed jismlari",
+        "scene": "gArch",
+        "formula": "har bir uchda bir xil tartibda muntazam ko‘pburchaklar"
+      },
+      {
+        "code": "19.24",
+        "slug": "katalan-dual",
+        "title": "Katalan jismlari va dual ko‘pyoqlar",
+        "scene": "gCatalan",
+        "formula": "F* = V; V* = F; E* = E"
+      },
+      {
+        "code": "19.25",
+        "slug": "kepler-puanso",
+        "title": "Kepler–Puanso jismlari",
+        "scene": "gStar",
+        "formula": "V − E + F = 2 yoki −6; zichlik 3 yoki 7"
+      }
+    ]
+  },
+  {
+    "section": "Geometriya: yuqori",
+    "code": "20",
+    "topics": [
+      {
+        "code": "20.1",
+        "slug": "kvaternion-gimbal-lock",
+        "title": "Kvaternionlar va gimbal lock",
+        "scene": "hGimbal",
+        "formula": "q = cos(φ/2) + n·sin(φ/2); v′ = q·v·q*"
+      },
+      {
+        "code": "20.2",
+        "slug": "stereografik-proyeksiya",
+        "title": "Stereografik proyeksiya",
+        "scene": "hStereo",
+        "formula": "r = 2R·tg(α/2)"
+      },
+      {
+        "code": "20.3",
+        "slug": "fazoviy-egri-chiziqlar",
+        "title": "Fazoviy egri chiziqlar: vint, sferik spiral, Lissaju",
+        "scene": "hCurves",
+        "formula": "r(t) = (x(t); y(t); z(t)); L = ∫|r′(t)|dt"
+      },
+      {
+        "code": "20.4",
+        "slug": "egrilik-va-buralish",
+        "title": "Egrilik va buralish",
+        "scene": "hHelix",
+        "formula": "κ = r/(r² + c²); τ = c/(r² + c²)"
+      },
+      {
+        "code": "20.5",
+        "slug": "frene-serre-uchligi",
+        "title": "Frene–Serre uchligi",
+        "scene": "hFrenet",
+        "formula": "T′ = κN; N′ = −κT + τB; B′ = −τN"
+      },
+      {
+        "code": "20.6",
+        "slug": "geodezik-chiziqlar",
+        "title": "Geodezik chiziqlar",
+        "scene": "hGeodesic",
+        "formula": "ρ·cos α = const (Klero)"
+      },
+      {
+        "code": "20.7",
+        "slug": "parametrik-sirtlar",
+        "title": "Parametrik sirtlar va normallar",
+        "scene": "hPatch",
+        "formula": "n = ±(r_u × r_v)/|r_u × r_v|; dA = |r_u × r_v|du dv"
+      },
+      {
+        "code": "20.8",
+        "slug": "gauss-egriligi",
+        "title": "Bosh egriliklar, Gauss va o‘rtacha egrilik",
+        "scene": "hCurvature",
+        "formula": "K = k₁·k₂; H = (k₁ + k₂)/2; k(ψ) = k₁cos²ψ + k₂sin²ψ"
+      },
+      {
+        "code": "20.9",
+        "slug": "minimal-sirtlar",
+        "title": "Minimal sirtlar: sovun pardasi, katenoid, gelikoid",
+        "scene": "hSoap",
+        "formula": "H = 0; ρ(z) = c·ch(z/c)"
+      },
+      {
+        "code": "20.10",
+        "slug": "chiziqli-sirtlar",
+        "title": "Chiziqli sirtlar",
+        "scene": "hRuled",
+        "formula": "r(u; v) = a(u) + v·b(u)"
+      },
+      {
+        "code": "20.11",
+        "slug": "myobius-tasmasi",
+        "title": "Myobius tasmasi",
+        "scene": "hMobius",
+        "formula": "tomonlar soni: toq k da 1, juft k da 2"
+      },
+      {
+        "code": "20.12",
+        "slug": "kleyn-butilkasi",
+        "title": "Kleyn butilkasi",
+        "scene": "hKlein",
+        "formula": "χ = 0; tomonlar 1; cheti yo‘q"
+      },
+      {
+        "code": "20.13",
+        "slug": "boy-sirti",
+        "title": "Boy sirti va proyektiv tekislik",
+        "scene": "hBoy",
+        "formula": "χ = 1; uch karra nuqta — 1 ta"
+      },
+      {
+        "code": "20.14",
+        "slug": "enneper-dini",
+        "title": "Enneper va Dini sirtlari",
+        "scene": "hEnneper",
+        "formula": "H = 0 (Enneper); K = −1/(1 + b²) (Dini)"
+      },
+      {
+        "code": "20.15",
+        "slug": "tugunlar-trefoil",
+        "title": "Tugunlar nazariyasi va trefoil",
+        "scene": "hKnot",
+        "formula": "x = (2 + cos qt)cos pt; y = (2 + cos qt)sin pt; z = sin qt"
+      },
+      {
+        "code": "20.16",
+        "slug": "reydemeyster-almashtirishlari",
+        "title": "Reydemeyster almashtirishlari",
+        "scene": "hReide",
+        "formula": "tugun turi I, II va III almashtirishlarda o‘zgarmaydi"
+      },
+      {
+        "code": "20.17",
+        "slug": "delone-voronoi-3d",
+        "title": "Delone va Voronoi bo‘linishlari 3D da",
+        "scene": "hVoronoi",
+        "formula": "V(pᵢ) = {x: |x − pᵢ| ≤ |x − pⱼ|}"
+      },
+      {
+        "code": "20.18",
+        "slug": "qavariq-qobiq",
+        "title": "Qavariq qobiq algoritmlari",
+        "scene": "hHull",
+        "formula": "conv(P) — nuqtalarni o‘rab turgan eng kichik qavariq jism"
+      },
+      {
+        "code": "20.19",
+        "slug": "noevklid-geometriyalar",
+        "title": "Noevklid geometriyalar: sferik uchburchak va Puankare shari",
+        "scene": "hNonEuclid",
+        "formula": "α + β + γ − 180° = S·K"
+      },
+      {
+        "code": "20.20",
+        "slug": "serpinskiy-piramidasi",
+        "title": "Serpinskiy piramidasi va oktaedri",
+        "scene": "hSierpinski",
+        "formula": "D = log N/log 2"
+      },
+      {
+        "code": "20.21",
+        "slug": "menger-gubkasi",
+        "title": "Menger gubkasi",
+        "scene": "hMenger",
+        "formula": "N = 20ᵏ; V = (20/27)ᵏ; D = log 20/log 3"
+      },
+      {
+        "code": "20.22",
+        "slug": "kox-sirti-daraxtlar",
+        "title": "Kox sirti va fraktal daraxtlar",
+        "scene": "hKoch",
+        "formula": "S = (3/2)ᵏ·S₀; D = log 6/log 2"
+      },
+      {
+        "code": "20.23",
+        "slug": "tesserakt",
+        "title": "Tesserakt, ya’ni giperkub",
+        "scene": "hTesseract",
+        "formula": "(x; y; z; w) → d·(x; y; z)/(d − w)"
+      },
+      {
+        "code": "20.24",
+        "slug": "politoplar-24-600",
+        "title": "24 va 600 katakli politoplar",
+        "scene": "hCells",
+        "formula": "V − E + F − C = 0"
+      },
+      {
+        "code": "20.25",
+        "slug": "hopf-tolalanishi",
+        "title": "Hopf tolalanishi",
+        "scene": "hHopf",
+        "formula": "h(z₁; z₂) = (2z₁z̄₂; |z₁|² − |z₂|²)"
+      }
+    ]
+  }
+]

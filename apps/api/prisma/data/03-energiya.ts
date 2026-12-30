@@ -24,7 +24,7 @@ export const energiya: SectionSeed = {
       keywords: ['ish', 'joul', 'kuch', "ko'chish", 'work', 'skalyar ko\u2018paytma'],
       theory: `Mexanik ish kuch jismni ko'chirganda bajariladi va kuch, ko'chish hamda ular orasidagi burchak kosinusining ko'paytmasiga teng. Ish skalyar kattalik bo'lib, joulda o'lchanadi.
 
-Burchakka qarab ish uch xil bo'ladi. Kuch ko'chish bilan bir yo'nalishda bo'lsa ish musbat: kuch jismga energiya beradi. Kuch qarama-qarshi yo'nalgan bo'lsa ish manfiy: ishqalanish kuchi doim manfiy ish bajaradi. Kuch ko'chishga perpendikulyar bo'lsa ish nolga teng.
+Burchakka qarab ish uch xil bo'ladi. Kuch ko'chish bilan bir yo'nalishda bo'lsa ish musbat: kuch jismga energiya beradi. Kuch qarama-qarshi yo'nalgan bo'lsa ish manfiy: ishqalanish kuchi odatda manfiy ish bajaradi. Kuch ko'chishga perpendikulyar bo'lsa ish nolga teng.
 
 Shu sababli og'ir sumkani gorizontal yo'lda ko'tarib borganda og'irlik kuchi hech qanday ish bajarmaydi, chunki u pastga, ko'chish esa yon tomonga yo'nalgan.
 
@@ -191,7 +191,7 @@ Amerika gorkasida vagon eng yuqori nuqtadan boshlaydi va keyingi tepaliklar unda
           label: 'Ikki nuqta uchun',
         },
         { latex: 'v = \\sqrt{2 g h}', label: 'Balandlikdan tushish tezligi' },
-        { latex: '\\Delta E = -W_{ishq}', label: 'Ishqalanish bilan' },
+        { latex: '\\Delta E = -F_{ishq} s', label: 'Ishqalanish bilan' },
       ],
       sim: {
         demoType: 'wave',
@@ -232,7 +232,7 @@ Real qurilmalarda foydali ish sarflangan ishdan doimo kichik. Ularning nisbati s
         { latex: 'P = \\frac{W}{t}', label: 'Quvvat' },
         { latex: 'P = F v', label: 'Kuch va tezlik orqali' },
         { latex: '\\eta = \\frac{P_{foydali}}{P_{sarflangan}}', label: 'Samaradorlik' },
-        { latex: '1\\ \\text{Vt} = 1\\ \\text{J/s}', label: 'Birlik' },
+        { latex: '1\\ \\text{W} = 1\\ \\text{J/s}', label: 'Birlik' },
       ],
       sim: {
         demoType: 'motion',
@@ -240,6 +240,36 @@ Real qurilmalarda foydali ish sarflangan ishdan doimo kichik. Ularning nisbati s
         formula: 'P = F v',
         paramA: { key: 'F', label: 'Kuch F', unit: 'N', min: 0, max: 2000, step: 10, value: 500 },
         paramB: { key: 'v', label: 'Tezlik v', unit: 'm/s', min: 0, max: 40, step: 0.5, value: 15 },
+      },
+    },
+    {
+      code: '3.7',
+      slug: 'foydali-ish-koeffitsiyenti',
+      order: 7,
+      titleUz: 'Foydali ish koeffitsiyenti (FIK)',
+      titleEn: 'Mechanical Efficiency',
+      difficulty: 'ORTA',
+      summary: "Yukni qiya taxta bo'ylab chiqarish osonroq, lekin ishning bir qismi ishqalanishga ketadi. Qanchasi foydali bo'ldi?",
+      keywords: ['FIK', 'foydali ish', 'sarflangan ish', 'ishqalanish', 'qiya tekislik', 'mechanical efficiency'],
+      theory: `Har qanday mexanizmda sarflangan ishning faqat bir qismi maqsadga xizmat qiladi. Yukni supaga chiqarishda **foydali ish** A_f = mgh ga teng: yuk shuncha energiya oldi. **Sarflangan ish** A_s = Fl esa kattaroq, chunki ishqalanishni ham yengish kerak. Ularning nisbati **foydali ish koeffitsiyenti** (FIK) deyiladi.
+
+FIK hech qachon 100 % dan oshmaydi. Aks holda mexanizm energiyani yo'qdan bor qilgan bo'lardi. Yo'qolgan qismi izsiz ketmaydi: u issiqlikka aylanadi, taxta va yuk qiziydi.
+
+Qiziq tomoni: FIK yukning massasiga bog'liq emas, faqat burchak va ishqalanishga bog'liq. Tik taxtaning FIK kattaroq, lekin **tortish kuchi ham katta**: yengillik bilan tejamkorlik orasida tanlash kerak.
+
+### Hayotiy misol
+Yuk tashuvchilar taxta ustiga g'altak yoki g'ildirakli aravacha qo'yadi. Dumalash ishqalanishi sirpanishnikidan o'nlab marta kichik, shuning uchun FIK 40 % dan 90 % ga ko'tariladi.`,
+      formulas: [
+        { latex: '\\eta = \\frac{A_f}{A_s} \\cdot 100\\%', label: 'Foydali ish koeffitsiyenti' },
+        { latex: 'A_f = m g h', label: 'Foydali ish' },
+        { latex: '\\eta = \\frac{\\tan \\alpha}{\\tan \\alpha + \\mu}', label: 'Qiya tekislik FIK' },
+      ],
+      sim: {
+        demoType: 'motion',
+        accent: ACCENT,
+        formula: '\\eta = \\frac{A_f}{A_s} \\cdot 100\\%',
+        paramA: { key: 'a', label: 'Taxta burchagi α', unit: '°', min: 18, max: 60, step: 1, value: 25 },
+        paramB: { key: 'mu', label: 'Ishqalanish koeffitsiyenti μ', unit: '', min: 0, max: 0.8, step: 0.01, value: 0.3 },
       },
     },
   ],

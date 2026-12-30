@@ -1,6 +1,7 @@
 import { Footer } from '@/components/layout/Footer';
 import { Header } from '@/components/layout/Header';
 import { MobileBottomNav } from '@/components/layout/MobileBottomNav';
+import { SECTION_COUNT, TOPIC_COUNT } from '@/lib/lab';
 import type { Metadata, Viewport } from 'next';
 import { Inter, JetBrains_Mono } from 'next/font/google';
 import './globals.css';
@@ -13,11 +14,11 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000';
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'PhysicsLab UZ — Interaktiv fizika simulyatsiyalari',
+    default: 'PhysicsLab UZ — Interaktiv fizika va matematika simulyatsiyalari',
     template: '%s | PhysicsLab UZ',
   },
   description:
-    "O'zbek tilidagi interaktiv fizika simulyatsiyalari. Mexanika bo'yicha 9 ta bo'lim va 79 ta mavzu: kinematika, dinamika, energiya, tebranishlar, gravitatsiya va boshqalar.",
+    `O'zbek tilidagi interaktiv 3D fizika va matematika simulyatsiyalari. ${SECTION_COUNT} ta bo'lim va ${TOPIC_COUNT} ta mavzu: mexanika, suyuqliklar, termodinamika, elektr va magnetizm, optika, atom va yadro fizikasi, algebra, analiz va geometriya.`,
   applicationName: 'PhysicsLab UZ',
   robots: { index: true, follow: true },
   openGraph: {

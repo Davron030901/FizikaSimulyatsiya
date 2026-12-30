@@ -16,12 +16,14 @@ export type DemoType =
   | 'field'
   | 'ray';
 
-export interface FormulaSeed {
+// Quyidagi uchtasi Prisma Json ustunlariga yoziladi. Json turi indeks imzosini talab qiladi:
+// u `type`da bor, `interface`da yo'q.
+export type FormulaSeed = {
   latex: string;
   label: string;
-}
+};
 
-export interface ParamSeed {
+export type ParamSeed = {
   key: string;
   label: string;
   unit: string;
@@ -29,15 +31,15 @@ export interface ParamSeed {
   max: number;
   step: number;
   value: number;
-}
+};
 
-export interface SimConfigSeed {
+export type SimConfigSeed = {
   demoType: DemoType;
   accent: string;
   formula: string;
   paramA: ParamSeed;
   paramB: ParamSeed;
-}
+};
 
 export interface TopicSeed {
   code: string;
@@ -54,6 +56,8 @@ export interface TopicSeed {
 }
 
 export interface SectionSeed {
+  /** Fan. Yozilmagan bo'lsa — fizika. */
+  subject?: 'matematika';
   code: string;
   slug: string;
   order: number;

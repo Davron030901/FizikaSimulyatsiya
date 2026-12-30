@@ -9,6 +9,7 @@ import {
   Orbit,
   PlugZap,
   RefreshCw,
+  Rocket,
   Scale,
   Thermometer,
   Zap,
@@ -33,6 +34,7 @@ const ICONS: Record<string, LucideIcon> = {
   'plug-zap': PlugZap,
   lightbulb: Lightbulb,
   atom: Atom,
+  rocket: Rocket,
 };
 
 export function SectionIcon({ name, size = 20 }: { name: string; size?: number }) {

@@ -1,0 +1,2052 @@
+[
+  {
+    "slug": "tekis-togri-chiziqli-harakat",
+    "title": "Tekis to'g'ri chiziqli harakat",
+    "section": "kinematika"
+  },
+  {
+    "slug": "tekis-ozgaruvchan-harakat",
+    "title": "Tekis o'zgaruvchan harakat",
+    "section": "kinematika"
+  },
+  {
+    "slug": "burchak-tezligi",
+    "title": "Burchak tezligi",
+    "section": "kinematika"
+  },
+  {
+    "slug": "burchak-tezlanishi",
+    "title": "Burchak tezlanishi",
+    "section": "kinematika"
+  },
+  {
+    "slug": "proyektil-harakati",
+    "title": "Proyektil harakati",
+    "section": "kinematika"
+  },
+  {
+    "slug": "nisbiy-harakat",
+    "title": "Nisbiy harakat",
+    "section": "kinematika"
+  },
+  {
+    "slug": "tezlik-vektori",
+    "title": "Tezlik vektori",
+    "section": "kinematika"
+  },
+  {
+    "slug": "tezlanish-vektori",
+    "title": "Tezlanish vektori",
+    "section": "kinematika"
+  },
+  {
+    "slug": "erkin-tushish",
+    "title": "Erkin tushish",
+    "section": "kinematika"
+  },
+  {
+    "slug": "yuqoriga-tik-otilgan-jism",
+    "title": "Yuqoriga tik otilgan jism",
+    "section": "kinematika"
+  },
+  {
+    "slug": "aylana-boylab-tekis-harakat",
+    "title": "Aylana bo'ylab tekis harakat",
+    "section": "kinematika"
+  },
+  {
+    "slug": "harakat-grafiklari",
+    "title": "Harakat grafiklari",
+    "section": "kinematika"
+  },
+  {
+    "slug": "koriolis-effekti",
+    "title": "Koriolis effekti",
+    "section": "kinematika"
+  },
+  {
+    "slug": "moddiy-nuqta",
+    "title": "Moddiy nuqta",
+    "section": "kinematika"
+  },
+  {
+    "slug": "trayektoriya",
+    "title": "Trayektoriya",
+    "section": "kinematika"
+  },
+  {
+    "slug": "yol-va-kochish",
+    "title": "Yo'l va ko'chish",
+    "section": "kinematika"
+  },
+  {
+    "slug": "gorizontal-otilgan-jism",
+    "title": "Gorizontal otilgan jism harakati",
+    "section": "kinematika"
+  },
+  {
+    "slug": "nyuton-birinchi-qonuni",
+    "title": "Nyutonning birinchi qonuni",
+    "section": "dinamika"
+  },
+  {
+    "slug": "nyuton-ikkinchi-qonuni",
+    "title": "Nyutonning ikkinchi qonuni",
+    "section": "dinamika"
+  },
+  {
+    "slug": "nyuton-uchinchi-qonuni",
+    "title": "Nyutonning uchinchi qonuni",
+    "section": "dinamika"
+  },
+  {
+    "slug": "statik-ishqalanish",
+    "title": "Statik ishqalanish kuchi",
+    "section": "dinamika"
+  },
+  {
+    "slug": "kinetik-ishqalanish",
+    "title": "Kinetik ishqalanish kuchi",
+    "section": "dinamika"
+  },
+  {
+    "slug": "guk-qonuni",
+    "title": "Guk qonuni",
+    "section": "dinamika"
+  },
+  {
+    "slug": "ogirlik-va-vazn",
+    "title": "Og'irlik va vazn",
+    "section": "dinamika"
+  },
+  {
+    "slug": "kuchlar-muvozanati",
+    "title": "Kuchlar muvozanati",
+    "section": "dinamika"
+  },
+  {
+    "slug": "havo-qarshiligi-va-chegaraviy-tezlik",
+    "title": "Havo qarshiligi va chegaraviy tezlik",
+    "section": "dinamika"
+  },
+  {
+    "slug": "liftdagi-vazn-va-vaznsizlik",
+    "title": "Liftdagi vazn va vaznsizlik",
+    "section": "dinamika"
+  },
+  {
+    "slug": "atvud-mashinasi",
+    "title": "Atvud mashinasi",
+    "section": "dinamika"
+  },
+  {
+    "slug": "avtomobilning-burilishdagi-harakati",
+    "title": "Avtomobilning burilishdagi harakati",
+    "section": "dinamika"
+  },
+  {
+    "slug": "massa",
+    "title": "Massa va inertlik",
+    "section": "dinamika"
+  },
+  {
+    "slug": "tayanch-reaksiya-kuchi",
+    "title": "Tayanch reaksiya kuchi",
+    "section": "dinamika"
+  },
+  {
+    "slug": "mexanik-ish",
+    "title": "Mexanik ish",
+    "section": "ish-energiya-quvvat"
+  },
+  {
+    "slug": "kinetik-energiya",
+    "title": "Kinetik energiya",
+    "section": "ish-energiya-quvvat"
+  },
+  {
+    "slug": "gravitatsion-potensial-energiya",
+    "title": "Gravitatsion potensial energiya",
+    "section": "ish-energiya-quvvat"
+  },
+  {
+    "slug": "elastik-potensial-energiya",
+    "title": "Elastik potensial energiya",
+    "section": "ish-energiya-quvvat"
+  },
+  {
+    "slug": "energiya-saqlanish-qonuni",
+    "title": "Energiya saqlanish qonuni",
+    "section": "ish-energiya-quvvat"
+  },
+  {
+    "slug": "quvvat",
+    "title": "Quvvat",
+    "section": "ish-energiya-quvvat"
+  },
+  {
+    "slug": "foydali-ish-koeffitsiyenti",
+    "title": "Foydali ish koeffitsiyenti (FIK)",
+    "section": "ish-energiya-quvvat"
+  },
+  {
+    "slug": "impuls-tushunchasi",
+    "title": "Impuls tushunchasi",
+    "section": "impuls-toqnashish"
+  },
+  {
+    "slug": "kuch-impulsi",
+    "title": "Kuch impulsi",
+    "section": "impuls-toqnashish"
+  },
+  {
+    "slug": "impuls-saqlanish-qonuni",
+    "title": "Impuls saqlanish qonuni",
+    "section": "impuls-toqnashish"
+  },
+  {
+    "slug": "elastik-toqnashish",
+    "title": "Elastik to'qnashish",
+    "section": "impuls-toqnashish"
+  },
+  {
+    "slug": "noelastik-toqnashish",
+    "title": "Noelastik to'qnashish",
+    "section": "impuls-toqnashish"
+  },
+  {
+    "slug": "qisman-elastik-toqnashish",
+    "title": "Qisman elastik to'qnashish",
+    "section": "impuls-toqnashish"
+  },
+  {
+    "slug": "ikki-olchovli-toqnashish",
+    "title": "Ikki o'lchovli to'qnashish",
+    "section": "impuls-toqnashish"
+  },
+  {
+    "slug": "reaktiv-harakat-va-raketa",
+    "title": "Reaktiv harakat va raketa",
+    "section": "impuls-toqnashish"
+  },
+  {
+    "slug": "nyuton-beshigi",
+    "title": "Nyuton beshigi",
+    "section": "impuls-toqnashish"
+  },
+  {
+    "slug": "ballistik-mayatnik",
+    "title": "Ballistik mayatnik",
+    "section": "impuls-toqnashish"
+  },
+  {
+    "slug": "markazga-intiluvchi-kuch",
+    "title": "Markazga intiluvchi kuch",
+    "section": "aylanma-harakat"
+  },
+  {
+    "slug": "markazdan-qochuvchi-kuch",
+    "title": "Markazdan qochuvchi kuch",
+    "section": "aylanma-harakat"
+  },
+  {
+    "slug": "inersiya-momenti",
+    "title": "Inersiya momenti",
+    "section": "aylanma-harakat"
+  },
+  {
+    "slug": "aylanma-kinetik-energiya",
+    "title": "Aylanma kinetik energiya",
+    "section": "aylanma-harakat"
+  },
+  {
+    "slug": "impuls-momenti",
+    "title": "Impuls momenti",
+    "section": "aylanma-harakat"
+  },
+  {
+    "slug": "impuls-momenti-saqlanishi",
+    "title": "Impuls momenti saqlanishi",
+    "section": "aylanma-harakat"
+  },
+  {
+    "slug": "giroskop-effekti",
+    "title": "Giroskop effekti",
+    "section": "aylanma-harakat"
+  },
+  {
+    "slug": "qiyalikdan-dumalash",
+    "title": "Qiyalikdan dumalash",
+    "section": "aylanma-harakat"
+  },
+  {
+    "slug": "maksvell-mayatnigi",
+    "title": "Maksvell mayatnigi",
+    "section": "aylanma-harakat"
+  },
+  {
+    "slug": "oberbek-mayatnigi",
+    "title": "Oberbek mayatnigi",
+    "section": "aylanma-harakat"
+  },
+  {
+    "slug": "matematik-mayatnik",
+    "title": "Matematik mayatnik",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "fizik-mayatnik",
+    "title": "Fizik mayatnik",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "prujina-massa-gorizontal",
+    "title": "Prujina-massa tizimi (gorizontal)",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "prujina-massa-vertikal",
+    "title": "Prujina-massa tizimi (vertikal)",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "sonuvchi-tebranish",
+    "title": "So'nuvchi tebranish",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "majburiy-tebranish",
+    "title": "Majburiy tebranish",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "rezonans",
+    "title": "Rezonans hodisasi",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "garmonik-tolqin",
+    "title": "Garmonik to'lqin",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "tolqin-xususiyatlari",
+    "title": "To'lqin xususiyatlari",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "tolqin-interferensiyasi",
+    "title": "To'lqin interferensiyasi",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "turgun-tolqin",
+    "title": "Turg'un to'lqin",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "boglangan-mayatniklar",
+    "title": "Bog'langan mayatniklar",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "qosh-mayatnik-va-xaos",
+    "title": "Qo'sh mayatnik va xaos",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "lissaju-shakllari",
+    "title": "Lissaju shakllari",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "tovush-tepkisi",
+    "title": "Tovush tepkisi (aks sado)",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "tovush-balandligi-va-tembri",
+    "title": "Tovush balandligi va tembri",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "dopler-effekti",
+    "title": "Dopler effekti",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "zarba-tolqini",
+    "title": "Zarba to'lqini",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "faza-va-siklik-chastota",
+    "title": "Faza va siklik chastota",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "tebranishda-energiya",
+    "title": "Tebranishda energiyaning aylanishi",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "tovush-qattiqligi",
+    "title": "Tovush intensivligi va qattiqligi",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "infratovush-va-ultratovush",
+    "title": "Infratovush va ultratovush",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "tolqin-difraksiyasi",
+    "title": "To'lqin difraksiyasi",
+    "section": "tebranish-tolqinlar"
+  },
+  {
+    "slug": "umumiy-gravitatsiya-qonuni",
+    "title": "Umumiy gravitatsiya qonuni",
+    "section": "gravitatsiya"
+  },
+  {
+    "slug": "gravitatsion-maydon",
+    "title": "Gravitatsion maydon",
+    "section": "gravitatsiya"
+  },
+  {
+    "slug": "gravitatsion-potensial-energiya-umumiy",
+    "title": "Gravitatsion potensial energiya (umumiy holat)",
+    "section": "gravitatsiya"
+  },
+  {
+    "slug": "birinchi-kosmik-tezlik",
+    "title": "Birinchi kosmik tezlik",
+    "section": "gravitatsiya"
+  },
+  {
+    "slug": "ikkinchi-kosmik-tezlik",
+    "title": "Ikkinchi kosmik tezlik",
+    "section": "gravitatsiya"
+  },
+  {
+    "slug": "kepler-birinchi-qonuni",
+    "title": "Kepler birinchi qonuni",
+    "section": "gravitatsiya"
+  },
+  {
+    "slug": "kepler-ikkinchi-qonuni",
+    "title": "Kepler ikkinchi qonuni",
+    "section": "gravitatsiya"
+  },
+  {
+    "slug": "kepler-uchinchi-qonuni",
+    "title": "Kepler uchinchi qonuni",
+    "section": "gravitatsiya"
+  },
+  {
+    "slug": "geostatsionar-orbita",
+    "title": "Geostatsionar orbita",
+    "section": "gravitatsiya"
+  },
+  {
+    "slug": "tidal-kuchlar",
+    "title": "Tidal kuchlar",
+    "section": "gravitatsiya"
+  },
+  {
+    "slug": "quyosh-sistemasi",
+    "title": "Quyosh sistemasi",
+    "section": "gravitatsiya"
+  },
+  {
+    "slug": "quyosh-va-oy-tutilishi",
+    "title": "Quyosh va Oy tutilishi",
+    "section": "gravitatsiya"
+  },
+  {
+    "slug": "orbitalararo-uchish",
+    "title": "Orbitalararo uchish",
+    "section": "gravitatsiya"
+  },
+  {
+    "slug": "uch-jism-masalasi",
+    "title": "Uch jism masalasi",
+    "section": "gravitatsiya"
+  },
+  {
+    "slug": "nuqtaviy-kuchlar-muvozanati",
+    "title": "Nuqtaga qo'llangan kuchlar muvozanati",
+    "section": "statika"
+  },
+  {
+    "slug": "parallel-kuchlar-muvozanati",
+    "title": "Parallel kuchlar muvozanati",
+    "section": "statika"
+  },
+  {
+    "slug": "moment-tushunchasi",
+    "title": "Moment (torque) tushunchasi",
+    "section": "statika"
+  },
+  {
+    "slug": "momentlar-muvozanati",
+    "title": "Momentlar muvozanati",
+    "section": "statika"
+  },
+  {
+    "slug": "richag-turlari",
+    "title": "Richag turlari",
+    "section": "statika"
+  },
+  {
+    "slug": "ogirlik-markazi",
+    "title": "Og'irlik markazi",
+    "section": "statika"
+  },
+  {
+    "slug": "barqarorlik-shartlari",
+    "title": "Barqarorlik shartlari",
+    "section": "statika"
+  },
+  {
+    "slug": "blok-sistemalari",
+    "title": "Blok sistemalari",
+    "section": "statika"
+  },
+  {
+    "slug": "qiyalik",
+    "title": "Qiyalik (inclined plane)",
+    "section": "statika"
+  },
+  {
+    "slug": "vint-mexanizmi",
+    "title": "Vint mexanizmi",
+    "section": "statika"
+  },
+  {
+    "slug": "deformatsiya-turlari",
+    "title": "Deformatsiya turlari",
+    "section": "statika"
+  },
+  {
+    "slug": "mexanik-kuchlanish",
+    "title": "Mexanik kuchlanish",
+    "section": "statika"
+  },
+  {
+    "slug": "yung-moduli",
+    "title": "Yung moduli",
+    "section": "statika"
+  },
+  {
+    "slug": "zichlik",
+    "title": "Zichlik va solishtirma og'irlik",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "gidrostatik-bosim",
+    "title": "Gidrostatik bosim",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "pascal-qonuni",
+    "title": "Paskal qonuni",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "ulanuvchi-idishlar",
+    "title": "Ulanuvchi idishlar",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "arximed-qonuni",
+    "title": "Arximed qonuni",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "suzish-va-chokish",
+    "title": "Suzish va cho'kish shartlari",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "gidrostatik-paradoks",
+    "title": "Gidrostatik paradoks",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "bernulli-tenglamasi",
+    "title": "Bernulli tenglamasi",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "venturi-effekti",
+    "title": "Venturi effekti",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "torricelli-qonuni",
+    "title": "Torricelli qonuni",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "yopishqoqlik",
+    "title": "Yopishqoqlik (viscosity)",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "laminar-turbulent-oqim",
+    "title": "Laminar va turbulent oqim",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "sirt-taranglik",
+    "title": "Sirt taranglik",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "kapillyarlik",
+    "title": "Kapillyarlik",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "stoks-qonuni",
+    "title": "Stoks qonuni",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "qanotning-kotarish-kuchi",
+    "title": "Qanotning ko'tarish kuchi",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "bosim",
+    "title": "Qattiq jismning bosimi",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "uzluksizlik-tenglamasi",
+    "title": "Uzluksizlik tenglamasi",
+    "section": "suyuqlik-mexanikasi"
+  },
+  {
+    "slug": "temperatura-va-issiqlik",
+    "title": "Temperatura va issiqlik miqdori",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "ideal-gaz-holat-tenglamasi",
+    "title": "Ideal gaz holat tenglamasi",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "izojarayonlar",
+    "title": "Izojarayonlar",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "molekulyar-kinetik-nazariya",
+    "title": "Molekulyar-kinetik nazariya",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "ichki-energiya",
+    "title": "Ichki energiya",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "termodinamika-birinchi-qonuni",
+    "title": "Termodinamikaning birinchi qonuni",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "agregat-holat-ozgarishi",
+    "title": "Agregat holat o'zgarishi",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "issiqlik-uzatish-turlari",
+    "title": "Issiqlik uzatish turlari",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "issiqlik-dvigateli",
+    "title": "Issiqlik dvigateli va FIK",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "karno-sikli",
+    "title": "Karno sikli",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "termodinamika-ikkinchi-qonuni",
+    "title": "Termodinamikaning ikkinchi qonuni",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "namlik-va-buglanish",
+    "title": "Havo namligi va bug'lanish",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "broun-harakati",
+    "title": "Broun harakati",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "diffuziya",
+    "title": "Diffuziya",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "maksvell-taqsimoti",
+    "title": "Maksvell taqsimoti",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "adiabatik-jarayon",
+    "title": "Adiabatik jarayon",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "real-gaz",
+    "title": "Real gaz",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "issiqlikdan-kengayish",
+    "title": "Issiqlikdan kengayish",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "barometrik-formula",
+    "title": "Barometrik formula",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "ichki-yonuv-dvigateli",
+    "title": "Ichki yonuv dvigateli",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "avgust-psixrometri",
+    "title": "Avgust psixrometri",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "moddaning-tuzilishi",
+    "title": "Moddaning tuzilishi",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "nisbiy-molekulyar-massa",
+    "title": "Nisbiy molekulyar massa",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "modda-miqdori-avogadro",
+    "title": "Modda miqdori. Avogadro soni",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "temperatura-shkalalari",
+    "title": "Temperatura shkalalari",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "izobarik-jarayon",
+    "title": "Izobarik jarayon",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "izoxorik-jarayon",
+    "title": "Izoxorik jarayon",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "izotermik-jarayon",
+    "title": "Izotermik jarayon",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "dalton-qonuni",
+    "title": "Dalton qonuni",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "solishtirma-issiqlik-sigimi",
+    "title": "Solishtirma issiqlik sig'imi",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "issiqlik-balansi",
+    "title": "Issiqlik balansi",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "birinchi-qonun-izojarayonlarda",
+    "title": "Birinchi qonun izojarayonlarda",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "qaynash",
+    "title": "Qaynash",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "toyingan-bug",
+    "title": "To'yingan bug'",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "kristall-va-amorf-jismlar",
+    "title": "Kristall va amorf jismlar",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "yoqilgining-yonish-issiqligi",
+    "title": "Yoqilg'ining yonish issiqligi",
+    "section": "termodinamika"
+  },
+  {
+    "slug": "kulon-qonuni",
+    "title": "Elektr zaryadi va Kulon qonuni",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "elektr-maydoni",
+    "title": "Elektr maydoni",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "elektr-potensiali",
+    "title": "Potensial va kuchlanish",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "kondensatorlar",
+    "title": "Kondensatorlar",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "elektr-toki",
+    "title": "Elektr toki va tok kuchi",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "om-qonuni",
+    "title": "Om qonuni",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "ketma-ket-va-parallel-ulanish",
+    "title": "Ketma-ket va parallel ulanish",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "tok-ishi-va-quvvati",
+    "title": "Tok ishi va quvvati",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "magnit-maydoni",
+    "title": "Magnit maydoni",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "amper-kuchi",
+    "title": "Amper kuchi",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "lorens-kuchi",
+    "title": "Lorens kuchi",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "elektromagnit-induksiya",
+    "title": "Elektromagnit induksiya",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "elektrostatik-induksiya",
+    "title": "Elektrostatik induksiya",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "kirxgof-qoidalari",
+    "title": "Kirxgof qoidalari",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "rc-zanjir",
+    "title": "RC zanjir",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "ozgaruvchan-tok",
+    "title": "O'zgaruvchan tok",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "rlc-rezonansi",
+    "title": "RLC rezonansi",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "transformator",
+    "title": "Transformator",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "generator-va-elektr-dvigatel",
+    "title": "Generator va elektr dvigatel",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "elektromagnit-tolqinlar",
+    "title": "Elektromagnit to'lqinlar",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "diod-va-tranzistor",
+    "title": "Diod va tranzistor",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "elektroliz",
+    "title": "Elektroliz",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "potensial-relyefi",
+    "title": "Nuqtaviy zaryadlar potensiali",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "elektron-nuri",
+    "title": "Elektronning elektr maydonidagi harakati",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "yassi-kondensator",
+    "title": "Yassi kondensator",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "dielektriklar",
+    "title": "Dielektriklarning qutblanishi",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "kondensatorlarni-ulash",
+    "title": "Kondensatorlarni ulash",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "eyuk-va-ichki-qarshilik",
+    "title": "EYuK va ichki qarshilik",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "lampochka-qarshiligi",
+    "title": "Cho'g'lanma lampochka qarshiligi",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "uitston-koprigi",
+    "title": "Uitston ko'prigi",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "termopara",
+    "title": "Termopara",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "parallel-toklar",
+    "title": "Parallel toklarning o'zaro ta'siri",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "tangens-galvanometr",
+    "title": "Tangens galvanometr",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "magnit-va-galtak",
+    "title": "Magnit va g'altak: Faradey tajribasi",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "ozinduksiya",
+    "title": "O'zinduksiya",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "zaryadning-saqlanish-qonuni",
+    "title": "Elektr zaryadining saqlanish qonuni",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "tok-zichligi",
+    "title": "Tok zichligi",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "solishtirma-qarshilik",
+    "title": "Solishtirma qarshilik",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "aralash-ulash",
+    "title": "Aralash ulash",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "qisqa-tutashuv",
+    "title": "Qisqa tutashuv",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "metallar-qarshiligi-otaotkazuvchanlik",
+    "title": "Metallar qarshiligi. O'ta o'tkazuvchanlik",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "gazlarda-tok-razryad",
+    "title": "Gazlarda elektr toki. Razryad",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "termoelektron-emissiya",
+    "title": "Termoelektron emissiya",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "magnit-oqim",
+    "title": "Magnit oqim",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "dia-para-ferromagnitlar",
+    "title": "Dia-, para- va ferromagnitlar",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "lens-qoidasi",
+    "title": "Lens qoidasi",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "induktivlik",
+    "title": "Induktivlik va magnit maydon energiyasi",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "aktiv-induktiv-sigim-qarshilik",
+    "title": "Aktiv, induktiv va sig'im qarshilik",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "tola-qarshilik-impedans",
+    "title": "To'la qarshilik (impedans)",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "elektr-energiyasini-uzatish",
+    "title": "Elektr energiyasini uzatish",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "tebranish-konturi",
+    "title": "Tebranish konturi",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "sonuvchi-majburiy-elektromagnit-tebranish",
+    "title": "So'nuvchi va majburiy elektromagnit tebranishlar",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "elektromagnit-tolqinlar-shkalasi",
+    "title": "Elektromagnit to'lqinlar shkalasi",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "radioaloqa",
+    "title": "Radioaloqa",
+    "section": "elektr-va-magnetizm"
+  },
+  {
+    "slug": "yoruglikning-togri-chiziqli-tarqalishi",
+    "title": "Yorug'likning to'g'ri chiziqli tarqalishi",
+    "section": "optika"
+  },
+  {
+    "slug": "yoruglikning-qaytishi",
+    "title": "Yorug'likning qaytish qonuni",
+    "section": "optika"
+  },
+  {
+    "slug": "yoruglikning-sinishi",
+    "title": "Yorug'likning sinish qonuni",
+    "section": "optika"
+  },
+  {
+    "slug": "toliq-ichki-qaytish",
+    "title": "To'liq ichki qaytish",
+    "section": "optika"
+  },
+  {
+    "slug": "linzalar",
+    "title": "Linzalar",
+    "section": "optika"
+  },
+  {
+    "slug": "linza-formulasi",
+    "title": "Linza formulasi va tasvir",
+    "section": "optika"
+  },
+  {
+    "slug": "yoruglik-dispersiyasi",
+    "title": "Yorug'lik dispersiyasi",
+    "section": "optika"
+  },
+  {
+    "slug": "yoruglik-interferensiyasi",
+    "title": "Yorug'lik interferensiyasi",
+    "section": "optika"
+  },
+  {
+    "slug": "yoruglik-difraksiyasi",
+    "title": "Yorug'lik difraksiyasi",
+    "section": "optika"
+  },
+  {
+    "slug": "yoruglik-polarizatsiyasi",
+    "title": "Yorug'lik polarizatsiyasi",
+    "section": "optika"
+  },
+  {
+    "slug": "kozgular",
+    "title": "Sferik ko'zgular",
+    "section": "optika"
+  },
+  {
+    "slug": "koz-va-kozoynak",
+    "title": "Ko'z va ko'zoynak",
+    "section": "optika"
+  },
+  {
+    "slug": "mikroskop-va-teleskop",
+    "title": "Mikroskop va teleskop",
+    "section": "optika"
+  },
+  {
+    "slug": "difraksion-panjara",
+    "title": "Difraksion panjara",
+    "section": "optika"
+  },
+  {
+    "slug": "nyuton-halqalari",
+    "title": "Nyuton halqalari",
+    "section": "optika"
+  },
+  {
+    "slug": "fotometriya-qonunlari",
+    "title": "Fotometriya qonunlari",
+    "section": "optika"
+  },
+  {
+    "slug": "tuyulma-qalinlik",
+    "title": "Tuyulma qalinlik va sindirish ko'rsatkichi",
+    "section": "optika"
+  },
+  {
+    "slug": "prizmada-ogish-burchagi",
+    "title": "Prizmada nurning og'ishi",
+    "section": "optika"
+  },
+  {
+    "slug": "lupa",
+    "title": "Lupa",
+    "section": "optika"
+  },
+  {
+    "slug": "fotoapparat",
+    "title": "Fotoapparat",
+    "section": "optika"
+  },
+  {
+    "slug": "bryuster-qonuni",
+    "title": "Bryuster qonuni",
+    "section": "optika"
+  },
+  {
+    "slug": "yupqa-pardalar",
+    "title": "Yupqa pardalar",
+    "section": "optika"
+  },
+  {
+    "slug": "yoruglik-kvantlari",
+    "title": "Yorug'lik kvantlari",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "fotoeffekt",
+    "title": "Fotoeffekt",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "bor-atom-modeli",
+    "title": "Bor atom modeli",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "atom-spektrlari",
+    "title": "Atom spektrlari",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "de-broyl-tolqinlari",
+    "title": "De-Broyl to'lqinlari",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "atom-yadrosi",
+    "title": "Atom yadrosi tuzilishi",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "boglanish-energiyasi",
+    "title": "Yadro bog'lanish energiyasi",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "radioaktivlik",
+    "title": "Radioaktivlik",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "yarim-yemirilish-davri",
+    "title": "Yarim yemirilish davri",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "yadro-reaksiyalari",
+    "title": "Yadro reaksiyalari",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "qora-jism-nurlanishi",
+    "title": "Qora jism nurlanishi",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "kompton-effekti",
+    "title": "Kompton effekti",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "tunnel-effekti",
+    "title": "Tunnel effekti",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "noaniqlik-prinsipi",
+    "title": "Noaniqlik prinsipi",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "rezerford-tajribasi",
+    "title": "Rezerford tajribasi",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "lazer",
+    "title": "Lazer",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "rentgen-nurlari",
+    "title": "Rentgen nurlari",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "zanjir-reaksiya-va-reaktor",
+    "title": "Zanjir reaksiya va reaktor",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "termoyadro-sintezi",
+    "title": "Termoyadro sintezi",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "siklotron",
+    "title": "Siklotron",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "qora-jism-modeli",
+    "title": "Qora jism modeli: kovak",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "sayyora-harorati",
+    "title": "Sayyora harorati",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "alfa-beta-gamma-nurlari",
+    "title": "Alfa, beta va gamma nurlari",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "yoruglik-bosimi",
+    "title": "Yorug'lik bosimi",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "izotoplar-mass-spektrometr",
+    "title": "Izotoplar va mass-spektrometr",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "tort-fundamental-kuch",
+    "title": "To'rt fundamental kuch",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "zarra-va-antizarra",
+    "title": "Zarra va antizarra. Annigilyatsiya",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "kvarklar",
+    "title": "Kvarklar",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "leptonlar",
+    "title": "Leptonlar",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "standart-model",
+    "title": "Standart model",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "siljish-qoidalari",
+    "title": "Siljish qoidalari",
+    "section": "atom-va-yadro-fizikasi"
+  },
+  {
+    "slug": "vaqt-sekinlashishi",
+    "title": "Vaqt sekinlashishi",
+    "section": "nisbiylik-va-kosmologiya"
+  },
+  {
+    "slug": "uzunlik-qisqarishi",
+    "title": "Uzunlik qisqarishi",
+    "section": "nisbiylik-va-kosmologiya"
+  },
+  {
+    "slug": "massa-va-energiya-boglanishi",
+    "title": "Massa va energiya bog'lanishi",
+    "section": "nisbiylik-va-kosmologiya"
+  },
+  {
+    "slug": "qora-tuynuk",
+    "title": "Qora tuynuk",
+    "section": "nisbiylik-va-kosmologiya"
+  },
+  {
+    "slug": "koinot-kengayishi",
+    "title": "Koinot kengayishi",
+    "section": "nisbiylik-va-kosmologiya"
+  },
+  {
+    "slug": "yoruglik-tezligining-ozgarmasligi",
+    "title": "Yorug'lik tezligining o'zgarmasligi",
+    "section": "nisbiylik-va-kosmologiya"
+  },
+  {
+    "slug": "lorens-almashtirishlari",
+    "title": "Lorens almashtirishlari",
+    "section": "nisbiylik-va-kosmologiya"
+  },
+  {
+    "slug": "bir-vaqtlilikning-nisbiyligi",
+    "title": "Bir vaqtlilikning nisbiyligi",
+    "section": "nisbiylik-va-kosmologiya"
+  },
+  {
+    "slug": "tezliklarni-qoshish",
+    "title": "Tezliklarni relyativistik qo'shish",
+    "section": "nisbiylik-va-kosmologiya"
+  },
+  {
+    "slug": "relyativistik-impuls-energiya",
+    "title": "Relyativistik impuls va energiya",
+    "section": "nisbiylik-va-kosmologiya"
+  },
+  {
+    "slug": "ekvivalentlik-prinsipi",
+    "title": "Ekvivalentlik prinsipi",
+    "section": "nisbiylik-va-kosmologiya"
+  },
+  {
+    "slug": "fazo-vaqt-egriligi",
+    "title": "Fazo-vaqt egriligi. Nurning og'ishi",
+    "section": "nisbiylik-va-kosmologiya"
+  },
+  {
+    "slug": "gravitatsion-vaqt-sekinlashishi",
+    "title": "Gravitatsion vaqt sekinlashishi",
+    "section": "nisbiylik-va-kosmologiya"
+  },
+  {
+    "slug": "gravitatsion-tolqinlar",
+    "title": "Gravitatsion to'lqinlar",
+    "section": "nisbiylik-va-kosmologiya"
+  },
+  {
+    "slug": "fazoda-koordinatalar",
+    "title": "Fazodagi koordinatalar va nuqta",
+    "section": "algebra-boshlangich"
+  },
+  {
+    "slug": "ustunli-diagramma-3d",
+    "title": "Sonlarning 3D ustunli diagrammasi",
+    "section": "algebra-boshlangich"
+  },
+  {
+    "slug": "kopaytirish-jadvali-sirti",
+    "title": "Ko'paytirish jadvalining 3D sirti",
+    "section": "algebra-boshlangich"
+  },
+  {
+    "slug": "tekislik-tenglamasi",
+    "title": "Tekislik: z = ax + by + c",
+    "section": "algebra-boshlangich"
+  },
+  {
+    "slug": "paraboloid-antenna",
+    "title": "Paraboloid z = x² + y²",
+    "section": "algebra-boshlangich"
+  },
+  {
+    "slug": "vektor-boshi-va-oxiri",
+    "title": "Fazoda vektor: boshi va oxiri",
+    "section": "algebra-boshlangich"
+  },
+  {
+    "slug": "vektor-uzunligi-pifagor",
+    "title": "Vektor uzunligi va fazoviy Pifagor",
+    "section": "algebra-boshlangich"
+  },
+  {
+    "slug": "vektorlarni-qoshish-ayirish",
+    "title": "Vektorlarni qo'shish va ayirish",
+    "section": "algebra-boshlangich"
+  },
+  {
+    "slug": "vektorni-songa-kopaytirish",
+    "title": "Vektorni songa ko'paytirish",
+    "section": "algebra-boshlangich"
+  },
+  {
+    "slug": "tengsizliklar-sohasi",
+    "title": "Tengsizliklar fazoda: sohalar",
+    "section": "algebra-boshlangich"
+  },
+  {
+    "slug": "progressiyalar-tangalar",
+    "title": "Progressiyalar va yig'indilar",
+    "section": "algebra-boshlangich"
+  },
+  {
+    "slug": "silindr-konus-sirtlari",
+    "title": "Silindr va konus sirtlari",
+    "section": "algebra-boshlangich"
+  },
+  {
+    "slug": "ikki-ozgaruvchili-funksiya",
+    "title": "Ikki o'zgaruvchili funksiya grafigi",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "uch-tekislik-sistemasi",
+    "title": "Uch noma'lumli sistema: uch tekislik",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "tekisliklar-joylashuvi",
+    "title": "Tekisliklarning o'zaro joylashuvi",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "skalyar-kopaytma",
+    "title": "Skalyar ko'paytma va burchak",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "vektor-kopaytma",
+    "title": "Vektor ko'paytma",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "aralash-kopaytma",
+    "title": "Aralash ko'paytma va hajm",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "elliptik-paraboloid",
+    "title": "Elliptik paraboloid",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "giperbolik-paraboloid",
+    "title": "Giperbolik paraboloid (egar)",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "giperboloidlar",
+    "title": "Bir va ikki pallali giperboloid",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "ellipsoid-va-sferoid",
+    "title": "Ellipsoid va sferoid",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "konus-sirt-qum-soati",
+    "title": "Konus sirt: z² = x² + y²",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "davriy-sirtlar",
+    "title": "Davriy to'lqin sirtlar",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "eksponensial-logarifmik-sirt",
+    "title": "Eksponensial va logarifmik sirtlar",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "qatlam-chiziqlari",
+    "title": "Qatlam chiziqlari va topografik xarita",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "lokal-ekstremumlar",
+    "title": "Lokal maksimum, minimum va egar nuqta",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "kompleks-modul-faza",
+    "title": "Kompleks funksiya: modul va faza",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "ikki-olchovli-normal-taqsimot",
+    "title": "Ikki o'lchovli normal taqsimot",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "tasodifiy-yurish-3d",
+    "title": "Fazoda tasodifiy yurish",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "korrelyatsiya-regressiya",
+    "title": "Korrelyatsiya va regressiya tekisligi",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "monte-karlo-hajm",
+    "title": "Monte-Karlo usuli bilan hajm",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "bezye-splayn-sirtlar",
+    "title": "Bezye va B-splayn sirtlari",
+    "section": "algebra-orta"
+  },
+  {
+    "slug": "matritsa-almashtirishlari",
+    "title": "Matritsali almashtirishlar 3×3",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "determinant-hajm",
+    "title": "Determinant va hajm koeffitsiyenti",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "xos-vektorlar",
+    "title": "Xos vektorlar va xos qiymatlar",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "gram-shmidt",
+    "title": "Bazis almashtirish va Gram–Shmidt usuli",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "svd-yoyilmasi",
+    "title": "SVD yoyilmasi: singulyar qiymatlar",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "kvadratik-formalar",
+    "title": "Kvadratik formalar va kanonik ko'rinish",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "urinma-tekislik",
+    "title": "Xususiy hosilalar va urinma tekislik",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "gradient-tik-yonalish",
+    "title": "Gradient: eng tik ko'tarilish yo'nalishi",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "yonalish-boyicha-hosila",
+    "title": "Yo'nalish bo'yicha hosila",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "lagranj-kopaytuvchilari",
+    "title": "Shartli ekstremum: Lagranj ko'paytuvchilari",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "ikki-karrali-integral",
+    "title": "Ikki karrali integral: Riman yig'indilari",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "uch-karrali-integral",
+    "title": "Uch karrali integral: silindrik va sferik koordinatalar",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "sirt-integrali-oqim",
+    "title": "Sirt integrali va oqim",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "vektor-maydon-oqim-chiziqlari",
+    "title": "Vektor maydonlar va oqim chiziqlari",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "divergensiya",
+    "title": "Divergensiya: manba va yutilish",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "rotor",
+    "title": "Rotor: uyurma va aylanish",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "grin-stoks-gauss",
+    "title": "Grin, Stoks va Ostrogradskiy–Gauss teoremalari",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "teylor-qatori",
+    "title": "Teylor qatori: sirtga yaqinlashish",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "furye-spektr",
+    "title": "Furye qatori va spektr",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "riman-sferasi",
+    "title": "Riman sferasi: cheksizlik ham nuqta",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "konform-akslantirish",
+    "title": "Konform akslantirishlar",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "mandelbulb",
+    "title": "Mandelbulb va Jyulia to'plami",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "differensial-tenglama",
+    "title": "Yo'nalishlar maydoni va differensial tenglamalar",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "lotka-volterra",
+    "title": "Lotka–Volterra: yirtqich va o'lja",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "lorens-attraktori",
+    "title": "Lorens attraktori va kapalak effekti",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "rossler-chua",
+    "title": "Rössler va Chua attraktorlari",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "issiqlik-tenglamasi",
+    "title": "Issiqlik o'tkazuvchanlik tenglamasi",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "tolqin-tenglamasi",
+    "title": "To'lqin tenglamasi: membrana va xona",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "shredinger-orbitallari",
+    "title": "Shryodinger tenglamasi va orbitallar",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "gamilton-fazo-portreti",
+    "title": "Gamilton tizimlari va fazo portreti",
+    "section": "algebra-yuqori"
+  },
+  {
+    "slug": "nuqta-chiziq-tekislik",
+    "title": "Nuqta, to‘g‘ri chiziq va tekislik",
+    "section": "geometriya-boshlangich"
+  },
+  {
+    "slug": "kub-parallelepiped",
+    "title": "Kub va parallelepiped",
+    "section": "geometriya-boshlangich"
+  },
+  {
+    "slug": "prizma",
+    "title": "Prizma: uch, to‘rt va olti burchakli",
+    "section": "geometriya-boshlangich"
+  },
+  {
+    "slug": "piramida",
+    "title": "Piramida: muntazam va ixtiyoriy",
+    "section": "geometriya-boshlangich"
+  },
+  {
+    "slug": "silindr",
+    "title": "Silindr",
+    "section": "geometriya-boshlangich"
+  },
+  {
+    "slug": "konus",
+    "title": "Konus",
+    "section": "geometriya-boshlangich"
+  },
+  {
+    "slug": "shar-sfera",
+    "title": "Shar va sfera",
+    "section": "geometriya-boshlangich"
+  },
+  {
+    "slug": "kub-yoyilmasi",
+    "title": "Kub va parallelepiped yoyilmasi",
+    "section": "geometriya-boshlangich"
+  },
+  {
+    "slug": "silindr-konus-yoyilmasi",
+    "title": "Silindr va konus yoyilmasi",
+    "section": "geometriya-boshlangich"
+  },
+  {
+    "slug": "ikki-nuqta-masofasi",
+    "title": "Ikki nuqta orasidagi masofa",
+    "section": "geometriya-boshlangich"
+  },
+  {
+    "slug": "kesma-ortasi",
+    "title": "Kesmaning o‘rtasi",
+    "section": "geometriya-boshlangich"
+  },
+  {
+    "slug": "yoq-qirra-uch-sanash",
+    "title": "Ko‘pyoqning yoqlari, qirralari va uchlari",
+    "section": "geometriya-boshlangich"
+  },
+  {
+    "slug": "simmetriya-tekisliklari",
+    "title": "Simmetriya tekisliklari",
+    "section": "geometriya-boshlangich"
+  },
+  {
+    "slug": "uch-korinish",
+    "title": "Old, yon va yuqori ko‘rinishlar",
+    "section": "geometriya-boshlangich"
+  },
+  {
+    "slug": "kesik-piramida-konus",
+    "title": "Kesik piramida va kesik konus",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "qiya-prizma-silindr",
+    "title": "Qiya prizma va qiya silindr",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "platon-jismlari",
+    "title": "Platon jismlari",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "eyler-teoremasi",
+    "title": "Eyler teoremasi: V − E + F = 2",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "shar-bolaklari",
+    "title": "Shar segmenti, qatlami va sektori",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "tor",
+    "title": "Tor: hajmi va yuzi",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "konus-kesimlari",
+    "title": "Konus kesimlari",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "kopyoq-kesimlari",
+    "title": "Ko‘pyoqlarning tekislik bilan kesimlari",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "chiziqlar-joylashuvi",
+    "title": "Ikki to‘g‘ri chiziq: kesishuvchi, parallel, ayqash",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "ikki-yoqli-burchak",
+    "title": "Ikki yoqli burchak",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "chiziq-tekislik-burchagi",
+    "title": "To‘g‘ri chiziq va tekislik orasidagi burchak",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "nuqta-tekislik-masofasi",
+    "title": "Nuqtadan tekislikkacha masofa",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "ayqash-masofa",
+    "title": "Ayqash chiziqlar orasidagi eng qisqa masofa",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "ichki-tashqi-shar",
+    "title": "Ko‘pyoqqa ichki va tashqi chizilgan shar",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "kavaleri-prinsipi",
+    "title": "Kavaleri prinsipi",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "aylanma-jismlar",
+    "title": "Aylanma jismlar",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "koordinata-sistemalari",
+    "title": "Dekart, silindrik va sferik koordinatalar",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "parallel-kochirish",
+    "title": "Parallel ko‘chirish",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "oq-atrofida-burish",
+    "title": "O‘q atrofida burish",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "gomotetiya",
+    "title": "Gomotetiya va o‘xshashlik",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "aksonometriya-perspektiva",
+    "title": "Aksonometrik va perspektiv proyeksiyalar",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "soyalar-geometriyasi",
+    "title": "Soyalar geometriyasi",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "arximed-jismlari",
+    "title": "Arximed jismlari",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "katalan-dual",
+    "title": "Katalan jismlari va dual ko‘pyoqlar",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "kepler-puanso",
+    "title": "Kepler–Puanso jismlari",
+    "section": "geometriya-orta"
+  },
+  {
+    "slug": "kvaternion-gimbal-lock",
+    "title": "Kvaternionlar va gimbal lock",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "stereografik-proyeksiya",
+    "title": "Stereografik proyeksiya",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "fazoviy-egri-chiziqlar",
+    "title": "Fazoviy egri chiziqlar: vint, sferik spiral, Lissaju",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "egrilik-va-buralish",
+    "title": "Egrilik va buralish",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "frene-serre-uchligi",
+    "title": "Frene–Serre uchligi",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "geodezik-chiziqlar",
+    "title": "Geodezik chiziqlar",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "parametrik-sirtlar",
+    "title": "Parametrik sirtlar va normallar",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "gauss-egriligi",
+    "title": "Bosh egriliklar, Gauss va o‘rtacha egrilik",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "minimal-sirtlar",
+    "title": "Minimal sirtlar: sovun pardasi, katenoid, gelikoid",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "chiziqli-sirtlar",
+    "title": "Chiziqli sirtlar",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "myobius-tasmasi",
+    "title": "Myobius tasmasi",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "kleyn-butilkasi",
+    "title": "Kleyn butilkasi",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "boy-sirti",
+    "title": "Boy sirti va proyektiv tekislik",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "enneper-dini",
+    "title": "Enneper va Dini sirtlari",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "tugunlar-trefoil",
+    "title": "Tugunlar nazariyasi va trefoil",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "reydemeyster-almashtirishlari",
+    "title": "Reydemeyster almashtirishlari",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "delone-voronoi-3d",
+    "title": "Delone va Voronoi bo‘linishlari 3D da",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "qavariq-qobiq",
+    "title": "Qavariq qobiq algoritmlari",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "noevklid-geometriyalar",
+    "title": "Noevklid geometriyalar: sferik uchburchak va Puankare shari",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "serpinskiy-piramidasi",
+    "title": "Serpinskiy piramidasi va oktaedri",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "menger-gubkasi",
+    "title": "Menger gubkasi",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "kox-sirti-daraxtlar",
+    "title": "Kox sirti va fraktal daraxtlar",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "tesserakt",
+    "title": "Tesserakt, ya’ni giperkub",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "politoplar-24-600",
+    "title": "24 va 600 katakli politoplar",
+    "section": "geometriya-yuqori"
+  },
+  {
+    "slug": "hopf-tolalanishi",
+    "title": "Hopf tolalanishi",
+    "section": "geometriya-yuqori"
+  }
+]

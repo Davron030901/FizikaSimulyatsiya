@@ -2,6 +2,19 @@
 const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  async redirects() {
+    // The 2D lab lived at /laboratoriya; old links and bookmarks open the 3D page of the same topic.
+    return [
+      { source: '/laboratoriya', destination: '/lab3d/index.html', permanent: false },
+      { source: '/laboratoriya/:path*', destination: '/lab3d/:path*', permanent: false },
+      { source: '/lab3d', destination: '/lab3d/index.html', permanent: false },
+      // Their pages only call redirect(), which Next answers without a Location header:
+      // visitors would load the whole app first and only then be sent on.
+      { source: '/', destination: '/lab3d/index.html', permanent: false },
+      { source: '/bolimlar', destination: '/lab3d/index.html', permanent: false },
+      { source: '/qidiruv', destination: '/lab3d/index.html', permanent: false },
+    ];
+  },
   async headers() {
     return [
       {

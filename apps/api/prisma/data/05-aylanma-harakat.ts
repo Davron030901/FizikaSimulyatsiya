@@ -288,7 +288,7 @@ Pretsessiya tezligi kuch momentiga to'g'ri, impuls momentiga esa teskari propors
 Giroskop tashqi orientirlarsiz yo'nalishni aniqlash imkonini bergani uchun navigatsiyada keng qo'llaniladi.
 
 ### Hayotiy misol
-Aylanayotgan zangi tik holatda qoladi va o'qi sekin doira chizadi. Xuddi shu prinsip samolyot avtopiloti va smartfondagi giroskop sensorida ishlatiladi.`,
+Aylanayotgan pirildoq (volchok) tik holatda qoladi va o'qi sekin doira chizadi. Xuddi shu prinsip samolyot avtopiloti va smartfondagi giroskop sensorida ishlatiladi.`,
       formulas: [
         { latex: '\\Omega = \\frac{M}{I \\omega}', label: 'Pretsessiya tezligi' },
         { latex: 'M = m g d', label: 'Kuch momenti' },
@@ -316,6 +316,116 @@ Aylanayotgan zangi tik holatda qoladi va o'qi sekin doira chizadi. Xuddi shu pri
           max: 20,
           step: 0.1,
           value: 2,
+        },
+      },
+    },
+    {
+      code: '5.8',
+      slug: 'qiyalikdan-dumalash',
+      order: 8,
+      titleUz: 'Qiyalikdan dumalash',
+      titleEn: 'Rolling down an incline',
+      difficulty: 'ORTA',
+      summary:
+        'Dumalovchi jism sirpanuvchidan sekinroq tushadi: energiyaning bir qismi aylanishga ketadi.',
+      keywords: ['dumalash', 'inersiya momenti', 'aylanish energiyasi', 'qiyalik', 'rolling'],
+      theory: `Jism qiyalikdan sirpanmasdan dumalaganda uning potensial energiyasi ikki xil harakatga taqsimlanadi: ilgarilanma va aylanma. Aylanishga ketgan ulush qancha katta bo'lsa, jism shuncha sekin tushadi.
+
+Ulush massaga ham, radiusga ham bog'liq emas, faqat **shaklga** bog'liq. Uni shakl koeffitsiyenti ifodalaydi: shar uchun 0,4, disk uchun 0,5, halqa uchun 1. Shuning uchun poygada shar diskni, disk esa halqani doim ortda qoldiradi. Ishqalanishsiz sirpanuvchi jism hammasidan tez.
+
+Dumalashni ishqalanish kuchi ta'minlaydi, ammo sirpanish bo'lmagani uchun u energiyani issiqlikka aylantirmaydi. Qiyalik juda tik bo'lib, ishqalanish yetmasa, jism dumalash o'rniga qisman sirpana boshlaydi.
+
+### Hayotiy misol
+Bir xil ikki bankadan biriga suyuq sho'rva, ikkinchisiga quyuq pyure solib qiyalikdan dumalating. Suyuqlik banka bilan birga aylanmaydi, shuning uchun sho'rvali banka oldinroq yetib keladi.`,
+      formulas: [
+        { latex: 'a = \\frac{g \\sin\\theta}{1 + \\beta}', label: 'Dumalashdagi tezlanish' },
+        { latex: 'I = \\beta m r^2', label: 'Inersiya momenti' },
+        { latex: 'm g h = \\frac{m v^2}{2} + \\frac{I \\omega^2}{2}', label: 'Energiya saqlanishi' },
+        { latex: '\\mu \\ge \\frac{\\beta}{1 + \\beta} \\tan\\theta', label: 'Sirpanmaslik sharti' },
+      ],
+      sim: {
+        demoType: 'motion',
+        accent: ACCENT,
+        formula: 'a = \\frac{g \\sin\\theta}{1 + \\beta}',
+        paramA: { key: 'theta', label: 'Qiyalik burchagi θ', unit: '°', min: 2, max: 45, step: 1, value: 20 },
+        paramB: { key: 'beta', label: 'Shakl koeffitsiyenti β', unit: '', min: 0, max: 1, step: 0.05, value: 0.5 },
+      },
+    },
+    {
+      code: '5.9',
+      slug: 'maksvell-mayatnigi',
+      order: 9,
+      titleUz: 'Maksvell mayatnigi',
+      titleEn: "Maxwell's wheel",
+      difficulty: 'QIYIN',
+      summary: "Ipga o'ralgan disk juda sekin tushib, yana ko'tariladi: energiya aylanishga o'tadi.",
+      keywords: ['Maksvell mayatnigi', 'yo-yo', 'aylanma energiya', 'ip tarangligi', 'Maxwell wheel'],
+      theory: `Maksvell mayatnigi — ingichka o'qqa kiydirilgan og'ir disk. O'qqa ip o'raladi va disk qo'yib yuboriladi: u ipdan yozilib tushadi, pastga yetgach esa inersiya bilan ipni qayta o'rab, yuqoriga ko'tariladi.
+
+Disk erkin tushgan jismga qaraganda o'nlab marta sekin harakatlanadi. Sababi shuki, o'q ingichka bo'lgani uchun kichik ilgarilanma tezlikka juda katta burchak tezlik mos keladi va potensial energiyaning deyarli hammasi **aylanma harakatga** o'tadi.
+
+Tezlanish disk radiusining o'q radiusiga nisbatiga bog'liq. Nisbat qancha katta bo'lsa, tushish shuncha sekin. Ip tarangligi og'irlik kuchidan ozgina kichik va tushishda ham, ko'tarilishda ham bir xil: ikkala holda tezlanish pastga yo'nalgan.
+
+### Hayotiy misol
+Yo-yo o'yinchog'i aynan Maksvell mayatnigidir. O'yinchi har safar ipni ozgina tortib, havo qarshiligi va ishqalanishga ketgan energiyani qaytaradi, shuning uchun u to'xtamaydi.`,
+      formulas: [
+        { latex: 'a = \\frac{g}{1 + \\frac{I}{m r^2}}', label: 'Tushish tezlanishi' },
+        { latex: 'I = \\frac{m R^2}{2}', label: 'Disk inersiya momenti' },
+        { latex: 'T = m (g - a)', label: 'Ip tarangligi' },
+        { latex: 'm g h = \\frac{m v^2}{2} + \\frac{I \\omega^2}{2}', label: 'Energiya saqlanishi' },
+      ],
+      sim: {
+        demoType: 'motion',
+        accent: ACCENT,
+        formula: 'a = \\frac{g}{1 + \\frac{I}{m r^2}}',
+        paramA: { key: 'r', label: "O'q radiusi r", unit: 'mm', min: 2, max: 20, step: 0.5, value: 5 },
+        paramB: { key: 'R', label: 'Disk radiusi R', unit: 'cm', min: 3, max: 15, step: 0.5, value: 6 },
+      },
+    },
+    {
+      code: '5.10',
+      slug: 'oberbek-mayatnigi',
+      order: 10,
+      titleUz: 'Oberbek mayatnigi',
+      titleEn: 'Oberbeck Pendulum',
+      difficulty: 'ORTA',
+      summary:
+        "Yukchalar o'qdan uzoqlashsa, krestovina og'irlashmasa ham sekinroq aylanadi: aylanma harakatning asosiy qonuni tajribada.",
+      keywords: [
+        'Oberbek mayatnigi',
+        'inersiya momenti',
+        'kuch momenti',
+        'krestovina',
+        'burchak tezlanish',
+        'Oberbeck pendulum',
+      ],
+      theory: `Oberbek mayatnigi aylanma harakat qonunlarini tekshiradigan asbob. Gorizontal o'qqa shkiv va xochsimon to'rt sterjen (krestovina) mahkamlangan, sterjenlarda esa to'rtta bir xil yukcha suriladi. Shkivga o'ralgan ip uchiga yuk osiladi: u pastga tushib, krestovinani aylantiradi.
+
+Aylanma harakatda massaning o'rnini **inersiya momenti** egallaydi. Yukchalar o'qdan uzoqlashsa, ularning massasi o'zgarmasa ham inersiya momenti masofa kvadratiga mutanosib ortadi va krestovina sekinroq tezlashadi. Kuchning o'rnini **kuch momenti** egallaydi: shkiv radiusi katta bo'lsa, o'sha yukning o'zi kuchliroq buradi.
+
+Yuk tezlanish bilan tushgani uchun ipning tarangligi uning og'irligidan biroz kichik. Tajribada tushish balandligi h va vaqti t o'lchanadi, tezlanish a = 2h/t² dan topiladi, so'ng burchak tezlanish ε = a/r va inersiya momenti hisoblanadi.
+
+### Hayotiy misol
+Figurali uchuvchi qo'llarini yig'sa tez, yoysa sekin aylanadi: massa o'qqa yaqinlashganda inersiya momenti kamayadi. Muhandislar maxovik, avtomobil g'ildiragi va dron parragining inersiya momentini ham shu usulga o'xshab, tushayotgan yuk yordamida o'lchaydi.`,
+      formulas: [
+        { latex: 'M = I \\varepsilon', label: 'Aylanma harakatning asosiy tenglamasi' },
+        { latex: 'I = I_0 + 4 m_0 R^2', label: 'Krestovinaning inersiya momenti' },
+        { latex: 'T = m (g - a)', label: 'Ip tarangligi' },
+        { latex: 'a = \\frac{2 h}{t^2}', label: 'Tushish vaqtidan topilgan tezlanish' },
+      ],
+      sim: {
+        demoType: 'motion',
+        accent: ACCENT,
+        formula: 'I = I_0 + 4 m_0 R^2',
+        paramA: { key: 'm', label: 'Yuk massasi m', unit: 'kg', min: 0.1, max: 2, step: 0.05, value: 0.5 },
+        paramB: {
+          key: 'R',
+          label: "Yukchalarning o'qdan masofasi R",
+          unit: 'cm',
+          min: 5,
+          max: 25,
+          step: 0.5,
+          value: 16,
         },
       },
     },
